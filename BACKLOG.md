@@ -71,11 +71,13 @@
   - 完了記録: `book/概念の地図.md`、`metadata/dependencies.json`、`scripts/validate_dependencies.ps1` を追加し、18章・30辺について循環なし、入口00から全章へ到達可能、全章から研究前線92へ接続可能、目次順整合を検証した。未導入の負数を06〜08章が使う循環的な足場不足は `book/05A-負の数と数直線.md` を追加して解消した。
   - 追跡先: https://github.com/kamoyouhei/mathematics/pull/1
 
-- [ ] [P0][R020][META-002] 数学分野の網羅性台帳をMSCと教育段階の両軸で作る
-  - 状態: ready
+- [x] [P0][R020][META-002] 数学分野の網羅性台帳をMSCと教育段階の両軸で作る
+  - 状態: done
   - 依存: META-001
   - 成果物: 分野、章、成熟度、最終確認日を対応させたカバレッジ表
   - 受入条件: MSCの大分類と初等・中等教育の主要領域を対応付け、未着手、概説、学習可能、研究更新対象を区別できる。
+  - 完了記録: `COVERAGE.md` と `metadata/coverage.json` にMSC2020の63大分類および日本の初等中等教育30領域を記録し、成熟度、証拠章、次タスク、最終確認日を対応付けた。`scripts/validate_coverage.ps1` で分類の欠落・重複、章・バックログ・出典・日付・生成表の同期を検証し、MSCは未着手2・概説53・学習可能8、教育領域は未着手1・概説24・学習可能5、研究更新対象はいずれも0であることを確認した。
+  - 追跡先: https://github.com/kamoyouhei/mathematics/pull/1
 
 - [ ] [P0][R030][QA-001] 記号・用語・表記の正本を整備する
   - 状態: ready

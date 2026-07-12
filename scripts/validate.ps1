@@ -467,6 +467,18 @@ elseif (Test-Path -LiteralPath $dependencyValidator -PathType Leaf) {
     }
 }
 
+$coverageManifest = Join-Path $root 'metadata\coverage.json'
+$coverageValidator = Join-Path $root 'scripts\validate_coverage.ps1'
+if ((Test-Path -LiteralPath $coverageManifest -PathType Leaf) -and -not (Test-Path -LiteralPath $coverageValidator -PathType Leaf)) {
+    Add-Finding -Severity ERROR -Code 'COVERAGE_VALIDATOR_MISSING' -Path 'scripts/validate_coverage.ps1' -Message '網羅性JSONはありますが、専用検証スクリプトがありません。'
+}
+elseif (Test-Path -LiteralPath $coverageValidator -PathType Leaf) {
+    & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $coverageValidator
+    if ($LASTEXITCODE -ne 0) {
+        Add-Finding -Severity ERROR -Code 'COVERAGE_LEDGER' -Path 'metadata/coverage.json' -Message 'MSC・教育領域・章・バックログ・人間向け台帳の整合性検証に失敗しました。直前の詳細を確認してください。'
+    }
+}
+
 $sortedFindings = @($findings | Sort-Object @{ Expression = { if ($_.Severity -eq 'ERROR') { 0 } else { 1 } } }, Path, Line, Code)
 foreach ($finding in $sortedFindings) {
     $location = $finding.Path
