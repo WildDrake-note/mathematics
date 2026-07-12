@@ -1,0 +1,120 @@
+name: 本文の追加・修正
+description: 説明、例、問題、証明、構成上の不足を追跡します
+title: "[Content] "
+labels: []
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        数学的に検証可能な単位で記入してください。個人情報、秘密情報、端末のユーザー名を含む絶対パスは記載しないでください。第三者資料の文章や図を貼り付けず、公式URLや書誌情報を示してください。
+
+  - type: input
+    id: backlog_id
+    attributes:
+      label: バックログID
+      description: 既存IDがなければ「新規」と記入してください。
+      placeholder: ELEM-001
+    validations:
+      required: true
+
+  - type: dropdown
+    id: content_type
+    attributes:
+      label: 種別
+      options:
+        - 数学的な誤り
+        - 説明の不足・曖昧さ
+        - 新しい本文・節
+        - 例・反例
+        - 練習問題・解答
+        - 用語・記号
+        - 目次・学習順序
+        - リンク・表示
+        - 出典・権利
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: 主な領域
+      options:
+        - 数と計算
+        - 代数
+        - 幾何・トポロジー
+        - 解析
+        - 確率・統計
+        - 離散数学・計算
+        - 論理・基礎論
+        - 応用数学
+        - 数学史・教育
+        - 分野横断・全体構成
+    validations:
+      required: true
+
+  - type: input
+    id: target
+    attributes:
+      label: 対象の章・節・ファイル
+      description: 既存箇所の場合はリポジトリ相対パスと見出しを記入してください。
+      placeholder: 章名または相対パスと見出し
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: 現状と問題
+      description: 読者がどこで困るか、またはどの主張が誤っているかを具体的に記述してください。
+      placeholder: 現在の記述、再現条件、期待される内容を説明してください。
+    validations:
+      required: true
+
+  - type: textarea
+    id: learning_goal
+    attributes:
+      label: 学習目標と前提知識
+      description: 修正後に読者ができることと、必要な前提を記述してください。
+      placeholder: 学習目標、前提、後続の接続先
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 提案する構成または修正
+      description: 定義、主張、例、反例、問題、解答のどれをどう変えるか記述してください。
+      placeholder: レビュー可能な変更単位で提案してください。
+    validations:
+      required: true
+
+  - type: textarea
+    id: sources
+    attributes:
+      label: 根拠資料
+      description: 公的資料、書籍、原論文の書誌情報、DOI、公式URL、該当箇所、確認日を記述してください。
+      placeholder: 出典ID、書誌情報、定理番号やページ、確認日
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 受入条件
+      description: 完了を客観的に判断できる条件を箇条書きにしてください。
+      placeholder: 数学的検証、例、問題、リンク、出典など
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: 安全確認
+      options:
+        - label: 個人情報、秘密情報、個人用絶対パスを記載していません。
+          required: true
+        - label: 第三者の文章、図、問題、解答を無断で貼り付けていません。
+          required: true
+        - label: 未確認の主張を確定事項として記載していません。
+          required: true

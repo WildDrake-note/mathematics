@@ -1,0 +1,15 @@
+[book]
+title = "数学の本"
+description = "数えることから研究の最前線までをつなぐ日本語の数学書"
+language = "ja"
+multilingual = false
+src = "book"
+
+[build]
+build-dir = "build"
+create-missing = false
+
+[output.html]
+mathjax-support = true
+git-repository-url = "https://github.com/kamoyouhei/mathematics"
+edit-url-template = "https://github.com/kamoyouhei/mathematics/edit/main/{path}"

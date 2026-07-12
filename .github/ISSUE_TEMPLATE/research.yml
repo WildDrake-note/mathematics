@@ -1,0 +1,121 @@
+name: 研究成果の調査・更新
+description: 近年の数学研究、訂正、反例、未解決問題の状態を追跡します
+title: "[Research] "
+labels: []
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        研究の状態は変化します。調査基準日、版、査読状態、適用範囲を明示してください。個人情報や未公開資料は記載せず、原論文への公式な参照を使ってください。
+
+  - type: input
+    id: backlog_id
+    attributes:
+      label: バックログID
+      description: 既存IDがなければ「新規」と記入してください。
+      placeholder: RES-010
+    validations:
+      required: true
+
+  - type: input
+    id: msc
+    attributes:
+      label: 分野・MSC分類
+      description: 分かる範囲で2桁または詳細なMSC分類と分野名を記述してください。
+      placeholder: MSC分類と分野名
+    validations:
+      required: true
+
+  - type: input
+    id: cutoff
+    attributes:
+      label: 調査基準日と対象期間
+      description: 日付はYYYY-MM-DD形式を使い、どの期間を検索したか記述してください。
+      placeholder: 基準日と検索対象期間
+    validations:
+      required: true
+
+  - type: dropdown
+    id: status
+    attributes:
+      label: 公開・検証状態
+      options:
+        - 査読済み論文
+        - 査読前プレプリント
+        - 採択済み・最終版未公開
+        - 訂正・追記
+        - 撤回・重大な反例
+        - 独立検証・形式化
+        - 未解決問題の状況更新
+        - 状態を追加確認する必要がある
+    validations:
+      required: true
+
+  - type: textarea
+    id: claim
+    attributes:
+      label: 更新対象の主張
+      description: 対象、仮定、結論を分け、何が新しく何が未解決か記述してください。
+      placeholder: 主定理または状態変化を、適用範囲とともに記述してください。
+    validations:
+      required: true
+
+  - type: textarea
+    id: primary_sources
+    attributes:
+      label: 一次資料
+      description: 原論文の題名、媒体、年、DOIまたは識別子、版、公式URL、定理番号を記述してください。
+      placeholder: 書誌情報、版、永続識別子、該当箇所
+    validations:
+      required: true
+
+  - type: textarea
+    id: corroboration
+    attributes:
+      label: 独立した確認資料
+      description: 後続論文、査読レビュー、訂正、反例、形式化などを記述してください。見つからない場合は検索範囲を示してください。
+      placeholder: 確認資料、検索先、確認できなかった点
+    validations:
+      required: true
+
+  - type: textarea
+    id: prerequisites
+    attributes:
+      label: 本文に必要な前提と説明経路
+      description: この成果を理解するための既存章と不足章を記述してください。
+      placeholder: 前提定義、主要定理、追加が必要な章
+    validations:
+      required: true
+
+  - type: textarea
+    id: limitations
+    attributes:
+      label: 限界・不確実性・再確認条件
+      description: 査読状況、条件、未検証箇所、次回確認日を記述してください。
+      placeholder: 断定できない点と状態が変わる条件
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 受入条件
+      description: 本文へ安全に反映できたと判断する条件を箇条書きにしてください。
+      placeholder: 原論文照合、版確認、数学的検証、説明可能性など
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: 安全確認
+      options:
+        - label: プレプリントと査読済み論文を区別しました。
+          required: true
+        - label: 「最新」「解決」「初」などの表現を日付と確認範囲で限定しました。
+          required: true
+        - label: 個人情報、秘密情報、未公開原稿を記載していません。
+          required: true
+        - label: 第三者資料を無断で複製していません。
+          required: true

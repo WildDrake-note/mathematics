@@ -1,0 +1,11 @@
+# mdBook output
+/build/
+
+# Local editor and operating-system files
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+
+# Local validation artifacts
+/validation-report.*
