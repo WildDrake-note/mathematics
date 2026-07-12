@@ -455,6 +455,18 @@ foreach ($file in $files) {
     }
 }
 
+$dependencyManifest = Join-Path $root 'metadata\dependencies.json'
+$dependencyValidator = Join-Path $root 'scripts\validate_dependencies.ps1'
+if ((Test-Path -LiteralPath $dependencyManifest -PathType Leaf) -and -not (Test-Path -LiteralPath $dependencyValidator -PathType Leaf)) {
+    Add-Finding -Severity ERROR -Code 'DEPENDENCY_VALIDATOR_MISSING' -Path 'scripts/validate_dependencies.ps1' -Message '依存関係JSONはありますが、専用検証スクリプトがありません。'
+}
+elseif (Test-Path -LiteralPath $dependencyValidator -PathType Leaf) {
+    & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $dependencyValidator
+    if ($LASTEXITCODE -ne 0) {
+        Add-Finding -Severity ERROR -Code 'DEPENDENCY_GRAPH' -Path 'metadata/dependencies.json' -Message '依存関係の循環・到達可能性・目次順の検証に失敗しました。直前の詳細を確認してください。'
+    }
+}
+
 $sortedFindings = @($findings | Sort-Object @{ Expression = { if ($_.Severity -eq 'ERROR') { 0 } else { 1 } } }, Path, Line, Code)
 foreach ($finding in $sortedFindings) {
     $location = $finding.Path
