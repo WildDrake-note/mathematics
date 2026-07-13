@@ -9,3 +9,6 @@ Thumbs.db
 
 # Local validation artifacts
 /validation-report.*
+
+# Local-only material awaiting a rights decision
+/quarantine/

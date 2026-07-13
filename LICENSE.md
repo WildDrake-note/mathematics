@@ -5,3 +5,9 @@
 将来の候補は、本文と図に Creative Commons Attribution-ShareAlike 4.0 International、検証用コードに MIT License を適用する二本立てです。採用前に、引用資料との整合性、図版の権利、貢献者の同意方法を Issue で確認します。
 
 本文へ追加する内容は、執筆者自身の表現、パブリックドメイン資料、または互換性を確認できた資料に限ります。出典を示すことと、複製の許可があることは別問題です。
+
+## 第三者素材の個別条件
+
+全体ライセンスが未決定でも、第三者素材の条件は独立して適用されます。MSC2020に由来する分類コード・分類名の日本語要約・配列を含む区画は、Mathematical ReviewsとzbMATHの編集グループが共同刊行した Mathematics Subject Classification 2020 の翻訳・短縮・再編を含む適応物です。この区画は [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) に従い、非営利・表示・継承の条件で提供します。将来このリポジトリ本体へ選ぶライセンスは、この第三者素材区画の条件を上書きしません。
+
+対象ファイルと区画、出典、改変内容、公開可否は [metadata/rights.json](metadata/rights.json) を機械可読な正本とし、生成される [RIGHTS.md](RIGHTS.md) で確認できます。要確認素材の本体はGitへ追加しません。

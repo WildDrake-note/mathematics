@@ -479,6 +479,25 @@ elseif (Test-Path -LiteralPath $coverageValidator -PathType Leaf) {
     }
 }
 
+$rightsManifest = Join-Path $root 'metadata\rights.json'
+$rightsValidator = Join-Path $root 'scripts\validate_rights.ps1'
+$rightsLedger = Join-Path $root 'RIGHTS.md'
+if (-not (Test-Path -LiteralPath $rightsManifest -PathType Leaf)) {
+    Add-Finding -Severity ERROR -Code 'RIGHTS_MANIFEST_MISSING' -Path 'metadata/rights.json' -Message '権利正本JSONがありません。'
+}
+if (-not (Test-Path -LiteralPath $rightsValidator -PathType Leaf)) {
+    Add-Finding -Severity ERROR -Code 'RIGHTS_VALIDATOR_MISSING' -Path 'scripts/validate_rights.ps1' -Message '専用の権利検証スクリプトがありません。'
+}
+if (-not (Test-Path -LiteralPath $rightsLedger -PathType Leaf)) {
+    Add-Finding -Severity ERROR -Code 'RIGHTS_LEDGER_MISSING' -Path 'RIGHTS.md' -Message '人間向け権利台帳がありません。'
+}
+if (Test-Path -LiteralPath $rightsValidator -PathType Leaf) {
+    & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $rightsValidator
+    if ($LASTEXITCODE -ne 0) {
+        Add-Finding -Severity ERROR -Code 'RIGHTS_LEDGER' -Path 'metadata/rights.json' -Message '全公開ファイル・第三者素材・問題・引用候補・図版・公開分離の検証に失敗しました。直前の詳細を確認してください。'
+    }
+}
+
 $notationManifest = Join-Path $root 'metadata\notation.json'
 $notationValidator = Join-Path $root 'scripts\validate_notation.ps1'
 if ((Test-Path -LiteralPath $notationManifest -PathType Leaf) -and -not (Test-Path -LiteralPath $notationValidator -PathType Leaf)) {

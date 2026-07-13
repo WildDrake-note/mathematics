@@ -7,6 +7,10 @@
 - 機械可読な正本は [`metadata/coverage.json`](metadata/coverage.json) です。下の集計と表は同ファイルから生成し、検証スクリプトで同期を確認します。
 - 分類と教育領域の根拠は[出典台帳](SOURCES.md)に記録しています。
 
+MSC2020由来部分の権利表示：2桁コード、分類名の日本語要約、分類の配列は、Mathematical ReviewsとzbMATHの編集グループが共同刊行した [Mathematics Subject Classification 2020](https://msc2020.org/) を日本語へ翻訳・短縮し、本書の章・成熟度・残作業を加えた適応物です。このMSC由来部分には [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) が適用されます。
+
+教育領域由来部分の権利表示：教育段階と領域名は、文部科学省の学習指導要領および解説を30領域へ整理し、本書のID、成熟度、章・残作業を加えたものです。出典・加工内容・利用条件は [SOURCES.md](SOURCES.md) の文部科学省資料と利用規約、および [RIGHTS.md](RIGHTS.md) に記録しています。
+
 ## 成熟度の意味
 
 | 成熟度 | 意味 |

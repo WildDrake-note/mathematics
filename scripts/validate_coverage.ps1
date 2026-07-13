@@ -24,6 +24,7 @@ $ledgerPath = Join-Path $root 'COVERAGE.md'
 $errors = New-Object System.Collections.ArrayList
 $strictUtf8 = New-Object System.Text.UTF8Encoding($false, $true)
 
+# MSC2020の2桁分類データはMRとzbMATHの共同成果をCC BY-NC-SA 4.0に従って検証用へ変換した。
 $expectedMscCodes = @(
     '00', '01', '03', '05', '06', '08', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '22',
     '26', '28', '30', '31', '32', '33', '34', '35', '37', '39', '40', '41', '42', '43', '44', '45', '46',
@@ -31,6 +32,7 @@ $expectedMscCodes = @(
     '80', '81', '82', '83', '85', '86', '90', '91', '92', '93', '94', '97'
 )
 
+# 教育領域データは文部科学省資料を政府標準利用規約2.0互換条件に従って検証用へ再構成した。
 $expectedEducation = @(
     [pscustomobject]@{ Id = 'ES-A';     Stage = 'elementary';       Label = '数と計算' },
     [pscustomobject]@{ Id = 'ES-B';     Stage = 'elementary';       Label = '図形' },
@@ -380,7 +382,7 @@ if (-not ($coverage.educationCoverage -is [System.Array])) {
     Add-Error 'educationCoverageはJSON配列でなければなりません。'
 }
 
-$standardRequired = @('mscEdition', 'mscSourceId', 'educationFramework', 'educationSourceIds')
+$standardRequired = @('mscEdition', 'mscSourceId', 'educationFramework', 'educationSourceIds', 'rights')
 if (Test-ObjectShape -Object $coverage.standards -Context 'standards' -Required $standardRequired) {
     if (-not ($coverage.standards.mscEdition -is [string]) -or $coverage.standards.mscEdition -cne 'MSC2020') {
         Add-Error 'standards.mscEditionはMSC2020でなければなりません。'
@@ -406,6 +408,28 @@ if (Test-ObjectShape -Object $coverage.standards -Context 'standards' -Required 
         for ($index = 0; $index -lt $expectedSourceIds.Count; $index++) {
             if (-not ($coverage.standards.educationSourceIds[$index] -is [string]) -or $coverage.standards.educationSourceIds[$index] -cne $expectedSourceIds[$index]) {
                 Add-Error ('standards.educationSourceIdsの位置{0}が不正です: expected={1}, actual={2}' -f ($index + 1), $expectedSourceIds[$index], $coverage.standards.educationSourceIds[$index])
+            }
+        }
+    }
+    if (Test-ObjectShape -Object $coverage.standards.rights -Context 'standards.rights' -Required @('msc', 'education')) {
+        if (Test-ObjectShape -Object $coverage.standards.rights.msc -Context 'standards.rights.msc' -Required @('licenseId', 'attribution', 'modifications')) {
+            if ($coverage.standards.rights.msc.licenseId -cne 'CC-BY-NC-SA-4.0') {
+                Add-Error 'standards.rights.msc.licenseIdが不正です。'
+            }
+            foreach ($name in @('attribution', 'modifications')) {
+                if (-not ($coverage.standards.rights.msc.$name -is [string]) -or [string]::IsNullOrWhiteSpace($coverage.standards.rights.msc.$name)) {
+                    Add-Error ('standards.rights.msc.{0}は空でない文字列でなければなりません。' -f $name)
+                }
+            }
+        }
+        if (Test-ObjectShape -Object $coverage.standards.rights.education -Context 'standards.rights.education' -Required @('licenseId', 'attribution', 'modifications')) {
+            if ($coverage.standards.rights.education.licenseId -cne 'GOV-JP-TERMS-2.0-CC-BY-4.0-COMPATIBLE') {
+                Add-Error 'standards.rights.education.licenseIdが不正です。'
+            }
+            foreach ($name in @('attribution', 'modifications')) {
+                if (-not ($coverage.standards.rights.education.$name -is [string]) -or [string]::IsNullOrWhiteSpace($coverage.standards.rights.education.$name)) {
+                    Add-Error ('standards.rights.education.{0}は空でない文字列でなければなりません。' -f $name)
+                }
             }
         }
     }

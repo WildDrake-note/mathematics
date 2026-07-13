@@ -1,0 +1,142 @@
+# 出典・権利状態監査台帳
+
+この台帳は、リポジトリ内の本文、図、表、問題、解答、コード、生成物を素材単位で監査し、公開可能性を確認するためのものです。数学的主張の根拠を記録する [SOURCES.md](SOURCES.md) と、リポジトリ全体の将来ライセンスを扱う [LICENSE.md](LICENSE.md) とは役割を分けます。
+
+現在の第三者素材区画、出典、適用条件、帰属、改変内容は、下の「第三者素材の許諾・引用区画」に正本から列挙します。
+
+機械可読な正本は [metadata/rights.json](metadata/rights.json) です。このファイル全体は正本から決定的に作り、[scripts/validate_rights.ps1](scripts/validate_rights.ps1) で、全公開ファイルの登録、内容OID、第三者利用条件、問題・引用候補・画像・外部URL、要確認素材の公開分離を検証します。
+
+要確認素材の本体はGitへ追加しません。調査中にローカル保存が必要な場合は、追跡対象外の quarantine/ に隔離し、台帳またはIssueにはURL、理由、必要な次作業だけを残します。
+
+<!-- BEGIN GENERATED RIGHTS -->
+最終監査日: 2026-07-13
+
+## 判定
+
+全追跡ファイルは公開可能な権利状態として登録されています。要確認素材の本体は0件です。
+
+全体ライセンスは未決定であり、LEGAL-001で所有者判断を待っています。第三者素材区画には、全体ライセンスとは別に各ライセンス条件が適用されます。
+
+## 集計
+
+| 項目 | 件数 |
+|---|---:|
+| 監査対象ファイル | 45 |
+| 自作を既定とするファイル | 45 |
+| 利用許諾済みの埋込区画 | 7 |
+| 適法な引用区画 | 0 |
+| 要確認候補 | 0 |
+| 問題・練習を含むファイル | 18 |
+| Markdown引用枠の確認 | 5 |
+| 追跡バイナリ素材 | 0 |
+| 自作Mermaid図 | 1 |
+| 外部画像参照 | 0 |
+| 外部URL参照の個別確認 | 51 |
+
+## 来歴と制限資料の確認
+
+- 導入コミット: 261637b、69296f2、0cd3584、3f9a876
+- 来歴確認: git log --diff-filter=Aで全既存ファイルの導入を確認し、外部ファイルを履歴ごと取り込んだ形跡はなかった。本文・表・問題・コードの実質はファイル監査と埋込利用レコードで別途確認した。
+- 限界: Git履歴だけでは未申告の第三者入力を完全には証明できないため、変更ごとのOID固定と人による差分確認を併用する。
+- RESTRICTED-JCGM-VIM3-BOOK-04: 項目番号・用語名・概念の所在だけを確認し、定義文の逐語訳・書換え・図の複製はない。本文は測定例から独立に説明している。 / 判定: 第三者表現の複製・翻訳なし。
+
+## 四つの権利分類
+
+| ID | 日本語 | 判定基準 |
+|---|---|---|
+| original | 自作 | 本リポジトリ用に新たに作成し、第三者の表現を複製していない。 |
+| quotation | 適法な引用 | 引用部分を区別し、必要性、主従関係、出典表示など適用される引用要件を個別に確認した。 |
+| permission | 利用許諾済み | 第三者素材を明示されたライセンスまたは個別許諾の条件に従って利用している。 |
+| needs-review | 要確認 | 出所、権利者、利用条件または必要な表示を確認できず、公開対象へ取り込めない。 |
+
+## 全ファイル監査
+
+| パス | 素材種別 | 既定分類 | 出典ID | 埋込区画 | 内容確認 |
+|---|---|---|---|---|---|
+| [.github/ISSUE_TEMPLATE/content.yml](.github/ISSUE_TEMPLATE/content.yml) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [.github/ISSUE_TEMPLATE/research.yml](.github/ISSUE_TEMPLATE/research.yml) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [.github/pull_request_template.md](.github/pull_request_template.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [.gitignore](.gitignore) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [BACKLOG.md](BACKLOG.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [book.toml](book.toml) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [book/00-読み方.md](book/00-読み方.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
+| [book/01-数えるということ.md](book/01-数えるということ.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-ELEMENTARY-CURRICULUM<br>SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
+| [book/02-たし算とひき算.md](book/02-たし算とひき算.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-ELEMENTARY-CURRICULUM<br>SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
+| [book/03-かけ算とわり算.md](book/03-かけ算とわり算.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
+| [book/04-形と測定.md](book/04-形と測定.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-ELEMENTARY-CURRICULUM<br>SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2026-WEB-TERMS<br>SRC-BIPM-2026-SI-9-401<br>SRC-JCGM-2012-VIM3 |  | Git blob OID確認済み |
+| [book/05A-負の数と数直線.md](book/05A-負の数と数直線.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
+| [book/05-分ける・比べる・割合.md](book/05-分ける・比べる・割合.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
+| [book/06-規則と未知数.md](book/06-規則と未知数.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
+| [book/07-論理と証明.md](book/07-論理と証明.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
+| [book/08-集合と写像.md](book/08-集合と写像.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
+| [book/09-座標・関数・変化.md](book/09-座標・関数・変化.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
+| [book/10-数の世界を広げる.md](book/10-数の世界を広げる.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
+| [book/11-確率とデータ.md](book/11-確率とデータ.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
+| [book/12-極限と微積分.md](book/12-極限と微積分.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
+| [book/13-構造と空間.md](book/13-構造と空間.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
+| [book/90-大学数学への地図.md](book/90-大学数学への地図.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
+| [book/91-現代数学の分野地図.md](book/91-現代数学の分野地図.md) | book-text、tables、problems、answers、bibliographic-guidance | 自作 | SRC-MSC-2020 | USE-MSC-BOOK-91 | Git blob OID確認済み |
+| [book/92-研究最前線の読み方.md](book/92-研究最前線の読み方.md) | book-text、tables、problems、answers、bibliographic-guidance | 自作 | SRC-MSC-2020<br>SRC-ZBMATH-OPEN<br>SRC-MATHSCINET<br>SRC-ARXIV-MATH<br>SRC-CROSSREF<br>SRC-DOI-RESOLVER<br>SRC-IMU-ICM-PROCEEDINGS |  | Git blob OID確認済み |
+| [book/SUMMARY.md](book/SUMMARY.md) | navigation、dependency-map、mermaid-diagram | 自作 |  |  | Git blob OID確認済み |
+| [book/概念の地図.md](book/概念の地図.md) | navigation、dependency-map、mermaid-diagram | 自作 |  |  | Git blob OID確認済み |
+| [book/記号と用語.md](book/記号と用語.md) | generated-reference、machine-readable-metadata、validation-code | 自作 | SRC-BIPM-2026-SI-9-401<br>SRC-GITHUB-2026-MATH-MARKDOWN |  | Git blob OID確認済み |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [COVERAGE.md](COVERAGE.md) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2017-JUNIOR-MATH<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS | USE-MSC-COVERAGE-MD<br>USE-MEXT-COVERAGE-MD | Git blob OID確認済み |
+| [LICENSE.md](LICENSE.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [metadata/coverage.json](metadata/coverage.json) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2017-JUNIOR-MATH<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS | USE-MSC-COVERAGE-JSON<br>USE-MEXT-COVERAGE-JSON | Git blob OID確認済み |
+| [metadata/dependencies.json](metadata/dependencies.json) | machine-readable-metadata、validation-code | 自作 |  |  | Git blob OID確認済み |
+| [metadata/notation.json](metadata/notation.json) | generated-reference、machine-readable-metadata、validation-code | 自作 | SRC-BIPM-2026-SI-9-401<br>SRC-GITHUB-2026-MATH-MARKDOWN |  | Git blob OID確認済み |
+| [metadata/rights.json](metadata/rights.json) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2026-WEB-TERMS |  | self-registry |
+| [ops/DAILY_TASK.md](ops/DAILY_TASK.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [ops/runs/2026-07-13-SOURCE-001.md](ops/runs/2026-07-13-SOURCE-001.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [README.md](README.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [RIGHTS.md](RIGHTS.md) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2026-WEB-TERMS |  | generated-ledger |
+| [ROADMAP.md](ROADMAP.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [scripts/validate.ps1](scripts/validate.ps1) | validation-code | 自作 |  |  | Git blob OID確認済み |
+| [scripts/validate_coverage.ps1](scripts/validate_coverage.ps1) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2017-JUNIOR-MATH<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS | USE-MSC-COVERAGE-VALIDATOR<br>USE-MEXT-COVERAGE-VALIDATOR | Git blob OID確認済み |
+| [scripts/validate_dependencies.ps1](scripts/validate_dependencies.ps1) | machine-readable-metadata、validation-code | 自作 |  |  | Git blob OID確認済み |
+| [scripts/validate_notation.ps1](scripts/validate_notation.ps1) | generated-reference、machine-readable-metadata、validation-code | 自作 | SRC-BIPM-2026-SI-9-401<br>SRC-GITHUB-2026-MATH-MARKDOWN |  | Git blob OID確認済み |
+| [scripts/validate_rights.ps1](scripts/validate_rights.ps1) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
+| [SOURCES.md](SOURCES.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+
+## 第三者素材の許諾・引用区画
+
+| 利用ID | ファイル | 範囲 | 権利状態 | 出典ID | 根拠 | 改変・引用目的 | 必要な対応 |
+|---|---|---|---|---|---|---|---|
+| USE-MEXT-COVERAGE-JSON | [metadata/coverage.json](metadata/coverage.json) | educationCoverageの領域名と教育段階の構成 | 利用許諾済み | SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2017-JUNIOR-MATH<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS | [GOV-JP-TERMS-2.0-CC-BY-4.0-COMPATIBLE](https://www.mext.go.jp/b_menu/1351168.htm) | 教育内容を30領域へ整理し、英語ID、成熟度、章、バックログ、残作業を付加した。 | 出典・加工表示を保ち、第三者権利が含まれないことを更新時に確認する。 |
+| USE-MEXT-COVERAGE-MD | [COVERAGE.md](COVERAGE.md) | 生成ブロック中の初等・中等教育領域表 | 利用許諾済み | SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2017-JUNIOR-MATH<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS | [GOV-JP-TERMS-2.0-CC-BY-4.0-COMPATIBLE](https://www.mext.go.jp/b_menu/1351168.htm) | 正本JSONから成熟度、章対応、残作業を含む独自の表へ生成した。 | 出典・加工表示を保つ。 |
+| USE-MEXT-COVERAGE-VALIDATOR | [scripts/validate_coverage.ps1](scripts/validate_coverage.ps1) | expectedEducationの教育段階・領域名と整合条件 | 利用許諾済み | SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2017-JUNIOR-MATH<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS | [GOV-JP-TERMS-2.0-CC-BY-4.0-COMPATIBLE](https://www.mext.go.jp/b_menu/1351168.htm) | 教育領域を検証用の定数列と整合条件へ変換した。 | 出典・加工表示を保つ。 |
+| USE-MSC-BOOK-91 | [book/91-現代数学の分野地図.md](book/91-現代数学の分野地図.md) | 「MSC2020による網羅性の点検」節の2桁コード、領域要約、分類の配列 | 利用許諾済み | SRC-MSC-2020 | [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) | 2桁分類を本書用にグループ化し、日本語で要約して章の置き場所を追加した。 | この区画へCC BY-NC-SA 4.0を適用し、将来の本体ライセンスから切り分ける。 |
+| USE-MSC-COVERAGE-JSON | [metadata/coverage.json](metadata/coverage.json) | mscCoverageの2桁コード、分類名の日本語要約、配列 | 利用許諾済み | SRC-MSC-2020 | [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) | 2桁分類名を日本語で要約し、本書の成熟度・章・バックログ情報を付加した。 | MSC由来フィールドを同ライセンスの区画として維持する。 |
+| USE-MSC-COVERAGE-MD | [COVERAGE.md](COVERAGE.md) | 生成ブロック中のMSC2020大分類表 | 利用許諾済み | SRC-MSC-2020 | [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) | 正本JSONから日本語要約、成熟度、章対応、残作業を含む表へ生成した。 | MSC由来表を同ライセンスの区画として維持する。 |
+| USE-MSC-COVERAGE-VALIDATOR | [scripts/validate_coverage.ps1](scripts/validate_coverage.ps1) | expectedMscCodesとMSC件数・同一性の検証データ | 利用許諾済み | SRC-MSC-2020 | [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) | 2桁コードを検証用の定数列と整合条件へ変換した。 | MSC由来検証データを同ライセンスの区画として維持する。 |
+
+帰属表示と適用範囲:
+
+- USE-MEXT-COVERAGE-JSON: 文部科学省の学習指導要領および解説。出典・加工表示、非推奨表示、第三者権利の別途確認を条件とする再利用。
+- USE-MEXT-COVERAGE-MD: 文部科学省の学習指導要領および解説。出典・加工表示、非推奨表示、第三者権利の別途確認を条件とする再利用。
+- USE-MEXT-COVERAGE-VALIDATOR: 文部科学省の学習指導要領および解説。出典・加工表示、非推奨表示、第三者権利の別途確認を条件とする再利用。
+- USE-MSC-BOOK-91: Mathematical Reviews と zbMATH の編集グループが共同刊行した Mathematics Subject Classification 2020。非営利目的での複製・翻案・共有。表示と継承条件を守り、追加制限を課さない。
+- USE-MSC-COVERAGE-JSON: Mathematical Reviews と zbMATH の編集グループが共同刊行した Mathematics Subject Classification 2020。非営利目的での複製・翻案・共有。表示と継承条件を守り、追加制限を課さない。
+- USE-MSC-COVERAGE-MD: Mathematical Reviews と zbMATH の編集グループが共同刊行した Mathematics Subject Classification 2020。非営利目的での複製・翻案・共有。表示と継承条件を守り、追加制限を課さない。
+- USE-MSC-COVERAGE-VALIDATOR: Mathematical Reviews と zbMATH の編集グループが共同刊行した Mathematics Subject Classification 2020。非営利目的での複製・翻案・共有。表示と継承条件を守り、追加制限を課さない。
+
+## 問題・引用枠・図版の監査
+
+- 問題・練習: 18ファイル。すべて自作として確認。
+- Markdown引用枠: 5件（自作5件、適法な引用0件）。
+- 追跡画像・PDF・文書・音声・動画: 0件。外部画像参照: 0件。
+- Mermaid図: 1件。本書の依存関係から作成した自作図。
+
+## 要確認素材の分離
+
+要確認候補は0件です。将来の要確認素材は本体をGitへ追加せず、ローカルの quarantine/ へ隔離し、URL・理由・追跡先だけを記録します。
+
+## 更新規則
+
+1. 新規ファイル、図、問題、引用、第三者素材を追加する前にmetadata/rights.jsonへ登録する。
+2. 通常ファイルの内容を変えたら、権利差分を再確認してGit blob OIDを更新する。検証がOIDの自動承認更新を行うことはない。
+3. permissionには出典、ライセンス、帰属、改変、許諾範囲を記録し、quotationには引用範囲、目的、必要性、出典位置を記録する。
+4. needs-reviewの素材本体は追跡しない。外部リンクは出典表示であり、複製許諾を意味しない。
+5. 全体ライセンスの選択はこの台帳では行わず、LEGAL-001で所有者判断を待つ。
+<!-- END GENERATED RIGHTS -->
