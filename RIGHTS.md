@@ -21,8 +21,8 @@
 
 | 項目 | 件数 |
 |---|---:|
-| 監査対象ファイル | 45 |
-| 自作を既定とするファイル | 45 |
+| 監査対象ファイル | 46 |
+| 自作を既定とするファイル | 46 |
 | 利用許諾済みの埋込区画 | 7 |
 | 適法な引用区画 | 0 |
 | 要確認候補 | 0 |
@@ -62,10 +62,10 @@
 | [book/00-読み方.md](book/00-読み方.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
 | [book/01-数えるということ.md](book/01-数えるということ.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-ELEMENTARY-CURRICULUM<br>SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
 | [book/02-たし算とひき算.md](book/02-たし算とひき算.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-ELEMENTARY-CURRICULUM<br>SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
-| [book/03-かけ算とわり算.md](book/03-かけ算とわり算.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
+| [book/03-かけ算とわり算.md](book/03-かけ算とわり算.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-ELEMENTARY-CURRICULUM<br>SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
 | [book/04-形と測定.md](book/04-形と測定.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-ELEMENTARY-CURRICULUM<br>SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2026-WEB-TERMS<br>SRC-BIPM-2026-SI-9-401<br>SRC-JCGM-2012-VIM3 |  | Git blob OID確認済み |
 | [book/05A-負の数と数直線.md](book/05A-負の数と数直線.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
-| [book/05-分ける・比べる・割合.md](book/05-分ける・比べる・割合.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
+| [book/05-分ける・比べる・割合.md](book/05-分ける・比べる・割合.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-ELEMENTARY-CURRICULUM<br>SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
 | [book/06-規則と未知数.md](book/06-規則と未知数.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
 | [book/07-論理と証明.md](book/07-論理と証明.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
 | [book/08-集合と写像.md](book/08-集合と写像.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
@@ -88,6 +88,7 @@
 | [metadata/notation.json](metadata/notation.json) | generated-reference、machine-readable-metadata、validation-code | 自作 | SRC-BIPM-2026-SI-9-401<br>SRC-GITHUB-2026-MATH-MARKDOWN |  | Git blob OID確認済み |
 | [metadata/rights.json](metadata/rights.json) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2026-WEB-TERMS |  | self-registry |
 | [ops/DAILY_TASK.md](ops/DAILY_TASK.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [ops/runs/2026-07-13-ELEM-010.md](ops/runs/2026-07-13-ELEM-010.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-13-SOURCE-001.md](ops/runs/2026-07-13-SOURCE-001.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [README.md](README.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [RIGHTS.md](RIGHTS.md) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2026-WEB-TERMS |  | generated-ledger |
