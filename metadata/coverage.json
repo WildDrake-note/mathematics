@@ -80,10 +80,10 @@
   ],
   "educationCoverage": [
     {"id":"ES-A","stage":"elementary","labelJa":"数と計算","maturity":"learnable","chapterPaths":["book/01-数えるということ.md","book/02-たし算とひき算.md","book/03-かけ算とわり算.md","book/05-分ける・比べる・割合.md","book/05A-負の数と数直線.md"],"backlogIds":["ELEM-010"],"lastChecked":"2026-07-13","gap":"筆算、概数、見積り、小数・分数の段階的な演習を補う。"},
-    {"id":"ES-B","stage":"elementary","labelJa":"図形","maturity":"learnable","chapterPaths":["book/04-形と測定.md"],"backlogIds":["ELEM-003","ELEM-011"],"lastChecked":"2026-07-13","gap":"作図、対称性、円、多角形・立体の発展問題を補う。"},
-    {"id":"ES-C-M","stage":"elementary","labelJa":"測定（下学年）","maturity":"overview","chapterPaths":["book/04-形と測定.md","book/05-分ける・比べる・割合.md"],"backlogIds":["ELEM-003","ELEM-011"],"lastChecked":"2026-07-13","gap":"時刻・時間、重さ、単位換算、測定誤差の段階別演習を補う。"},
+    {"id":"ES-B","stage":"elementary","labelJa":"図形","maturity":"learnable","chapterPaths":["book/04-形と測定.md"],"backlogIds":["ELEM-011"],"lastChecked":"2026-07-13","gap":"作図、対称性、円、多角形・立体の発展問題を補う。"},
+    {"id":"ES-C-M","stage":"elementary","labelJa":"測定（下学年）","maturity":"learnable","chapterPaths":["book/04-形と測定.md","book/05-分ける・比べる・割合.md"],"backlogIds":["ELEM-011"],"lastChecked":"2026-07-13","gap":"重さ、標準単位の体系的換算、測定誤差の段階別演習を補う。"},
     {"id":"ES-C-R","stage":"elementary","labelJa":"変化と関係（上学年）","maturity":"overview","chapterPaths":["book/05-分ける・比べる・割合.md","book/09-座標・関数・変化.md"],"backlogIds":["ELEM-010","ELEM-011","SEC-002"],"lastChecked":"2026-07-13","gap":"伴って変わる二量、比例表、百分率の問題系列を補う。"},
-    {"id":"ES-D","stage":"elementary","labelJa":"データの活用","maturity":"unstarted","chapterPaths":[],"backlogIds":["ELEM-003","ELEM-011"],"lastChecked":"2026-07-13","gap":"表、絵グラフ、棒グラフ、代表値、データ収集の初学者向け本文がない。"},
+    {"id":"ES-D","stage":"elementary","labelJa":"データの活用","maturity":"learnable","chapterPaths":["book/04-形と測定.md"],"backlogIds":["ELEM-011"],"lastChecked":"2026-07-13","gap":"棒グラフ、折れ線グラフ、代表値、データ収集・比較の段階別内容を補う。"},
     {"id":"JHS-A","stage":"lower-secondary","labelJa":"数と式","maturity":"overview","chapterPaths":["book/05A-負の数と数直線.md","book/06-規則と未知数.md","book/10-数の世界を広げる.md"],"backlogIds":["SEC-001"],"lastChecked":"2026-07-13","gap":"連立方程式、平方根、二次方程式、展開・因数分解を補う。"},
     {"id":"JHS-B","stage":"lower-secondary","labelJa":"図形","maturity":"overview","chapterPaths":["book/04-形と測定.md","book/07-論理と証明.md","book/13-構造と空間.md"],"backlogIds":["SEC-003"],"lastChecked":"2026-07-13","gap":"作図から合同、相似、円周角、空間図形へ進む証明系列を補う。"},
     {"id":"JHS-C","stage":"lower-secondary","labelJa":"関数","maturity":"overview","chapterPaths":["book/09-座標・関数・変化.md"],"backlogIds":["SEC-002"],"lastChecked":"2026-07-13","gap":"表・式・グラフの往復と変域・交点の演習を補う。"},
