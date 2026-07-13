@@ -1161,7 +1161,7 @@ $linesOut = New-Object System.Collections.Generic.List[string]
 [void]$linesOut.Add(('| Markdown引用枠の確認 | {0} |' -f $blockquoteReviews.Count))
 [void]$linesOut.Add(('| 追跡バイナリ素材 | {0} |' -f $registeredAssets.Count))
 [void]$linesOut.Add(('| 自作Mermaid図 | {0} |' -f $registeredDiagrams.Count))
-[void]$linesOut.Add(('| 外部画像参照 | {0} |' -f $imageReferenceCount))
+[void]$linesOut.Add(('| Markdown画像参照 | {0} |' -f $imageReferenceCount))
 [void]$linesOut.Add(('| 外部URL参照の個別確認 | {0} |' -f $registeredExternalPairs.Count))
 [void]$linesOut.Add('')
 [void]$linesOut.Add('## 来歴と制限資料の確認')
@@ -1246,7 +1246,7 @@ foreach ($use in @($rights.embeddedUses | Sort-Object id)) {
 $originalBlockquoteCount = @($blockquoteReviews | Where-Object { $_.rightsClass -ceq 'original' }).Count
 $quotationBlockquoteCount = @($blockquoteReviews | Where-Object { $_.rightsClass -ceq 'quotation' }).Count
 [void]$linesOut.Add(('- Markdown引用枠: {0}件（自作{1}件、適法な引用{2}件）。' -f $blockquoteReviews.Count, $originalBlockquoteCount, $quotationBlockquoteCount))
-[void]$linesOut.Add(('- 追跡画像・PDF・文書・音声・動画: {0}件。外部画像参照: {1}件。' -f $registeredAssets.Count, $imageReferenceCount))
+[void]$linesOut.Add(('- 追跡画像・PDF・文書・音声・動画: {0}件。Markdown画像参照: {1}件。' -f $registeredAssets.Count, $imageReferenceCount))
 [void]$linesOut.Add(('- Mermaid図: {0}件。本書の依存関係から作成した自作図。' -f $registeredDiagrams.Count))
 [void]$linesOut.Add('')
 [void]$linesOut.Add('## 要確認素材の分離')

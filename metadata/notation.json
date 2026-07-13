@@ -12,6 +12,7 @@
     {"id":"mapping","labelJa":"写像・関数"},
     {"id":"logic","labelJa":"論理・量化"},
     {"id":"unit","labelJa":"量・単位"},
+    {"id":"geometry","labelJa":"図形・幾何"},
     {"id":"calculus","labelJa":"極限・微積分"},
     {"id":"probability","labelJa":"確率・統計"}
   ],
@@ -78,7 +79,9 @@
     {"id":"CONV-SQUARED-CUBED-UNIT","categoryId":"unit","canonicalLatex":"15\\,\\mathrm{cm}^2\\quad8\\,\\mathrm{cm}^3","readingJa":"15平方センチメートル 8立方センチメートル","meaningJa":"面積や体積の指数は単位記号全体に付ける。","definedAt":{"path":"book/04-形と測定.md","heading":"周りの長さと、面の広さ"},"relatedTermIds":["TERM-QUANTITY","TERM-UNIT"]},
     {"id":"CONV-PERCENT","categoryId":"unit","canonicalLatex":"50\\,\\%","readingJa":"50パーセント","meaningJa":"単位1を持つ割合を100分のいくつかで表す国際記号。1パーセントは100分の1、すなわち0.01であり、数値との間に薄い空きを入れる。","definedAt":{"path":"book/05-分ける・比べる・割合.md","heading":"比と割合"},"relatedTermIds":["TERM-QUANTITY"]},
     {"id":"CONV-DEGREE","categoryId":"unit","canonicalLatex":"90^\\circ","readingJa":"90度","meaningJa":"平面角の度記号は数値との間を空けない。","definedAt":{"path":"book/04-形と測定.md","heading":"点、線、面"},"relatedTermIds":["TERM-QUANTITY","TERM-UNIT"]},
-    {"id":"CONV-TEMPERATURE","categoryId":"unit","canonicalLatex":"20\\,{}^\\circ\\mathrm{C}","readingJa":"摂氏20度","meaningJa":"温度は角度と区別し、摂氏またはセルシウス度の単位記号を明記する。","definedAt":{"path":"book/05A-負の数と数直線.md","heading":"0より小さい数が必要になるとき"},"relatedTermIds":["TERM-QUANTITY","TERM-UNIT"]},
+    {"id":"CONV-TEMPERATURE","categoryId":"unit","canonicalLatex":"20\\,{}^\\circ\\mathrm{C}","readingJa":"摂氏20度","meaningJa":"温度は角度と区別し、摂氏またはセルシウス度の単位記号を明記する。","definedAt":{"path":"book/05B-量・図形・変化・データ.md","heading":"量に合う単位と道具"},"relatedTermIds":["TERM-QUANTITY","TERM-UNIT"]},
+
+    {"id":"SYM-PI","categoryId":"geometry","canonicalLatex":"\\pi","readingJa":"円周率","meaningJa":"円周の長さ C と直径 d の比 C/d。3.14は近似値であって円周率そのものではない。","definedAt":{"path":"book/05B-量・図形・変化・データ.md","heading":"円周率と円"},"relatedTermIds":[]},
 
     {"id":"SYM-LIMIT","categoryId":"calculus","canonicalLatex":"\\lim_{x\\to a}f(x)=L","readingJa":"x が a に近づくとき f(x) は L に近づく","meaningJa":"近づける変数、近づく先、関数、極限値を明記する。","definedAt":{"path":"book/12-極限と微積分.md","heading":"極限"},"relatedTermIds":[]},
     {"id":"SYM-DERIVATIVE","categoryId":"calculus","canonicalLatex":"f'(x)\\quad\\frac{dy}{dx}","readingJa":"f の導関数、または x による y の微分","meaningJa":"独立変数を明示する。y=f(x) のとき、dy/dx は f'(x) と同じ導関数を表す記法として使う。","definedAt":{"path":"book/12-極限と微積分.md","heading":"微分"},"relatedTermIds":[]},
@@ -117,6 +120,11 @@
     {"id":"TERM-CONSTANT","categoryId":"arithmetic","headwordJa":"定数","readingJa":"ていすう","definitionJa":"考えている範囲で値を固定する文字または数。","definedAt":{"path":"book/06-規則と未知数.md","heading":"変数、定数、条件"},"relatedSymbolIds":[]},
     {"id":"TERM-BINARY-OPERATION","categoryId":"arithmetic","headwordJa":"二項演算","readingJa":"にこうえんざん","definitionJa":"ある集合の二つの要素を入力して、その集合の要素を一つ返す操作。対象の集合を明記する。","definedAt":{"path":"book/13-構造と空間.md","heading":"代数的構造"},"relatedSymbolIds":["SYM-ADD","SYM-SUBTRACT","SYM-MULTIPLY"]},
     {"id":"TERM-RATIO","categoryId":"arithmetic","headwordJa":"比","readingJa":"ひ","definitionJa":"二つの量を順序付きで比較する関係。a:b の比の値は、b が0でないとき a/b である。","definedAt":{"path":"book/05-分ける・比べる・割合.md","heading":"比と割合"},"relatedSymbolIds":["SYM-RATIO"]},
+    {"id":"TERM-PROPORTION","categoryId":"arithmetic","headwordJa":"比例","readingJa":"ひれい","definitionJa":"一方の量を同じ倍率にすると他方も同じ倍率になり、y=ax と表せる二量の関係。xが0でない範囲では単位当たり量 y/x=a が一定である。","definedAt":{"path":"book/05B-量・図形・変化・データ.md","heading":"伴って変わる二量を表・式・グラフで結ぶ"},"relatedSymbolIds":[]},
+    {"id":"TERM-CONGRUENCE","categoryId":"geometry","headwordJa":"合同","readingJa":"ごうどう","definitionJa":"平行移動、回転、反射によって一方を他方へぴったり重ねられる、形も大きさも同じ図形の関係。","definedAt":{"path":"book/05B-量・図形・変化・データ.md","heading":"合同な移動と対称性"},"relatedSymbolIds":[]},
+    {"id":"TERM-LINE-SYMMETRY","categoryId":"geometry","headwordJa":"線対称","readingJa":"せんたいしょう","definitionJa":"ある直線で反射すると図形全体が自分自身へ重なる性質。","definedAt":{"path":"book/05B-量・図形・変化・データ.md","heading":"線対称と点対称"},"relatedSymbolIds":[]},
+    {"id":"TERM-POINT-SYMMETRY","categoryId":"geometry","headwordJa":"点対称","readingJa":"てんたいしょう","definitionJa":"ある点の周りに180度回転すると図形全体が自分自身へ重なる性質。","definedAt":{"path":"book/05B-量・図形・変化・データ.md","heading":"線対称と点対称"},"relatedSymbolIds":[]},
+    {"id":"TERM-ARITHMETIC-MEAN","categoryId":"probability","headwordJa":"算術平均","readingJa":"さんじゅつへいきん","definitionJa":"0個でない有限個の数について、合計を個数で割った値。合計を保って均等にならした値と解釈できる。","definedAt":{"path":"book/05B-量・図形・変化・データ.md","heading":"平均は合計を保ってならす"},"relatedSymbolIds":[]},
     {"id":"TERM-SET","categoryId":"set-relation","headwordJa":"集合","readingJa":"しゅうごう","definitionJa":"何を要素として含むかが明確に決まった集まり。","definedAt":{"path":"book/08-集合と写像.md","heading":"「何を考えているか」を固定する"},"relatedSymbolIds":["SYM-NATURAL","SYM-INTEGER","SYM-RATIONAL","SYM-REAL","SYM-COMPLEX","SYM-MEMBER","SYM-NOT-MEMBER","SYM-SUBSETEQ","SYM-PROPER-SUBSET","SYM-SET-BUILDER","SYM-EMPTY-SET","SYM-UNION","SYM-INTERSECTION","SYM-SET-DIFFERENCE"]},
     {"id":"TERM-ELEMENT","categoryId":"set-relation","headwordJa":"要素","readingJa":"ようそ","definitionJa":"集合に属する個々の対象。","definedAt":{"path":"book/08-集合と写像.md","heading":"「何を考えているか」を固定する"},"relatedSymbolIds":["SYM-MEMBER","SYM-NOT-MEMBER"]},
     {"id":"TERM-RELATION","categoryId":"set-relation","headwordJa":"関係","readingJa":"かんけい","definitionJa":"二つ以上の対象の間で成り立つ性質。二項関係は順序対の集合として表せる。","definedAt":{"path":"book/08-集合と写像.md","heading":"関係"},"relatedSymbolIds":["SYM-DIVIDES"]},
@@ -131,10 +139,10 @@
     {"id":"EXC-PARENS-ORDERED-PAIR","tokenOrLatex":"(a,b)","scopePaths":["book/08-集合と写像.md","book/09-座標・関数・変化.md","book/10-数の世界を広げる.md","book/13-構造と空間.md"],"meaningJa":"順序対または座標。","ruleJa":"区間ではないことが不明瞭なら、点・組・座標という語を添える。","localLegendRequired":false},
     {"id":"EXC-BAR-SET-BUILDER","tokenOrLatex":"\\mid","scopePaths":["book/08-集合と写像.md","book/10-数の世界を広げる.md","book/11-確率とデータ.md","book/12-極限と微積分.md"],"meaningJa":"集合記述で左の対象が右の条件を満たす。","ruleJa":"整除や条件付き確率ではなく条件区切りであることを初出で読む。","localLegendRequired":true},
     {"id":"EXC-BAR-CONDITIONAL","tokenOrLatex":"P(A\\mid B)","scopePaths":["book/11-確率とデータ.md"],"meaningJa":"事象 B が起きたという条件のもとでの事象 A の確率。","ruleJa":"P(B)>0 と条件の向きを初出で明記する。","localLegendRequired":true},
-    {"id":"EXC-ELEMENTARY-MULTIPLICATION","tokenOrLatex":"\\times","scopePaths":["book/01-数えるということ.md","book/03-かけ算とわり算.md","book/04-形と測定.md","book/05-分ける・比べる・割合.md","book/05A-負の数と数直線.md","book/06-規則と未知数.md"],"meaningJa":"初等段階で掛け算を操作として明示する。","ruleJa":"代数で暗黙の積へ移るときに、数字同士では記号を省略しない規則を説明する。","localLegendRequired":false},
+    {"id":"EXC-ELEMENTARY-MULTIPLICATION","tokenOrLatex":"\\times","scopePaths":["book/01-数えるということ.md","book/03-かけ算とわり算.md","book/04-形と測定.md","book/05-分ける・比べる・割合.md","book/05B-量・図形・変化・データ.md","book/05A-負の数と数直線.md","book/06-規則と未知数.md"],"meaningJa":"初等段階で掛け算を操作として明示する。","ruleJa":"代数で暗黙の積へ移るときに、数字同士では記号を省略しない規則を説明する。","localLegendRequired":false},
     {"id":"EXC-CARTESIAN-PRODUCT","tokenOrLatex":"\\times","scopePaths":["book/08-集合と写像.md","book/13-構造と空間.md"],"meaningJa":"集合どうしの直積。要素は順序対である。","ruleJa":"数の掛け算ではなく集合の直積であることを、左右の集合と順序対による定義から明確にする。","localLegendRequired":true},
     {"id":"EXC-IDENTITY-MORPHISM","tokenOrLatex":"\\operatorname{id}_A","scopePaths":["book/13-構造と空間.md"],"meaningJa":"一般の圏で対象 A に付随する恒等射。","ruleJa":"要素への作用ではなく、すべての適合する射との合成に対する単位律で定義する。集合と写像の圏では恒等写像になる。","localLegendRequired":true},
-    {"id":"EXC-ELEMENTARY-DIVISION","tokenOrLatex":"\\div","scopePaths":["book/03-かけ算とわり算.md","book/05-分ける・比べる・割合.md","book/05A-負の数と数直線.md"],"meaningJa":"初等段階で割り算の操作を明示する。","ruleJa":"除数が0でない条件を示し、一般の商では分数線へ移る。","localLegendRequired":false},
-    {"id":"EXC-DEGREE-PROSE","tokenOrLatex":"\\text{度}","scopePaths":["book/04-形と測定.md","book/05A-負の数と数直線.md","book/09-座標・関数・変化.md","book/90-大学数学への地図.md"],"meaningJa":"初等向け本文で角度または温度の読みを日本語で示す。","ruleJa":"角度は度記号、温度は摂氏またはセルシウス度と書き、両者を曖昧にしない。","localLegendRequired":false}
+    {"id":"EXC-ELEMENTARY-DIVISION","tokenOrLatex":"\\div","scopePaths":["book/03-かけ算とわり算.md","book/05-分ける・比べる・割合.md","book/05B-量・図形・変化・データ.md","book/05A-負の数と数直線.md"],"meaningJa":"初等段階で割り算の操作を明示する。","ruleJa":"除数が0でない条件を示し、一般の商では分数線へ移る。","localLegendRequired":false},
+    {"id":"EXC-DEGREE-PROSE","tokenOrLatex":"\\text{度}","scopePaths":["book/04-形と測定.md","book/05B-量・図形・変化・データ.md","book/05A-負の数と数直線.md","book/09-座標・関数・変化.md","book/90-大学数学への地図.md"],"meaningJa":"初等向け本文で角度または温度の読みを日本語で示す。","ruleJa":"角度は度記号、温度は摂氏またはセルシウス度と書き、両者を曖昧にしない。","localLegendRequired":false}
   ]
 }

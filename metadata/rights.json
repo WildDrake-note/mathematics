@@ -52,6 +52,7 @@
         "LICENSE.md",
         "ops/DAILY_TASK.md",
         "ops/runs/2026-07-13-ELEM-010.md",
+        "ops/runs/2026-07-13-ELEM-011.md",
         "ops/runs/2026-07-13-SOURCE-001.md",
         "README.md",
         "ROADMAP.md",
@@ -130,6 +131,34 @@
       ],
       "provenanceJa": "教育範囲・単位規則・計量用語の所在を確認し、本文、測定例、問題、解答、表は独自作成した。公式の例文、図、定義文は複製・翻訳していない。",
       "nextActionJa": "出典節、制限資料レビュー、SOURCES.mdの使用箇所を同期する。"
+    },
+    {
+      "id": "BASE-BOOK-MEXT-INTEGRATION",
+      "paths": [
+        "book/05B-量・図形・変化・データ.md"
+      ],
+      "materialTypes": ["book-text", "examples", "problems", "answers", "tables"],
+      "rightsClass": "original",
+      "sourceIds": [
+        "SRC-MEXT-2017-ELEMENTARY-CURRICULUM",
+        "SRC-MEXT-2017-ELEMENTARY-MATH",
+        "SRC-MEXT-2026-WEB-TERMS",
+        "SRC-BIPM-2026-SI-9-401"
+      ],
+      "provenanceJa": "一次資料で教育範囲・用語・単位規則だけを確認し、本文、例、問題、解答、表、数値例、構成は独自作成した。公式の例文、図、表配置、定義文を複製・翻訳していない。",
+      "nextActionJa": "出典節、SOURCES.md、教育カバレッジ、問題集レビューを章の改訂時に同期する。"
+    },
+    {
+      "id": "BASE-BOOK-ELEM11-ASSETS",
+      "paths": [
+        "book/assets/elem11-inverse-proportion.svg",
+        "book/assets/elem11-temperature-line.svg"
+      ],
+      "materialTypes": ["svg-diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "第5B章の自作数値例から座標、目盛り、線、説明を新規作成し、外部図版や外部素材を利用していない。",
+      "nextActionJa": "章内の数値例または描画範囲を変更するときに図と本文を同期する。"
     },
     {
       "id": "BASE-BOOK-FIELD-MAP",
@@ -393,6 +422,7 @@
       "book/03-かけ算とわり算.md",
       "book/04-形と測定.md",
       "book/05-分ける・比べる・割合.md",
+      "book/05B-量・図形・変化・データ.md",
       "book/05A-負の数と数直線.md",
       "book/06-規則と未知数.md",
       "book/07-論理と証明.md",
@@ -453,7 +483,26 @@
       ".zip", ".7z", ".tar", ".gz", ".mp3", ".wav", ".ogg", ".m4a", ".mp4", ".mov", ".webm", ".avi",
       ".woff", ".woff2", ".ttf", ".otf"
     ],
-    "trackedAssets": [],
+    "trackedAssets": [
+      {
+        "path": "book/assets/elem11-inverse-proportion.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第5B章の自作例 y=24/x から座標、曲線、目盛り、説明を新規作成し、外部図版を利用していない。",
+        "sourceIds": [],
+        "nextActionJa": "数値例または描画範囲の変更時に本文と同期する。"
+      },
+      {
+        "path": "book/assets/elem11-temperature-line.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第5B章の自作気温データから座標、折れ線、目盛り、説明を新規作成し、外部図版を利用していない。",
+        "sourceIds": [],
+        "nextActionJa": "数値例または描画範囲の変更時に本文と同期する。"
+      }
+    ],
     "embeddedDiagrams": [
       {
         "path": "book/概念の地図.md",
@@ -526,46 +575,50 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "e7cb9020e3e7c702ca0c1280f789ff74cc520144",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "fb5e6e695937732b281a6e58823deeca31e7dd32",
+    "BACKLOG.md": "ccaf044eccb4237406c199e8ad7d5ecc1c413c77",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "734747e5ecf76216d30de617bb346823df00c87b",
     "book/01-数えるということ.md": "7ea75020dd29ad75dfc51e610cfb42556164eb60",
     "book/02-たし算とひき算.md": "ccb71e99efce02ff6e7a55957c7589099fe49bec",
     "book/03-かけ算とわり算.md": "cbd8d8350666c8a0a111e540aeef5247e043ac37",
     "book/04-形と測定.md": "ebeb45bb8e4e5e171240285662c35ca670af4174",
-    "book/05A-負の数と数直線.md": "62f1bac843735642d040a4ea3f8fb9e8a40f3e69",
-    "book/05-分ける・比べる・割合.md": "8d1b813a53fe8315e19d1aa6ecdfee58e5d62b1a",
+    "book/05A-負の数と数直線.md": "0d226b35775099f015d90db5a213a04479144ad3",
+    "book/05-分ける・比べる・割合.md": "a5899d9fdc6db2d09d84ba90c07d4f45f36d0fce",
+    "book/05B-量・図形・変化・データ.md": "920c598d525cdb4d42e85479e996999ab8456d7e",
     "book/06-規則と未知数.md": "e87cdac35a8f98738cda4dbe5efe13c884e57724",
     "book/07-論理と証明.md": "454d636a57cd1240d58e69b20a9e0481ac2b60d8",
     "book/08-集合と写像.md": "1a486d1717d168eb366f9581758e6ccc8a70fb9d",
     "book/09-座標・関数・変化.md": "57c24067c4576fb6836de7928d69b199951c6f2b",
     "book/10-数の世界を広げる.md": "22301c6aae66d2df70e34794fee5229f278f8b46",
-    "book/11-確率とデータ.md": "a3f6836f91cff706238aa4ab359748ae2e878f3e",
+    "book/11-確率とデータ.md": "0ea656b99e03d3fc604623f05698b202b90adaae",
     "book/12-極限と微積分.md": "8affa5a8da9b96c7759e57f7f0a041d90028845e",
     "book/13-構造と空間.md": "39ccbc0456024a22f24af90451384b6a998d2468",
     "book/90-大学数学への地図.md": "16a246f84b9943ab8ae3ebe140c6d3ae23fb624d",
     "book/91-現代数学の分野地図.md": "6c43536f401d2303153ac61d3ebea48903b7ebd2",
     "book/92-研究最前線の読み方.md": "3e7cebc85fb544f90e6b3754c8aa98ca8c086ee6",
-    "book/SUMMARY.md": "f22c55adb5fb4925162ad27c88e17d8706d78c52",
-    "book/概念の地図.md": "3a5b269ed4b08a8ee22c61a002f0134b1fa81102",
-    "book/記号と用語.md": "784e17653a8d4d83eeade296533c6eb772cbaaa5",
+    "book/SUMMARY.md": "85f7f3b72dba9628863a00eb07d6ae62ade0424d",
+    "book/assets/elem11-inverse-proportion.svg": "2bb433c02638b87e2aebbd601804a194e7daf9a4",
+    "book/assets/elem11-temperature-line.svg": "5bd80e502a6a44333b6b8f730f1dca10b2b04385",
+    "book/概念の地図.md": "a59194f2475e66d557c1695930a55294a7f91ddc",
+    "book/記号と用語.md": "7b356fbac027e2dd056ad2f43714b4af3b792a74",
     "CONTRIBUTING.md": "1763fcfcfa4a3ab4f21b3b3a7698671149b4bedf",
-    "COVERAGE.md": "7f09236e82367ffc9eee4745358eb4cd8aa2f72a",
+    "COVERAGE.md": "2caebf19f6dfa714b08e029893b560f10434ef42",
     "LICENSE.md": "38172fc064d8a2f56439c24e6480aa63e53fc5e8",
-    "metadata/coverage.json": "8ceefbe2a9e3f30761b52a14d61cd5288d8c3469",
-    "metadata/dependencies.json": "292ad42fce984ea18751f88552dc8c6864cc632a",
-    "metadata/notation.json": "0ca135260b93ca3c7e42521dcd4498d1fd8cc49f",
+    "metadata/coverage.json": "b6c5af60e88927e505f4e0d810bd369f8df1016d",
+    "metadata/dependencies.json": "0b1079dadf83054fc7f6e4949299240b30f0af46",
+    "metadata/notation.json": "c0cfdb653f9d96393f3788eb4db3d86da5eaae79",
     "ops/DAILY_TASK.md": "a40a5e527def4d7b781c40c44a3c558dd8efa730",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
+    "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
     "README.md": "075f136d9fa9dec675dd83e6cd9bcec0f0dd785b",
-    "ROADMAP.md": "f1de33e41b8e3c29574a079307c72a229f206b0e",
+    "ROADMAP.md": "eb0c0e5fbdd662662aeb83d27e920fde5181065c",
     "scripts/validate.ps1": "3d584d9b588acffc82c2f4a67ecb0c5be933630e",
     "scripts/validate_coverage.ps1": "8bc7200989fe3c57d3f262dee614907141d74687",
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
     "scripts/validate_notation.ps1": "560d589a97b2261549d1503093742f54e05a02dd",
-    "scripts/validate_rights.ps1": "22d08d9038c8efbf485653914dd18c83f46e444b",
-    "SOURCES.md": "b30f5b56a56ace5c9d989456dfdc31caf0c385c5"
+    "scripts/validate_rights.ps1": "f97d68bf297c969ecbab9c9791c012e617a0d8d0",
+    "SOURCES.md": "2d37a399080db3dec551cb97aabe9ed55b44730e"
   },
   "unresolvedCandidates": []
 }

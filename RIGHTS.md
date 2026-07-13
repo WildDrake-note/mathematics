@@ -21,16 +21,16 @@
 
 | 項目 | 件数 |
 |---|---:|
-| 監査対象ファイル | 46 |
-| 自作を既定とするファイル | 46 |
+| 監査対象ファイル | 50 |
+| 自作を既定とするファイル | 50 |
 | 利用許諾済みの埋込区画 | 7 |
 | 適法な引用区画 | 0 |
 | 要確認候補 | 0 |
-| 問題・練習を含むファイル | 18 |
+| 問題・練習を含むファイル | 19 |
 | Markdown引用枠の確認 | 5 |
-| 追跡バイナリ素材 | 0 |
+| 追跡バイナリ素材 | 2 |
 | 自作Mermaid図 | 1 |
-| 外部画像参照 | 0 |
+| Markdown画像参照 | 2 |
 | 外部URL参照の個別確認 | 51 |
 
 ## 来歴と制限資料の確認
@@ -65,6 +65,7 @@
 | [book/03-かけ算とわり算.md](book/03-かけ算とわり算.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-ELEMENTARY-CURRICULUM<br>SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
 | [book/04-形と測定.md](book/04-形と測定.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-ELEMENTARY-CURRICULUM<br>SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2026-WEB-TERMS<br>SRC-BIPM-2026-SI-9-401<br>SRC-JCGM-2012-VIM3 |  | Git blob OID確認済み |
 | [book/05A-負の数と数直線.md](book/05A-負の数と数直線.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
+| [book/05B-量・図形・変化・データ.md](book/05B-量・図形・変化・データ.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-ELEMENTARY-CURRICULUM<br>SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2026-WEB-TERMS<br>SRC-BIPM-2026-SI-9-401 |  | Git blob OID確認済み |
 | [book/05-分ける・比べる・割合.md](book/05-分ける・比べる・割合.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-ELEMENTARY-CURRICULUM<br>SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
 | [book/06-規則と未知数.md](book/06-規則と未知数.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
 | [book/07-論理と証明.md](book/07-論理と証明.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
@@ -77,6 +78,8 @@
 | [book/90-大学数学への地図.md](book/90-大学数学への地図.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
 | [book/91-現代数学の分野地図.md](book/91-現代数学の分野地図.md) | book-text、tables、problems、answers、bibliographic-guidance | 自作 | SRC-MSC-2020 | USE-MSC-BOOK-91 | Git blob OID確認済み |
 | [book/92-研究最前線の読み方.md](book/92-研究最前線の読み方.md) | book-text、tables、problems、answers、bibliographic-guidance | 自作 | SRC-MSC-2020<br>SRC-ZBMATH-OPEN<br>SRC-MATHSCINET<br>SRC-ARXIV-MATH<br>SRC-CROSSREF<br>SRC-DOI-RESOLVER<br>SRC-IMU-ICM-PROCEEDINGS |  | Git blob OID確認済み |
+| [book/assets/elem11-inverse-proportion.svg](book/assets/elem11-inverse-proportion.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
+| [book/assets/elem11-temperature-line.svg](book/assets/elem11-temperature-line.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
 | [book/SUMMARY.md](book/SUMMARY.md) | navigation、dependency-map、mermaid-diagram | 自作 |  |  | Git blob OID確認済み |
 | [book/概念の地図.md](book/概念の地図.md) | navigation、dependency-map、mermaid-diagram | 自作 |  |  | Git blob OID確認済み |
 | [book/記号と用語.md](book/記号と用語.md) | generated-reference、machine-readable-metadata、validation-code | 自作 | SRC-BIPM-2026-SI-9-401<br>SRC-GITHUB-2026-MATH-MARKDOWN |  | Git blob OID確認済み |
@@ -89,6 +92,7 @@
 | [metadata/rights.json](metadata/rights.json) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2026-WEB-TERMS |  | self-registry |
 | [ops/DAILY_TASK.md](ops/DAILY_TASK.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-13-ELEM-010.md](ops/runs/2026-07-13-ELEM-010.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [ops/runs/2026-07-13-ELEM-011.md](ops/runs/2026-07-13-ELEM-011.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-13-SOURCE-001.md](ops/runs/2026-07-13-SOURCE-001.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [README.md](README.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [RIGHTS.md](RIGHTS.md) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2026-WEB-TERMS |  | generated-ledger |
@@ -124,9 +128,9 @@
 
 ## 問題・引用枠・図版の監査
 
-- 問題・練習: 18ファイル。すべて自作として確認。
+- 問題・練習: 19ファイル。すべて自作として確認。
 - Markdown引用枠: 5件（自作5件、適法な引用0件）。
-- 追跡画像・PDF・文書・音声・動画: 0件。外部画像参照: 0件。
+- 追跡画像・PDF・文書・音声・動画: 2件。Markdown画像参照: 2件。
 - Mermaid図: 1件。本書の依存関係から作成した自作図。
 
 ## 要確認素材の分離

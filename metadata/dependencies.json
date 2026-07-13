@@ -41,10 +41,16 @@
       "prerequisites": ["03", "04"]
     },
     {
+      "id": "05B",
+      "title": "量・図形・変化・データ",
+      "path": "book/05B-量・図形・変化・データ.md",
+      "prerequisites": ["05"]
+    },
+    {
       "id": "05A",
       "title": "負の数と数直線",
       "path": "book/05A-負の数と数直線.md",
-      "prerequisites": ["05"]
+      "prerequisites": ["05B"]
     },
     {
       "id": "06",
@@ -80,7 +86,7 @@
       "id": "11",
       "title": "確率とデータ",
       "path": "book/11-確率とデータ.md",
-      "prerequisites": ["05", "08", "09"]
+      "prerequisites": ["05B", "08", "09"]
     },
     {
       "id": "12",
