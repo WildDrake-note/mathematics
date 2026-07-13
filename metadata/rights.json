@@ -11,7 +11,7 @@
     "quarantineGitignoreRule": "/quarantine/"
   },
   "provenanceReview": {
-    "introductionCommits": ["261637b", "69296f2", "0cd3584", "3f9a876"],
+    "introductionCommits": ["261637b", "69296f2", "0cd3584", "3f9a876", "15cd15d"],
     "thirdPartyFileImportsFound": false,
     "findingJa": "git log --diff-filter=Aで全既存ファイルの導入を確認し、外部ファイルを履歴ごと取り込んだ形跡はなかった。本文・表・問題・コードの実質はファイル監査と埋込利用レコードで別途確認した。",
     "limitationJa": "Git履歴だけでは未申告の第三者入力を完全には証明できないため、変更ごとのOID固定と人による差分確認を併用する。"
@@ -525,7 +525,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "e7cb9020e3e7c702ca0c1280f789ff74cc520144",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "89f90cf0f69dfa4b6511baa3d966eb73692dcd0d",
+    "BACKLOG.md": "b9624946f7647acf3ada6e7f6475f7aef1446524",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "734747e5ecf76216d30de617bb346823df00c87b",
     "book/01-数えるということ.md": "7ea75020dd29ad75dfc51e610cfb42556164eb60",
@@ -555,7 +555,7 @@
     "metadata/dependencies.json": "292ad42fce984ea18751f88552dc8c6864cc632a",
     "metadata/notation.json": "e7ed71f935bbc4112b58d3cd2a211a86bec83082",
     "ops/DAILY_TASK.md": "a40a5e527def4d7b781c40c44a3c558dd8efa730",
-    "ops/runs/2026-07-13-SOURCE-001.md": "0047f4d7b52cfc3e2cbae23119788f582b9e2d25",
+    "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
     "README.md": "075f136d9fa9dec675dd83e6cd9bcec0f0dd785b",
     "ROADMAP.md": "f1de33e41b8e3c29574a079307c72a229f206b0e",
     "scripts/validate.ps1": "3d584d9b588acffc82c2f4a67ecb0c5be933630e",
