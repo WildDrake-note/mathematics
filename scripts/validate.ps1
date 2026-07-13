@@ -479,6 +479,18 @@ elseif (Test-Path -LiteralPath $coverageValidator -PathType Leaf) {
     }
 }
 
+$notationManifest = Join-Path $root 'metadata\notation.json'
+$notationValidator = Join-Path $root 'scripts\validate_notation.ps1'
+if ((Test-Path -LiteralPath $notationManifest -PathType Leaf) -and -not (Test-Path -LiteralPath $notationValidator -PathType Leaf)) {
+    Add-Finding -Severity ERROR -Code 'NOTATION_VALIDATOR_MISSING' -Path 'scripts/validate_notation.ps1' -Message '記号・用語JSONはありますが、専用検証スクリプトがありません。'
+}
+elseif (Test-Path -LiteralPath $notationValidator -PathType Leaf) {
+    & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $notationValidator
+    if ($LASTEXITCODE -ne 0) {
+        Add-Finding -Severity ERROR -Code 'NOTATION_LEDGER' -Path 'metadata/notation.json' -Message '記号・用語・例外規則と人間向け正本の整合性検証に失敗しました。直前の詳細を確認してください。'
+    }
+}
+
 $sortedFindings = @($findings | Sort-Object @{ Expression = { if ($_.Severity -eq 'ERROR') { 0 } else { 1 } } }, Path, Line, Code)
 foreach ($finding in $sortedFindings) {
     $location = $finding.Path

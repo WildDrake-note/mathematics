@@ -162,6 +162,32 @@ DOI・恒久識別子:
 - 確認日: 2026-07-13
 - 用途: 告示・解説の趣旨や用語の解釈を補助する。
 
+### 量と単位
+
+#### SRC-BIPM-2026-SI-9-401
+
+- 種別: 国際機関の公式標準資料
+- 書誌情報: Bureau International des Poids et Mesures, *The International System of Units (SI Brochure)*, 9th edition
+- 版・更新日: version 4.01, 2026-06
+- DOI・恒久識別子: https://doi.org/10.59161/AUEZ1291
+- 公式URL: https://www.bipm.org/en/publications/si-brochure/
+- 確認日: 2026-07-13
+- 利用条件: BIPMの公式公開ページはCC BY 4.0と表示している。本文を複製せず、量と単位の表記規則を確認して本書独自の日本語で説明する。
+- 使用箇所: `book/記号と用語.md`、量と測定を扱う各章
+- 確認した事項: 第5.4節の量の値、数値と単位記号の間の空き、単位記号の立体表記、組立単位、平面角の度記号に関する規則。
+
+### 数式表示
+
+#### SRC-GITHUB-2026-MATH-MARKDOWN
+
+- 種別: プラットフォーム公式仕様
+- 書誌情報: GitHub Docs「数式の記述」
+- 公式URL: https://docs.github.com/ja/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions
+- 確認日: 2026-07-13
+- 用途: GitHubのMarkdownファイルでMathJax数式を表示する区切り記法の確認
+- 確認した事項: インライン数式は `$...$` またはドル記号とバッククォートの組、ブロック数式は `$$...$$` または `math` コードブロックを使う。
+- 注意: GitHubの表示仕様は変更され得るため、回帰検証と公式文書の再確認を行う。
+
 ### 分野分類と文献探索
 
 #### SRC-MSC-2020
