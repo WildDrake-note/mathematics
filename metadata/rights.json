@@ -56,6 +56,7 @@
         "ops/runs/2026-07-13-SOURCE-001.md",
         "ops/runs/2026-07-14-SEC-001.md",
         "ops/runs/2026-07-14-SEC-002.md",
+        "ops/runs/2026-07-14-SEC-003.md",
         "ops/runs/2026-07-14-SEC-005.md",
         "README.md",
         "ROADMAP.md",
@@ -135,6 +136,23 @@
       ],
       "provenanceJa": "一次資料で素数・素因数分解、連立二元一次方程式、平方根、誤差・近似値と指数表現、複数文字を含む多項式の加減、単項式の乗除、単項式と多項式の乗法、展開・因数分解、二次方程式と高校への境界だけを確認し、本文、構成、表、数値例、54問の問題と全解答は独自作成した。公式の文面、図、表配置、数値例、例題、問題、解答を複製・翻訳・トレースしていない。",
       "nextActionJa": "出典節、SOURCES.md、教育カバレッジ、問題集レビューを章の改訂時に同期する。"
+    },
+    {
+      "id": "BASE-BOOK-MEXT-EUCLIDEAN-GEOMETRY-SEC003",
+      "paths": [
+        "book/10A-作図とユークリッド幾何.md"
+      ],
+      "materialTypes": ["book-text", "proofs", "examples", "problems", "answers", "tables"],
+      "rightsClass": "original",
+      "sourceIds": [
+        "SRC-MEXT-2017-JUNIOR-CURRICULUM",
+        "SRC-MEXT-2017-JUNIOR-MATH",
+        "SRC-MEXT-2018-HIGH-CURRICULUM",
+        "SRC-MEXT-2018-HIGH-MATH",
+        "SRC-MEXT-2026-WEB-TERMS"
+      ],
+      "provenanceJa": "一次資料で基本作図、空間図形、平行線と角、合同、証明、三角形・四角形、相似、円周角、三平方の定理、および必要条件・十分条件の教育範囲と用語だけを確認した。本文、定義の配列、証明、表、数値例、60問の問題と全解答は独自作成し、公式の文面、図、表配置、例題、問題、解答を複製・翻訳・トレースしていない。",
+      "nextActionJa": "出典節、SOURCES.md、教育カバレッジ、記号台帳、問題集レビューを章の改訂時に同期する。"
     },
     {
       "id": "BASE-BOOK-NAVIGATION",
@@ -221,6 +239,18 @@
       "sourceIds": [],
       "provenanceJa": "第09章の独自数式と数値から四つの関数族の座標、曲線、代表点、目盛り、説明を新規作成し、外部図版や外部素材を利用・トレースしていない。",
       "nextActionJa": "章内の式、代表点、描画範囲を変更するときに図と本文を同期する。"
+    },
+    {
+      "id": "BASE-BOOK-SEC003-ASSETS",
+      "paths": [
+        "book/assets/sec003-perpendicular-bisector.svg",
+        "book/assets/sec003-pythagorean-dissection.svg"
+      ],
+      "materialTypes": ["svg-diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "第10A章の独自説明に合わせ、垂直二等分線の作図と三平方の定理の面積分割を示す座標、線分、円弧、ラベル、配色、代替説明を新規作成した。外部図版や外部素材を利用・トレースしていない。",
+      "nextActionJa": "章内の点名、証明手順、分割配置または配色を変更するときに図と本文を同期する。"
     },
     {
       "id": "BASE-BOOK-FIELD-MAP",
@@ -491,6 +521,7 @@
       "book/08-集合と写像.md",
       "book/09-座標・関数・変化.md",
       "book/10-数の世界を広げる.md",
+      "book/10A-作図とユークリッド幾何.md",
       "book/11-確率とデータ.md",
       "book/12-極限と微積分.md",
       "book/13-構造と空間.md",
@@ -498,7 +529,7 @@
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第09章の48問と全解答、第10章の54問と全解答も独自の数値・文脈で作成し、文部科学省資料の例題・問題・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第09章の48問と全解答、第10章の54問と全解答、第10A章の60問と全解答、および第07章に追加した4問の解答も独自の数値・文脈・証明で作成し、文部科学省資料の例題・問題・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -572,6 +603,24 @@
         "provenanceJa": "第09章の独自数式と数値から比例・反比例・一次関数・二次関数の座標、曲線、代表点、目盛り、説明を新規作成し、外部図版を利用・トレースしていない。",
         "sourceIds": [],
         "nextActionJa": "式、代表点または描画範囲の変更時に本文と同期する。"
+      },
+      {
+        "path": "book/assets/sec003-perpendicular-bisector.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第10A章の作図手順に合わせ、線分、二円の交点、垂直二等分線、点名、代替説明を新規作成し、外部図版を利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "作図手順、点名または描画範囲の変更時に本文と同期する。"
+      },
+      {
+        "path": "book/assets/sec003-pythagorean-dissection.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第10A章の三平方の定理の独自証明に合わせ、一つの外側正方形を四つの合同な直角三角形と中央の正方形へ分割する座標、図形、ラベル、代替説明を新規作成し、外部図版を利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "面積分割、点名、式または配色の変更時に本文と同期する。"
       }
     ],
     "embeddedDiagrams": [
@@ -650,7 +699,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "e7cb9020e3e7c702ca0c1280f789ff74cc520144",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "3f910067c703d07ca28387b050f86d0002aea4af",
+    "BACKLOG.md": "f4fd3397fdd6ca7cdecd0ba32ff49f3d8ffbb8b8",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "734747e5ecf76216d30de617bb346823df00c87b",
     "book/01-数えるということ.md": "7ea75020dd29ad75dfc51e610cfb42556164eb60",
@@ -659,35 +708,39 @@
     "book/04-形と測定.md": "ebeb45bb8e4e5e171240285662c35ca670af4174",
     "book/05A-負の数と数直線.md": "0af3d1be87699ed6be802c7e250994e86ea1116c",
     "book/05-分ける・比べる・割合.md": "a5899d9fdc6db2d09d84ba90c07d4f45f36d0fce",
-    "book/05B-量・図形・変化・データ.md": "920c598d525cdb4d42e85479e996999ab8456d7e",
+    "book/05B-量・図形・変化・データ.md": "e3c1cb1348e9e9f63fed9202447a69fe8e32cdb9",
     "book/06-規則と未知数.md": "54e0fa96a4253f4be4121feee0c6bd9d7147ca38",
-    "book/07-論理と証明.md": "454d636a57cd1240d58e69b20a9e0481ac2b60d8",
+    "book/07-論理と証明.md": "3b3865eb88894067a1f9715fe0a8332765aa75bb",
     "book/08-集合と写像.md": "1a486d1717d168eb366f9581758e6ccc8a70fb9d",
     "book/09-座標・関数・変化.md": "77ed2655a27ed640eb1f666d274b2e02a990f32c",
-    "book/10-数の世界を広げる.md": "fb9201579da24e3739cda032b766f8f38c7024b7",
+    "book/10-数の世界を広げる.md": "f50b7065a1c435b4903f124a82b4f5ac8a89622c",
+    "book/10A-作図とユークリッド幾何.md": "a318e48d5ccdf26c406fc7ed15d26d8285def08c",
     "book/11-確率とデータ.md": "0ea656b99e03d3fc604623f05698b202b90adaae",
     "book/12-極限と微積分.md": "8affa5a8da9b96c7759e57f7f0a041d90028845e",
-    "book/13-構造と空間.md": "39ccbc0456024a22f24af90451384b6a998d2468",
+    "book/13-構造と空間.md": "594c8db01c3dae66132a5122a4f0e72e0b277e29",
     "book/90-大学数学への地図.md": "16a246f84b9943ab8ae3ebe140c6d3ae23fb624d",
     "book/91-現代数学の分野地図.md": "6c43536f401d2303153ac61d3ebea48903b7ebd2",
     "book/92-研究最前線の読み方.md": "3e7cebc85fb544f90e6b3754c8aa98ca8c086ee6",
-    "book/SUMMARY.md": "85f7f3b72dba9628863a00eb07d6ae62ade0424d",
+    "book/SUMMARY.md": "7ca04aff00d9259818742d8cee02674edc360e7a",
     "book/assets/elem11-inverse-proportion.svg": "2bb433c02638b87e2aebbd601804a194e7daf9a4",
     "book/assets/elem11-temperature-line.svg": "5bd80e502a6a44333b6b8f730f1dca10b2b04385",
     "book/assets/sec002-function-families.svg": "74b4f44a770392839eed2046714831035a2b3275",
-    "book/概念の地図.md": "e38df83b70942b9c22f734a5a6bf58f2e3f93613",
-    "book/記号と用語.md": "74cafd8277238a5e2c26f016997ff56716d72a28",
+    "book/assets/sec003-perpendicular-bisector.svg": "69fd2d400ddc73657bdb144e3b09be81562067c0",
+    "book/assets/sec003-pythagorean-dissection.svg": "a9a9c29e2449e49dfdc3a739f2a1f88922b151c2",
+    "book/概念の地図.md": "7f52463b8b38c912bd9d66c0afd2f914683604e9",
+    "book/記号と用語.md": "4bb7ff10163f09ca22dd4068b9870f1ad6649c1d",
     "CONTRIBUTING.md": "1763fcfcfa4a3ab4f21b3b3a7698671149b4bedf",
-    "COVERAGE.md": "1cf97995814d0db9e09da76f2e418b008bc6afda",
+    "COVERAGE.md": "7c208e588bca12ffe9d7c9e8a87b0bd48451b41b",
     "LICENSE.md": "38172fc064d8a2f56439c24e6480aa63e53fc5e8",
-    "metadata/coverage.json": "4c9b11762c22a9103e9fe8692648f8fd79292a5b",
-    "metadata/dependencies.json": "0b1079dadf83054fc7f6e4949299240b30f0af46",
-    "metadata/notation.json": "0f0709b6cb35d4896dfd50927d31a5d4ef0b63ca",
+    "metadata/coverage.json": "272d256ea0f36a8507d8b86dcfa18b0dedc08a6d",
+    "metadata/dependencies.json": "ff9a71b3fed4dbd488c6aaeca02b36734902aada",
+    "metadata/notation.json": "b16d932f869d6ef0024c9458e9b3570ca93d0d70",
     "ops/DAILY_TASK.md": "a40a5e527def4d7b781c40c44a3c558dd8efa730",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
     "ops/runs/2026-07-14-SEC-001.md": "2c990cd4f36cb6d3c1f468941d752b930cafdf65",
     "ops/runs/2026-07-14-SEC-002.md": "5a89cec6cd0f158671ebd62356695325a410e890",
+    "ops/runs/2026-07-14-SEC-003.md": "f10bf032c96b5a9bdee72a400594a719cfd8d2a1",
     "ops/runs/2026-07-14-SEC-005.md": "fb6df7a79b2303a609038a1c97a95b9fdfb4f734",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
     "README.md": "075f136d9fa9dec675dd83e6cd9bcec0f0dd785b",
@@ -697,7 +750,7 @@
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
     "scripts/validate_notation.ps1": "560d589a97b2261549d1503093742f54e05a02dd",
     "scripts/validate_rights.ps1": "f97d68bf297c969ecbab9c9791c012e617a0d8d0",
-    "SOURCES.md": "8ee0623dfb8d6cfede2e56480bed21887dc8db14"
+    "SOURCES.md": "f101bca421bf3756faa38f10dcca52dc675d1f74"
   },
   "unresolvedCandidates": []
 }
