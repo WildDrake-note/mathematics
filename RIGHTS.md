@@ -9,7 +9,7 @@
 要確認素材の本体はGitへ追加しません。調査中にローカル保存が必要な場合は、追跡対象外の quarantine/ に隔離し、台帳またはIssueにはURL、理由、必要な次作業だけを残します。
 
 <!-- BEGIN GENERATED RIGHTS -->
-最終監査日: 2026-07-13
+最終監査日: 2026-07-14
 
 ## 判定
 
@@ -21,8 +21,8 @@
 
 | 項目 | 件数 |
 |---|---:|
-| 監査対象ファイル | 50 |
-| 自作を既定とするファイル | 50 |
+| 監査対象ファイル | 51 |
+| 自作を既定とするファイル | 51 |
 | 利用許諾済みの埋込区画 | 7 |
 | 適法な引用区画 | 0 |
 | 要確認候補 | 0 |
@@ -31,7 +31,7 @@
 | 追跡バイナリ素材 | 2 |
 | 自作Mermaid図 | 1 |
 | Markdown画像参照 | 2 |
-| 外部URL参照の個別確認 | 51 |
+| 外部URL参照の個別確認 | 54 |
 
 ## 来歴と制限資料の確認
 
@@ -64,10 +64,10 @@
 | [book/02-たし算とひき算.md](book/02-たし算とひき算.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-ELEMENTARY-CURRICULUM<br>SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
 | [book/03-かけ算とわり算.md](book/03-かけ算とわり算.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-ELEMENTARY-CURRICULUM<br>SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
 | [book/04-形と測定.md](book/04-形と測定.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-ELEMENTARY-CURRICULUM<br>SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2026-WEB-TERMS<br>SRC-BIPM-2026-SI-9-401<br>SRC-JCGM-2012-VIM3 |  | Git blob OID確認済み |
-| [book/05A-負の数と数直線.md](book/05A-負の数と数直線.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
+| [book/05A-負の数と数直線.md](book/05A-負の数と数直線.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-JUNIOR-CURRICULUM<br>SRC-MEXT-2017-JUNIOR-MATH<br>SRC-MEXT-2018-HIGH-CURRICULUM<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
 | [book/05B-量・図形・変化・データ.md](book/05B-量・図形・変化・データ.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-ELEMENTARY-CURRICULUM<br>SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2026-WEB-TERMS<br>SRC-BIPM-2026-SI-9-401 |  | Git blob OID確認済み |
 | [book/05-分ける・比べる・割合.md](book/05-分ける・比べる・割合.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-ELEMENTARY-CURRICULUM<br>SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
-| [book/06-規則と未知数.md](book/06-規則と未知数.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
+| [book/06-規則と未知数.md](book/06-規則と未知数.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-JUNIOR-CURRICULUM<br>SRC-MEXT-2017-JUNIOR-MATH<br>SRC-MEXT-2018-HIGH-CURRICULUM<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
 | [book/07-論理と証明.md](book/07-論理と証明.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
 | [book/08-集合と写像.md](book/08-集合と写像.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
 | [book/09-座標・関数・変化.md](book/09-座標・関数・変化.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
@@ -94,6 +94,7 @@
 | [ops/runs/2026-07-13-ELEM-010.md](ops/runs/2026-07-13-ELEM-010.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-13-ELEM-011.md](ops/runs/2026-07-13-ELEM-011.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-13-SOURCE-001.md](ops/runs/2026-07-13-SOURCE-001.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [ops/runs/2026-07-14-SEC-001.md](ops/runs/2026-07-14-SEC-001.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [README.md](README.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [RIGHTS.md](RIGHTS.md) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2026-WEB-TERMS |  | generated-ledger |
 | [ROADMAP.md](ROADMAP.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |

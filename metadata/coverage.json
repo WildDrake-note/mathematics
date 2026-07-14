@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "ledgerPath": "COVERAGE.md",
-  "lastChecked": "2026-07-13",
+  "lastChecked": "2026-07-14",
   "maturityLevels": ["unstarted", "overview", "learnable", "research-update-target"],
   "standards": {
     "mscEdition": "MSC2020",
@@ -96,11 +96,11 @@
     {"id":"ES-C-M","stage":"elementary","labelJa":"測定（下学年）","maturity":"learnable","chapterPaths":["book/04-形と測定.md","book/05-分ける・比べる・割合.md","book/05B-量・図形・変化・データ.md"],"backlogIds":["QA-010"],"lastChecked":"2026-07-13","gap":"単位換算、測定誤差、面積・体積を含む段階別回帰をQA-010で継続する。"},
     {"id":"ES-C-R","stage":"elementary","labelJa":"変化と関係（上学年）","maturity":"learnable","chapterPaths":["book/05-分ける・比べる・割合.md","book/05B-量・図形・変化・データ.md","book/09-座標・関数・変化.md"],"backlogIds":["SEC-002"],"lastChecked":"2026-07-13","gap":"定義域・値域、一般の関数、変化率、モデルの限界をSEC-002で厳密化する。"},
     {"id":"ES-D","stage":"elementary","labelJa":"データの活用","maturity":"learnable","chapterPaths":["book/04-形と測定.md","book/05B-量・図形・変化・データ.md","book/11-確率とデータ.md"],"backlogIds":["SEC-004"],"lastChecked":"2026-07-13","gap":"散布、標本と母集団、標本偏り、確率・推測統計への接続をSEC-004で補う。"},
-    {"id":"JHS-A","stage":"lower-secondary","labelJa":"数と式","maturity":"overview","chapterPaths":["book/05A-負の数と数直線.md","book/06-規則と未知数.md","book/10-数の世界を広げる.md"],"backlogIds":["SEC-001"],"lastChecked":"2026-07-13","gap":"連立方程式、平方根、二次方程式、展開・因数分解を補う。"},
+    {"id":"JHS-A","stage":"lower-secondary","labelJa":"数と式","maturity":"overview","chapterPaths":["book/05A-負の数と数直線.md","book/06-規則と未知数.md","book/10-数の世界を広げる.md"],"backlogIds":["SEC-005"],"lastChecked":"2026-07-14","gap":"素数・素因数分解、連立方程式、平方根、展開・因数分解、二次方程式を補う。"},
     {"id":"JHS-B","stage":"lower-secondary","labelJa":"図形","maturity":"overview","chapterPaths":["book/04-形と測定.md","book/07-論理と証明.md","book/13-構造と空間.md"],"backlogIds":["SEC-003"],"lastChecked":"2026-07-13","gap":"作図から合同、相似、円周角、空間図形へ進む証明系列を補う。"},
     {"id":"JHS-C","stage":"lower-secondary","labelJa":"関数","maturity":"overview","chapterPaths":["book/09-座標・関数・変化.md"],"backlogIds":["SEC-002"],"lastChecked":"2026-07-13","gap":"表・式・グラフの往復と変域・交点の演習を補う。"},
     {"id":"JHS-D","stage":"lower-secondary","labelJa":"データの活用","maturity":"overview","chapterPaths":["book/11-確率とデータ.md"],"backlogIds":["SEC-004"],"lastChecked":"2026-07-13","gap":"ヒストグラム、箱ひげ図、相対度数、標本調査の学校段階演習を補う。"},
-    {"id":"SHS-I-1","stage":"upper-secondary","labelJa":"数と式","maturity":"overview","chapterPaths":["book/06-規則と未知数.md","book/10-数の世界を広げる.md"],"backlogIds":["HIGH-002"],"lastChecked":"2026-07-13","gap":"式の展開・因数分解、実数、一次不等式の系統的演習を補う。"},
+    {"id":"SHS-I-1","stage":"upper-secondary","labelJa":"数と式","maturity":"overview","chapterPaths":["book/06-規則と未知数.md","book/10-数の世界を広げる.md"],"backlogIds":["HIGH-002"],"lastChecked":"2026-07-14","gap":"式の展開・因数分解、実数の体系的扱い、絶対値や複合条件を含む不等式を補う。"},
     {"id":"SHS-I-2","stage":"upper-secondary","labelJa":"図形と計量","maturity":"overview","chapterPaths":["book/04-形と測定.md","book/09-座標・関数・変化.md"],"backlogIds":["HIGH-003","SEC-003"],"lastChecked":"2026-07-13","gap":"三角比、正弦定理、余弦定理、空間計量を補う。"},
     {"id":"SHS-I-3","stage":"upper-secondary","labelJa":"二次関数","maturity":"overview","chapterPaths":["book/09-座標・関数・変化.md"],"backlogIds":["SEC-002","HIGH-003"],"lastChecked":"2026-07-13","gap":"平方完成、最大・最小、二次方程式・不等式との接続を補う。"},
     {"id":"SHS-I-4","stage":"upper-secondary","labelJa":"データの分析","maturity":"overview","chapterPaths":["book/11-確率とデータ.md"],"backlogIds":["SEC-004"],"lastChecked":"2026-07-13","gap":"分散、標準偏差、散布図、仮説検定の考え方の演習を補う。"},
