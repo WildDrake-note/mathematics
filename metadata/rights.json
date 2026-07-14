@@ -56,6 +56,7 @@
         "ops/runs/2026-07-13-SOURCE-001.md",
         "ops/runs/2026-07-14-SEC-001.md",
         "ops/runs/2026-07-14-SEC-002.md",
+        "ops/runs/2026-07-14-SEC-005.md",
         "README.md",
         "ROADMAP.md",
         "SOURCES.md"
@@ -72,7 +73,6 @@
         "book/00-読み方.md",
         "book/07-論理と証明.md",
         "book/08-集合と写像.md",
-        "book/10-数の世界を広げる.md",
         "book/11-確率とデータ.md",
         "book/12-極限と微積分.md",
         "book/13-構造と空間.md",
@@ -117,6 +117,23 @@
         "SRC-MEXT-2026-WEB-TERMS"
       ],
       "provenanceJa": "一次資料で比例・反比例、一次関数、関数y=ax^2、二次関数の教育範囲と用語だけを確認し、本文、構成、表、数値例、グラフ、48問の問題と解答は独自作成した。公式の文面、図、表配置、数値例、問題、解答を複製・翻訳・トレースしていない。",
+      "nextActionJa": "出典節、SOURCES.md、教育カバレッジ、問題集レビューを章の改訂時に同期する。"
+    },
+    {
+      "id": "BASE-BOOK-MEXT-SECONDARY-ALGEBRA-SEC005",
+      "paths": [
+        "book/10-数の世界を広げる.md"
+      ],
+      "materialTypes": ["book-text", "examples", "problems", "answers", "tables"],
+      "rightsClass": "original",
+      "sourceIds": [
+        "SRC-MEXT-2017-JUNIOR-CURRICULUM",
+        "SRC-MEXT-2017-JUNIOR-MATH",
+        "SRC-MEXT-2018-HIGH-CURRICULUM",
+        "SRC-MEXT-2018-HIGH-MATH",
+        "SRC-MEXT-2026-WEB-TERMS"
+      ],
+      "provenanceJa": "一次資料で素数・素因数分解、連立二元一次方程式、平方根、誤差・近似値と指数表現、複数文字を含む多項式の加減、単項式の乗除、単項式と多項式の乗法、展開・因数分解、二次方程式と高校への境界だけを確認し、本文、構成、表、数値例、54問の問題と全解答は独自作成した。公式の文面、図、表配置、数値例、例題、問題、解答を複製・翻訳・トレースしていない。",
       "nextActionJa": "出典節、SOURCES.md、教育カバレッジ、問題集レビューを章の改訂時に同期する。"
     },
     {
@@ -481,7 +498,7 @@
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第09章の48問と全解答も独自の数値・文脈で作成し、文部科学省資料の例題・問題・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第09章の48問と全解答、第10章の54問と全解答も独自の数値・文脈で作成し、文部科学省資料の例題・問題・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -633,7 +650,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "e7cb9020e3e7c702ca0c1280f789ff74cc520144",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "e097f420adbe56e3c198ab79edd5394f5c653105",
+    "BACKLOG.md": "3f910067c703d07ca28387b050f86d0002aea4af",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "734747e5ecf76216d30de617bb346823df00c87b",
     "book/01-数えるということ.md": "7ea75020dd29ad75dfc51e610cfb42556164eb60",
@@ -643,11 +660,11 @@
     "book/05A-負の数と数直線.md": "0af3d1be87699ed6be802c7e250994e86ea1116c",
     "book/05-分ける・比べる・割合.md": "a5899d9fdc6db2d09d84ba90c07d4f45f36d0fce",
     "book/05B-量・図形・変化・データ.md": "920c598d525cdb4d42e85479e996999ab8456d7e",
-    "book/06-規則と未知数.md": "4a75fe9bda40310a9eb61c795c8664ba7844e0be",
+    "book/06-規則と未知数.md": "54e0fa96a4253f4be4121feee0c6bd9d7147ca38",
     "book/07-論理と証明.md": "454d636a57cd1240d58e69b20a9e0481ac2b60d8",
     "book/08-集合と写像.md": "1a486d1717d168eb366f9581758e6ccc8a70fb9d",
-    "book/09-座標・関数・変化.md": "b1541fdabd4feb80d463e2721a7ad9366ba3d334",
-    "book/10-数の世界を広げる.md": "22301c6aae66d2df70e34794fee5229f278f8b46",
+    "book/09-座標・関数・変化.md": "77ed2655a27ed640eb1f666d274b2e02a990f32c",
+    "book/10-数の世界を広げる.md": "fb9201579da24e3739cda032b766f8f38c7024b7",
     "book/11-確率とデータ.md": "0ea656b99e03d3fc604623f05698b202b90adaae",
     "book/12-極限と微積分.md": "8affa5a8da9b96c7759e57f7f0a041d90028845e",
     "book/13-構造と空間.md": "39ccbc0456024a22f24af90451384b6a998d2468",
@@ -658,19 +675,20 @@
     "book/assets/elem11-inverse-proportion.svg": "2bb433c02638b87e2aebbd601804a194e7daf9a4",
     "book/assets/elem11-temperature-line.svg": "5bd80e502a6a44333b6b8f730f1dca10b2b04385",
     "book/assets/sec002-function-families.svg": "74b4f44a770392839eed2046714831035a2b3275",
-    "book/概念の地図.md": "9fd96123da3eaa4642aeaa90702bb26f2acc6492",
-    "book/記号と用語.md": "19becb5b4e3af5bfd61c7fb85bb4af600e85bb7e",
+    "book/概念の地図.md": "e38df83b70942b9c22f734a5a6bf58f2e3f93613",
+    "book/記号と用語.md": "74cafd8277238a5e2c26f016997ff56716d72a28",
     "CONTRIBUTING.md": "1763fcfcfa4a3ab4f21b3b3a7698671149b4bedf",
-    "COVERAGE.md": "7622a520bb7ed939f4af7c345aedb93f2c6e9830",
+    "COVERAGE.md": "1cf97995814d0db9e09da76f2e418b008bc6afda",
     "LICENSE.md": "38172fc064d8a2f56439c24e6480aa63e53fc5e8",
-    "metadata/coverage.json": "983da3cab3fd5fa602d30e7ab0d0d607c5287d7b",
+    "metadata/coverage.json": "4c9b11762c22a9103e9fe8692648f8fd79292a5b",
     "metadata/dependencies.json": "0b1079dadf83054fc7f6e4949299240b30f0af46",
-    "metadata/notation.json": "14a80e3920c09fb47e2b1eb558cce1d37102c432",
+    "metadata/notation.json": "0f0709b6cb35d4896dfd50927d31a5d4ef0b63ca",
     "ops/DAILY_TASK.md": "a40a5e527def4d7b781c40c44a3c558dd8efa730",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
     "ops/runs/2026-07-14-SEC-001.md": "2c990cd4f36cb6d3c1f468941d752b930cafdf65",
     "ops/runs/2026-07-14-SEC-002.md": "5a89cec6cd0f158671ebd62356695325a410e890",
+    "ops/runs/2026-07-14-SEC-005.md": "fb6df7a79b2303a609038a1c97a95b9fdfb4f734",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
     "README.md": "075f136d9fa9dec675dd83e6cd9bcec0f0dd785b",
     "ROADMAP.md": "1eb256799d96bd86d88e66badd71eb87e1ce1b1d",
@@ -679,7 +697,7 @@
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
     "scripts/validate_notation.ps1": "560d589a97b2261549d1503093742f54e05a02dd",
     "scripts/validate_rights.ps1": "f97d68bf297c969ecbab9c9791c012e617a0d8d0",
-    "SOURCES.md": "d0e286950707890875bffb7ed4c0f1f1b9aff142"
+    "SOURCES.md": "8ee0623dfb8d6cfede2e56480bed21887dc8db14"
   },
   "unresolvedCandidates": []
 }
