@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" role="img" aria-labelledby="title desc">
+  <title id="title">比例・反比例・一次関数・二次関数の代表的なグラフ</title>
+  <desc id="desc">四つの座標平面に、比例 y=2x、反比例 y=6/x、一次関数 y=-x+3、二次関数 y=(x-1)²-2 を描いた比較図。各パネルには式、代表点、軸が示されている。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#334155"/>
+    </marker>
+    <style>
+      .frame { fill: #ffffff; stroke: #cbd5e1; stroke-width: 2; }
+      .axis { stroke: #334155; stroke-width: 1.6; marker-end: url(#arrow); }
+      .tick { stroke: #94a3b8; stroke-width: 1; }
+      .grid { stroke: #e2e8f0; stroke-width: 1; }
+      .curve { fill: none; stroke: #2563eb; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+      .curve2 { fill: none; stroke: #dc2626; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+      .point { fill: #0f172a; stroke: #ffffff; stroke-width: 1.5; }
+      .guide { fill: none; stroke: #64748b; stroke-width: 1.5; stroke-dasharray: 6 5; }
+      .heading { font: 700 22px system-ui, sans-serif; fill: #0f172a; }
+      .formula { font: 600 18px system-ui, sans-serif; fill: #0f172a; }
+      .label { font: 14px system-ui, sans-serif; fill: #334155; }
+      .small { font: 12px system-ui, sans-serif; fill: #475569; }
+    </style>
+  </defs>
+
+  <rect width="960" height="620" fill="#f8fafc"/>
+  <text x="480" y="30" text-anchor="middle" class="heading">同じ座標の読み方で四つの関数族を比べる</text>
+
+  <!-- 比例 -->
+  <g aria-label="比例 y=2x">
+    <rect x="20" y="45" width="450" height="255" rx="12" class="frame"/>
+    <text x="40" y="74" class="formula">比例　y = 2x</text>
+    <line x1="55" y1="175" x2="438" y2="175" class="axis"/>
+    <line x1="245" y1="278" x2="245" y2="78" class="axis"/>
+    <text x="442" y="170" class="label">x</text>
+    <text x="251" y="84" class="label">y</text>
+    <line x1="180" y1="170" x2="180" y2="180" class="tick"/>
+    <line x1="310" y1="170" x2="310" y2="180" class="tick"/>
+    <text x="176" y="195" class="small">−1</text>
+    <text x="306" y="195" class="small">1</text>
+    <line x1="240" y1="115" x2="250" y2="115" class="tick"/>
+    <line x1="240" y1="235" x2="250" y2="235" class="tick"/>
+    <text x="220" y="120" class="small">2</text>
+    <text x="213" y="240" class="small">−2</text>
+    <path d="M115 295 L375 55" class="curve"/>
+    <circle cx="180" cy="235" r="5" class="point"/>
+    <circle cx="245" cy="175" r="5" class="point"/>
+    <circle cx="310" cy="115" r="5" class="point"/>
+    <text x="52" y="286" class="small">原点を通り、傾きは一定</text>
+  </g>
+
+  <!-- 反比例 -->
+  <g aria-label="反比例 y=6/x">
+    <rect x="490" y="45" width="450" height="255" rx="12" class="frame"/>
+    <text x="510" y="74" class="formula">反比例　y = 6/x</text>
+    <line x1="510" y1="175" x2="918" y2="175" class="axis"/>
+    <line x1="715" y1="278" x2="715" y2="78" class="axis"/>
+    <text x="922" y="170" class="label">x</text>
+    <text x="721" y="84" class="label">y</text>
+    <path d="M515 205 C565 215 620 235 665 295" class="curve2"/>
+    <path d="M765 55 C790 95 850 135 915 145" class="curve2"/>
+    <circle cx="565" cy="215" r="4.5" class="point"/>
+    <circle cx="665" cy="295" r="4.5" class="point"/>
+    <circle cx="765" cy="55" r="4.5" class="point"/>
+    <circle cx="865" cy="135" r="4.5" class="point"/>
+    <text x="510" y="286" class="small">x = 0 と y = 0 を含まず、二つの枝</text>
+  </g>
+
+  <!-- 一次関数 -->
+  <g aria-label="一次関数 y=-x+3">
+    <rect x="20" y="320" width="450" height="280" rx="12" class="frame"/>
+    <text x="40" y="350" class="formula">一次関数　y = −x + 3</text>
+    <line x1="55" y1="465" x2="438" y2="465" class="axis"/>
+    <line x1="245" y1="575" x2="245" y2="360" class="axis"/>
+    <text x="442" y="460" class="label">x</text>
+    <text x="251" y="366" class="label">y</text>
+    <path d="M145 340 L445 490" class="curve"/>
+    <circle cx="245" cy="390" r="5" class="point"/>
+    <circle cx="395" cy="465" r="5" class="point"/>
+    <text x="252" y="388" class="small">(0, 3)</text>
+    <text x="398" y="482" class="small">(3, 0)</text>
+    <text x="52" y="586" class="small">傾き −1、y切片 3</text>
+  </g>
+
+  <!-- 二次関数 -->
+  <g aria-label="二次関数 y=(x-1)²-2">
+    <rect x="490" y="320" width="450" height="280" rx="12" class="frame"/>
+    <text x="510" y="350" class="formula">二次関数　y = (x − 1)² − 2</text>
+    <line x1="510" y1="470" x2="918" y2="470" class="axis"/>
+    <line x1="715" y1="575" x2="715" y2="360" class="axis"/>
+    <text x="922" y="465" class="label">x</text>
+    <text x="721" y="366" class="label">y</text>
+    <line x1="760" y1="365" x2="760" y2="560" class="guide"/>
+    <polyline points="647.5,363.75 670,420 692.5,463.75 715,495 737.5,513.75 760,520 782.5,513.75 805,495 827.5,463.75 850,420 872.5,363.75" class="curve2"/>
+    <circle cx="760" cy="520" r="5" class="point"/>
+    <text x="768" y="538" class="small">頂点 (1, −2)</text>
+    <text x="766" y="380" class="small">軸 x = 1</text>
+    <text x="510" y="586" class="small">頂点で向きを変える放物線</text>
+  </g>
+</svg>

@@ -21,17 +21,17 @@
 
 | 項目 | 件数 |
 |---|---:|
-| 監査対象ファイル | 51 |
-| 自作を既定とするファイル | 51 |
+| 監査対象ファイル | 53 |
+| 自作を既定とするファイル | 53 |
 | 利用許諾済みの埋込区画 | 7 |
 | 適法な引用区画 | 0 |
 | 要確認候補 | 0 |
 | 問題・練習を含むファイル | 19 |
 | Markdown引用枠の確認 | 5 |
-| 追跡バイナリ素材 | 2 |
+| 追跡バイナリ素材 | 3 |
 | 自作Mermaid図 | 1 |
-| Markdown画像参照 | 2 |
-| 外部URL参照の個別確認 | 54 |
+| Markdown画像参照 | 3 |
+| 外部URL参照の個別確認 | 55 |
 
 ## 来歴と制限資料の確認
 
@@ -70,7 +70,7 @@
 | [book/06-規則と未知数.md](book/06-規則と未知数.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-JUNIOR-CURRICULUM<br>SRC-MEXT-2017-JUNIOR-MATH<br>SRC-MEXT-2018-HIGH-CURRICULUM<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
 | [book/07-論理と証明.md](book/07-論理と証明.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
 | [book/08-集合と写像.md](book/08-集合と写像.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
-| [book/09-座標・関数・変化.md](book/09-座標・関数・変化.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
+| [book/09-座標・関数・変化.md](book/09-座標・関数・変化.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-JUNIOR-CURRICULUM<br>SRC-MEXT-2017-JUNIOR-MATH<br>SRC-MEXT-2018-HIGH-CURRICULUM<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
 | [book/10-数の世界を広げる.md](book/10-数の世界を広げる.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
 | [book/11-確率とデータ.md](book/11-確率とデータ.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
 | [book/12-極限と微積分.md](book/12-極限と微積分.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
@@ -80,6 +80,7 @@
 | [book/92-研究最前線の読み方.md](book/92-研究最前線の読み方.md) | book-text、tables、problems、answers、bibliographic-guidance | 自作 | SRC-MSC-2020<br>SRC-ZBMATH-OPEN<br>SRC-MATHSCINET<br>SRC-ARXIV-MATH<br>SRC-CROSSREF<br>SRC-DOI-RESOLVER<br>SRC-IMU-ICM-PROCEEDINGS |  | Git blob OID確認済み |
 | [book/assets/elem11-inverse-proportion.svg](book/assets/elem11-inverse-proportion.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
 | [book/assets/elem11-temperature-line.svg](book/assets/elem11-temperature-line.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
+| [book/assets/sec002-function-families.svg](book/assets/sec002-function-families.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
 | [book/SUMMARY.md](book/SUMMARY.md) | navigation、dependency-map、mermaid-diagram | 自作 |  |  | Git blob OID確認済み |
 | [book/概念の地図.md](book/概念の地図.md) | navigation、dependency-map、mermaid-diagram | 自作 |  |  | Git blob OID確認済み |
 | [book/記号と用語.md](book/記号と用語.md) | generated-reference、machine-readable-metadata、validation-code | 自作 | SRC-BIPM-2026-SI-9-401<br>SRC-GITHUB-2026-MATH-MARKDOWN |  | Git blob OID確認済み |
@@ -95,6 +96,7 @@
 | [ops/runs/2026-07-13-ELEM-011.md](ops/runs/2026-07-13-ELEM-011.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-13-SOURCE-001.md](ops/runs/2026-07-13-SOURCE-001.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-14-SEC-001.md](ops/runs/2026-07-14-SEC-001.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [ops/runs/2026-07-14-SEC-002.md](ops/runs/2026-07-14-SEC-002.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [README.md](README.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [RIGHTS.md](RIGHTS.md) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2026-WEB-TERMS |  | generated-ledger |
 | [ROADMAP.md](ROADMAP.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
@@ -131,7 +133,7 @@
 
 - 問題・練習: 19ファイル。すべて自作として確認。
 - Markdown引用枠: 5件（自作5件、適法な引用0件）。
-- 追跡画像・PDF・文書・音声・動画: 2件。Markdown画像参照: 2件。
+- 追跡画像・PDF・文書・音声・動画: 3件。Markdown画像参照: 3件。
 - Mermaid図: 1件。本書の依存関係から作成した自作図。
 
 ## 要確認素材の分離
