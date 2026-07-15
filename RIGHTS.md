@@ -21,16 +21,16 @@
 
 | 項目 | 件数 |
 |---|---:|
-| 監査対象ファイル | 62 |
-| 自作を既定とするファイル | 62 |
+| 監査対象ファイル | 65 |
+| 自作を既定とするファイル | 65 |
 | 利用許諾済みの埋込区画 | 7 |
 | 適法な引用区画 | 0 |
 | 要確認候補 | 0 |
-| 問題・練習を含むファイル | 20 |
+| 問題・練習を含むファイル | 21 |
 | Markdown引用枠の確認 | 5 |
-| 追跡バイナリ素材 | 7 |
+| 追跡バイナリ素材 | 8 |
 | 自作Mermaid図 | 1 |
-| Markdown画像参照 | 7 |
+| Markdown画像参照 | 8 |
 | 外部URL参照の個別確認 | 55 |
 
 ## 来歴と制限資料の確認
@@ -72,6 +72,7 @@
 | [book/08-集合と写像.md](book/08-集合と写像.md) | book-text、proofs、examples、problems、answers、tables | 自作 | SRC-MEXT-2018-HIGH-CURRICULUM<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
 | [book/09-座標・関数・変化.md](book/09-座標・関数・変化.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-JUNIOR-CURRICULUM<br>SRC-MEXT-2017-JUNIOR-MATH<br>SRC-MEXT-2018-HIGH-CURRICULUM<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
 | [book/10A-作図とユークリッド幾何.md](book/10A-作図とユークリッド幾何.md) | book-text、proofs、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-JUNIOR-CURRICULUM<br>SRC-MEXT-2017-JUNIOR-MATH<br>SRC-MEXT-2018-HIGH-CURRICULUM<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
+| [book/10B-多項式・複素数・数列.md](book/10B-多項式・複素数・数列.md) | book-text、proofs、examples、problems、answers、tables | 自作 | SRC-MEXT-2018-HIGH-CURRICULUM<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
 | [book/10-数の世界を広げる.md](book/10-数の世界を広げる.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-JUNIOR-CURRICULUM<br>SRC-MEXT-2017-JUNIOR-MATH<br>SRC-MEXT-2018-HIGH-CURRICULUM<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
 | [book/11-確率とデータ.md](book/11-確率とデータ.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-JUNIOR-CURRICULUM<br>SRC-MEXT-2017-JUNIOR-MATH<br>SRC-MEXT-2018-HIGH-CURRICULUM<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
 | [book/12-極限と微積分.md](book/12-極限と微積分.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
@@ -82,6 +83,7 @@
 | [book/assets/11-truncated-axis.svg](book/assets/11-truncated-axis.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
 | [book/assets/elem11-inverse-proportion.svg](book/assets/elem11-inverse-proportion.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
 | [book/assets/elem11-temperature-line.svg](book/assets/elem11-temperature-line.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
+| [book/assets/high002-complex-plane.svg](book/assets/high002-complex-plane.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
 | [book/assets/sec002-function-families.svg](book/assets/sec002-function-families.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
 | [book/assets/sec003-perpendicular-bisector.svg](book/assets/sec003-perpendicular-bisector.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
 | [book/assets/sec003-pythagorean-dissection.svg](book/assets/sec003-pythagorean-dissection.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
@@ -105,6 +107,7 @@
 | [ops/runs/2026-07-14-SEC-003.md](ops/runs/2026-07-14-SEC-003.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-14-SEC-005.md](ops/runs/2026-07-14-SEC-005.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-15-HIGH-001.md](ops/runs/2026-07-15-HIGH-001.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [ops/runs/2026-07-15-HIGH-002.md](ops/runs/2026-07-15-HIGH-002.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-15-SEC-004.md](ops/runs/2026-07-15-SEC-004.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [README.md](README.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [RIGHTS.md](RIGHTS.md) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2026-WEB-TERMS |  | generated-ledger |
@@ -140,9 +143,9 @@
 
 ## 問題・引用枠・図版の監査
 
-- 問題・練習: 20ファイル。すべて自作として確認。
+- 問題・練習: 21ファイル。すべて自作として確認。
 - Markdown引用枠: 5件（自作5件、適法な引用0件）。
-- 追跡画像・PDF・文書・音声・動画: 7件。Markdown画像参照: 7件。
+- 追跡画像・PDF・文書・音声・動画: 8件。Markdown画像参照: 8件。
 - Mermaid図: 1件。本書の依存関係から作成した自作図。
 
 ## 要確認素材の分離

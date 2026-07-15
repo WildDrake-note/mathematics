@@ -89,6 +89,12 @@
       "prerequisites": ["06", "08", "10"]
     },
     {
+      "id": "10B",
+      "title": "多項式・複素数・数列",
+      "path": "book/10B-多項式・複素数・数列.md",
+      "prerequisites": ["07", "09", "10"]
+    },
+    {
       "id": "11",
       "title": "確率とデータ",
       "path": "book/11-確率とデータ.md",
@@ -98,13 +104,13 @@
       "id": "12",
       "title": "極限と微積分",
       "path": "book/12-極限と微積分.md",
-      "prerequisites": ["09", "10"]
+      "prerequisites": ["09", "10B"]
     },
     {
       "id": "13",
       "title": "構造と空間",
       "path": "book/13-構造と空間.md",
-      "prerequisites": ["07", "08", "10", "10A", "12"]
+      "prerequisites": ["07", "08", "10A", "10B", "12"]
     },
     {
       "id": "90",
