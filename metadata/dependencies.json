@@ -95,6 +95,12 @@
       "prerequisites": ["07", "09", "10"]
     },
     {
+      "id": "10C",
+      "title": "三角・指数・対数関数",
+      "path": "book/10C-三角・指数・対数関数.md",
+      "prerequisites": ["09", "10A", "10B"]
+    },
+    {
       "id": "11",
       "title": "確率とデータ",
       "path": "book/11-確率とデータ.md",
@@ -104,7 +110,7 @@
       "id": "12",
       "title": "極限と微積分",
       "path": "book/12-極限と微積分.md",
-      "prerequisites": ["09", "10B"]
+      "prerequisites": ["10C"]
     },
     {
       "id": "13",

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440" role="img" aria-labelledby="title desc">
+  <title id="title">単位円上の角と正弦・余弦</title>
+  <desc id="desc">原点を中心とする単位円で、角シータの点Pの横座標がコサインシータ、縦座標がサインシータであることを、座標軸への射影で示す自作図。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#334155"/>
+    </marker>
+    <style>
+      .axis { stroke:#334155; stroke-width:2; marker-end:url(#arrow); }
+      .circle { fill:#eff6ff; stroke:#2563eb; stroke-width:3; }
+      .radius { stroke:#dc2626; stroke-width:3; }
+      .guide { stroke:#64748b; stroke-width:2; stroke-dasharray:7 6; }
+      .arc { fill:none; stroke:#7c3aed; stroke-width:4; }
+      .point { fill:#dc2626; }
+      .label { font:18px system-ui, sans-serif; fill:#0f172a; }
+      .small { font:15px system-ui, sans-serif; fill:#334155; }
+    </style>
+  </defs>
+  <rect width="720" height="440" fill="#ffffff"/>
+  <line class="axis" x1="55" y1="220" x2="465" y2="220"/>
+  <line class="axis" x1="240" y1="400" x2="240" y2="35"/>
+  <circle class="circle" cx="240" cy="220" r="150"/>
+  <line class="radius" x1="240" y1="220" x2="355" y2="124"/>
+  <line class="guide" x1="355" y1="124" x2="355" y2="220"/>
+  <line class="guide" x1="240" y1="124" x2="355" y2="124"/>
+  <path class="arc" d="M300 220 A60 60 0 0 0 286 181"/>
+  <circle class="point" cx="355" cy="124" r="6"/>
+  <circle cx="240" cy="220" r="4" fill="#0f172a"/>
+  <text class="label" x="300" y="86">Pθ = (cos θ, sin θ)</text>
+  <text class="label" x="310" y="245">cos θ</text>
+  <text class="label" x="365" y="177">sin θ</text>
+  <text class="label" x="277" y="203">θ</text>
+  <text class="small" x="242" y="242">O</text>
+  <text class="small" x="452" y="210">x</text>
+  <text class="small" x="250" y="50">y</text>
+  <text class="small" x="386" y="216">1</text>
+  <line x1="390" y1="214" x2="390" y2="226" stroke="#334155" stroke-width="2"/>
+  <rect x="500" y="76" width="185" height="266" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text class="label" x="522" y="112">単位円の定義</text>
+  <text class="small" x="522" y="151">半径 OP = 1</text>
+  <text class="small" x="522" y="184">横の射影 = cos θ</text>
+  <text class="small" x="522" y="217">縦の射影 = sin θ</text>
+  <text class="small" x="522" y="262">したがって</text>
+  <text class="label" x="522" y="298">cos²θ + sin²θ = 1</text>
+  <text class="small" x="522" y="326">（すべての実数 θ）</text>
+</svg>
