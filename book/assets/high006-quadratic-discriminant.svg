@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" role="img" aria-labelledby="title desc">
+  <title id="title">判別式の符号と放物線の三場合</title>
+  <desc id="desc">上に開く放物線について、判別式が正ならエックス軸との交点が二つ、ゼロなら一つ、負なら交点がないことを三つの図で示す。</desc>
+  <rect width="900" height="340" fill="#ffffff"/>
+  <style>
+    .panel { fill: #f8fafc; stroke: #94a3b8; stroke-width: 1.5; }
+    .axis { stroke: #334155; stroke-width: 1.5; }
+    .curve { fill: none; stroke: #075985; stroke-width: 4; }
+    .root { fill: #b91c1c; stroke: #ffffff; stroke-width: 2; }
+    .label { fill: #0f172a; font: 700 20px sans-serif; text-anchor: middle; }
+    .note { fill: #334155; font: 16px sans-serif; text-anchor: middle; }
+    .small { fill: #475569; font: 14px sans-serif; text-anchor: middle; }
+  </style>
+
+  <rect class="panel" x="20" y="20" width="270" height="270" rx="10"/>
+  <rect class="panel" x="315" y="20" width="270" height="270" rx="10"/>
+  <rect class="panel" x="610" y="20" width="270" height="270" rx="10"/>
+
+  <text class="label" x="155" y="52">D &gt; 0</text>
+  <text class="label" x="450" y="52">D = 0</text>
+  <text class="label" x="745" y="52">D &lt; 0</text>
+
+  <line class="axis" x1="42" y1="196" x2="268" y2="196"/>
+  <line class="axis" x1="155" y1="66" x2="155" y2="262"/>
+  <path class="curve" d="M 48 72 Q 155 432 262 72"/>
+  <circle class="root" cx="95" cy="196" r="6"/>
+  <circle class="root" cx="215" cy="196" r="6"/>
+  <text class="note" x="155" y="314">実数の根：2個</text>
+  <text class="small" x="95" y="219">α</text>
+  <text class="small" x="215" y="219">β</text>
+
+  <line class="axis" x1="337" y1="196" x2="563" y2="196"/>
+  <line class="axis" x1="450" y1="66" x2="450" y2="262"/>
+  <path class="curve" d="M 343 72 Q 450 320 557 72"/>
+  <circle class="root" cx="450" cy="196" r="6"/>
+  <text class="note" x="450" y="314">実数の根：重解1個</text>
+  <text class="small" x="450" y="219">α</text>
+
+  <line class="axis" x1="632" y1="196" x2="858" y2="196"/>
+  <line class="axis" x1="745" y1="66" x2="745" y2="262"/>
+  <path class="curve" d="M 638 72 Q 745 232 852 72"/>
+  <text class="note" x="745" y="314">実数の根：0個</text>
+</svg>

@@ -59,10 +59,11 @@
         "ops/runs/2026-07-14-SEC-003.md",
         "ops/runs/2026-07-14-SEC-005.md",
         "ops/runs/2026-07-15-SEC-004.md",
-        "ops/runs/2026-07-15-HIGH-001.md",
-        "ops/runs/2026-07-15-HIGH-002.md",
-        "ops/runs/2026-07-15-HIGH-003.md",
-        "README.md",
+          "ops/runs/2026-07-15-HIGH-001.md",
+          "ops/runs/2026-07-15-HIGH-002.md",
+          "ops/runs/2026-07-15-HIGH-003.md",
+          "ops/runs/2026-07-15-HIGH-006.md",
+          "README.md",
         "ROADMAP.md",
         "SOURCES.md"
       ],
@@ -155,7 +156,7 @@
       "paths": [
         "book/09-座標・関数・変化.md"
       ],
-      "materialTypes": ["book-text", "examples", "problems", "answers", "tables"],
+      "materialTypes": ["book-text", "proofs", "examples", "problems", "answers", "tables"],
       "rightsClass": "original",
       "sourceIds": [
         "SRC-MEXT-2017-JUNIOR-CURRICULUM",
@@ -164,7 +165,7 @@
         "SRC-MEXT-2018-HIGH-MATH",
         "SRC-MEXT-2026-WEB-TERMS"
       ],
-      "provenanceJa": "一次資料で比例・反比例、一次関数、関数y=ax^2、二次関数の教育範囲と用語だけを確認し、本文、構成、表、数値例、グラフ、48問の問題と解答は独自作成した。公式の文面、図、表配置、数値例、問題、解答を複製・翻訳・トレースしていない。",
+      "provenanceJa": "一次資料で比例・反比例、一次関数、関数y=ax^2、実数解をもつ二次方程式、数学Iの一般二次関数・二次不等式、数学IIの解の種類の判別について教育範囲・用語・科目境界だけを確認した。本文、説明順、証明、表、数値例、グラフ、80問の問題と全解答は独自作成し、公式の文面、図、表配置、数値例、例題、問題、証明、解答を複製・翻訳・トレースしていない。",
       "nextActionJa": "出典節、SOURCES.md、教育カバレッジ、問題集レビューを章の改訂時に同期する。"
     },
     {
@@ -350,6 +351,17 @@
       "sourceIds": [],
       "provenanceJa": "第10C章の独自説明と数値に合わせ、単位円の射影と、底3の指数・対数関数の逆関係を示す座標、曲線、点、ラベル、代替説明を新規作成した。外部図版や外部素材を利用・トレースしていない。",
       "nextActionJa": "章内の定義、底、点配置、描画範囲、ラベルまたは配色を変更するときに図と本文を同期する。"
+    },
+    {
+      "id": "BASE-BOOK-HIGH006-ASSETS",
+      "paths": [
+        "book/assets/high006-quadratic-discriminant.svg"
+      ],
+      "materialTypes": ["svg-diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "第09章の独自説明に合わせ、判別式の正・零・負とx軸との交点数を比べる三つの放物線、軸、点、ラベル、title、descを新規作成した。外部図版、座標、曲線、配色、素材を利用・トレースしていない。",
+      "nextActionJa": "判別式の説明、交点、描画範囲、ラベルまたは配色を変更するときに本文と同期する。"
     },
     {
       "id": "BASE-BOOK-FIELD-MAP",
@@ -630,7 +642,7 @@
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の48問と全解答、第10章の54問と全解答、第10A章の60問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第11章の60問と全解答は、独自の数値・文脈・証明で作成し、文部科学省資料の例題・問題・証明・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の60問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第11章の60問と全解答は、独自の数値・文脈・証明で作成し、文部科学省資料の例題・問題・証明・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -767,6 +779,15 @@
         "provenanceJa": "第10C章の底3の自作説明に合わせ、指数関数、対数関数、直線y=xの座標、曲線、代表点、ラベル、title、descを新規作成し、外部図版を利用・トレースしていない。",
         "sourceIds": [],
         "nextActionJa": "底、関数、代表点、描画範囲、ラベルまたは配色の変更時に本文と同期する。"
+      },
+      {
+        "path": "book/assets/high006-quadratic-discriminant.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第09章の判別式に関する独自説明から、正・零・負の三場合の放物線、軸、交点、ラベル、title、descを新規作成し、外部図版・座標・曲線・第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "判別式の説明、交点、描画範囲、ラベルまたは配色の変更時に本文と同期する。"
       }
     ],
     "embeddedDiagrams": [
@@ -845,7 +866,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "e7cb9020e3e7c702ca0c1280f789ff74cc520144",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "09b219c59e1de5f463ccce2131469de3ac189740",
+    "BACKLOG.md": "94264ca00ee6e696efb1eb9db7525a4b1b0eb75f",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "734747e5ecf76216d30de617bb346823df00c87b",
     "book/01-数えるということ.md": "7ea75020dd29ad75dfc51e610cfb42556164eb60",
@@ -858,9 +879,9 @@
     "book/06-規則と未知数.md": "e8f1219d1ff57e2b2b3f7cbcb78e7fcaa1747589",
     "book/07-論理と証明.md": "1f64f288a31f99e4e11957aac90840e632c1b675",
     "book/08-集合と写像.md": "7ea0a413be355b6f3dfbbcf1c6a142c735ae17bc",
-    "book/09-座標・関数・変化.md": "a35540e1d6fd481de8257093664bd1e58919f27f",
-    "book/10-数の世界を広げる.md": "e688c730b426582324ea55d44c91516ed8081d95",
-    "book/10B-多項式・複素数・数列.md": "e9e06c1b5f5efb30cd6db8ad2518984d711e7aea",
+    "book/09-座標・関数・変化.md": "889198b8085eb5aad396b17cfa0d4c7604be4bc2",
+    "book/10-数の世界を広げる.md": "1143c09ae5a6f82b1cf50465abc1c9318e1828c2",
+    "book/10B-多項式・複素数・数列.md": "5fd7b908d556164e1a4234ee00f34778b5a1cf6d",
     "book/10A-作図とユークリッド幾何.md": "c3585d0d0b992c6b72a4c4524ec30ebd2ff07349",
     "book/10C-三角・指数・対数関数.md": "42fc3808745c2e4a9ae15e0a26b1ec4b3e180a84",
     "book/11-確率とデータ.md": "bd85cb67f79bf7e5143b02bc53d5b0d15b968ac3",
@@ -880,14 +901,15 @@
     "book/assets/high002-complex-plane.svg": "4a06ed8d6ac2a1dc1caf49e8b8114b2d3ff05d10",
     "book/assets/high003-exp-log.svg": "44c63227aa4acfee4645a1ce25a4805c801b8f1f",
     "book/assets/high003-unit-circle.svg": "d9ed1aa285f3a369f9d8fefaadea8c7ec51fea2d",
-    "book/概念の地図.md": "b1827a456e77c9359a4370c7830863874abe1e46",
-    "book/記号と用語.md": "edce0b790a843055cba56d8948f85a5bcba6ecb3",
+    "book/assets/high006-quadratic-discriminant.svg": "84a34f7f088168e6a21bedbe3064a078fb7760f1",
+    "book/概念の地図.md": "678b8d19b9f881049cefa5d3498e09147c3b87c4",
+    "book/記号と用語.md": "6cc01ef7a9ea7a963dc97904d0064832242c3b62",
     "CONTRIBUTING.md": "1763fcfcfa4a3ab4f21b3b3a7698671149b4bedf",
-    "COVERAGE.md": "57f4b11a0119eff89df8935d4b14b707639c036a",
+    "COVERAGE.md": "0d459ea2b75b12a31ee2869b4c9fb59c407f018c",
     "LICENSE.md": "38172fc064d8a2f56439c24e6480aa63e53fc5e8",
-    "metadata/coverage.json": "5238ea26b383e49c3afa361ec67ebe6a38b4f68d",
+    "metadata/coverage.json": "c8ad1b573541fe234fa0fa4176194e6bf5adb0a9",
     "metadata/dependencies.json": "b649dcbee1163a4595aa3b33016e4f5182df99f0",
-    "metadata/notation.json": "dada1d824a0451ae56f0a9ef640a0a6a6c53e87d",
+    "metadata/notation.json": "584c13084dda517bde184d0c3e8403fb5fd37c3a",
     "ops/DAILY_TASK.md": "a40a5e527def4d7b781c40c44a3c558dd8efa730",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
@@ -899,15 +921,16 @@
     "ops/runs/2026-07-15-HIGH-001.md": "5321a50eec0e44a039dad75c08d267b5dbab22d3",
     "ops/runs/2026-07-15-HIGH-002.md": "508369dda5bdc6cf43e4e06af4a647a454a936a1",
     "ops/runs/2026-07-15-HIGH-003.md": "f46e6c6a4bc3142bb4bcde9b6257a42af3e8cd8d",
+    "ops/runs/2026-07-15-HIGH-006.md": "0997c166f1b04324130d027d2c769ad23f5d8168",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
     "README.md": "075f136d9fa9dec675dd83e6cd9bcec0f0dd785b",
-    "ROADMAP.md": "dedb6769a3e66b5667efcf954af99b342afbf129",
+    "ROADMAP.md": "49588b167f900f06f7d0a71505783cf31805e3fa",
     "scripts/validate.ps1": "3d584d9b588acffc82c2f4a67ecb0c5be933630e",
     "scripts/validate_coverage.ps1": "8bc7200989fe3c57d3f262dee614907141d74687",
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
     "scripts/validate_notation.ps1": "560d589a97b2261549d1503093742f54e05a02dd",
     "scripts/validate_rights.ps1": "f97d68bf297c969ecbab9c9791c012e617a0d8d0",
-    "SOURCES.md": "05217400ce304068b4024203e902d2dd941d3a38"
+    "SOURCES.md": "29cfb3dc95f4ac689af0b7b1c5e0893dd226ebf0"
   },
   "unresolvedCandidates": []
 }

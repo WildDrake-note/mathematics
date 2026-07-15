@@ -21,16 +21,16 @@
 
 | 項目 | 件数 |
 |---|---:|
-| 監査対象ファイル | 69 |
-| 自作を既定とするファイル | 69 |
+| 監査対象ファイル | 71 |
+| 自作を既定とするファイル | 71 |
 | 利用許諾済みの埋込区画 | 7 |
 | 適法な引用区画 | 0 |
 | 要確認候補 | 0 |
 | 問題・練習を含むファイル | 22 |
 | Markdown引用枠の確認 | 5 |
-| 追跡バイナリ素材 | 10 |
+| 追跡バイナリ素材 | 11 |
 | 自作Mermaid図 | 1 |
-| Markdown画像参照 | 10 |
+| Markdown画像参照 | 11 |
 | 外部URL参照の個別確認 | 55 |
 
 ## 来歴と制限資料の確認
@@ -70,7 +70,7 @@
 | [book/06-規則と未知数.md](book/06-規則と未知数.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-JUNIOR-CURRICULUM<br>SRC-MEXT-2017-JUNIOR-MATH<br>SRC-MEXT-2018-HIGH-CURRICULUM<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
 | [book/07-論理と証明.md](book/07-論理と証明.md) | book-text、proofs、examples、problems、answers、tables | 自作 | SRC-MEXT-2018-HIGH-CURRICULUM<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
 | [book/08-集合と写像.md](book/08-集合と写像.md) | book-text、proofs、examples、problems、answers、tables | 自作 | SRC-MEXT-2018-HIGH-CURRICULUM<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
-| [book/09-座標・関数・変化.md](book/09-座標・関数・変化.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-JUNIOR-CURRICULUM<br>SRC-MEXT-2017-JUNIOR-MATH<br>SRC-MEXT-2018-HIGH-CURRICULUM<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
+| [book/09-座標・関数・変化.md](book/09-座標・関数・変化.md) | book-text、proofs、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-JUNIOR-CURRICULUM<br>SRC-MEXT-2017-JUNIOR-MATH<br>SRC-MEXT-2018-HIGH-CURRICULUM<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
 | [book/10A-作図とユークリッド幾何.md](book/10A-作図とユークリッド幾何.md) | book-text、proofs、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-JUNIOR-CURRICULUM<br>SRC-MEXT-2017-JUNIOR-MATH<br>SRC-MEXT-2018-HIGH-CURRICULUM<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
 | [book/10B-多項式・複素数・数列.md](book/10B-多項式・複素数・数列.md) | book-text、proofs、examples、problems、answers、tables | 自作 | SRC-MEXT-2018-HIGH-CURRICULUM<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
 | [book/10C-三角・指数・対数関数.md](book/10C-三角・指数・対数関数.md) | book-text、proofs、examples、problems、answers、tables | 自作 | SRC-MEXT-2018-HIGH-CURRICULUM<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
@@ -87,6 +87,7 @@
 | [book/assets/high002-complex-plane.svg](book/assets/high002-complex-plane.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
 | [book/assets/high003-exp-log.svg](book/assets/high003-exp-log.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
 | [book/assets/high003-unit-circle.svg](book/assets/high003-unit-circle.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
+| [book/assets/high006-quadratic-discriminant.svg](book/assets/high006-quadratic-discriminant.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
 | [book/assets/sec002-function-families.svg](book/assets/sec002-function-families.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
 | [book/assets/sec003-perpendicular-bisector.svg](book/assets/sec003-perpendicular-bisector.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
 | [book/assets/sec003-pythagorean-dissection.svg](book/assets/sec003-pythagorean-dissection.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
@@ -112,6 +113,7 @@
 | [ops/runs/2026-07-15-HIGH-001.md](ops/runs/2026-07-15-HIGH-001.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-15-HIGH-002.md](ops/runs/2026-07-15-HIGH-002.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-15-HIGH-003.md](ops/runs/2026-07-15-HIGH-003.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [ops/runs/2026-07-15-HIGH-006.md](ops/runs/2026-07-15-HIGH-006.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-15-SEC-004.md](ops/runs/2026-07-15-SEC-004.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [README.md](README.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [RIGHTS.md](RIGHTS.md) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2026-WEB-TERMS |  | generated-ledger |
@@ -149,7 +151,7 @@
 
 - 問題・練習: 22ファイル。すべて自作として確認。
 - Markdown引用枠: 5件（自作5件、適法な引用0件）。
-- 追跡画像・PDF・文書・音声・動画: 10件。Markdown画像参照: 10件。
+- 追跡画像・PDF・文書・音声・動画: 11件。Markdown画像参照: 11件。
 - Mermaid図: 1件。本書の依存関係から作成した自作図。
 
 ## 要確認素材の分離
