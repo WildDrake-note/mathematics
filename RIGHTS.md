@@ -21,8 +21,8 @@
 
 | 項目 | 件数 |
 |---|---:|
-| 監査対象ファイル | 61 |
-| 自作を既定とするファイル | 61 |
+| 監査対象ファイル | 62 |
+| 自作を既定とするファイル | 62 |
 | 利用許諾済みの埋込区画 | 7 |
 | 適法な引用区画 | 0 |
 | 要確認候補 | 0 |
@@ -68,8 +68,8 @@
 | [book/05B-量・図形・変化・データ.md](book/05B-量・図形・変化・データ.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-ELEMENTARY-CURRICULUM<br>SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2026-WEB-TERMS<br>SRC-BIPM-2026-SI-9-401 |  | Git blob OID確認済み |
 | [book/05-分ける・比べる・割合.md](book/05-分ける・比べる・割合.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-ELEMENTARY-CURRICULUM<br>SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
 | [book/06-規則と未知数.md](book/06-規則と未知数.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-JUNIOR-CURRICULUM<br>SRC-MEXT-2017-JUNIOR-MATH<br>SRC-MEXT-2018-HIGH-CURRICULUM<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
-| [book/07-論理と証明.md](book/07-論理と証明.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
-| [book/08-集合と写像.md](book/08-集合と写像.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
+| [book/07-論理と証明.md](book/07-論理と証明.md) | book-text、proofs、examples、problems、answers、tables | 自作 | SRC-MEXT-2018-HIGH-CURRICULUM<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
+| [book/08-集合と写像.md](book/08-集合と写像.md) | book-text、proofs、examples、problems、answers、tables | 自作 | SRC-MEXT-2018-HIGH-CURRICULUM<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
 | [book/09-座標・関数・変化.md](book/09-座標・関数・変化.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-JUNIOR-CURRICULUM<br>SRC-MEXT-2017-JUNIOR-MATH<br>SRC-MEXT-2018-HIGH-CURRICULUM<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
 | [book/10A-作図とユークリッド幾何.md](book/10A-作図とユークリッド幾何.md) | book-text、proofs、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-JUNIOR-CURRICULUM<br>SRC-MEXT-2017-JUNIOR-MATH<br>SRC-MEXT-2018-HIGH-CURRICULUM<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
 | [book/10-数の世界を広げる.md](book/10-数の世界を広げる.md) | book-text、examples、problems、answers、tables | 自作 | SRC-MEXT-2017-JUNIOR-CURRICULUM<br>SRC-MEXT-2017-JUNIOR-MATH<br>SRC-MEXT-2018-HIGH-CURRICULUM<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
@@ -104,6 +104,7 @@
 | [ops/runs/2026-07-14-SEC-002.md](ops/runs/2026-07-14-SEC-002.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-14-SEC-003.md](ops/runs/2026-07-14-SEC-003.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-14-SEC-005.md](ops/runs/2026-07-14-SEC-005.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [ops/runs/2026-07-15-HIGH-001.md](ops/runs/2026-07-15-HIGH-001.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-15-SEC-004.md](ops/runs/2026-07-15-SEC-004.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [README.md](README.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [RIGHTS.md](RIGHTS.md) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2026-WEB-TERMS |  | generated-ledger |
