@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "ledgerPath": "COVERAGE.md",
-  "lastChecked": "2026-07-15",
+  "lastChecked": "2026-07-16",
   "maturityLevels": ["unstarted", "overview", "learnable", "research-update-target"],
   "standards": {
     "mscEdition": "MSC2020",
@@ -62,7 +62,7 @@
     {"code":"46","labelJa":"関数解析","maturity":"overview","chapterPaths":["book/13-構造と空間.md","book/91-現代数学の分野地図.md"],"backlogIds":["UNI-005"],"lastChecked":"2026-07-13"},
     {"code":"47","labelJa":"作用素論","maturity":"overview","chapterPaths":["book/91-現代数学の分野地図.md"],"backlogIds":["UNI-005"],"lastChecked":"2026-07-13"},
     {"code":"49","labelJa":"変分法・最適制御・最適化","maturity":"overview","chapterPaths":["book/90-大学数学への地図.md","book/91-現代数学の分野地図.md"],"backlogIds":["APP-001"],"lastChecked":"2026-07-13"},
-    {"code":"51","labelJa":"幾何学","maturity":"learnable","chapterPaths":["book/04-形と測定.md","book/05B-量・図形・変化・データ.md","book/07-論理と証明.md","book/10A-作図とユークリッド幾何.md","book/10C-三角・指数・対数関数.md","book/13-構造と空間.md","book/91-現代数学の分野地図.md"],"backlogIds":["UNI-009"],"lastChecked":"2026-07-15","gap":"初等ユークリッド幾何、三平方、三角比、正弦・余弦定理と単位円による計量は学習可能。微分・代数・位相幾何の専門理論はUNI-009で補う。"},
+    {"code":"51","labelJa":"幾何学","maturity":"learnable","chapterPaths":["book/04-形と測定.md","book/05B-量・図形・変化・データ.md","book/07-論理と証明.md","book/10A-作図とユークリッド幾何.md","book/10C-三角・指数・対数関数.md","book/13-構造と空間.md","book/91-現代数学の分野地図.md"],"backlogIds":["UNI-009"],"lastChecked":"2026-07-16","gap":"初等ユークリッド幾何、三平方、三角比、正弦・余弦定理、有向比、チェバ・メネラウス、三角形の中心、方べき・根軸、二円、作図、空間の垂直と切断は学習可能。五心の完全な整理は標準的な数学Aを越えるが、理数数学Iの発展・拡充例に対応する。有向比による退化分類と根軸は本書の発展として区別した。微分・代数・位相・射影幾何の専門理論はUNI-009で補う。"},
     {"code":"52","labelJa":"凸幾何・離散幾何","maturity":"overview","chapterPaths":["book/91-現代数学の分野地図.md"],"backlogIds":["UNI-009"],"lastChecked":"2026-07-13"},
     {"code":"53","labelJa":"微分幾何","maturity":"overview","chapterPaths":["book/13-構造と空間.md","book/91-現代数学の分野地図.md"],"backlogIds":["UNI-009"],"lastChecked":"2026-07-13"},
     {"code":"54","labelJa":"一般位相","maturity":"overview","chapterPaths":["book/13-構造と空間.md","book/91-現代数学の分野地図.md"],"backlogIds":["UNI-004"],"lastChecked":"2026-07-13"},
@@ -112,7 +112,7 @@
     {"id":"SHS-III-1","stage":"upper-secondary","labelJa":"極限","maturity":"overview","chapterPaths":["book/10B-多項式・複素数・数列.md","book/12-極限と微積分.md"],"backlogIds":["HIGH-004","UNI-001"],"lastChecked":"2026-07-15","gap":"数列の収束、無限級数の収束・発散の定義、無限等比級数、調和級数が発散する例、関数極限への橋は扱った。級数の体系的な収束判定、連続性との統合、計算演習と厳密な収束定理をHIGH-004とUNI-001で補う。"},
     {"id":"SHS-III-2","stage":"upper-secondary","labelJa":"微分法","maturity":"learnable","chapterPaths":["book/10C-三角・指数・対数関数.md","book/12-極限と微積分.md"],"backlogIds":["HIGH-004","UNI-001"],"lastChecked":"2026-07-15","gap":"三角・指数・対数関数と逆関数の定義は整った。合成・逆・三角・指数・対数関数の微分、計算演習と厳密な正当化をHIGH-004とUNI-001で補う。"},
     {"id":"SHS-III-3","stage":"upper-secondary","labelJa":"積分法","maturity":"learnable","chapterPaths":["book/10C-三角・指数・対数関数.md","book/12-極限と微積分.md"],"backlogIds":["HIGH-004","UNI-001"],"lastChecked":"2026-07-15","gap":"積分対象となる三角・指数・対数関数の定義は整った。置換・部分積分、面積、体積、曲線長の演習をHIGH-004とUNI-001で補う。"},
-    {"id":"SHS-A-1","stage":"upper-secondary","labelJa":"図形の性質","maturity":"overview","chapterPaths":["book/04-形と測定.md","book/07-論理と証明.md","book/10A-作図とユークリッド幾何.md"],"backlogIds":["HIGH-007"],"lastChecked":"2026-07-14","gap":"中学校幾何の証明系列は扱った。三角形の五心と角の二等分線定理、チェバ・メネラウス、方べき、高校固有の作図・空間図形を補う。"},
+    {"id":"SHS-A-1","stage":"upper-secondary","labelJa":"図形の性質","maturity":"learnable","chapterPaths":["book/04-形と測定.md","book/07-論理と証明.md","book/10A-作図とユークリッド幾何.md"],"backlogIds":["QA-010"],"lastChecked":"2026-07-16","gap":"中学校幾何から、三角形の比と中心、チェバ・メネラウスと逆、内接四角形、方べきと逆、二円・共通接線、発展作図、空間図形まで学習可能。数学Aは選択内容を含む標準2単位科目である。五心の完全な整理は標準的な数学Aを越えるが、理数数学Iの発展・拡充例に対応する。有向比による点順序・平行退化と根軸は本書の発展として明示し、全巻回帰をQA-010で継続する。"},
     {"id":"SHS-A-2","stage":"upper-secondary","labelJa":"場合の数と確率","maturity":"learnable","chapterPaths":["book/11-確率とデータ.md"],"backlogIds":["HIGH-005","QA-010"],"lastChecked":"2026-07-15","gap":"和・積の法則、順列・組合せ、有限確率、期待値、独立な反復試行、条件付き確率は学習可能。一般の離散構造と列挙法はHIGH-005へ進む。"},
     {"id":"SHS-A-3","stage":"upper-secondary","labelJa":"数学と人間の活動","maturity":"overview","chapterPaths":["book/00-読み方.md","book/91-現代数学の分野地図.md"],"backlogIds":["HIST-001"],"lastChecked":"2026-07-13","gap":"数学史、整数、図形、ゲームを題材にした探究事例を補う。"},
     {"id":"SHS-B-1","stage":"upper-secondary","labelJa":"数列","maturity":"learnable","chapterPaths":["book/06-規則と未知数.md","book/07-論理と証明.md","book/10B-多項式・複素数・数列.md"],"backlogIds":["QA-010"],"lastChecked":"2026-07-15","gap":"等差・等比数列、一般項と有限和、Σ、階差数列、初期条件付き漸化式、数学的帰納法、離散的な変化のモデル化を本文と演習で学習可能。全巻改訂時の回帰検証を継続する。"},

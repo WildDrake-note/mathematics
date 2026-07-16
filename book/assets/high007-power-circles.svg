@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" role="img" aria-labelledby="title desc">
+  <title id="title">方べきと二円の根軸</title>
+  <desc id="desc">左は円外の点Pからの割線と接線が、PAとPBの積およびPTの二乗として同じ方べきを表す。右は交わる二円の共通点を通る根軸が中心線に垂直であることを示す。</desc>
+  <rect width="900" height="400" fill="#ffffff"/>
+  <style>
+    .panel { fill:#f8fafc; stroke:#94a3b8; stroke-width:1.5; }
+    .circle1 { fill:#dbeafe; fill-opacity:.48; stroke:#075985; stroke-width:3; }
+    .circle2 { fill:#fef3c7; fill-opacity:.52; stroke:#b45309; stroke-width:3; }
+    .line { fill:none; stroke:#1e293b; stroke-width:3; }
+    .tangent { fill:none; stroke:#15803d; stroke-width:3; }
+    .radius { fill:none; stroke:#64748b; stroke-width:2; stroke-dasharray:7 6; }
+    .radical { fill:none; stroke:#b91c1c; stroke-width:3; stroke-dasharray:9 6; }
+    .point { fill:#0f172a; stroke:#ffffff; stroke-width:1.5; }
+    .common { fill:#b91c1c; stroke:#ffffff; stroke-width:2; }
+    .label { fill:#0f172a; font:700 18px system-ui, sans-serif; text-anchor:middle; }
+    .note { fill:#334155; font:16px system-ui, sans-serif; text-anchor:middle; }
+    .formula { fill:#0f172a; font:700 17px system-ui, sans-serif; text-anchor:middle; }
+  </style>
+
+  <rect class="panel" x="20" y="20" width="410" height="350" rx="12"/>
+  <rect class="panel" x="450" y="20" width="430" height="350" rx="12"/>
+
+  <text class="label" x="225" y="54">一点から見た円の方べき</text>
+  <circle class="circle1" cx="230" cy="195" r="100"/>
+  <line class="line" x1="70" y1="195" x2="350" y2="195"/>
+  <line class="tangent" x1="70" y1="195" x2="167.5" y2="116.94"/>
+  <line class="radius" x1="230" y1="195" x2="167.5" y2="116.94"/>
+  <path class="line" d="M156.6 125.7 L165.3 136.6 L176.3 127.9"/>
+  <circle class="point" cx="70" cy="195" r="6"/>
+  <circle class="point" cx="130" cy="195" r="6"/>
+  <circle class="point" cx="330" cy="195" r="6"/>
+  <circle class="point" cx="167.5" cy="116.94" r="6"/>
+  <circle class="point" cx="230" cy="195" r="6"/>
+  <text class="label" x="70" y="222">P</text>
+  <text class="label" x="130" y="222">A</text>
+  <text class="label" x="330" y="222">B</text>
+  <text class="label" x="157" y="103">T</text>
+  <text class="label" x="241" y="220">O</text>
+  <text class="formula" x="225" y="300">PA · PB = PT² = PO² − r²</text>
+  <text class="note" x="225" y="337">接線では二つの交点が接点Tに重なる</text>
+
+  <text class="label" x="665" y="54">二円の等方べき点＝根軸</text>
+  <circle class="circle1" cx="610" cy="200" r="100"/>
+  <circle class="circle2" cx="740" cy="200" r="80"/>
+  <line class="radius" x1="510" y1="200" x2="830" y2="200"/>
+  <line class="radical" x1="688.85" y1="82" x2="688.85" y2="318"/>
+  <circle class="point" cx="610" cy="200" r="6"/>
+  <circle class="point" cx="740" cy="200" r="6"/>
+  <circle class="common" cx="688.85" cy="138.49" r="7"/>
+  <circle class="common" cx="688.85" cy="261.51" r="7"/>
+  <text class="label" x="610" y="226">O₁</text>
+  <text class="label" x="740" y="226">O₂</text>
+  <text class="note" x="720" y="102">根軸</text>
+  <text class="formula" x="665" y="340">PO₁² − r₁² = PO₂² − r₂²</text>
+</svg>

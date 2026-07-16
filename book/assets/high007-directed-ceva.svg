@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" role="img" aria-labelledby="title desc">
+  <title id="title">有向比の符号とチェバの共点条件</title>
+  <desc id="desc">左は直線上の内分点Dでは有向比が正、延長上の外分点Eでは負になることを示す。右は三角形ABCの三本のセバ線が点Pで交わり、三つの有向比の積が1になることを示す。</desc>
+  <rect width="900" height="400" fill="#ffffff"/>
+  <style>
+    .panel { fill:#f8fafc; stroke:#94a3b8; stroke-width:1.5; }
+    .base { fill:none; stroke:#1e293b; stroke-width:3; }
+    .guide { fill:none; stroke:#64748b; stroke-width:2; stroke-dasharray:7 6; }
+    .cevian { fill:none; stroke:#075985; stroke-width:3; }
+    .positive { fill:none; stroke:#15803d; stroke-width:5; }
+    .negative { fill:none; stroke:#b91c1c; stroke-width:5; }
+    .point { fill:#0f172a; stroke:#ffffff; stroke-width:1.5; }
+    .intersection { fill:#b45309; stroke:#ffffff; stroke-width:2; }
+    .label { fill:#0f172a; font:700 19px system-ui, sans-serif; text-anchor:middle; }
+    .note { fill:#334155; font:16px system-ui, sans-serif; text-anchor:middle; }
+    .formula { fill:#0f172a; font:700 17px system-ui, sans-serif; text-anchor:middle; }
+  </style>
+
+  <rect class="panel" x="20" y="20" width="405" height="350" rx="12"/>
+  <rect class="panel" x="445" y="20" width="435" height="350" rx="12"/>
+
+  <text class="label" x="222" y="55">内分と外分の符号</text>
+  <line class="base" x1="65" y1="175" x2="388" y2="175"/>
+  <path d="M388 175 l-14 -8 v16 z" fill="#1e293b"/>
+  <line class="positive" x1="105" y1="175" x2="295" y2="175"/>
+  <line class="negative" x1="295" y1="175" x2="365" y2="175"/>
+  <circle class="point" cx="105" cy="175" r="6"/>
+  <circle class="point" cx="205" cy="175" r="6"/>
+  <circle class="point" cx="295" cy="175" r="6"/>
+  <circle class="point" cx="365" cy="175" r="6"/>
+  <text class="label" x="105" y="207">B</text>
+  <text class="label" x="205" y="207">D</text>
+  <text class="label" x="295" y="207">C</text>
+  <text class="label" x="365" y="207">E</text>
+  <text class="note" x="202" y="250">D は辺の内部：BD̄ / DC̄ &gt; 0</text>
+  <text class="note" x="222" y="286">E は延長上：BĒ / EC̄ &lt; 0</text>
+  <text class="note" x="222" y="328">向きを反転しても比の符号は変わらない</text>
+
+  <text class="label" x="662" y="55">チェバ：三本を一点へ集める</text>
+  <path class="base" d="M650 72 L500 310 L820 310 Z"/>
+  <line class="cevian" x1="650" y1="72" x2="650" y2="310"/>
+  <line class="cevian" x1="500" y1="310" x2="710" y2="156"/>
+  <line class="cevian" x1="820" y1="310" x2="592.7" y2="162.9"/>
+  <line class="guide" x1="500" y1="310" x2="820" y2="310"/>
+  <circle class="point" cx="650" cy="72" r="6"/>
+  <circle class="point" cx="500" cy="310" r="6"/>
+  <circle class="point" cx="820" cy="310" r="6"/>
+  <circle class="point" cx="650" cy="310" r="6"/>
+  <circle class="point" cx="710" cy="156" r="6"/>
+  <circle class="point" cx="592.7" cy="162.9" r="6"/>
+  <circle class="intersection" cx="650" cy="200" r="7"/>
+  <text class="label" x="650" y="66">A</text>
+  <text class="label" x="482" y="334">B</text>
+  <text class="label" x="838" y="334">C</text>
+  <text class="label" x="650" y="338">D</text>
+  <text class="label" x="729" y="151">E</text>
+  <text class="label" x="574" y="158">F</text>
+  <text class="label" x="666" y="197">P</text>
+  <text class="formula" x="662" y="357">BD̄/DC̄ × CĒ/EĀ × AF̄/FB̄ = 1</text>
+</svg>

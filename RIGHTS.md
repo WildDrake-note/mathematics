@@ -9,7 +9,7 @@
 要確認素材の本体はGitへ追加しません。調査中にローカル保存が必要な場合は、追跡対象外の quarantine/ に隔離し、台帳またはIssueにはURL、理由、必要な次作業だけを残します。
 
 <!-- BEGIN GENERATED RIGHTS -->
-最終監査日: 2026-07-15
+最終監査日: 2026-07-16
 
 ## 判定
 
@@ -21,16 +21,16 @@
 
 | 項目 | 件数 |
 |---|---:|
-| 監査対象ファイル | 71 |
-| 自作を既定とするファイル | 71 |
+| 監査対象ファイル | 74 |
+| 自作を既定とするファイル | 74 |
 | 利用許諾済みの埋込区画 | 7 |
 | 適法な引用区画 | 0 |
 | 要確認候補 | 0 |
 | 問題・練習を含むファイル | 22 |
 | Markdown引用枠の確認 | 5 |
-| 追跡バイナリ素材 | 11 |
+| 追跡バイナリ素材 | 13 |
 | 自作Mermaid図 | 1 |
-| Markdown画像参照 | 11 |
+| Markdown画像参照 | 13 |
 | 外部URL参照の個別確認 | 55 |
 
 ## 来歴と制限資料の確認
@@ -88,6 +88,8 @@
 | [book/assets/high003-exp-log.svg](book/assets/high003-exp-log.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
 | [book/assets/high003-unit-circle.svg](book/assets/high003-unit-circle.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
 | [book/assets/high006-quadratic-discriminant.svg](book/assets/high006-quadratic-discriminant.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
+| [book/assets/high007-directed-ceva.svg](book/assets/high007-directed-ceva.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
+| [book/assets/high007-power-circles.svg](book/assets/high007-power-circles.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
 | [book/assets/sec002-function-families.svg](book/assets/sec002-function-families.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
 | [book/assets/sec003-perpendicular-bisector.svg](book/assets/sec003-perpendicular-bisector.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
 | [book/assets/sec003-pythagorean-dissection.svg](book/assets/sec003-pythagorean-dissection.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
@@ -115,6 +117,7 @@
 | [ops/runs/2026-07-15-HIGH-003.md](ops/runs/2026-07-15-HIGH-003.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-15-HIGH-006.md](ops/runs/2026-07-15-HIGH-006.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-15-SEC-004.md](ops/runs/2026-07-15-SEC-004.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [ops/runs/2026-07-16-HIGH-007.md](ops/runs/2026-07-16-HIGH-007.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [README.md](README.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [RIGHTS.md](RIGHTS.md) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2026-WEB-TERMS |  | generated-ledger |
 | [ROADMAP.md](ROADMAP.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
@@ -151,7 +154,7 @@
 
 - 問題・練習: 22ファイル。すべて自作として確認。
 - Markdown引用枠: 5件（自作5件、適法な引用0件）。
-- 追跡画像・PDF・文書・音声・動画: 11件。Markdown画像参照: 11件。
+- 追跡画像・PDF・文書・音声・動画: 13件。Markdown画像参照: 13件。
 - Mermaid図: 1件。本書の依存関係から作成した自作図。
 
 ## 要確認素材の分離

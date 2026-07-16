@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "ledgerPath": "book/記号と用語.md",
-  "lastChecked": "2026-07-15",
+  "lastChecked": "2026-07-16",
   "sourceIds": ["SRC-BIPM-2026-SI-9-401", "SRC-GITHUB-2026-MATH-MARKDOWN"],
   "categories": [
     {"id":"number-set","labelJa":"数の集合"},
@@ -146,7 +146,9 @@
     {"id":"SYM-PERMUTATION","categoryId":"probability","canonicalLatex":"{}_nP_r","readingJa":"n 個から r 個を選ぶ順列の総数","meaningJa":"異なるn個から順序を付けてr個選ぶ方法の数。0以上n以下のrで使う。","definedAt":{"path":"book/11-確率とデータ.md","heading":"階乗、順列、組合せ"},"relatedTermIds":["TERM-PERMUTATION"]},
     {"id":"SYM-COMBINATION","categoryId":"probability","canonicalLatex":"{}_nC_r","readingJa":"n 個から r 個を選ぶ組合せの総数","meaningJa":"異なるn個から順序を無視してr個選ぶ方法の数。0以上n以下のrで使う。","definedAt":{"path":"book/11-確率とデータ.md","heading":"階乗、順列、組合せ"},"relatedTermIds":["TERM-COMBINATION"]},
     {"id":"SYM-BINOMIAL-DISTRIBUTION","categoryId":"probability","canonicalLatex":"X\\sim\\operatorname{Bin}(n,p)","readingJa":"X は二項分布 n,p に従う","meaningJa":"固定n回、二値、一定成功確率p、独立という条件での成功回数の分布。","definedAt":{"path":"book/11-確率とデータ.md","heading":"独立な反復試行と二項分布"},"relatedTermIds":["TERM-BINOMIAL-DISTRIBUTION"]},
-    {"id":"SYM-SAMPLE-PROPORTION","categoryId":"probability","canonicalLatex":"\\hat{p}=\\frac{x}{n}","readingJa":"標本比率 p ハット","meaningJa":"nが正のとき、標本中の該当数xを標本数nで割った比率。","definedAt":{"path":"book/11-確率とデータ.md","heading":"標本変動から統計的推測へ"},"relatedTermIds":["TERM-SAMPLE-PROPORTION"]}
+    {"id":"SYM-SAMPLE-PROPORTION","categoryId":"probability","canonicalLatex":"\\hat{p}=\\frac{x}{n}","readingJa":"標本比率 p ハット","meaningJa":"nが正のとき、標本中の該当数xを標本数nで割った比率。","definedAt":{"path":"book/11-確率とデータ.md","heading":"標本変動から統計的推測へ"},"relatedTermIds":["TERM-SAMPLE-PROPORTION"]},
+    {"id":"SYM-DIRECTED-SEGMENT","categoryId":"geometry","canonicalLatex":"\\overline{XY}","readingJa":"XからYへの有向線分","meaningJa":"直線に向きを定めたとき、XからYへの変位を符号付きで表す。同じ二点でも順序を逆にすると符号が反転する。通常の線分の長さと区別が必要な節で使う。","definedAt":{"path":"book/10A-作図とユークリッド幾何.md","heading":"有向線分は点の順序を数に残す"},"relatedTermIds":["TERM-DIRECTED-SEGMENT","TERM-INTERNAL-DIVISION","TERM-EXTERNAL-DIVISION","TERM-CEVA-THEOREM","TERM-MENELAUS-THEOREM"]},
+    {"id":"SYM-POINT-POWER","categoryId":"geometry","canonicalLatex":"\\operatorname{Pow}_{\\Gamma}(P)=PO^2-r^2","readingJa":"点Pの円ガンマに関する方べき","meaningJa":"中心O、正の半径rの円に対し、点Pの位置を符号付きで表す量。円外で正、円周上で0、円内で負になる。","definedAt":{"path":"book/10A-作図とユークリッド幾何.md","heading":"方べきは位置を符号で分類する"},"relatedTermIds":["TERM-POINT-POWER","TERM-RADICAL-AXIS"]}
   ],
   "terms": [
     {"id":"TERM-MAP","categoryId":"mapping","headwordJa":"写像","readingJa":"しゃぞう","definitionJa":"集合 A の各要素へ集合 B の要素をただ一つ対応させる規則。","definedAt":{"path":"book/08-集合と写像.md","heading":"写像"},"relatedSymbolIds":["SYM-MAP-DECLARATION","SYM-MAPS-TO","SYM-IDENTITY-MAP"]},
@@ -384,7 +386,24 @@
     {"id":"TERM-PRINCIPAL-ARGUMENT","categoryId":"arithmetic","headwordJa":"主偏角","readingJa":"しゅへんかく","definitionJa":"偏角全体から規約で一つ選ぶ代表。本書ではマイナスパイより大きくパイ以下の範囲を使う。","definedAt":{"path":"book/10C-三角・指数・対数関数.md","heading":"複素数の極形式"},"relatedSymbolIds":["SYM-COMPLEX-ARGUMENT"]},
     {"id":"TERM-DE-MOIVRE","categoryId":"arithmetic","headwordJa":"ド・モアブルの定理","readingJa":"どもあぶるのていり","definitionJa":"複素数の極形式の整数乗で、絶対値を累乗し偏角を整数倍する定理。","definedAt":{"path":"book/10C-三角・指数・対数関数.md","heading":"ド・モアブルの定理と累乗根"},"relatedSymbolIds":["SYM-CIS","SYM-POLAR-FORM"]},
     {"id":"TERM-COMPLEX-NTH-ROOT","categoryId":"arithmetic","headwordJa":"複素数の累乗根","readingJa":"ふくそすうのるいじょうこん","definitionJa":"n乗すると指定した複素数になる複素数。0でない数は重複なくn個あり、偏角を等分して得る。","definedAt":{"path":"book/10C-三角・指数・対数関数.md","heading":"ド・モアブルの定理と累乗根"},"relatedSymbolIds":["SYM-POLAR-FORM"]},
-    {"id":"TERM-ROOT-OF-UNITY","categoryId":"arithmetic","headwordJa":"1の累乗根","readingJa":"いちのるいじょうこん","definitionJa":"n乗して1になる複素数。単位円上に等間隔で並び、正n角形の頂点を作る。","definedAt":{"path":"book/10C-三角・指数・対数関数.md","heading":"ド・モアブルの定理と累乗根"},"relatedSymbolIds":["SYM-CIS"]}
+    {"id":"TERM-ROOT-OF-UNITY","categoryId":"arithmetic","headwordJa":"1の累乗根","readingJa":"いちのるいじょうこん","definitionJa":"n乗して1になる複素数。単位円上に等間隔で並び、正n角形の頂点を作る。","definedAt":{"path":"book/10C-三角・指数・対数関数.md","heading":"ド・モアブルの定理と累乗根"},"relatedSymbolIds":["SYM-CIS"]},
+    {"id":"TERM-DIRECTED-SEGMENT","categoryId":"geometry","headwordJa":"有向線分","readingJa":"ゆうこうせんぶん","definitionJa":"直線上の向きを固定し、始点から終点への変位を正負を含む数で表したもの。点の順序を入れ替えると符号が反転する。","definedAt":{"path":"book/10A-作図とユークリッド幾何.md","heading":"有向線分は点の順序を数に残す"},"relatedSymbolIds":["SYM-DIRECTED-SEGMENT"]},
+    {"id":"TERM-INTERNAL-DIVISION","categoryId":"geometry","headwordJa":"内分","readingJa":"ないぶん","definitionJa":"線分の内部にある点が両端までの長さを指定された正の比に分けること。","definedAt":{"path":"book/10A-作図とユークリッド幾何.md","heading":"有向線分は点の順序を数に残す"},"relatedSymbolIds":["SYM-DIRECTED-SEGMENT"]},
+    {"id":"TERM-EXTERNAL-DIVISION","categoryId":"geometry","headwordJa":"外分","readingJa":"がいぶん","definitionJa":"線分の延長上にある点が両端までの長さを指定された正の比に分けること。比が1対1のとき有限な外分点は存在せず、平行への退化として区別する。","definedAt":{"path":"book/10A-作図とユークリッド幾何.md","heading":"有向線分は点の順序を数に残す"},"relatedSymbolIds":["SYM-DIRECTED-SEGMENT"]},
+    {"id":"TERM-CEVA-THEOREM","categoryId":"geometry","headwordJa":"チェバの定理","readingJa":"ちぇばのていり","definitionJa":"非退化三角形の各頂点から対辺の直線へ引いた三直線が共点となる条件を、三つの有向比の積が1であることとして表す定理とその逆。全平行となる退化を有限の共点から分ける。","definedAt":{"path":"book/10A-作図とユークリッド幾何.md","heading":"チェバの定理と逆"},"relatedSymbolIds":["SYM-DIRECTED-SEGMENT"]},
+    {"id":"TERM-MENELAUS-THEOREM","categoryId":"geometry","headwordJa":"メネラウスの定理","readingJa":"めねらうすのていり","definitionJa":"非退化三角形の三辺の直線上の三点が有限な一本の直線上にある条件を、三つの有向比の積がマイナス1であることとして表す定理とその逆。","definedAt":{"path":"book/10A-作図とユークリッド幾何.md","heading":"メネラウスの定理と逆"},"relatedSymbolIds":["SYM-DIRECTED-SEGMENT"]},
+    {"id":"TERM-MEDIAN","categoryId":"geometry","headwordJa":"中線","readingJa":"ちゅうせん","definitionJa":"三角形の頂点と、その対辺の中点を結ぶ線分。三本の中線は一点で交わる。","definedAt":{"path":"book/10A-作図とユークリッド幾何.md","heading":"中線と重心"},"relatedSymbolIds":[]},
+    {"id":"TERM-CENTROID","categoryId":"geometry","headwordJa":"重心","readingJa":"じゅうしん","definitionJa":"三角形の三本の中線の交点。各中線を頂点側から2対1に内分する。","definedAt":{"path":"book/10A-作図とユークリッド幾何.md","heading":"中線と重心"},"relatedSymbolIds":[]},
+    {"id":"TERM-INCENTER","categoryId":"geometry","headwordJa":"内心","readingJa":"ないしん","definitionJa":"三角形の三つの内角二等分線の交点。三辺までの距離が等しく、内接円の中心となる。","definedAt":{"path":"book/10A-作図とユークリッド幾何.md","heading":"内角二等分線と内心・傍心"},"relatedSymbolIds":[]},
+    {"id":"TERM-EXCENTER","categoryId":"geometry","headwordJa":"傍心","readingJa":"ぼうしん","definitionJa":"一つの内角二等分線と他の二つの外角二等分線の交点。三角形の一辺と他の二辺の延長へ接する傍接円の中心となる。","definedAt":{"path":"book/10A-作図とユークリッド幾何.md","heading":"内角二等分線と内心・傍心"},"relatedSymbolIds":[]},
+    {"id":"TERM-CIRCUMCENTER","categoryId":"geometry","headwordJa":"外心","readingJa":"がいしん","definitionJa":"三角形の三辺の垂直二等分線の交点。三頂点から等距離で、外接円の中心となる。","definedAt":{"path":"book/10A-作図とユークリッド幾何.md","heading":"垂直二等分線と外心"},"relatedSymbolIds":[]},
+    {"id":"TERM-ORTHOCENTER","categoryId":"geometry","headwordJa":"垂心","readingJa":"すいしん","definitionJa":"三角形の各頂点から対辺の直線へ下ろした三本の高さの交点。鋭角・直角・鈍角で位置が変わる。","definedAt":{"path":"book/10A-作図とユークリッド幾何.md","heading":"高さと垂心"},"relatedSymbolIds":[]},
+    {"id":"TERM-CYCLIC-QUADRILATERAL","categoryId":"geometry","headwordJa":"円に内接する四角形","readingJa":"えんにないせつするしかくけい","definitionJa":"四つの頂点が同一円周上にある四角形。単純な凸四角形では対角の和が180度になり、その逆も成立する。","definedAt":{"path":"book/10A-作図とユークリッド幾何.md","heading":"円周角から方べきへ進む"},"relatedSymbolIds":[]},
+    {"id":"TERM-POINT-POWER","categoryId":"geometry","headwordJa":"方べき","readingJa":"ほうべき","definitionJa":"中心O、半径rの円に対する点Pの量POの二乗マイナスrの二乗。有向割線上の二交点までの積に等しく、位置を符号で分類する。","definedAt":{"path":"book/10A-作図とユークリッド幾何.md","heading":"方べきは位置を符号で分類する"},"relatedSymbolIds":["SYM-POINT-POWER"]},
+    {"id":"TERM-RADICAL-AXIS","categoryId":"geometry","headwordJa":"根軸","readingJa":"こんじく","definitionJa":"同心でない二円について、両円への方べきが等しい点全体が作る、二中心を結ぶ直線に垂直な直線。","definedAt":{"path":"book/10A-作図とユークリッド幾何.md","heading":"等しい方べきの軌跡は根軸になる"},"relatedSymbolIds":["SYM-POINT-POWER"]},
+    {"id":"TERM-COMMON-TANGENT","categoryId":"geometry","headwordJa":"共通接線","readingJa":"きょうつうせっせん","definitionJa":"二円の両方に接する直線。二中心が接線の同じ側か反対側かにより共通外接線と共通内接線に分ける。","definedAt":{"path":"book/10A-作図とユークリッド幾何.md","heading":"共通接線の本数も境界で変わる"},"relatedSymbolIds":[]},
+    {"id":"TERM-APOLLONIUS-CIRCLE","categoryId":"geometry","headwordJa":"アポロニウスの円","readingJa":"あぽろにうすのえん","definitionJa":"異なる二定点までの距離の比が、1でない一定の正の値となる点全体が作る円。比が1では垂直二等分線へ退化する。","definedAt":{"path":"book/10A-作図とユークリッド幾何.md","heading":"距離の比が一定の点はアポロニウスの円を作る"},"relatedSymbolIds":[]},
+    {"id":"TERM-ORTHOGONAL-PROJECTION","categoryId":"geometry","headwordJa":"正射影","readingJa":"せいしゃえい","definitionJa":"点から直線または平面へ垂線を下ろし、その足へ対応させる投影。空間図形を平面へ切り戻すときに使う。","definedAt":{"path":"book/10A-作図とユークリッド幾何.md","heading":"直線と平面の垂直を二直線で判定する"},"relatedSymbolIds":[]}
   ],
   "exceptions": [
     {"id":"EXC-ARROW-DEPENDENCY","tokenOrLatex":"A \\to B","scopePaths":["book/概念の地図.md"],"meaningJa":"章Aが章Bの主要な学習前提である。","ruleJa":"写像の矢印ではないことをページ冒頭の凡例で説明する。","localLegendRequired":true},
