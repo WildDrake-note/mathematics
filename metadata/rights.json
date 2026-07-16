@@ -59,12 +59,13 @@
         "ops/runs/2026-07-14-SEC-003.md",
         "ops/runs/2026-07-14-SEC-005.md",
         "ops/runs/2026-07-15-SEC-004.md",
-          "ops/runs/2026-07-15-HIGH-001.md",
-          "ops/runs/2026-07-15-HIGH-002.md",
-          "ops/runs/2026-07-15-HIGH-003.md",
-          "ops/runs/2026-07-15-HIGH-006.md",
-          "ops/runs/2026-07-16-HIGH-007.md",
-          "README.md",
+        "ops/runs/2026-07-15-HIGH-001.md",
+        "ops/runs/2026-07-15-HIGH-002.md",
+        "ops/runs/2026-07-15-HIGH-003.md",
+        "ops/runs/2026-07-15-HIGH-006.md",
+        "ops/runs/2026-07-16-HIGH-004.md",
+        "ops/runs/2026-07-16-HIGH-007.md",
+        "README.md",
         "ROADMAP.md",
         "SOURCES.md"
       ],
@@ -78,7 +79,6 @@
       "id": "BASE-BOOK-ORIGINAL",
       "paths": [
         "book/00-読み方.md",
-        "book/12-極限と微積分.md",
         "book/13-構造と空間.md",
         "book/90-大学数学への地図.md"
       ],
@@ -132,6 +132,21 @@
         "SRC-MEXT-2026-WEB-TERMS"
       ],
       "provenanceJa": "一次資料は数学Iの図形と計量、数学IIの指数関数・対数関数と三角関数、数学Cの複素数平面について、教育範囲、用語、必履修・内容選択、実指数と逆関数の範囲境界だけの確認に用いた。本文、非循環な説明順、例、反例、証明、72問の問題と全解答、表は独自作成し、公式の文面、図、表配置、数値例、例題、問題、証明、解答を複製・翻訳・トレースしていない。",
+      "nextActionJa": "出典節、SOURCES.md、教育カバレッジ、記号台帳、問題集レビューを章の改訂時に同期する。"
+    },
+    {
+      "id": "BASE-BOOK-MEXT-CALCULUS-HIGH004",
+      "paths": [
+        "book/12-極限と微積分.md"
+      ],
+      "materialTypes": ["book-text", "proofs", "examples", "problems", "answers", "tables", "diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [
+        "SRC-MEXT-2018-HIGH-CURRICULUM",
+        "SRC-MEXT-2018-HIGH-MATH",
+        "SRC-MEXT-2026-WEB-TERMS"
+      ],
+      "provenanceJa": "一次資料は数学II・数学III・理数数学IIにおける極限、微分、積分、簡単な微分方程式、数値積分の教育範囲、用語、科目境界だけの確認に用いた。本文、説明順、例、反例、証明、表、96問の問題と全解答、図の構成は独自作成し、公式の文面、図、表配置、数値例、例題、問題、証明、解答を複製・翻訳・トレースしていない。",
       "nextActionJa": "出典節、SOURCES.md、教育カバレッジ、記号台帳、問題集レビューを章の改訂時に同期する。"
     },
     {
@@ -375,6 +390,18 @@
       "sourceIds": [],
       "provenanceJa": "第10A章の独自説明に合わせ、有向比によるチェバの配置と、方べき・二円・根軸の関係を示す座標、線、円、点、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、素材を利用・トレースしていない。",
       "nextActionJa": "有向比、点順序、円配置、方べき、根軸、描画範囲、ラベルまたは配色を変更するときに本文と同期する。"
+    },
+    {
+      "id": "BASE-BOOK-HIGH004-ASSETS",
+      "paths": [
+        "book/assets/high004-secant-tangent.svg",
+        "book/assets/high004-ftc-accumulation.svg"
+      ],
+      "materialTypes": ["svg-diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "第12章の独自説明に合わせ、割線が接線へ近づく局所変化と、累積面積の薄い切片が導関数へ結び付く基本定理を示す座標、曲線、面積、線、点、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、素材を利用・トレースしていない。",
+      "nextActionJa": "章内の関数、点、切片、数式、描画範囲、ラベルまたは配色を変更するときに本文と同期する。"
     },
     {
       "id": "BASE-BOOK-FIELD-MAP",
@@ -655,7 +682,7 @@
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第11章の60問と全解答は、独自の数値・文脈・証明で作成し、文部科学省資料の例題・問題・証明・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第11章の60問と全解答、第12章の96問と全解答は、独自の数値・文脈・証明で作成し、文部科学省資料の例題・問題・証明・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -819,6 +846,24 @@
         "provenanceJa": "第10A章の方べき・二円・根軸の独自説明に合わせ、二円、中心、割線、交点、根軸、式、ラベル、title、descを新規作成し、外部図版・配置・第三者メタデータを利用・トレースしていない。",
         "sourceIds": [],
         "nextActionJa": "円配置、交点、方べき、根軸、描画範囲、ラベルまたは配色の変更時に本文と同期する。"
+      },
+      {
+        "path": "book/assets/high004-secant-tangent.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第12章の差分商と局所線形化の独自説明に合わせ、放物線、割線、接線、増分、点、ラベル、title、descを新規作成し、外部図版・座標・配置・素材・第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "関数、点、増分、数式、描画範囲、ラベルまたは配色の変更時に本文と同期する。"
+      },
+      {
+        "path": "book/assets/high004-ftc-accumulation.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第12章のRiemann和と微積分学の基本定理の独自説明に合わせ、曲線、累積面積、薄い切片、端点、数式、ラベル、title、descを新規作成し、外部図版・座標・配置・素材・第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "関数、面積、切片、数式、描画範囲、ラベルまたは配色の変更時に本文と同期する。"
       }
     ],
     "embeddedDiagrams": [
@@ -897,7 +942,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "e7cb9020e3e7c702ca0c1280f789ff74cc520144",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "12b10e58985dea4fdb94c72d94c05ceef329149d",
+    "BACKLOG.md": "158e2d6be26686d2b1869d353e995bd03c089a08",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "734747e5ecf76216d30de617bb346823df00c87b",
     "book/01-数えるということ.md": "7ea75020dd29ad75dfc51e610cfb42556164eb60",
@@ -910,14 +955,14 @@
     "book/06-規則と未知数.md": "e8f1219d1ff57e2b2b3f7cbcb78e7fcaa1747589",
     "book/07-論理と証明.md": "1f64f288a31f99e4e11957aac90840e632c1b675",
     "book/08-集合と写像.md": "7ea0a413be355b6f3dfbbcf1c6a142c735ae17bc",
-    "book/09-座標・関数・変化.md": "889198b8085eb5aad396b17cfa0d4c7604be4bc2",
+    "book/09-座標・関数・変化.md": "8fb5ffd7910d4bca87da794193a7a8412a8d4c32",
     "book/10-数の世界を広げる.md": "1143c09ae5a6f82b1cf50465abc1c9318e1828c2",
     "book/10B-多項式・複素数・数列.md": "5fd7b908d556164e1a4234ee00f34778b5a1cf6d",
     "book/10A-作図とユークリッド幾何.md": "898f207d63ee4b90b591e05bfd2a409bd93daa1e",
-    "book/10C-三角・指数・対数関数.md": "42fc3808745c2e4a9ae15e0a26b1ec4b3e180a84",
+    "book/10C-三角・指数・対数関数.md": "2415ebe336274adb5f91897b87597775c8b3b847",
     "book/11-確率とデータ.md": "bd85cb67f79bf7e5143b02bc53d5b0d15b968ac3",
-    "book/12-極限と微積分.md": "aa6f80e62049a17f7707a3ccd1390f3086bc944b",
-    "book/13-構造と空間.md": "6f6f70072dc9b8392c892af379a0e42adad1c4b4",
+    "book/12-極限と微積分.md": "5c2a971ffa46f83b4c93e1cbcbd18e8970205959",
+    "book/13-構造と空間.md": "72b9c5a7aa1051dd8831676ca263ab7e481a19ae",
     "book/90-大学数学への地図.md": "16a246f84b9943ab8ae3ebe140c6d3ae23fb624d",
     "book/91-現代数学の分野地図.md": "6c43536f401d2303153ac61d3ebea48903b7ebd2",
     "book/92-研究最前線の読み方.md": "3e7cebc85fb544f90e6b3754c8aa98ca8c086ee6",
@@ -935,14 +980,16 @@
     "book/assets/high006-quadratic-discriminant.svg": "84a34f7f088168e6a21bedbe3064a078fb7760f1",
     "book/assets/high007-directed-ceva.svg": "104cd1be2cc5a3fcaa32c99436c45f370e6b6c74",
     "book/assets/high007-power-circles.svg": "809611dcc0ea180731e540d9a44f4f61daeda7ea",
-    "book/概念の地図.md": "1587c9244f5303c8e6814c2b4e9fa6429ee36ad4",
-    "book/記号と用語.md": "8b6c679e8775ecb4a06500c914e6e1e817b98cd6",
+    "book/assets/high004-ftc-accumulation.svg": "1ecaf109fb8f39c87d370c45158bf45032655682",
+    "book/assets/high004-secant-tangent.svg": "2b1d43231dcc7e1f2e258e52a2cfccc1581326c6",
+    "book/概念の地図.md": "b612a0bd0d65ba6e0ab34de579de11bca713d368",
+    "book/記号と用語.md": "aa985c46586ddf15b92d28e85cc92ad9e723f109",
     "CONTRIBUTING.md": "1763fcfcfa4a3ab4f21b3b3a7698671149b4bedf",
-    "COVERAGE.md": "1f1c949a1565762d4e0dfa979ccaf024229ffb1b",
+    "COVERAGE.md": "8cee7dbc33e5d2c6cbaf01189c57f8dba92ff797",
     "LICENSE.md": "38172fc064d8a2f56439c24e6480aa63e53fc5e8",
-    "metadata/coverage.json": "cc099b202914af305f2a6a02c2129a622ceecfea",
+    "metadata/coverage.json": "23692ac0140187f88d584382fa06686af7256fcf",
     "metadata/dependencies.json": "b649dcbee1163a4595aa3b33016e4f5182df99f0",
-    "metadata/notation.json": "52e1d94da4b7b34ed43cfe49466f24d5d46f5a7c",
+    "metadata/notation.json": "f9a8bb98ab0c105b5ba5bfd849ea23db0b308c42",
     "ops/DAILY_TASK.md": "a40a5e527def4d7b781c40c44a3c558dd8efa730",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
@@ -955,16 +1002,17 @@
     "ops/runs/2026-07-15-HIGH-002.md": "508369dda5bdc6cf43e4e06af4a647a454a936a1",
     "ops/runs/2026-07-15-HIGH-003.md": "f46e6c6a4bc3142bb4bcde9b6257a42af3e8cd8d",
     "ops/runs/2026-07-15-HIGH-006.md": "0997c166f1b04324130d027d2c769ad23f5d8168",
+    "ops/runs/2026-07-16-HIGH-004.md": "cbbd5cac2674e31c74fa6e30dd1cec3e38f2a5f3",
     "ops/runs/2026-07-16-HIGH-007.md": "8598e2e0a75c2b03d2bb8273a750a4be8bd95308",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
     "README.md": "075f136d9fa9dec675dd83e6cd9bcec0f0dd785b",
-    "ROADMAP.md": "bd476d41d6a73f63a745375c3e9180a00e5899da",
+    "ROADMAP.md": "61ece5fdb835de90adcc3e7c81e5427a991e1e5f",
     "scripts/validate.ps1": "3d584d9b588acffc82c2f4a67ecb0c5be933630e",
     "scripts/validate_coverage.ps1": "8bc7200989fe3c57d3f262dee614907141d74687",
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
     "scripts/validate_notation.ps1": "560d589a97b2261549d1503093742f54e05a02dd",
     "scripts/validate_rights.ps1": "f97d68bf297c969ecbab9c9791c012e617a0d8d0",
-    "SOURCES.md": "5539b1460e2763312dd34bdb5321698ccc350c0f"
+    "SOURCES.md": "628d814c716b653a74257132d414268312ebed8d"
   },
   "unresolvedCandidates": []
 }
