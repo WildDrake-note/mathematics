@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" role="img" aria-labelledby="title desc">
+  <title id="title">放物線・楕円・双曲線の座標表示</title>
+  <desc id="desc">三つの座標パネルを並べる。左は放物線 y²=4x と焦点 F=(1,0)、準線 x=-1。中央は楕円 x²/9+y²/4=1 と焦点 (±√5,0)。右は双曲線 x²/4-y²=1 と焦点 (±√5,0)、漸近線 y=±x/2。各数値は表示した方程式と一致する。</desc>
+  <rect width="1000" height="500" fill="#ffffff"/>
+  <style>
+    .panel { fill:#f8fafc; stroke:#94a3b8; stroke-width:1.5; }
+    .axis { stroke:#475569; stroke-width:1.8; }
+    .curve { fill:none; stroke:#0369a1; stroke-width:4; }
+    .guide { fill:none; stroke:#b91c1c; stroke-width:2.5; stroke-dasharray:8 6; }
+    .focus { fill:#c2410c; stroke:#ffffff; stroke-width:2; }
+    .vertex { fill:#0f172a; stroke:#ffffff; stroke-width:1.5; }
+    .label { fill:#0f172a; font:700 18px "Noto Sans JP", "Yu Gothic", Meiryo, system-ui, sans-serif; text-anchor:middle; }
+    .note { fill:#334155; font:15px "Noto Sans JP", "Yu Gothic", Meiryo, system-ui, sans-serif; text-anchor:middle; }
+    .small { fill:#475569; font:13px "Noto Sans JP", "Yu Gothic", Meiryo, system-ui, sans-serif; }
+    .formula { fill:#0f172a; font:700 18px "Noto Sans JP", "Yu Gothic", Meiryo, system-ui, sans-serif; text-anchor:middle; }
+    .red { fill:#991b1b; }
+  </style>
+
+  <rect class="panel" x="20" y="20" width="300" height="460" rx="14"/>
+  <rect class="panel" x="350" y="20" width="300" height="460" rx="14"/>
+  <rect class="panel" x="680" y="20" width="300" height="460" rx="14"/>
+
+  <text class="label" x="170" y="55">放物線</text>
+  <line class="axis" x1="45" y1="270" x2="295" y2="270"/>
+  <line class="axis" x1="160" y1="135" x2="160" y2="395"/>
+  <text class="small" x="298" y="265">x</text>
+  <text class="small" x="166" y="141">y</text>
+  <line class="guide" x1="125" y1="145" x2="125" y2="390"/>
+  <text class="small red" x="75" y="158">準線 x=-1</text>
+  <path class="curve" d="M238.75 375 L214.69 357.5 L195 340 L179.69 322.5 L168.75 305 L162.19 287.5 L160 270 L162.19 252.5 L168.75 235 L179.69 217.5 L195 200 L214.69 182.5 L238.75 165"/>
+  <circle class="focus" cx="195" cy="270" r="7"/>
+  <circle class="vertex" cx="160" cy="270" r="5"/>
+  <text class="small" x="202" y="258">F(1,0)</text>
+  <text class="small" x="145" y="290">O</text>
+  <text class="formula" x="170" y="425">y² = 4x</text>
+  <text class="note" x="170" y="454">焦点と準線からの距離が等しい</text>
+
+  <text class="label" x="500" y="55">楕円</text>
+  <line class="axis" x1="375" y1="270" x2="625" y2="270"/>
+  <line class="axis" x1="500" y1="145" x2="500" y2="395"/>
+  <text class="small" x="628" y="265">x</text>
+  <text class="small" x="506" y="151">y</text>
+  <ellipse class="curve" cx="500" cy="270" rx="105" ry="70"/>
+  <circle class="focus" cx="421.74" cy="270" r="7"/>
+  <circle class="focus" cx="578.26" cy="270" r="7"/>
+  <circle class="vertex" cx="395" cy="270" r="5"/>
+  <circle class="vertex" cx="605" cy="270" r="5"/>
+  <text class="small" x="384" y="292">(-3,0)</text>
+  <text class="small" x="592" y="292">(3,0)</text>
+  <text class="small" x="385" y="255">F₁(-√5,0)</text>
+  <text class="small" x="548" y="255">F₂(√5,0)</text>
+  <text class="formula" x="500" y="425">x²/9 + y²/4 = 1</text>
+  <text class="note" x="500" y="454">二焦点までの距離の和が 6</text>
+
+  <text class="label" x="830" y="55">双曲線</text>
+  <line class="axis" x1="695" y1="270" x2="965" y2="270"/>
+  <line class="axis" x1="830" y1="145" x2="830" y2="395"/>
+  <text class="small" x="968" y="265">x</text>
+  <text class="small" x="836" y="151">y</text>
+  <line class="guide" x1="698" y1="336" x2="962" y2="204"/>
+  <line class="guide" x1="698" y1="204" x2="962" y2="336"/>
+  <text class="small red" x="863" y="180">y=±x/2</text>
+  <path class="curve" d="M896 270 L902.6 254.9 L912.5 245.25 L929 233.1 L945.5 222.58 L962 212.84 M896 270 L902.6 285.1 L912.5 294.75 L929 306.9 L945.5 317.42 L962 327.16"/>
+  <path class="curve" d="M764 270 L757.4 254.9 L747.5 245.25 L731 233.1 L714.5 222.58 L698 212.84 M764 270 L757.4 285.1 L747.5 294.75 L731 306.9 L714.5 317.42 L698 327.16"/>
+  <circle class="focus" cx="756.21" cy="270" r="7"/>
+  <circle class="focus" cx="903.79" cy="270" r="7"/>
+  <circle class="vertex" cx="764" cy="270" r="5"/>
+  <circle class="vertex" cx="896" cy="270" r="5"/>
+  <text class="small" x="696" y="292">F₁(-√5,0)</text>
+  <text class="small" x="899" y="292">F₂(√5,0)</text>
+  <text class="formula" x="830" y="425">x²/4 - y² = 1</text>
+  <text class="note" x="830" y="454">二焦点までの距離の差の絶対値が 4</text>
+</svg>

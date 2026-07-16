@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 600" role="img" aria-labelledby="title desc">
+  <title id="title">無向グラフと対応する隣接行列</title>
+  <desc id="desc">左に頂点1、2、3、4と、辺12、13、23、24、34からなる無向グラフを示す。右の4行4列の隣接行列は各辺に対応する位置が1、辺のない位置と対角成分が0で、対称である。辺2-4と行列成分 a24、a42を橙色で強調して対応を示す。</desc>
+  <rect width="1100" height="600" fill="#ffffff"/>
+  <style>
+    .panel { fill:#f8fafc; stroke:#94a3b8; stroke-width:1.5; }
+    .edge { stroke:#0369a1; stroke-width:5; stroke-linecap:round; }
+    .edge-highlight { stroke:#c2410c; stroke-width:7; stroke-linecap:round; }
+    .vertex { fill:#ffffff; stroke:#0f766e; stroke-width:5; }
+    .cell { fill:#ffffff; stroke:#cbd5e1; stroke-width:1.5; }
+    .cell-highlight { fill:#ffedd5; stroke:#c2410c; stroke-width:2.5; }
+    .bracket { fill:none; stroke:#0f172a; stroke-width:4; }
+    .label { fill:#0f172a; font:700 20px "Noto Sans JP", "Yu Gothic", Meiryo, system-ui, sans-serif; text-anchor:middle; }
+    .vertex-label { fill:#0f172a; font:700 24px "Noto Sans JP", "Yu Gothic", Meiryo, system-ui, sans-serif; text-anchor:middle; dominant-baseline:central; }
+    .entry { fill:#0f172a; font:700 24px "Noto Sans JP", "Yu Gothic", Meiryo, system-ui, sans-serif; text-anchor:middle; dominant-baseline:central; }
+    .entry-highlight { fill:#9a3412; }
+    .note { fill:#334155; font:17px "Noto Sans JP", "Yu Gothic", Meiryo, system-ui, sans-serif; text-anchor:middle; }
+    .formula { fill:#0f172a; font:700 18px "Noto Sans JP", "Yu Gothic", Meiryo, system-ui, sans-serif; text-anchor:middle; }
+  </style>
+
+  <rect class="panel" x="20" y="20" width="500" height="500" rx="14"/>
+  <rect class="panel" x="550" y="20" width="530" height="500" rx="14"/>
+  <text class="label" x="270" y="58">無向グラフ G=(V,E)</text>
+  <text class="label" x="815" y="58">隣接行列 A</text>
+
+  <g aria-label="頂点1から4と五本の辺からなるグラフ">
+    <line class="edge" x1="155" y1="155" x2="385" y2="155"/>
+    <line class="edge" x1="155" y1="155" x2="155" y2="385"/>
+    <line class="edge" x1="385" y1="155" x2="155" y2="385"/>
+    <line class="edge-highlight" x1="385" y1="155" x2="385" y2="385"/>
+    <line class="edge" x1="155" y1="385" x2="385" y2="385"/>
+    <circle class="vertex" cx="155" cy="155" r="30"/>
+    <circle class="vertex" cx="385" cy="155" r="30"/>
+    <circle class="vertex" cx="155" cy="385" r="30"/>
+    <circle class="vertex" cx="385" cy="385" r="30"/>
+    <text class="vertex-label" x="155" y="155">1</text>
+    <text class="vertex-label" x="385" y="155">2</text>
+    <text class="vertex-label" x="155" y="385">3</text>
+    <text class="vertex-label" x="385" y="385">4</text>
+  </g>
+  <text class="formula" x="270" y="462">V={1,2,3,4}</text>
+  <text class="formula" x="270" y="491">E={{1,2},{1,3},{2,3},{2,4},{3,4}}</text>
+
+  <g aria-label="グラフに対応する4行4列の隣接行列">
+    <text class="label" x="810" y="126">列 j</text>
+    <text class="label" x="594" y="300" transform="rotate(-90 594 300)">行 i</text>
+    <text class="label" x="708" y="151">1</text>
+    <text class="label" x="776" y="151">2</text>
+    <text class="label" x="844" y="151">3</text>
+    <text class="label" x="912" y="151">4</text>
+    <text class="label" x="620" y="198">1</text>
+    <text class="label" x="620" y="266">2</text>
+    <text class="label" x="620" y="334">3</text>
+    <text class="label" x="620" y="402">4</text>
+
+    <rect class="cell" x="674" y="164" width="68" height="68"/>
+    <rect class="cell" x="742" y="164" width="68" height="68"/>
+    <rect class="cell" x="810" y="164" width="68" height="68"/>
+    <rect class="cell" x="878" y="164" width="68" height="68"/>
+    <rect class="cell" x="674" y="232" width="68" height="68"/>
+    <rect class="cell" x="742" y="232" width="68" height="68"/>
+    <rect class="cell" x="810" y="232" width="68" height="68"/>
+    <rect class="cell-highlight" x="878" y="232" width="68" height="68"/>
+    <rect class="cell" x="674" y="300" width="68" height="68"/>
+    <rect class="cell" x="742" y="300" width="68" height="68"/>
+    <rect class="cell" x="810" y="300" width="68" height="68"/>
+    <rect class="cell" x="878" y="300" width="68" height="68"/>
+    <rect class="cell" x="674" y="368" width="68" height="68"/>
+    <rect class="cell-highlight" x="742" y="368" width="68" height="68"/>
+    <rect class="cell" x="810" y="368" width="68" height="68"/>
+    <rect class="cell" x="878" y="368" width="68" height="68"/>
+
+    <path class="bracket" d="M660 164 h-12 v272 h12 M960 164 h12 v272 h-12"/>
+
+    <text class="entry" x="708" y="198">0</text>
+    <text class="entry" x="776" y="198">1</text>
+    <text class="entry" x="844" y="198">1</text>
+    <text class="entry" x="912" y="198">0</text>
+    <text class="entry" x="708" y="266">1</text>
+    <text class="entry" x="776" y="266">0</text>
+    <text class="entry" x="844" y="266">1</text>
+    <text class="entry entry-highlight" x="912" y="266">1</text>
+    <text class="entry" x="708" y="334">1</text>
+    <text class="entry" x="776" y="334">1</text>
+    <text class="entry" x="844" y="334">0</text>
+    <text class="entry" x="912" y="334">1</text>
+    <text class="entry" x="708" y="402">0</text>
+    <text class="entry entry-highlight" x="776" y="402">1</text>
+    <text class="entry" x="844" y="402">1</text>
+    <text class="entry" x="912" y="402">0</text>
+  </g>
+
+  <rect x="600" y="458" width="430" height="42" rx="8" fill="#ffedd5" stroke="#fdba74"/>
+  <text class="note" x="815" y="485">辺 {2,4} ⇔ a₂₄=a₄₂=1（無向なので対称）</text>
+  <rect x="75" y="542" width="950" height="38" rx="8" fill="#e0f2fe" stroke="#7dd3fc"/>
+  <text class="note" x="550" y="567">aᵢⱼ=1 は頂点 i と j が辺で結ばれることを表す。自己ループがないので対角成分は 0。</text>
+</svg>

@@ -64,6 +64,7 @@
         "ops/runs/2026-07-15-HIGH-003.md",
         "ops/runs/2026-07-15-HIGH-006.md",
         "ops/runs/2026-07-16-HIGH-004.md",
+        "ops/runs/2026-07-16-HIGH-005.md",
         "ops/runs/2026-07-16-HIGH-007.md",
         "README.md",
         "ROADMAP.md",
@@ -147,6 +148,21 @@
         "SRC-MEXT-2026-WEB-TERMS"
       ],
       "provenanceJa": "一次資料は数学II・数学III・理数数学IIにおける極限、微分、積分、簡単な微分方程式、数値積分の教育範囲、用語、科目境界だけの確認に用いた。本文、説明順、例、反例、証明、表、96問の問題と全解答、図の構成は独自作成し、公式の文面、図、表配置、数値例、例題、問題、証明、解答を複製・翻訳・トレースしていない。",
+      "nextActionJa": "出典節、SOURCES.md、教育カバレッジ、記号台帳、問題集レビューを章の改訂時に同期する。"
+    },
+    {
+      "id": "BASE-BOOK-MEXT-VECTORS-MATRICES-DISCRETE-HIGH005",
+      "paths": [
+        "book/10D-ベクトル・行列・離散構造.md"
+      ],
+      "materialTypes": ["book-text", "proofs", "examples", "problems", "answers", "tables", "algorithms", "diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [
+        "SRC-MEXT-2018-HIGH-CURRICULUM",
+        "SRC-MEXT-2018-HIGH-MATH",
+        "SRC-MEXT-2026-WEB-TERMS"
+      ],
+      "provenanceJa": "一次資料は数学Aの数え上げ、数学Bの離散的変化、数学IIの図形と方程式、数学Cのベクトル・平面上の曲線・表現の工夫、理数数学特論の行列・離散グラフについて、教育範囲、用語、内容選択、科目境界だけの確認に用いた。本文、説明順、例、反例、証明、表、アルゴリズム、96問の問題と全解答、図の構成は独自作成し、公式の文面、図、表配置、数値例、例題、問題、証明、解答を複製・翻訳・トレースしていない。",
       "nextActionJa": "出典節、SOURCES.md、教育カバレッジ、記号台帳、問題集レビューを章の改訂時に同期する。"
     },
     {
@@ -402,6 +418,19 @@
       "sourceIds": [],
       "provenanceJa": "第12章の独自説明に合わせ、割線が接線へ近づく局所変化と、累積面積の薄い切片が導関数へ結び付く基本定理を示す座標、曲線、面積、線、点、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、素材を利用・トレースしていない。",
       "nextActionJa": "章内の関数、点、切片、数式、描画範囲、ラベルまたは配色を変更するときに本文と同期する。"
+    },
+    {
+      "id": "BASE-BOOK-HIGH005-ASSETS",
+      "paths": [
+        "book/assets/high005-vector-affine.svg",
+        "book/assets/high005-conics-coordinates.svg",
+        "book/assets/high005-graph-matrix.svg"
+      ],
+      "materialTypes": ["svg-diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "第10D章の独自説明と数値に合わせ、ベクトルと直線の方向・法線、三つの二次曲線、四頂点グラフと隣接行列を示す座標、曲線、点、辺、行列、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、素材を利用・トレースしていない。",
+      "nextActionJa": "章内の点、式、焦点、準線、漸近線、辺集合、行列、描画範囲、ラベルまたは配色を変更するときに本文と同期する。"
     },
     {
       "id": "BASE-BOOK-FIELD-MAP",
@@ -675,6 +704,7 @@
       "book/10A-作図とユークリッド幾何.md",
       "book/10B-多項式・複素数・数列.md",
       "book/10C-三角・指数・対数関数.md",
+      "book/10D-ベクトル・行列・離散構造.md",
       "book/11-確率とデータ.md",
       "book/12-極限と微積分.md",
       "book/13-構造と空間.md",
@@ -682,7 +712,7 @@
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第11章の60問と全解答、第12章の96問と全解答は、独自の数値・文脈・証明で作成し、文部科学省資料の例題・問題・証明・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答は、独自の数値・文脈・証明で作成し、文部科学省資料の例題・問題・証明・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -864,6 +894,33 @@
         "provenanceJa": "第12章のRiemann和と微積分学の基本定理の独自説明に合わせ、曲線、累積面積、薄い切片、端点、数式、ラベル、title、descを新規作成し、外部図版・座標・配置・素材・第三者メタデータを利用・トレースしていない。",
         "sourceIds": [],
         "nextActionJa": "関数、面積、切片、数式、描画範囲、ラベルまたは配色の変更時に本文と同期する。"
+      },
+      {
+        "path": "book/assets/high005-vector-affine.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第10D章の独自な点A=(1,1)、B=(4,3)と直線に合わせ、ベクトルAB=(3,2)、成分、方向ベクトル、法線ベクトル、直交記号、座標、ラベル、title、descを新規作成し、外部図版・座標・配置・素材・第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "点、成分、直線方程式、方向・法線、描画範囲、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/high005-conics-coordinates.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第10D章の独自説明に合わせ、放物線y^2=4x、楕円x^2/9+y^2/4=1、双曲線x^2/4-y^2=1の曲線、焦点、準線、漸近線、座標、ラベル、title、descを新規作成し、外部図版・座標・配置・素材・第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "曲線式、焦点、準線、漸近線、描画範囲、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/high005-graph-matrix.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第10D章の独自な四頂点五辺の離散グラフに合わせ、頂点、辺、対応する対称隣接行列、強調成分、ラベル、title、descを新規作成し、外部図版・配置・素材・第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "頂点順、辺集合、隣接行列、配置、ラベルまたは配色を変更するときに本文と同期する。"
       }
     ],
     "embeddedDiagrams": [
@@ -942,7 +999,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "e7cb9020e3e7c702ca0c1280f789ff74cc520144",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "158e2d6be26686d2b1869d353e995bd03c089a08",
+    "BACKLOG.md": "1fdc2d3819de6582b873fa8e84b42093dcef2fe0",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "734747e5ecf76216d30de617bb346823df00c87b",
     "book/01-数えるということ.md": "7ea75020dd29ad75dfc51e610cfb42556164eb60",
@@ -955,18 +1012,19 @@
     "book/06-規則と未知数.md": "e8f1219d1ff57e2b2b3f7cbcb78e7fcaa1747589",
     "book/07-論理と証明.md": "1f64f288a31f99e4e11957aac90840e632c1b675",
     "book/08-集合と写像.md": "7ea0a413be355b6f3dfbbcf1c6a142c735ae17bc",
-    "book/09-座標・関数・変化.md": "8fb5ffd7910d4bca87da794193a7a8412a8d4c32",
+    "book/09-座標・関数・変化.md": "077b95fd7d4aa2d3ca725312b5637e15a4e09cd6",
     "book/10-数の世界を広げる.md": "1143c09ae5a6f82b1cf50465abc1c9318e1828c2",
     "book/10B-多項式・複素数・数列.md": "5fd7b908d556164e1a4234ee00f34778b5a1cf6d",
-    "book/10A-作図とユークリッド幾何.md": "898f207d63ee4b90b591e05bfd2a409bd93daa1e",
-    "book/10C-三角・指数・対数関数.md": "2415ebe336274adb5f91897b87597775c8b3b847",
-    "book/11-確率とデータ.md": "bd85cb67f79bf7e5143b02bc53d5b0d15b968ac3",
-    "book/12-極限と微積分.md": "5c2a971ffa46f83b4c93e1cbcbd18e8970205959",
-    "book/13-構造と空間.md": "72b9c5a7aa1051dd8831676ca263ab7e481a19ae",
-    "book/90-大学数学への地図.md": "16a246f84b9943ab8ae3ebe140c6d3ae23fb624d",
+    "book/10A-作図とユークリッド幾何.md": "86c8c0367263b4159d24698edaee550ec619bc2a",
+    "book/10C-三角・指数・対数関数.md": "1718a15f4860caaea28b19bee8d9925d46125d26",
+    "book/10D-ベクトル・行列・離散構造.md": "9fda1dcfc7b6a011c2a159acbb41e9e789691e11",
+    "book/11-確率とデータ.md": "4b06b1477a853e58e3af4c9a9e34db93322bd75a",
+    "book/12-極限と微積分.md": "38fa8381279d6587dd9050ffd81e521737df0a32",
+    "book/13-構造と空間.md": "7ddce887d15eadca5801bdf6dc0cd802346b65ae",
+    "book/90-大学数学への地図.md": "6856f1238db98c4ac23c7b3db7bebdc614315d14",
     "book/91-現代数学の分野地図.md": "6c43536f401d2303153ac61d3ebea48903b7ebd2",
     "book/92-研究最前線の読み方.md": "3e7cebc85fb544f90e6b3754c8aa98ca8c086ee6",
-    "book/SUMMARY.md": "65a95c0cd5c35e539498eeb54aa5495b47c79a4a",
+    "book/SUMMARY.md": "a76414052f1919af4941d434e71b6dbb9aa7068e",
     "book/assets/elem11-inverse-proportion.svg": "2bb433c02638b87e2aebbd601804a194e7daf9a4",
     "book/assets/elem11-temperature-line.svg": "5bd80e502a6a44333b6b8f730f1dca10b2b04385",
     "book/assets/sec002-function-families.svg": "74b4f44a770392839eed2046714831035a2b3275",
@@ -982,14 +1040,17 @@
     "book/assets/high007-power-circles.svg": "809611dcc0ea180731e540d9a44f4f61daeda7ea",
     "book/assets/high004-ftc-accumulation.svg": "1ecaf109fb8f39c87d370c45158bf45032655682",
     "book/assets/high004-secant-tangent.svg": "2b1d43231dcc7e1f2e258e52a2cfccc1581326c6",
-    "book/概念の地図.md": "b612a0bd0d65ba6e0ab34de579de11bca713d368",
-    "book/記号と用語.md": "aa985c46586ddf15b92d28e85cc92ad9e723f109",
+    "book/assets/high005-conics-coordinates.svg": "6c1c158b479a580050025b1ef7f2f820d68ee1ee",
+    "book/assets/high005-graph-matrix.svg": "2f633c738146265a2f9b107c0730f2efcbc6b3ad",
+    "book/assets/high005-vector-affine.svg": "ec9b15528f19d7c78cb743c215afa215dd05a799",
+    "book/概念の地図.md": "c70517c2fd1a81e2f883a56a1cd2e5fb259314ba",
+    "book/記号と用語.md": "56cdece57fd95103475441cb21b7e49c74263f9c",
     "CONTRIBUTING.md": "1763fcfcfa4a3ab4f21b3b3a7698671149b4bedf",
-    "COVERAGE.md": "8cee7dbc33e5d2c6cbaf01189c57f8dba92ff797",
+    "COVERAGE.md": "139a18b26c9ed255e0d394a6f1296732c0859a2e",
     "LICENSE.md": "38172fc064d8a2f56439c24e6480aa63e53fc5e8",
-    "metadata/coverage.json": "23692ac0140187f88d584382fa06686af7256fcf",
-    "metadata/dependencies.json": "b649dcbee1163a4595aa3b33016e4f5182df99f0",
-    "metadata/notation.json": "f9a8bb98ab0c105b5ba5bfd849ea23db0b308c42",
+    "metadata/coverage.json": "fa2875f89df93163a71f6cd85fd0c225c2345996",
+    "metadata/dependencies.json": "c041d5f3dafaa28c462d0399bf2327957278ed05",
+    "metadata/notation.json": "057ea425c987cde1fe772c4dc41560cc2dfa6deb",
     "ops/DAILY_TASK.md": "a40a5e527def4d7b781c40c44a3c558dd8efa730",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
@@ -1003,16 +1064,17 @@
     "ops/runs/2026-07-15-HIGH-003.md": "f46e6c6a4bc3142bb4bcde9b6257a42af3e8cd8d",
     "ops/runs/2026-07-15-HIGH-006.md": "0997c166f1b04324130d027d2c769ad23f5d8168",
     "ops/runs/2026-07-16-HIGH-004.md": "cbbd5cac2674e31c74fa6e30dd1cec3e38f2a5f3",
+    "ops/runs/2026-07-16-HIGH-005.md": "a6002836fbbb36f20b7d2a198010a8200e414fce",
     "ops/runs/2026-07-16-HIGH-007.md": "8598e2e0a75c2b03d2bb8273a750a4be8bd95308",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
     "README.md": "075f136d9fa9dec675dd83e6cd9bcec0f0dd785b",
-    "ROADMAP.md": "61ece5fdb835de90adcc3e7c81e5427a991e1e5f",
+    "ROADMAP.md": "8608730249c6114b45b0a6b46902d31160010570",
     "scripts/validate.ps1": "3d584d9b588acffc82c2f4a67ecb0c5be933630e",
     "scripts/validate_coverage.ps1": "8bc7200989fe3c57d3f262dee614907141d74687",
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
     "scripts/validate_notation.ps1": "560d589a97b2261549d1503093742f54e05a02dd",
     "scripts/validate_rights.ps1": "f97d68bf297c969ecbab9c9791c012e617a0d8d0",
-    "SOURCES.md": "628d814c716b653a74257132d414268312ebed8d"
+    "SOURCES.md": "e530aa0909c681fb812641aee005288c6597857d"
   },
   "unresolvedCandidates": []
 }
