@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+  <title id="title">正方形の辺の貼り合わせによる円柱・Möbius帯・トーラス</title>
+  <desc id="desc">三つの正方形について、青い左右の辺を同じ向きに貼ると円柱、逆向きに貼るとMöbius帯になり、さらに赤い上下の辺もそれぞれ同じ向きに貼るとトーラスになることを示す。辺上の矢印が同一視する向きを表す。</desc>
+  <defs>
+    <marker id="arrowGray" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#374151"/>
+    </marker>
+    <marker id="edgeBlue" markerWidth="9" markerHeight="9" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L9,3 L0,6 Z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="edgeRed" markerWidth="9" markerHeight="9" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L9,3 L0,6 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="690" fill="#ffffff"/>
+  <text x="600" y="43" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="700" fill="#111827">商空間：境界の点を規則に従って同一視する</text>
+  <text x="600" y="73" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#374151">同じ色・同じ記号の辺を貼る。辺上の矢印は対応させる向きを表す</text>
+
+  <!-- Cylinder -->
+  <rect x="32" y="101" width="356" height="526" rx="22" fill="#f9fafb" stroke="#9ca3af" stroke-width="2"/>
+  <text x="210" y="138" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="700" fill="#111827">円柱</text>
+  <rect x="102" y="172" width="216" height="188" fill="#eff6ff" stroke="#4b5563" stroke-width="2"/>
+  <line x1="102" y1="337" x2="102" y2="195" stroke="#1d4ed8" stroke-width="8" marker-end="url(#edgeBlue)"/>
+  <line x1="318" y1="337" x2="318" y2="195" stroke="#1d4ed8" stroke-width="8" marker-end="url(#edgeBlue)"/>
+  <text x="86" y="271" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#1e40af">a</text>
+  <text x="334" y="271" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#1e40af">a</text>
+  <text x="210" y="384" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#1f2937">(0,t) ∼ (1,t)</text>
+  <line x1="210" y1="400" x2="210" y2="442" stroke="#374151" stroke-width="4" marker-end="url(#arrowGray)"/>
+  <ellipse cx="210" cy="486" rx="88" ry="27" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+  <path d="M122 486 V560 C122 575 161 587 210 587 C259 587 298 575 298 560 V486"
+        fill="#dbeafe" fill-opacity="0.65" stroke="#2563eb" stroke-width="3"/>
+  <ellipse cx="210" cy="560" rx="88" ry="27" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+  <text x="210" y="616" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#1e3a8a">上下の円周は境界として残る</text>
+
+  <!-- Mobius band -->
+  <rect x="422" y="101" width="356" height="526" rx="22" fill="#f9fafb" stroke="#9ca3af" stroke-width="2"/>
+  <text x="600" y="138" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="700" fill="#111827">Möbius帯</text>
+  <rect x="492" y="172" width="216" height="188" fill="#fffbeb" stroke="#4b5563" stroke-width="2"/>
+  <line x1="492" y1="337" x2="492" y2="195" stroke="#1d4ed8" stroke-width="8" marker-end="url(#edgeBlue)"/>
+  <line x1="708" y1="195" x2="708" y2="337" stroke="#1d4ed8" stroke-width="8" marker-end="url(#edgeBlue)"/>
+  <text x="476" y="271" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#1e40af">a</text>
+  <text x="724" y="271" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#1e40af">a</text>
+  <text x="600" y="384" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#1f2937">(0,t) ∼ (1,1−t)</text>
+  <line x1="600" y1="400" x2="600" y2="439" stroke="#374151" stroke-width="4" marker-end="url(#arrowGray)"/>
+  <path d="M500 518 C530 448 615 447 684 489 C733 519 713 579 654 583 C591 587 563 536 517 543 C480 549 463 522 500 518 Z"
+        fill="#fef3c7" stroke="#b45309" stroke-width="4"/>
+  <path d="M500 518 C537 526 570 493 604 486 C638 479 667 492 684 489"
+        fill="none" stroke="#92400e" stroke-width="3" stroke-dasharray="9 6"/>
+  <path d="M517 543 C550 535 579 568 612 578 C628 583 643 584 654 583"
+        fill="none" stroke="#d97706" stroke-width="3"/>
+  <text x="600" y="616" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#78350f">半回転して貼ると境界は一つになる</text>
+
+  <!-- Torus -->
+  <rect x="812" y="101" width="356" height="526" rx="22" fill="#f9fafb" stroke="#9ca3af" stroke-width="2"/>
+  <text x="990" y="138" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="700" fill="#111827">トーラス</text>
+  <rect x="882" y="172" width="216" height="188" fill="#f0fdf4" stroke="#4b5563" stroke-width="2"/>
+  <line x1="882" y1="337" x2="882" y2="195" stroke="#1d4ed8" stroke-width="8" marker-end="url(#edgeBlue)"/>
+  <line x1="1098" y1="337" x2="1098" y2="195" stroke="#1d4ed8" stroke-width="8" marker-end="url(#edgeBlue)"/>
+  <line x1="905" y1="172" x2="1075" y2="172" stroke="#dc2626" stroke-width="8" marker-end="url(#edgeRed)"/>
+  <line x1="905" y1="360" x2="1075" y2="360" stroke="#dc2626" stroke-width="8" marker-end="url(#edgeRed)"/>
+  <text x="866" y="271" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#1e40af">a</text>
+  <text x="1114" y="271" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#1e40af">a</text>
+  <text x="990" y="159" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#991b1b">b</text>
+  <text x="990" y="388" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#991b1b">b</text>
+  <line x1="990" y1="400" x2="990" y2="442" stroke="#374151" stroke-width="4" marker-end="url(#arrowGray)"/>
+  <path d="M879 526 C879 468 929 439 990 439 C1051 439 1101 468 1101 526 C1101 584 1051 604 990 604 C929 604 879 584 879 526 Z
+           M950 526 C950 548 968 559 990 559 C1012 559 1030 548 1030 526 C1030 504 1012 493 990 493 C968 493 950 504 950 526 Z"
+        fill="#bbf7d0" fill-rule="evenodd" stroke="#15803d" stroke-width="4"/>
+  <ellipse cx="990" cy="526" rx="40" ry="33" fill="#ffffff" stroke="#166534" stroke-width="3"/>
+  <path d="M887 509 C921 536 1058 536 1093 509" fill="none" stroke="#16a34a" stroke-width="3"/>
+  <text x="990" y="626" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#14532d">二組を貼ると境界のない曲面になる</text>
+
+  <rect x="232" y="645" width="736" height="32" rx="14" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+  <text x="600" y="667" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#111827">貼った後の開集合は、商写像による逆像が正方形で開になるように定める</text>
+</svg>

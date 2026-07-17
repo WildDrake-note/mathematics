@@ -520,6 +520,37 @@
       "nextActionJa": "章内の準同型、作用、商、体拡大、数式、描画範囲、ラベルまたは配色を変更するときに本文と同期する。"
     },
     {
+      "id": "BASE-BOOK-TOPOLOGY-MANIFOLDS-UNI004",
+      "paths": [
+        "book/17-距離・位相・多様体.md"
+      ],
+      "materialTypes": ["book-text", "proofs", "examples", "problems", "answers", "tables"],
+      "rightsClass": "original",
+      "sourceIds": [
+        "SRC-LEBL-2021-BASIC-ANALYSIS-I",
+        "SRC-HATCHER-2005-POINT-SET-TOPOLOGY",
+        "SRC-MIT-OCW-2004-18-901",
+        "SRC-MORRIS-2024-TOPOLOGY-WITHOUT-TEARS",
+        "SRC-LEE-2011-ITM2",
+        "SRC-HATCHER-2002-ALGEBRAIC-TOPOLOGY"
+      ],
+      "provenanceJa": "距離、一般位相、分離公理、コンパクト性、連結性、ホモトピー、基本群、位相多様体の事実関係と仮定を公式公開元・出版社情報で独立照合し、本文の順序、説明、証明表現、例、反例、表、96問、全96解答を本書用に新規作成した。第三者資料の文章、証明、章構成、図、例題、問題、解答、TeXを複製・翻訳・書換えしていない。",
+      "nextActionJa": "定理の仮定、分離公理の規約、持ち上げ、基本群、多様体の定義、問題または解答を変更するときは、出典確認箇所と独自性レビューを同期する。"
+    },
+    {
+      "id": "BASE-BOOK-UNI004-ASSETS",
+      "paths": [
+        "book/assets/uni004-metric-topology.svg",
+        "book/assets/uni004-quotient-gluing.svg",
+        "book/assets/uni004-manifold-charts.svg"
+      ],
+      "materialTypes": ["svg-diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "第17章の独自説明に合わせ、距離から位相・ホモトピー型へ情報を忘れる階層、正方形の辺の貼り合わせ、球面の重なるチャートを示す箱、辺、矢印、曲面、座標面、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
+      "nextActionJa": "章内の距離・位相・貼り合わせ・チャート、数式、描画範囲、ラベルまたは配色を変更するときに本文と同期する。"
+    },
+    {
       "id": "BASE-BOOK-FIELD-MAP",
       "paths": [
         "book/91-現代数学の分野地図.md"
@@ -867,6 +898,56 @@
       "copiedOrTranslatedExpressionFound": false,
       "findingJa": "恒久タグで事実と規約を独立照合し、非可換環の単独根拠には使わなかった。文章、証明、章構成、図、表、例、問題、TeXを転記・翻訳・書換えしていない。",
       "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-HATCHER-POINT-SET-UNI004-BOOK-17",
+      "filePath": "book/17-距離・位相・多様体.md",
+      "sourceIds": ["SRC-HATCHER-2005-POINT-SET-TOPOLOGY"],
+      "comparedLocationJa": "Hatcher『Notes on Introductory Point-Set Topology』Ch.1--4と、第17章の位相、基底、積・商、連結性、コンパクト性、分離公理、多様体への入口",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "明示的なオープンライセンスがない権利留保資料として、定義、定理の仮定、扱う範囲だけを照合した。文章、証明表現、章構成、図、例、問題、解答、TeXを転記・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-MIT-OCW-TOPOLOGY-UNI004-BOOK-17",
+      "filePath": "book/17-距離・位相・多様体.md",
+      "sourceIds": ["SRC-MIT-OCW-2004-18-901"],
+      "comparedLocationJa": "MIT OCW 18.901のWeek 5--11対応表とNotes F、および第17章の距離位相、商、連結性、コンパクト性、可算・分離公理",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "CC BY-NC-SAの講義資料は内容選択と仮定・反例の独立照合だけに用いた。文章、証明、反例の表現、図、問題を複製・翻訳・改変利用せず、市販教科書本文をOCW素材として扱っていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-MORRIS-UNI004-BOOK-17",
+      "filePath": "book/17-距離・位相・多様体.md",
+      "sourceIds": ["SRC-MORRIS-2024-TOPOLOGY-WITHOUT-TEARS"],
+      "comparedLocationJa": "Morris『Topology Without Tears』Ch.1、3、4、6、7、10と、第17章の位相、Sierpiński空間、分離公理、距離、連結性、コンパクト性",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "複製禁止を表示する権利留保資料として、規約差と数学的事実の確認だけに用いた。原文、章構成、証明、図、例、演習、解答を転記・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-LEE-UNI004-BOOK-17",
+      "filePath": "book/17-距離・位相・多様体.md",
+      "sourceIds": ["SRC-LEE-2011-ITM2"],
+      "comparedLocationJa": "Lee『Introduction to Topological Manifolds』2nd ed. Ch.1--4、7、8、10、11と、第17章の位相構成、連結性、コンパクト性、ホモトピー、基本群、円周、位相多様体",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "出版社の権利留保資料と著者正誤表で、正式な定義、仮定、ページ範囲だけを照合した。文章、証明表現、図、例、問題、解答、TeXを転記・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-HATCHER-ALGEBRAIC-TOPOLOGY-UNI004-BOOK-17",
+      "filePath": "book/17-距離・位相・多様体.md",
+      "sourceIds": ["SRC-HATCHER-2002-ALGEBRAIC-TOPOLOGY"],
+      "comparedLocationJa": "Hatcher『Algebraic Topology』Ch.0とCh.1 §§1.1--1.3、および第17章のホモトピー、基本群、基点、円周の基本群、被覆写像と持ち上げ",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "非商用個人用コピー以外を権利留保する資料として、定義、定理の仮定、訂正状態だけを照合した。原文、証明表現、図、例、演習、TeXを複製・翻訳・改変利用していない。",
+      "reviewedAt": "2026-07-18"
     }
   ],
   "problemSetReview": {
@@ -895,11 +976,12 @@
       "book/14-実数と一変数解析.md",
       "book/15-線形写像と線形代数.md",
       "book/16-群・環・体・加群.md",
+      "book/17-距離・位相・多様体.md",
       "book/90-大学数学への地図.md",
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -1189,6 +1271,33 @@
         "provenanceJa": "第16章の独自説明に合わせ、有理数体、多項式剰余環、Q(sqrt2)、二次拡大、基底、対応矢印、数式、ラベル、title、descを新規作成した。外部図版・配置・素材・第三者メタデータを利用・トレースしていない。",
         "sourceIds": [],
         "nextActionJa": "体、商、基底、拡大次数、数式、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni004-metric-topology.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第17章の独自説明に合わせ、距離、開球、位相、ホモトピー型へ情報を忘れる階層と、各段階で保つ性質を示す箱、線、点、矢印、ラベル、title、descを新規作成した。外部図版・配置・配色・素材・第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "階層、性質、矢印、数式、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni004-quotient-gluing.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第17章の独自説明に合わせ、正方形の左右・上下の辺を向き付きで同一視して円柱、Möbius帯、トーラスを作る構成を示す辺、矢印、曲面、ラベル、title、descを新規作成した。外部図版・配置・配色・素材・第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "同値関係、辺の向き、曲面、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni004-manifold-charts.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第17章の独自説明に合わせ、球面上の二つの重なる座標近傍、二つの座標面、チャート、重なり上の座標変換を示す曲線、領域、点、矢印、ラベル、title、descを新規作成した。外部図版・配置・配色・素材・第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "座標近傍、重なり、座標変換、ラベルまたは配色を変更するときに本文と同期する。"
       }
     ],
     "embeddedDiagrams": [
@@ -1253,6 +1362,23 @@
     {"path":"SOURCES.md","url":"https://www.jmilne.org/math/CourseNotes/ft.html","purposeJa":"Milne Fields and Galois Theory v5.10公式案内","sourceIds":["SRC-MILNE-2022-FT510"]},
     {"path":"SOURCES.md","url":"https://jmilne.org/math/CourseNotes/FT.pdf","purposeJa":"Milne Fields and Galois Theory v5.10講義ノートPDF","sourceIds":["SRC-MILNE-2022-FT510"]},
     {"path":"SOURCES.md","url":"https://www.jmilne.org/math/Books/FT0.pdf","purposeJa":"Milne Fields and Galois Theory 2022年書籍PDF","sourceIds":["SRC-MILNE-2022-FT510"]},
+    {"path":"SOURCES.md","url":"https://pi.math.cornell.edu/~hatcher/Top/Topdownloads.html","purposeJa":"Hatcher点集合位相ノートの著者公式案内","sourceIds":["SRC-HATCHER-2005-POINT-SET-TOPOLOGY"]},
+    {"path":"SOURCES.md","url":"https://pi.math.cornell.edu/~hatcher/Top/TopNotes.pdf","purposeJa":"Hatcher点集合位相ノート公式PDF","sourceIds":["SRC-HATCHER-2005-POINT-SET-TOPOLOGY"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/","purposeJa":"MIT OCW 18.901位相入門公式コース","sourceIds":["SRC-MIT-OCW-2004-18-901"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/pages/lecture-notes/","purposeJa":"MIT OCW 18.901公式講義資料一覧","sourceIds":["SRC-MIT-OCW-2004-18-901"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/pages/readings/","purposeJa":"MIT OCW 18.901公式読書対応表","sourceIds":["SRC-MIT-OCW-2004-18-901"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/0f117279ece6ee58d3b2d59435a84bd7_notes_f.pdf","purposeJa":"MIT OCW 18.901分離公理Notes F","sourceIds":["SRC-MIT-OCW-2004-18-901"]},
+    {"path":"SOURCES.md","url":"https://www.topologywithouttears.net/","purposeJa":"Morris『Topology Without Tears』著者公式サイト","sourceIds":["SRC-MORRIS-2024-TOPOLOGY-WITHOUT-TEARS"]},
+    {"path":"SOURCES.md","url":"https://www.topologywithouttears.net/topbook.pdf","purposeJa":"Morris『Topology Without Tears』公式PDF","sourceIds":["SRC-MORRIS-2024-TOPOLOGY-WITHOUT-TEARS"]},
+    {"path":"SOURCES.md","url":"https://sites.math.washington.edu/~lee/Books/ITM/","purposeJa":"Lee『Introduction to Topological Manifolds』著者公式ページ","sourceIds":["SRC-LEE-2011-ITM2"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-1-4419-7940-7","purposeJa":"Lee『Introduction to Topological Manifolds』出版社公式ページ","sourceIds":["SRC-LEE-2011-ITM2"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-1-4419-7940-7","purposeJa":"Lee『Introduction to Topological Manifolds』DOI","sourceIds":["SRC-LEE-2011-ITM2"]},
+    {"path":"SOURCES.md","url":"https://sites.math.washington.edu/~lee/Books/ITM/errata.pdf","purposeJa":"Lee『Introduction to Topological Manifolds』著者公式正誤表","sourceIds":["SRC-LEE-2011-ITM2"]},
+    {"path":"SOURCES.md","url":"https://pi.math.cornell.edu/~hatcher/AT/ATpage.html","purposeJa":"Hatcher『Algebraic Topology』著者公式ページ","sourceIds":["SRC-HATCHER-2002-ALGEBRAIC-TOPOLOGY"]},
+    {"path":"SOURCES.md","url":"https://pi.math.cornell.edu/~hatcher/AT/ATplain.pdf","purposeJa":"Hatcher『Algebraic Topology』最新訂正版PDF","sourceIds":["SRC-HATCHER-2002-ALGEBRAIC-TOPOLOGY"]},
+    {"path":"SOURCES.md","url":"https://pi.math.cornell.edu/~hatcher/AT/corrections.html","purposeJa":"Hatcher『Algebraic Topology』累積訂正一覧","sourceIds":["SRC-HATCHER-2002-ALGEBRAIC-TOPOLOGY"]},
+    {"path":"SOURCES.md","url":"https://pi.math.cornell.edu/~hatcher/AT/ATcopyright.html","purposeJa":"Hatcher『Algebraic Topology』著作権表示","sourceIds":["SRC-HATCHER-2002-ALGEBRAIC-TOPOLOGY"]},
+    {"path":"SOURCES.md","url":"https://assets.cambridge.org/97805217/95401/frontmatter/9780521795401_frontmatter.pdf","purposeJa":"Hatcher『Algebraic Topology』出版社前付","sourceIds":["SRC-HATCHER-2002-ALGEBRAIC-TOPOLOGY"]},
     {"path":"SOURCES.md","url":"https://info.arxiv.org/help/license/index.html","purposeJa":"arXivライセンス説明","sourceIds":["SRC-ARXIV-MATH"]},
     {"path":"SOURCES.md","url":"https://mathscinet.ams.org/mathscinet/","purposeJa":"MathSciNet公式ページ","sourceIds":["SRC-MATHSCINET"]},
     {"path":"SOURCES.md","url":"https://mathscinet.ams.org/mathscinet/2006/mathscinet/help/mathscinet_terms_of_use.html?version=2","purposeJa":"MathSciNet利用条件","sourceIds":["SRC-MATHSCINET"]},
@@ -1304,7 +1430,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "77fbcf502c70d4264703466d9f2b7a6895002e03",
+    "BACKLOG.md": "5656846472d27ff3f0d7f7b610eabffe2d2861fa",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -1329,10 +1455,11 @@
     "book/14-実数と一変数解析.md": "41ee40eef76e5f0a5ec44bc3edd824a12483555e",
     "book/15-線形写像と線形代数.md": "17a55ecf3464d6de85d751e60cff58a20bd7f3b3",
     "book/16-群・環・体・加群.md": "0dee0d08366f5542a1b94175819bd3826c1a5bff",
+    "book/17-距離・位相・多様体.md": "57c7b74f5ad0b6a6ab13daa06f0fd2404d503186",
     "book/90-大学数学への地図.md": "0a2bbc7221df1e3d30ec6cd832e891d0bd1b77e5",
     "book/91-現代数学の分野地図.md": "90206d25bbf94ad4c553a5a9d55ca1d8e7eaf27d",
     "book/92-研究最前線の読み方.md": "3e7cebc85fb544f90e6b3754c8aa98ca8c086ee6",
-    "book/SUMMARY.md": "f55cf6db63b7ffd6e24b5850b29ade59e6c8b11e",
+    "book/SUMMARY.md": "d0c143aa62f26d092dba9740a3978f3a842710cd",
     "book/assets/elem11-inverse-proportion.svg": "2bb433c02638b87e2aebbd601804a194e7daf9a4",
     "book/assets/elem11-temperature-line.svg": "5bd80e502a6a44333b6b8f730f1dca10b2b04385",
     "book/assets/sec002-function-families.svg": "74b4f44a770392839eed2046714831035a2b3275",
@@ -1360,14 +1487,17 @@
     "book/assets/uni003-field-extension.svg": "6a1a2bd422608fa06388ae04d1e35eb5ff50b896",
     "book/assets/uni003-group-action.svg": "76737a8b3e6de87550d3a31de58a0b0af63a2307",
     "book/assets/uni003-structure-homomorphism.svg": "499ca33464a105ca25bef6246091e6aa10d311b9",
-    "book/概念の地図.md": "b2c803b67e5381c99fd079531fad266ee9a99d51",
-    "book/記号と用語.md": "4935e81619f1804abe814f8514ba1c8b08df87bf",
+    "book/assets/uni004-manifold-charts.svg": "c8bf7ccdf06625a778586213001545880ac6f368",
+    "book/assets/uni004-metric-topology.svg": "64052500883d3a24ca5ae02565331598487b82d3",
+    "book/assets/uni004-quotient-gluing.svg": "8741931b624aab4620512faddf1f0e7ea08c51e9",
+    "book/概念の地図.md": "a6330d8d8d702099787ca3c12ac1576dac6b032a",
+    "book/記号と用語.md": "ca6b68396abe574b685a30f2e6e854c0531f5527",
     "CONTRIBUTING.md": "d6981efc9cc9afc63d7ffcca2c51dbcdaebd5a26",
-    "COVERAGE.md": "31d095a0697d213c65f35322a9b4cfb75cb1ed94",
+    "COVERAGE.md": "73869021a3945c12a1f22d6ed66fe67ac6442822",
     "LICENSE.md": "e07a7a6f8641be30614b72f3bbfb3d662e337e32",
-    "metadata/coverage.json": "9bb5afea445c3542003553d25a2cef4ad452ff68",
-    "metadata/dependencies.json": "6eacbf417fb0bab4b959c02949f5d758b62914b7",
-    "metadata/notation.json": "45cc2afd4ee1d4fd4c35e7b94657b49a8fe4582f",
+    "metadata/coverage.json": "d33400a438c4ed48354bd201b76679f49cb7f8cd",
+    "metadata/dependencies.json": "e684c7cc77f281b098083f491ebd86525d87e8e5",
+    "metadata/notation.json": "b8382ce142405cd365a8423fcde0b777477a7d48",
     "ops/DAILY_TASK.md": "a40a5e527def4d7b781c40c44a3c558dd8efa730",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
@@ -1388,13 +1518,13 @@
     "ops/runs/2026-07-18-UNI-003.md": "9c4b86378c2a05955ab121d460f3bac1645bee5e",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
     "README.md": "9ca7655d53f07fa6a805e8e0ee58d08eb99ae8ae",
-    "ROADMAP.md": "07b598df1b0ed74ab8bb76f27d94819a0dd34e55",
+    "ROADMAP.md": "5792bef364b7d16c6c38b0f30d48bb85dcb75b83",
     "scripts/validate.ps1": "225af356cc6fc137d16a07486d2332f68f1ff87d",
     "scripts/validate_coverage.ps1": "8bc7200989fe3c57d3f262dee614907141d74687",
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
     "scripts/validate_notation.ps1": "560d589a97b2261549d1503093742f54e05a02dd",
     "scripts/validate_rights.ps1": "c897cce7e0d6794ede557cdbc8ae23aa0a3c1445",
-    "SOURCES.md": "909a5408b766eb6813b38cec53425e264f17d943"
+    "SOURCES.md": "7c0397640d0764dc02b9dc18c3d9d58e4472dbf5"
   },
   "unresolvedCandidates": []
 }

@@ -294,11 +294,11 @@ DOI・恒久識別子:
 - 版・更新日: version 5.4、2021-06-08
 - DOI・恒久識別子: なし。版番号と版日を固定して識別する。
 - 公式URL: https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/mit18_100af20_basic_analysis.pdf
-- 確認日: 2026-07-16
+- 確認日: 2026-07-18
 - 査読・訂正・撤回状態: 学術誌の査読論文ではない。MIT OpenCourseWareの実解析講義で配布される固定版を確認した。
 - 利用条件: PDF自身が [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) または [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) の選択を示すデュアルライセンス。いずれも表示・継承等の条件がある。
-- 使用箇所: `book/14-実数と一変数解析.md`、`ops/runs/2026-07-16-UNI-001.md`
-- 確認した主張・箇所: Ch.1 §§1.1--1.4（PDF pp.21--41）の順序体・上限性質・Archimedes性、Ch.2 §§2.1--2.6（pp.47--102）の数列・部分列・Bolzano--Weierstrass・Cauchy列・級数判定、Ch.3 §§3.1--3.6（pp.103--140）の関数極限・連続・閉区間上の存在定理・一様連続、Ch.4 §§4.1--4.3（pp.141--158）の微分・平均値・Taylor、Ch.5 §§5.1--5.3（pp.163--185）のDarboux型Riemann積分と基本定理、§5.5（pp.192--204）の広義積分との境界、Ch.6 §§6.1--6.2（pp.205--222）の各点・一様収束と極限交換を確認した。
+- 使用箇所: `book/14-実数と一変数解析.md`、`book/17-距離・位相・多様体.md`、`ops/runs/2026-07-16-UNI-001.md`
+- 確認した主張・箇所: Ch.1 §§1.1--1.4（PDF pp.21--41）の順序体・上限性質・Archimedes性、Ch.2 §§2.1--2.6（pp.47--102）の数列・部分列・Bolzano--Weierstrass・Cauchy列・級数判定、Ch.3 §§3.1--3.6（pp.103--140）の関数極限・連続・閉区間上の存在定理・一様連続、Ch.4 §§4.1--4.3（pp.141--158）の微分・平均値・Taylor、Ch.5 §§5.1--5.3（pp.163--185）のDarboux型Riemann積分と基本定理、§5.5（pp.192--204）の広義積分との境界、Ch.6 §§6.1--6.2（pp.205--222）の各点・一様収束と極限交換を確認した。第17章用にはCh.7 §§7.1--7.5（pp.229--266）の距離、開閉集合、収束、完備性・コンパクト性、連続写像、特にRemark 7.4.16（p.256）の「コンパクト性・収束は位相に依存し、Cauchy性・完備性は与えられた距離に依存する」という区別を確認した。
 - 確認者メモ: 定義、定理の仮定、証明依存だけを照合した。本文、証明表現、図、表、例題、演習、解答、TeXは複製または翻訳せず、本書独自に構成した。リポジトリの独自部分にはMIT Licenseを適用するが、許諾範囲にかかわらず第三者表現を埋め込まない。
 
 #### SRC-HUNTER-2014-INTRO-REAL-ANALYSIS
@@ -436,6 +436,90 @@ DOI・恒久識別子:
 - 使用箇所: `book/16-群・環・体・加群.md`、`ops/runs/2026-07-18-UNI-003.md`
 - 確認した主張・箇所: Commutative Algebraのtag `00AO`、Basic notions §10.3のtag `00AR`で可換単位環、イデアル、加群等の規約を、Fieldsのtag `09FA`とFinite extensions §9.7のtag `09G2`で体拡大・有限拡大の定義と基本命題を確認した。PDFページは更新で変わり得るため、本文からは恒久タグを優先して参照する。
 - 確認者メモ: Stacks Projectでは「環」を可換単位環、「加群」を単位的加群とするため、非可換環・非単位環の主張の単独根拠にはしない。文章、証明、章構成、図、表、例、演習、TeXを複製、翻訳または改変利用せず、Judson、Sharifi、Milneとの独立照合に限る。
+
+### 大学位相・多様体
+
+#### SRC-HATCHER-2005-POINT-SET-TOPOLOGY
+
+- 種別: 大学講義ノート・著者公式公開資料
+- 書誌情報: Allen Hatcher, *Notes on Introductory Point-Set Topology*
+- 版・更新日: 2005年の学部講義前半用ノート。PDF内に版番号・更新日の記載なし。
+- DOI・恒久識別子: なし
+- 著者公式ページ: https://pi.math.cornell.edu/~hatcher/Top/Topdownloads.html
+- 公式PDF: https://pi.math.cornell.edu/~hatcher/Top/TopNotes.pdf
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Cornell大学数学科の著者公式ページからPDFへの導線と、2005年講義ノートであることを確認した。
+- 利用条件: 公式ページとPDFに明示的なオープンライセンスを確認できないため、保守的に権利留保資料として扱う。公開ダウンロードは翻訳・改変・再配布の許諾とはみなさない。
+- 使用箇所: `book/17-距離・位相・多様体.md`
+- 確認した主張・箇所: Ch.1（pp.1--15）の位相空間、基底、距離空間、部分空間、連続写像、同相、積、Ch.2（pp.16--26）の連結性・道連結性・成分、Ch.3（pp.27--39）のコンパクト性、Hausdorff性（p.30）、正規性（p.32）、Lebesgue数、Ch.4（pp.40--52）の商位相と曲面・多様体への入口を確認した。
+- 確認者メモ: 同ノートは「正規」にHausdorff性を含め、多様体にはHausdorff性を要求する一方で第二可算性を定義へ含めない。第17章では条件を展開して流儀の差を明記し、文章、証明、図、例、演習、TeXを複製・翻訳・改変利用しない。
+
+#### SRC-MIT-OCW-2004-18-901
+
+- 種別: 大学公開講義資料
+- 書誌情報: James Munkres, MIT OpenCourseWare 18.901, *Introduction to Topology*, Fall 2004
+- 版・更新日: Fall 2004。ページ単位の版番号なし。
+- DOI・恒久識別子: なし
+- 公式コース: https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/
+- 公式講義資料一覧: https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/pages/lecture-notes/
+- 公式読書対応表: https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/pages/readings/
+- 分離公理Notes F: https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/0f117279ece6ee58d3b2d59435a84bd7_notes_f.pdf
+- 利用条件URL: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。MIT OpenCourseWareの公式ページで担当者、開講期、講義範囲、読書対応表、補助ノートへの導線を確認した。
+- 利用条件: MIT OpenCourseWareは [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) を表示する。個別に別条件が示された第三者素材はその条件が優先するため、講義構成と補助ノートの事実確認に限定する。
+- 使用箇所: `book/17-距離・位相・多様体.md`
+- 確認した主張・箇所: 読書対応表のWeek 5（距離位相、§§20--21）、Week 6（商位相、§22）、Weeks 7--8（連結性・コンパクト性、§§23--29）、Weeks 10--11（可算・分離公理、Urysohnの補題、距離化、§§30--34）と、Notes F（pp.F.1--F.5）の分離公理間の反例を確認した。
+- 確認者メモ: 対応表が指定するMunkresの市販教科書本文をOCW資料とみなさない。補助ノートの文章、証明、反例の表現、図、問題を転載・翻訳せず、第17章の定義・例・反例は独立に構成する。
+
+#### SRC-MORRIS-2024-TOPOLOGY-WITHOUT-TEARS
+
+- 種別: 大学教科書・著者公式公開版
+- 書誌情報: Sidney A. Morris, *Topology Without Tears*
+- 版・更新日: version 2024-08-06
+- DOI・恒久識別子: なし。版日と著者公式URLを固定して識別する。
+- 公式ページ: https://www.topologywithouttears.net/
+- 公式PDF: https://www.topologywithouttears.net/topbook.pdf
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。著者公式サイトとPDF標題紙の版日を確認した。
+- 利用条件: PDFはCopyright © 1985--2024と、著者の事前の書面による許可なく全部または一部を複製できない旨を表示する。明示的なオープンライセンスはないため、権利留保資料として参照・事実照合だけに使用する。
+- 使用箇所: `book/17-距離・位相・多様体.md`
+- 確認した主張・箇所: Ch.1（pp.24--49）の位相空間、T1（p.43）、T0とSierpiński空間（p.44）、§3.3（pp.85--88）の連結性、Ch.4のHausdorff/T2（p.94）と正則/T3（p.95）、Ch.6（pp.125--175）の距離空間と多様体の規約差（p.141）、Ch.7（pp.176--193）のコンパクト性、§10.3の正規/T4（p.278）と正則/T3（p.281）を確認した。
+- 確認者メモ: 分離公理名に含める条件が資料間で異なるため、第17章ではT0、T1、Hausdorff、正則、正規を別々に定義してからT3・T4を定める。原文、章構成、図、例、演習、解答を複製・翻訳・改変利用しない。
+
+#### SRC-LEE-2011-ITM2
+
+- 種別: 大学教科書・出版社刊行書
+- 書誌情報: John M. Lee, *Introduction to Topological Manifolds*, second edition, Graduate Texts in Mathematics 202, Springer
+- 版・更新日: 第2版、© 2011。著者正誤表は2026-06-30更新。
+- DOI・恒久識別子: https://doi.org/10.1007/978-1-4419-7940-7
+- 著者公式ページ: https://sites.math.washington.edu/~lee/Books/ITM/
+- 出版社公式ページ: https://link.springer.com/book/10.1007/978-1-4419-7940-7
+- 著者公式正誤表: https://sites.math.washington.edu/~lee/Books/ITM/errata.pdf
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。著者公式ページ、Springerの第2版書誌・章別ページ範囲、著者正誤表の更新日を照合した。本文の主張を使う際は正誤表を併用する。
+- 利用条件: Springer Science+Business Media, LLC © 2011。出版社前付は権利を留保しており、一般的なオープンライセンスは表示されない。文章、証明、図、例、演習を再利用せず、定義・定理の事実確認に限定する。
+- 使用箇所: `book/17-距離・位相・多様体.md`
+- 確認した主張・箇所: Ch.1（pp.1--17）の多様体の非形式的導入、Ch.2（pp.19--48）の位相空間、Hausdorff性、基底・可算性、多様体、Ch.3（pp.49--84）の部分・積・商・貼り合わせ、Ch.4（pp.85--126）の連結性・コンパクト性・局所コンパクト性・パラコンパクト性、Ch.7（pp.183--216）のホモトピーと基本群、Ch.8（pp.217--231）の円周、Ch.10（pp.251--275）のSeifert--van Kampen、Ch.11（pp.277--305）の被覆写像を確認対象とした。
+- 確認者メモ: 第17章の位相多様体は、Hausdorff、第二可算、局所Euclid的という規約を採用する。正式な定義、定理の仮定、ページを出版社版と正誤表で照合し、本文の文章・証明・図・例・問題・TeXは利用しない。
+
+#### SRC-HATCHER-2002-ALGEBRAIC-TOPOLOGY
+
+- 種別: 大学教科書・著者公式公開版
+- 書誌情報: Allen Hatcher, *Algebraic Topology*, Cambridge University Press
+- 版・更新日: 著者公式ページは2002年刊と記載する。2015年以後の改訂・訂正を含む電子版を2026-07-18に確認。
+- DOI・恒久識別子: なし。ISBN 0-521-79540-0、著者公式URL、確認日を固定して識別する。
+- 著者公式ページ: https://pi.math.cornell.edu/~hatcher/AT/ATpage.html
+- 最新訂正版PDF: https://pi.math.cornell.edu/~hatcher/AT/ATplain.pdf
+- 累積訂正一覧: https://pi.math.cornell.edu/~hatcher/AT/corrections.html
+- 著作権表示: https://pi.math.cornell.edu/~hatcher/AT/ATcopyright.html
+- 出版社前付: https://assets.cambridge.org/97805217/95401/frontmatter/9780521795401_frontmatter.pdf
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。著者公式ページは、クリック可能目次版には2021年初め以後の少数の訂正が未反映で、目次なし電子版を最新訂正版として維持すると説明するため、`ATplain.pdf` と累積訂正一覧を使用した。
+- 利用条件: Copyright © 2002 Cambridge University Press。著作権表示は非商用の個人利用のための紙または電子の単一コピーを許し、その他の権利を留保する。オンライン公開を翻訳・改変・再配布の許諾とはみなさず、参照・事実照合だけに使用する。
+- 使用箇所: `book/17-距離・位相・多様体.md`
+- 確認した主張・箇所: Ch.0（pp.1--20）のホモトピー、変形収縮、ホモトピー同値、Ch.1（pp.21--96）、特に§1.1（pp.25--39）の道、ホモトピー、基本群、円周の基本群、誘導準同型、§1.2（pp.40--55）のvan Kampen、§1.3（pp.56--82）の被覆空間と持ち上げを確認した。
+- 確認者メモ: Cambridgeの前付は初版刊行を2001年、著者公式ページは刊行を2002年と記載するため、双方の表示を残し、出典IDは著者公式ページと著作権表示の2002年に合わせる。第17章ではループ積のwell-defined性、基点依存性、連続写像の誘導準同型、ホモトピー不変性、円周の基本群と道の持ち上げを独立に照合する。原文、証明表現、図、例、演習、TeXを複製・翻訳・改変利用しない。
 
 ### 分野分類と文献探索
 

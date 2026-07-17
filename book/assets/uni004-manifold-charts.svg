@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">球面を覆う二つの座標近傍と座標変換</title>
+  <desc id="desc">球面S二乗上の青い開集合Uと緑の開集合Vを、それぞれ平面の開集合へ移す二つのチャートを示す。二つの領域が重なる紫色の部分では、平面どうしを結ぶ座標変換psi合成phi逆写像が、同じ球面上の点を別の座標で表す。</desc>
+  <defs>
+    <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#15803d"/>
+    </marker>
+    <marker id="arrowPurple" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#6d28d9"/>
+    </marker>
+    <linearGradient id="sphereFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f9fafb"/>
+      <stop offset="1" stop-color="#e5e7eb"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="680" fill="#ffffff"/>
+  <text x="600" y="43" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="700" fill="#111827">多様体は局所座標を重ねて大域的な空間を作る</text>
+  <text x="600" y="73" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#374151">球面 S² は一枚の平面座標では覆えないが、複数のチャートで記述できる</text>
+
+  <!-- Left chart image -->
+  <rect x="42" y="121" width="315" height="326" rx="20" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+  <text x="199" y="157" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#1e3a8a">平面上の座標 φ(U)</text>
+  <line x1="86" y1="317" x2="318" y2="317" stroke="#6b7280" stroke-width="2"/>
+  <line x1="199" y1="408" x2="199" y2="193" stroke="#6b7280" stroke-width="2"/>
+  <text x="324" y="323" font-family="sans-serif" font-size="16" fill="#374151">u₁</text>
+  <text x="206" y="197" font-family="sans-serif" font-size="16" fill="#374151">u₂</text>
+  <ellipse cx="199" cy="299" rx="91" ry="73" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="3" stroke-dasharray="9 6"/>
+  <ellipse cx="238" cy="299" rx="39" ry="50" fill="#ddd6fe" stroke="#7c3aed" stroke-width="3"/>
+  <circle cx="238" cy="284" r="7" fill="#5b21b6"/>
+  <text x="199" y="428" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#1e40af">破線の内側は ℝ² の開集合</text>
+
+  <!-- Sphere -->
+  <rect x="416" y="103" width="368" height="366" rx="22" fill="#f9fafb" stroke="#9ca3af" stroke-width="2"/>
+  <text x="600" y="139" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="700" fill="#111827">大域的な空間 S²</text>
+  <circle cx="600" cy="298" r="126" fill="url(#sphereFill)" stroke="#4b5563" stroke-width="4"/>
+  <ellipse cx="600" cy="298" rx="126" ry="43" fill="none" stroke="#9ca3af" stroke-width="2" stroke-dasharray="8 6"/>
+  <path d="M600 172 C535 213 535 383 600 424" fill="none" stroke="#d1d5db" stroke-width="2"/>
+  <path d="M600 172 C665 213 665 383 600 424" fill="none" stroke="#d1d5db" stroke-width="2"/>
+  <path d="M493 235 C512 178 576 159 629 185 C668 204 685 245 669 279 C649 320 585 326 537 302 C499 283 481 261 493 235 Z"
+        fill="#93c5fd" fill-opacity="0.75" stroke="#1d4ed8" stroke-width="3"/>
+  <path d="M531 291 C559 258 625 252 669 279 C710 304 714 353 677 389 C638 427 568 426 529 388 C498 358 499 329 531 291 Z"
+        fill="#86efac" fill-opacity="0.72" stroke="#15803d" stroke-width="3"/>
+  <path d="M531 291 C559 258 625 252 669 279 C652 314 588 326 537 302 Z"
+        fill="#c4b5fd" fill-opacity="0.9" stroke="#7c3aed" stroke-width="3"/>
+  <circle cx="605" cy="291" r="7" fill="#5b21b6"/>
+  <text x="521" y="213" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#1e40af">U</text>
+  <text x="695" y="385" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#166534">V</text>
+  <text x="600" y="324" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="700" fill="#5b21b6">U ∩ V</text>
+  <text x="600" y="451" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#374151">U と V は球面上の開集合</text>
+
+  <!-- Right chart image -->
+  <rect x="843" y="121" width="315" height="326" rx="20" fill="#f0fdf4" stroke="#15803d" stroke-width="3"/>
+  <text x="1000" y="157" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#14532d">平面上の座標 ψ(V)</text>
+  <line x1="887" y1="317" x2="1119" y2="317" stroke="#6b7280" stroke-width="2"/>
+  <line x1="1000" y1="408" x2="1000" y2="193" stroke="#6b7280" stroke-width="2"/>
+  <text x="1125" y="323" font-family="sans-serif" font-size="16" fill="#374151">v₁</text>
+  <text x="1007" y="197" font-family="sans-serif" font-size="16" fill="#374151">v₂</text>
+  <ellipse cx="1000" cy="299" rx="91" ry="73" fill="#bbf7d0" stroke="#15803d" stroke-width="3" stroke-dasharray="9 6"/>
+  <ellipse cx="962" cy="299" rx="39" ry="50" fill="#ddd6fe" stroke="#7c3aed" stroke-width="3"/>
+  <circle cx="962" cy="314" r="7" fill="#5b21b6"/>
+  <text x="1000" y="428" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#166534">破線の内側は ℝ² の開集合</text>
+
+  <!-- Chart arrows -->
+  <path d="M489 213 C427 177 384 185 347 223" fill="none" stroke="#1d4ed8" stroke-width="4" marker-end="url(#arrowBlue)"/>
+  <text x="409" y="172" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="700" fill="#1e40af">φ : U → φ(U)</text>
+  <path d="M711 362 C782 393 820 373 853 337" fill="none" stroke="#15803d" stroke-width="4" marker-end="url(#arrowGreen)"/>
+  <text x="795" y="410" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="700" fill="#166534">ψ : V → ψ(V)</text>
+
+  <!-- Transition map -->
+  <rect x="194" y="512" width="812" height="121" rx="20" fill="#f5f3ff" stroke="#7c3aed" stroke-width="3"/>
+  <ellipse cx="306" cy="571" rx="66" ry="31" fill="#ddd6fe" stroke="#7c3aed" stroke-width="3"/>
+  <text x="306" y="577" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#5b21b6">φ(U ∩ V)</text>
+  <line x1="382" y1="571" x2="814" y2="571" stroke="#6d28d9" stroke-width="4" marker-end="url(#arrowPurple)"/>
+  <text x="600" y="551" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#5b21b6">座標変換　ψ ∘ φ⁻¹</text>
+  <text x="600" y="598" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#4c1d95">同じ球面上の点を、u 座標から v 座標へ読み替える同相写像</text>
+  <ellipse cx="894" cy="571" rx="66" ry="31" fill="#ddd6fe" stroke="#7c3aed" stroke-width="3"/>
+  <text x="894" y="577" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#5b21b6">ψ(U ∩ V)</text>
+
+  <text x="600" y="663" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#111827">座標値はチャートに依存するが、球面上の点そのものは変わらない</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">距離から位相とホモトピー型へ情報を忘れる階層</title>
+  <desc id="desc">距離の数値から開球を作り、開集合の族である位相へ進み、さらに道の連続変形だけを見るホモトピー型へ進む流れを示す。下段では、距離に依存する有界性や完備性と、位相で決まるコンパクト性や連結性、ホモトピーで決まる基本群を区別する。</desc>
+  <defs>
+    <marker id="arrowGray" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#374151"/>
+    </marker>
+    <marker id="arrowPurple" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#6d28d9"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="650" fill="#ffffff"/>
+  <text x="600" y="43" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="700" fill="#111827">近さの情報をどこまで残すか</text>
+  <text x="600" y="72" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#374151">右へ進むほど数値を忘れ、より多くの空間を同じとみなす</text>
+
+  <rect x="42" y="112" width="235" height="166" rx="20" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+  <text x="159" y="151" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="700" fill="#1e3a8a">距離 d</text>
+  <text x="159" y="184" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#111827">二点の近さを数で測る</text>
+  <line x1="82" y1="231" x2="236" y2="231" stroke="#1d4ed8" stroke-width="4"/>
+  <circle cx="82" cy="231" r="8" fill="#1d4ed8"/>
+  <circle cx="236" cy="231" r="8" fill="#1d4ed8"/>
+  <text x="159" y="257" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#1e40af">d(x,y) = 数値</text>
+
+  <rect x="337" y="112" width="235" height="166" rx="20" fill="#fffbeb" stroke="#b45309" stroke-width="3"/>
+  <text x="454" y="151" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="700" fill="#78350f">開球</text>
+  <circle cx="454" cy="215" r="43" fill="#fef3c7" stroke="#d97706" stroke-width="3" stroke-dasharray="8 5"/>
+  <circle cx="454" cy="215" r="6" fill="#92400e"/>
+  <text x="454" y="221" dx="14" font-family="sans-serif" font-size="16" fill="#78350f">x</text>
+  <text x="454" y="257" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#78350f">Bᵣ(x)</text>
+
+  <rect x="632" y="112" width="235" height="166" rx="20" fill="#f0fdf4" stroke="#15803d" stroke-width="3"/>
+  <text x="749" y="151" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="700" fill="#14532d">位相 τ</text>
+  <g fill="#bbf7d0" stroke="#16a34a" stroke-width="2">
+    <ellipse cx="714" cy="215" rx="48" ry="30"/>
+    <ellipse cx="770" cy="204" rx="52" ry="34" fill-opacity="0.75"/>
+    <ellipse cx="755" cy="235" rx="67" ry="25" fill-opacity="0.55"/>
+  </g>
+  <text x="749" y="260" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#166534">開集合の族</text>
+
+  <rect x="927" y="112" width="235" height="166" rx="20" fill="#f5f3ff" stroke="#7c3aed" stroke-width="3"/>
+  <text x="1044" y="151" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="700" fill="#5b21b6">ホモトピー型</text>
+  <path d="M978 221 C991 171, 1040 171, 1054 221 C1067 270, 1115 270, 1127 221 C1138 178, 1096 174, 1081 214 C1064 258, 1019 258, 1005 218 C992 181, 967 187, 978 221 Z"
+        fill="none" stroke="#7c3aed" stroke-width="5"/>
+  <text x="1044" y="260" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#5b21b6">道の連続変形を残す</text>
+
+  <line x1="277" y1="195" x2="327" y2="195" stroke="#374151" stroke-width="4" marker-end="url(#arrowGray)"/>
+  <text x="302" y="178" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#374151">作る</text>
+  <line x1="572" y1="195" x2="622" y2="195" stroke="#374151" stroke-width="4" marker-end="url(#arrowGray)"/>
+  <text x="597" y="168" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#374151">半径の値を</text>
+  <text x="597" y="187" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#374151">忘れる</text>
+  <line x1="867" y1="195" x2="917" y2="195" stroke="#6d28d9" stroke-width="4" marker-end="url(#arrowPurple)"/>
+  <text x="892" y="168" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#5b21b6">変形の途中を</text>
+  <text x="892" y="187" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#5b21b6">同一視する</text>
+
+  <rect x="42" y="322" width="350" height="178" rx="18" fill="#fef2f2" stroke="#dc2626" stroke-width="3"/>
+  <text x="217" y="360" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#991b1b">距離に依存する性質</text>
+  <text x="217" y="398" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#111827">直径・有界性・Cauchy列</text>
+  <text x="217" y="430" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#111827">与えた距離での完備性</text>
+  <text x="217" y="462" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#111827">一様連続性</text>
+  <text x="217" y="489" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#7f1d1d">同じ位相でも変わり得る</text>
+
+  <rect x="425" y="322" width="350" height="178" rx="18" fill="#f0fdf4" stroke="#15803d" stroke-width="3"/>
+  <text x="600" y="360" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#14532d">位相で決まる性質</text>
+  <text x="600" y="398" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#111827">連続性・コンパクト性</text>
+  <text x="600" y="430" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#111827">連結性・道連結性</text>
+  <text x="600" y="462" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#111827">分離公理・多様体であること</text>
+  <text x="600" y="489" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#14532d">同相写像で保たれる</text>
+
+  <rect x="808" y="322" width="354" height="178" rx="18" fill="#f5f3ff" stroke="#7c3aed" stroke-width="3"/>
+  <text x="985" y="360" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#5b21b6">ホモトピーで決まる性質</text>
+  <text x="985" y="398" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#111827">可縮性・基本群 π₁</text>
+  <text x="985" y="430" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#111827">穴を測る代数的不変量</text>
+  <text x="985" y="462" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#111827">ホモロジー（後続章）</text>
+  <text x="985" y="489" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#5b21b6">ホモトピー同値で保たれる</text>
+
+  <rect x="174" y="536" width="852" height="82" rx="18" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/>
+  <text x="600" y="570" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#111827">同じ位相、違う距離的性質の例</text>
+  <text x="600" y="600" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#1f2937">ℝ 上の d(x,y)=|x−y| と d_b(x,y)=min{1,|x−y|} は同じ開集合を作るが、有界性は異なる</text>
+</svg>
