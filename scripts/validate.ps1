@@ -365,6 +365,100 @@ function Test-MarkdownTarget {
     }
 }
 
+function Test-MarkdownMathDelimiterSpacing {
+    param(
+        [Parameter(Mandatory = $true)]
+        [AllowEmptyString()]
+        [string]$Line
+    )
+
+    if ([string]::IsNullOrEmpty($Line) -or [regex]::IsMatch($Line, '^(?: {4}|\t)')) {
+        return $false
+    }
+
+    # Markdownのコードスパンだけをマスクする。開始と同じ長さの
+    # バッククォート列がある場合に限ってコードスパンとして扱う。
+    $codeMask = [bool[]]::new($Line.Length)
+    $index = 0
+    while ($index -lt $Line.Length) {
+        if ([int]$Line[$index] -ne 96) {
+            $index++
+            continue
+        }
+
+        $openingLength = 1
+        while (($index + $openingLength) -lt $Line.Length -and [int]$Line[$index + $openingLength] -eq 96) {
+            $openingLength++
+        }
+
+        $closingStart = -1
+        $probe = $index + $openingLength
+        while ($probe -lt $Line.Length) {
+            if ([int]$Line[$probe] -ne 96) {
+                $probe++
+                continue
+            }
+
+            $candidateLength = 1
+            while (($probe + $candidateLength) -lt $Line.Length -and [int]$Line[$probe + $candidateLength] -eq 96) {
+                $candidateLength++
+            }
+            if ($candidateLength -eq $openingLength) {
+                $closingStart = $probe
+                break
+            }
+            $probe += $candidateLength
+        }
+
+        if ($closingStart -lt 0) {
+            $index += $openingLength
+            continue
+        }
+
+        $closingEnd = $closingStart + $openingLength
+        for ($maskIndex = $index; $maskIndex -lt $closingEnd; $maskIndex++) {
+            $codeMask[$maskIndex] = $true
+        }
+        $index = $closingEnd
+    }
+
+    for ($index = 0; $index -lt ($Line.Length - 1); $index++) {
+        if ($codeMask[$index] -or [int]$Line[$index] -ne 0x3002 -or [int]$Line[$index + 1] -ne 36 -or $codeMask[$index + 1]) {
+            continue
+        }
+
+        $openingDollar = $index + 1
+        if (($openingDollar + 1) -lt $Line.Length -and [int]$Line[$openingDollar + 1] -eq 36 -and -not $codeMask[$openingDollar + 1]) {
+            return $true
+        }
+
+        # 単独の$は、同じ行の後ろに未エスケープの閉じ$がある場合だけ
+        # 数式開始記号と判定する。通貨などのリテラルを誤検出しない。
+        for ($probe = $openingDollar + 1; $probe -lt $Line.Length; $probe++) {
+            if ($codeMask[$probe] -or [int]$Line[$probe] -ne 36) {
+                continue
+            }
+            if (($probe + 1) -lt $Line.Length -and [int]$Line[$probe + 1] -eq 36 -and -not $codeMask[$probe + 1]) {
+                $probe++
+                continue
+            }
+            if ($probe -gt 0 -and [int]$Line[$probe - 1] -eq 36 -and -not $codeMask[$probe - 1]) {
+                continue
+            }
+
+            $backslashCount = 0
+            for ($escapeIndex = $probe - 1; $escapeIndex -ge 0 -and [int]$Line[$escapeIndex] -eq 92; $escapeIndex--) {
+                $backslashCount++
+            }
+            if (($backslashCount % 2) -eq 0) {
+                return $true
+            }
+        }
+    }
+
+    return $false
+}
+
 function Test-MarkdownLinks {
     param([Parameter(Mandatory = $true)][System.IO.FileInfo]$File)
 
@@ -433,6 +527,10 @@ foreach ($file in $files) {
         continue
     }
     $lines = [regex]::Split($content, '\r?\n')
+    $isMarkdown = $file.Extension.ToLowerInvariant() -in @('.md', '.markdown', '.mdx')
+    $inMarkdownFence = $false
+    $markdownFenceCharacter = ''
+    $markdownFenceLength = 0
 
     for ($index = 0; $index -lt $lines.Count; $index++) {
         $line = $lines[$index]
@@ -448,9 +546,31 @@ foreach ($file in $files) {
                 break
             }
         }
+
+        if ($isMarkdown) {
+            if ($inMarkdownFence) {
+                $closingFencePattern = '^ {0,3}' + [regex]::Escape($markdownFenceCharacter) + '{' + $markdownFenceLength + ',}[ \t]*$'
+                if ([regex]::IsMatch($line, $closingFencePattern)) {
+                    $inMarkdownFence = $false
+                    $markdownFenceCharacter = ''
+                    $markdownFenceLength = 0
+                }
+                continue
+            }
+
+            $fenceMatch = [regex]::Match($line, '^ {0,3}(?<fence>`{3,}|~{3,})')
+            if ($fenceMatch.Success) {
+                $inMarkdownFence = $true
+                $markdownFenceCharacter = $fenceMatch.Groups['fence'].Value.Substring(0, 1)
+                $markdownFenceLength = $fenceMatch.Groups['fence'].Value.Length
+            }
+            elseif (Test-MarkdownMathDelimiterSpacing -Line $line) {
+                Add-Finding -Severity ERROR -Code 'MATH_DELIMITER_SPACING' -Path $relative -Line $lineNumber -Message '句点の直後に数式開始の$があります。「。 $」のように半角スペースを入れてください。'
+            }
+        }
     }
 
-    if ($file.Extension.ToLowerInvariant() -in @('.md', '.markdown', '.mdx')) {
+    if ($isMarkdown) {
         Test-MarkdownLinks -File $file
     }
 }

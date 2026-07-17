@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+  <title id="title">線形写像の核と像</title>
+  <desc id="desc">三次元の定義域にある一本の核方向が零へ潰れ、残る二方向が二次元の像へ送られる様子を示す概念図。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#374151"/>
+    </marker>
+    <linearGradient id="domain" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dbeafe"/>
+      <stop offset="1" stop-color="#bfdbfe"/>
+    </linearGradient>
+    <linearGradient id="range" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dcfce7"/>
+      <stop offset="1" stop-color="#bbf7d0"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="360" fill="#ffffff"/>
+  <text x="220" y="35" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#111827">定義域 V</text>
+  <text x="740" y="35" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#111827">終域 W</text>
+  <ellipse cx="220" cy="188" rx="172" ry="118" fill="url(#domain)" stroke="#2563eb" stroke-width="3"/>
+  <ellipse cx="740" cy="188" rx="172" ry="118" fill="#f3f4f6" stroke="#6b7280" stroke-width="3"/>
+  <ellipse cx="740" cy="188" rx="112" ry="77" fill="url(#range)" stroke="#16a34a" stroke-width="3"/>
+  <line x1="125" y1="268" x2="315" y2="108" stroke="#dc2626" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="220" cy="188" r="7" fill="#111827"/>
+  <circle cx="740" cy="188" r="7" fill="#111827"/>
+  <path d="M385 160 C480 95, 565 95, 650 152" fill="none" stroke="#374151" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M385 215 C485 280, 565 275, 650 220" fill="none" stroke="#374151" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M300 120 C420 45, 600 55, 730 179" fill="none" stroke="#dc2626" stroke-width="3" stroke-dasharray="10 7" marker-end="url(#arrow)"/>
+  <text x="105" y="305" font-family="sans-serif" font-size="20" fill="#b91c1c">ker T</text>
+  <text x="220" y="333" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#1f2937">同じ像をもつ入力の差は核に入る</text>
+  <text x="740" y="194" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#166534">im T</text>
+  <text x="740" y="333" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#1f2937">実際に到達できる部分空間</text>
+  <text x="490" y="75" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#111827">T</text>
+  <text x="484" y="321" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#374151">核方向は 0 へ送られる</text>
+</svg>

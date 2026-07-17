@@ -316,6 +316,56 @@ DOI・恒久識別子:
 - 確認した主張・箇所: Ch.2 §§2.5--2.8（pp.27--36）の上限・完備性・稠密性、Ch.3 §§3.2--3.9（pp.38--60）の数列・Cauchy列・部分列・Bolzano--Weierstrass、Ch.4 §§4.1--4.9（pp.61--88）の級数判定・絶対／条件収束・並べ替え、Ch.5 §5.3（pp.97--103）のコンパクト性、Ch.6 §§6.1--6.3（pp.111--122）の関数極限、Ch.7 §§7.1--7.7（pp.123--140）の連続性・一様連続・閉区間上の存在定理、Ch.8 §§8.1--8.6（pp.141--158）の微分・平均値・Taylor、Ch.9 §§9.1--9.5（pp.169--181）の関数列、Ch.11 §§11.1--11.7（pp.207--239）のRiemann積分、Ch.12 §§12.1--12.2（pp.243--252）の基本定理を確認した。
 - 確認者メモ: Lebl資料から独立した仮定・反例の照合に限った。一文も引用・翻訳せず、章構成、証明表現、歴史記述、図、表、例、演習、解答を利用していない。権利台帳で制限資料比較を別途記録する。
 
+### 大学線形代数・数値線形代数
+
+#### SRC-AXLER-2026-LADR4E
+
+- 種別: 大学教科書・著者公式公開版
+- 書誌情報: Sheldon Axler, *Linear Algebra Done Right*, fourth edition, Springer
+- 版・更新日: fourth edition、PDF 2026-07-13版、© 2024 Sheldon Axler
+- DOI・恒久識別子: なし。版、PDF更新日、著者公式URLを固定して識別する。
+- 公式ページ: https://linear.axler.net/
+- 固定確認PDF: https://linear.axler.net/LADR4e.pdf
+- 確認日: 2026-07-17
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。著者公式ページで第四版が最新版であること、同ページの正誤表への導線、PDFの日付を確認した。
+- 利用条件: PDFは [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) を明記する。表示・非営利・改変表示等の条件があり、本リポジトリのMIT Licenseとは別に扱う。
+- 使用箇所: `book/15-線形写像と線形代数.md`、`ops/runs/2026-07-17-UNI-002.md`
+- 確認した主張・箇所: Ch.1--3（pp.1--118）のベクトル空間、基底・次元、線形写像、次元定理、行列表示、基底変換、商・双対、Ch.4--5（pp.119--180）の多項式、最小多項式、固有値、対角化条件、Ch.6--7（pp.181--296）の内積、直交化、射影、擬似逆、随伴、スペクトル定理、QR、SVDと低階数近似、Ch.8（pp.297--331）の一般化固有空間とJordan形、Ch.9（pp.332--382）の多重線形性、行列式、テンソル積を確認した。
+- 確認者メモ: 定義、定理の仮定、証明依存、標準形の成立範囲だけを照合した。本文、証明表現、図、表、例題、演習、解答、TeXを複製・翻訳・改変利用せず、第15章は独自の順序、説明、数値例、反例、96問と全解答で構成した。
+
+#### SRC-BOYD-VANDENBERGHE-2018-VMLS
+
+- 種別: 大学教科書・著者公式公開版
+- 書誌情報: Stephen Boyd and Lieven Vandenberghe, *Introduction to Applied Linear Algebra: Vectors, Matrices, and Least Squares*, Cambridge University Press, 2018
+- 版・更新日: 2018年刊。公式ページの生成表示は2026-05-15、PDFに版番号の明示なし。
+- DOI・恒久識別子: なし
+- 公式ページ: https://web.stanford.edu/~boyd/vmls/
+- 確認PDF: https://web.stanford.edu/~boyd/vmls/vmls.pdf
+- 確認日: 2026-07-17
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。著者公式ページ、Cambridge University Press刊行情報、同ページの正誤表への導線を確認した。
+- 利用条件: 公式ページは著作権をCambridge University Pressが保持し、ウェブ公開の継続を許可したと説明する。一般的なオープンライセンスは表示されていないため、権利留保資料として扱う。
+- 使用箇所: `book/15-線形写像と線形代数.md`、`ops/runs/2026-07-17-UNI-002.md`
+- 確認した主張・箇所: Ch.5（特にPDF pp.99--112）のGram--Schmidt法、Ch.10（pp.191--206）のQR分解と丸め誤差への注意、Ch.11 §11.5（pp.222--226）の擬似逆、Ch.12（pp.227--246）の最小二乗、正規方程式、QRによる解法を確認した。
+- 確認者メモ: 応用的な見方と計算法の所在だけを独立照合した。文章、図、数値、表、アルゴリズム記述、例題、演習、解答を利用せず、第15章の最小二乗例と問題は新規作成した。
+
+#### SRC-MIT-OCW-2019-18-335J
+
+- 種別: 大学公開講義資料
+- 書誌情報: Steven G. Johnson, MIT OpenCourseWare 18.335J, *Introduction to Numerical Methods*, Spring 2019
+- 版・更新日: Spring 2019。ページ単位の版番号なし。
+- DOI・恒久識別子: なし
+- 公式シラバス: https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/pages/syllabus/
+- Week 2: https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/pages/week-2/
+- Week 3: https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/pages/week-3/
+- Week 4: https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/pages/week-4/
+- 利用条件URL: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
+- 確認日: 2026-07-17
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。MIT OpenCourseWareの公式講義ページで、担当者、開講期、講義要約を確認した。
+- 利用条件: MIT OpenCourseWareは [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) を表示する。個別に別条件が示された素材はその条件が優先するため、本書では公式ページの講義要約を参照するだけにとどめる。
+- 使用箇所: `book/15-線形写像と線形代数.md`、`ops/runs/2026-07-17-UNI-002.md`
+- 確認した主張・箇所: Week 2 Lecture 3の前進安定性・後退安定性と浮動小数点加算、Week 3 Lectures 7--8のSVD、条件数、QRまたはSVDによる最小二乗、Week 4 Lectures 9--10の正規方程式による条件数の平方、古典Gram--Schmidt法の直交性喪失、修正法、Householder QRの安定性を確認した。
+- 確認者メモ: 数値計算上の注意と用語の使い分けだけを照合した。講義文章、配布PDF、ノートブック、図、問題、解答を転載・翻訳・改変利用していない。
+
 ### 分野分類と文献探索
 
 #### SRC-MSC-2020

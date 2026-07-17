@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" role="img" aria-labelledby="title desc">
+  <title id="title">直交射影としての最小二乗</title>
+  <desc id="desc">ベクトルbを行列Aの像である平面へ直交射影し、射影点A x hatと残差rが直交することを示す。</desc>
+  <defs>
+    <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect width="960" height="390" fill="#ffffff"/>
+  <polygon points="90,295 520,345 850,185 420,135" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+  <text x="690" y="225" font-family="sans-serif" font-size="22" fill="#166534">im A</text>
+  <circle cx="165" cy="305" r="5" fill="#111827"/>
+  <line x1="165" y1="305" x2="540" y2="240" stroke="#2563eb" stroke-width="6" marker-end="url(#arrowBlue)"/>
+  <circle cx="540" cy="240" r="7" fill="#2563eb"/>
+  <line x1="165" y1="305" x2="630" y2="70" stroke="#111827" stroke-width="5"/>
+  <circle cx="630" cy="70" r="8" fill="#111827"/>
+  <line x1="540" y1="240" x2="630" y2="70" stroke="#dc2626" stroke-width="6" marker-end="url(#arrowRed)"/>
+  <path d="M540 240 L572 257 L589 225" fill="none" stroke="#111827" stroke-width="3"/>
+  <text x="345" y="291" font-family="sans-serif" font-size="20" fill="#1d4ed8">A x̂ = P_im A b</text>
+  <text x="650" y="68" font-family="sans-serif" font-size="22" fill="#111827">b</text>
+  <text x="600" y="169" font-family="sans-serif" font-size="20" fill="#b91c1c">r = b − A x̂</text>
+  <rect x="88" y="28" width="366" height="106" rx="12" fill="#f9fafb" stroke="#9ca3af" stroke-width="2"/>
+  <text x="112" y="65" font-family="sans-serif" font-size="20" fill="#111827">r ⟂ im A</text>
+  <text x="112" y="99" font-family="sans-serif" font-size="20" fill="#111827">A* r = 0（正規方程式）</text>
+  <text x="480" y="378" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#374151">像の中で b に最も近い点が最小二乗近似である</text>
+</svg>
