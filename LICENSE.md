@@ -19,20 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-## Third-party materials
-
-The MIT License above applies to original text, diagrams, code, and other
-materials for which this repository's contributors hold the necessary rights.
-It does not replace the terms that apply to separately identified third-party
-materials.
-
-In particular, the portions derived from Mathematics Subject Classification
-2020 are available under
-[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), with
-the attribution and modification notices recorded in
-[RIGHTS.md](RIGHTS.md). Other permission-based materials remain subject to
-their respective terms as recorded there.
-
-Standard license text reference:
-[Open Source Initiative, The MIT License](https://opensource.org/license/mit).

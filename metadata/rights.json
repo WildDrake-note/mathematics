@@ -575,11 +575,11 @@
       "sourceIds": ["SRC-OSI-MIT-LICENSE"],
       "currentPublicationAllowed": true,
       "permissionBasis": "open-license",
-      "noticeMarker": "Open Source Initiative, The MIT License",
+      "noticeMarker": "MIT License",
       "licenseId": "MIT",
       "licenseUrl": "https://opensource.org/license/mit",
       "attributionJa": "Open Source Initiative掲載のThe MIT License",
-      "modificationsJa": "標準本文は言い換えず、年と権利者欄をCopyright 2026 mathematics contributorsとして補った。本文後に第三者素材の個別条件を追記した。",
+      "modificationsJa": "標準本文は言い換えず、年と権利者欄をCopyright 2026 mathematics contributorsとして補った。GitHubのライセンス検出を妨げないようLICENSE.mdは標準本文だけに保ち、第三者素材の個別条件はREADME.mdとRIGHTS.mdに分離した。",
       "scopeOfPermissionJa": "本リポジトリの独自の文章、図、コードその他の対象をMIT Licenseで利用、複製、改変、頒布等できる。別途識別した第三者素材の条件は上書きしない。",
       "nextActionJa": "著作権表示またはライセンス方針を変更するときは、所有者の明示的決定と標準本文との再照合を行う。"
     },
@@ -1035,8 +1035,6 @@
     {"path":"book/92-研究最前線の読み方.md","url":"https://zbmath.org/about/","purposeJa":"zbMATH Open機能説明","sourceIds":["SRC-ZBMATH-OPEN"]},
     {"path":"COVERAGE.md","url":"https://creativecommons.org/licenses/by-nc-sa/4.0/","purposeJa":"MSC2020適応物のライセンス表示","sourceIds":["SRC-MSC-2020"]},
     {"path":"COVERAGE.md","url":"https://msc2020.org/","purposeJa":"MSC2020公式出典","sourceIds":["SRC-MSC-2020"]},
-    {"path":"LICENSE.md","url":"https://creativecommons.org/licenses/by-nc-sa/4.0/","purposeJa":"MSC2020適応物の個別ライセンス","sourceIds":["SRC-MSC-2020"]},
-    {"path":"LICENSE.md","url":"https://opensource.org/license/mit","purposeJa":"MIT License標準本文の公式照合先","sourceIds":["SRC-OSI-MIT-LICENSE"]},
     {"path":"SOURCES.md","url":"https://arxiv.org/archive/math","purposeJa":"arXiv Mathematics公式索引","sourceIds":["SRC-ARXIV-MATH"]},
     {"path":"SOURCES.md","url":"https://cir.nii.ac.jp/","purposeJa":"CiNii Research公式検索先","sourceIds":["SRC-CINII-RESEARCH"]},
     {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-nc-sa/4.0/","purposeJa":"MSC2020およびLebl実解析資料のライセンス条件","sourceIds":["SRC-MSC-2020","SRC-LEBL-2021-BASIC-ANALYSIS-I"]},
@@ -1140,7 +1138,7 @@
     "book/記号と用語.md": "6a85e6e1b83f804f64df5c2c189cb1bce409e39b",
     "CONTRIBUTING.md": "d6981efc9cc9afc63d7ffcca2c51dbcdaebd5a26",
     "COVERAGE.md": "a9122e6e926fa60d1a5651780d702e4d619038ce",
-    "LICENSE.md": "b180d8f0c701662214d10a939aee496b6420466b",
+    "LICENSE.md": "e07a7a6f8641be30614b72f3bbfb3d662e337e32",
     "metadata/coverage.json": "b1109e2588ea8fd5a63411900cab126cff1b4323",
     "metadata/dependencies.json": "0a25b783a5e7e098f1734559543a6ce84ce40b97",
     "metadata/notation.json": "3d75330327fd475bb9405ed09e9b758c8b26eae2",
@@ -1159,7 +1157,7 @@
     "ops/runs/2026-07-16-HIGH-004.md": "cbbd5cac2674e31c74fa6e30dd1cec3e38f2a5f3",
     "ops/runs/2026-07-16-HIGH-005.md": "a6002836fbbb36f20b7d2a198010a8200e414fce",
     "ops/runs/2026-07-16-HIGH-007.md": "8598e2e0a75c2b03d2bb8273a750a4be8bd95308",
-    "ops/runs/2026-07-16-UNI-001.md": "97292f068c457e9472618eb6cc6a3b513829e33f",
+    "ops/runs/2026-07-16-UNI-001.md": "4d3e3d89c1b71b314e68e91bcdc878433a1fa7b9",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
     "README.md": "9ca7655d53f07fa6a805e8e0ee58d08eb99ae8ae",
     "ROADMAP.md": "db4ba54e93449e7a8dcaacd9a9be095914f9cabf",
@@ -1167,8 +1165,8 @@
     "scripts/validate_coverage.ps1": "8bc7200989fe3c57d3f262dee614907141d74687",
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
     "scripts/validate_notation.ps1": "560d589a97b2261549d1503093742f54e05a02dd",
-    "scripts/validate_rights.ps1": "e4fd3d837c4c5b3d636527abf484bb177d90b8cf",
-    "SOURCES.md": "097cf415575b131a6ccbc2a4103068273347e65c"
+    "scripts/validate_rights.ps1": "c897cce7e0d6794ede557cdbc8ae23aa0a3c1445",
+    "SOURCES.md": "e99c34e00b11c8ba9af37775db852da7d866ee8b"
   },
   "unresolvedCandidates": []
 }

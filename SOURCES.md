@@ -283,7 +283,7 @@ DOI・恒久識別子:
 - 用途: `LICENSE.md` に収録するMIT License標準本文とSPDX識別子の照合
 - 使用箇所: `LICENSE.md`、`CONTRIBUTING.md`、`metadata/rights.json`
 - 確認した事項: OSI承認ライセンスであること、SPDX短縮識別子がMITであること、標準本文、著作権年・権利者欄をプロジェクトに合わせて補う形式であること。OSIは掲載する各ライセンス本文の著者ではないことも同ページの注記で確認した。
-- 本リポジトリでの利用: OSI掲載本文の著作権年・権利者欄を `Copyright 2026 mathematics contributors` として収録する。本文を独自に言い換えず、第三者素材の個別条件は標準本文の後で明確に分離する。
+- 本リポジトリでの利用: OSI掲載本文の著作権年・権利者欄を `Copyright 2026 mathematics contributors` として収録する。本文を独自に言い換えず、`LICENSE.md` は標準本文だけに保つ。第三者素材の個別条件は `README.md` と `RIGHTS.md` に分離する。
 
 ### 大学実解析
 

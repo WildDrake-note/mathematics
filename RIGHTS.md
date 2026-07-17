@@ -31,7 +31,7 @@
 | 追跡バイナリ素材 | 21 |
 | 自作Mermaid図 | 1 |
 | Markdown画像参照 | 21 |
-| 外部URL参照の個別確認 | 61 |
+| 外部URL参照の個別確認 | 59 |
 
 ## 来歴と制限資料の確認
 
@@ -153,7 +153,7 @@
 | USE-MSC-COVERAGE-JSON | [metadata/coverage.json](metadata/coverage.json) | mscCoverageの2桁コード、分類名の日本語要約、配列 | 利用許諾済み | SRC-MSC-2020 | [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) | 2桁分類名を日本語で要約し、本書の成熟度・章・バックログ情報を付加した。 | MSC由来フィールドを同ライセンスの区画として維持する。 |
 | USE-MSC-COVERAGE-MD | [COVERAGE.md](COVERAGE.md) | 生成ブロック中のMSC2020大分類表 | 利用許諾済み | SRC-MSC-2020 | [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) | 正本JSONから日本語要約、成熟度、章対応、残作業を含む表へ生成した。 | MSC由来表を同ライセンスの区画として維持する。 |
 | USE-MSC-COVERAGE-VALIDATOR | [scripts/validate_coverage.ps1](scripts/validate_coverage.ps1) | expectedMscCodesとMSC件数・同一性の検証データ | 利用許諾済み | SRC-MSC-2020 | [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) | 2桁コードを検証用の定数列と整合条件へ変換した。 | MSC由来検証データを同ライセンスの区画として維持する。 |
-| USE-OSI-MIT-LICENSE | [LICENSE.md](LICENSE.md) | 冒頭のMIT License標準本文から免責条項まで | 利用許諾済み | SRC-OSI-MIT-LICENSE | [MIT](https://opensource.org/license/mit) | 標準本文は言い換えず、年と権利者欄をCopyright 2026 mathematics contributorsとして補った。本文後に第三者素材の個別条件を追記した。 | 著作権表示またはライセンス方針を変更するときは、所有者の明示的決定と標準本文との再照合を行う。 |
+| USE-OSI-MIT-LICENSE | [LICENSE.md](LICENSE.md) | 冒頭のMIT License標準本文から免責条項まで | 利用許諾済み | SRC-OSI-MIT-LICENSE | [MIT](https://opensource.org/license/mit) | 標準本文は言い換えず、年と権利者欄をCopyright 2026 mathematics contributorsとして補った。GitHubのライセンス検出を妨げないようLICENSE.mdは標準本文だけに保ち、第三者素材の個別条件はREADME.mdとRIGHTS.mdに分離した。 | 著作権表示またはライセンス方針を変更するときは、所有者の明示的決定と標準本文との再照合を行う。 |
 
 帰属表示と適用範囲:
 

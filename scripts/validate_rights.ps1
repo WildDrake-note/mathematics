@@ -1145,14 +1145,7 @@ if ($null -ne $backlogText) {
 $licenseText = Read-Utf8 -Path $licensePath -DisplayPath 'LICENSE.md'
 if ($null -ne $licenseText) {
     $normalizedLicense = $licenseText -replace '\r\n?', $lf
-    $thirdPartyMarker = $lf + '## Third-party materials'
-    $thirdPartyIndex = $normalizedLicense.IndexOf($thirdPartyMarker, [StringComparison]::Ordinal)
-    if ($thirdPartyIndex -lt 0) {
-        Add-Error 'LICENSE.mdに第三者素材の分離区画がありません。'
-    }
-    else {
-        $actualMitBlock = $normalizedLicense.Substring(0, $thirdPartyIndex)
-        $expectedMitBlock = @'
+    $expectedMitBlock = @'
 MIT License
 
 Copyright 2026 mathematics contributors
@@ -1175,18 +1168,8 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 '@
-        if ($actualMitBlock -cne ($expectedMitBlock + $lf)) {
-            Add-Error 'LICENSE.mdのMIT標準本文が、年・権利者欄を補った固定期待値と一致しません。'
-        }
-    }
-    $requiredThirdPartyFragments = @(
-        '## Third-party materials',
-        'Open Source Initiative, The MIT License'
-    )
-    foreach ($fragment in $requiredThirdPartyFragments) {
-        if (-not $licenseText.Contains($fragment)) {
-            Add-Error ('LICENSE.mdに第三者素材の分離または照合先の表示が不足しています: ' + $fragment)
-        }
+    if ($normalizedLicense -cne ($expectedMitBlock + $lf)) {
+        Add-Error 'LICENSE.mdは、年・権利者欄を補ったMIT標準本文だけでなければなりません。'
     }
 }
 
