@@ -21,8 +21,8 @@
 
 | 項目 | 件数 |
 |---|---:|
-| 監査対象ファイル | 101 |
-| 自作を既定とするファイル | 101 |
+| 監査対象ファイル | 102 |
+| 自作を既定とするファイル | 102 |
 | 利用許諾済みの埋込区画 | 8 |
 | 適法な引用区画 | 0 |
 | 要確認候補 | 0 |
@@ -31,7 +31,7 @@
 | 追跡バイナリ素材 | 30 |
 | 自作Mermaid図 | 1 |
 | Markdown画像参照 | 30 |
-| 外部URL参照の個別確認 | 109 |
+| 外部URL参照の個別確認 | 112 |
 
 ## 来歴と制限資料の確認
 
@@ -158,6 +158,7 @@
 | [ops/runs/2026-07-16-UNI-001.md](ops/runs/2026-07-16-UNI-001.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-17-UNI-002.md](ops/runs/2026-07-17-UNI-002.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-18-UNI-003.md](ops/runs/2026-07-18-UNI-003.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [ops/runs/2026-07-18-UNI-004.md](ops/runs/2026-07-18-UNI-004.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [README.md](README.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [RIGHTS.md](RIGHTS.md) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2026-WEB-TERMS |  | generated-ledger |
 | [ROADMAP.md](ROADMAP.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
