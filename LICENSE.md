@@ -1,13 +1,38 @@
-# ライセンスは未決定です
+MIT License
 
-このリポジトリの文章、図、コードに適用するライセンスは、初版では確定していません。権利者の明示的な許可がない限り、法令で認められる範囲を超えて再利用しないでください。
+Copyright 2026 mathematics contributors
 
-将来の候補は、本文と図に Creative Commons Attribution-ShareAlike 4.0 International、検証用コードに MIT License を適用する二本立てです。採用前に、引用資料との整合性、図版の権利、貢献者の同意方法を Issue で確認します。
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-本文へ追加する内容は、執筆者自身の表現、パブリックドメイン資料、または互換性を確認できた資料に限ります。出典を示すことと、複製の許可があることは別問題です。
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-## 第三者素材の個別条件
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 
-全体ライセンスが未決定でも、第三者素材の条件は独立して適用されます。MSC2020に由来する分類コード・分類名の日本語要約・配列を含む区画は、Mathematical ReviewsとzbMATHの編集グループが共同刊行した Mathematics Subject Classification 2020 の翻訳・短縮・再編を含む適応物です。この区画は [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) に従い、非営利・表示・継承の条件で提供します。将来このリポジトリ本体へ選ぶライセンスは、この第三者素材区画の条件を上書きしません。
+## Third-party materials
 
-対象ファイルと区画、出典、改変内容、公開可否は [metadata/rights.json](metadata/rights.json) を機械可読な正本とし、生成される [RIGHTS.md](RIGHTS.md) で確認できます。要確認素材の本体はGitへ追加しません。
+The MIT License above applies to original text, diagrams, code, and other
+materials for which this repository's contributors hold the necessary rights.
+It does not replace the terms that apply to separately identified third-party
+materials.
+
+In particular, the portions derived from Mathematics Subject Classification
+2020 are available under
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), with
+the attribution and modification notices recorded in
+[RIGHTS.md](RIGHTS.md). Other permission-based materials remain subject to
+their respective terms as recorded there.
+
+Standard license text reference:
+[Open Source Initiative, The MIT License](https://opensource.org/license/mit).

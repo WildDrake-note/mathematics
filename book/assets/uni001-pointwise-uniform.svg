@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="convergence-title convergence-desc">
+  <title id="convergence-title">関数列xのn乗の各点収束と非一様収束</title>
+  <desc id="convergence-desc">区間0以上1以下でf_n(x)=xのn乗を考える。左図は各xが1未満なら値が0へ近づき、x=1では常に1であるため、極限関数が端点で跳ぶことを示す。右図は任意のnについてx_n=(3/4)の1/n乗を選ぶと誤差が3/4のままであり、誤差の上限が1なので一様収束しないことを示す。</desc>
+  <defs>
+    <marker id="convergence-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#475569"/>
+    </marker>
+    <style>
+      .panel { fill:#f8fafc; stroke:#94a3b8; stroke-width:1.5; }
+      .axis { stroke:#334155; stroke-width:2; marker-end:url(#convergence-arrow); }
+      .grid { stroke:#e2e8f0; stroke-width:1; }
+      .fn1 { fill:none; stroke:#94a3b8; stroke-width:2.5; }
+      .fn4 { fill:none; stroke:#2563eb; stroke-width:3; }
+      .fn12 { fill:none; stroke:#7c3aed; stroke-width:3.5; }
+      .limit-line { fill:none; stroke:#0f766e; stroke-width:4; stroke-dasharray:8 5; }
+      .epsilon { fill:#fef3c7; stroke:#d97706; stroke-width:1.5; }
+      .witness { stroke:#be123c; stroke-width:2; stroke-dasharray:6 5; }
+      .heading { fill:#0f172a; font:700 22px system-ui, sans-serif; }
+      .label { fill:#0f172a; font:700 18px system-ui, sans-serif; }
+      .text { fill:#334155; font:16px system-ui, sans-serif; }
+      .small { fill:#475569; font:14px system-ui, sans-serif; }
+      .formula { fill:#0f172a; font:700 17px system-ui, sans-serif; }
+      .compact { fill:#0f172a; font:700 14px system-ui, sans-serif; }
+      .blue { fill:#2563eb; }
+      .violet { fill:#7c3aed; }
+      .red { fill:#be123c; }
+    </style>
+  </defs>
+
+  <rect width="960" height="540" fill="#ffffff"/>
+  <text class="heading" x="36" y="38">fₙ(x) = xⁿ：点ごとの収束は、一様収束とは限らない</text>
+
+  <rect class="panel" x="24" y="60" width="444" height="445" rx="14"/>
+  <text class="label" x="46" y="91">各点収束：x を先に固定する</text>
+  <text class="small" x="46" y="116">0 ≤ x &lt; 1 なら xⁿ → 0、x = 1 なら xⁿ = 1</text>
+
+  <g aria-hidden="true">
+    <line class="grid" x1="76" y1="184" x2="432" y2="184"/>
+    <line class="grid" x1="76" y1="252" x2="432" y2="252"/>
+    <line class="grid" x1="76" y1="320" x2="432" y2="320"/>
+    <line class="grid" x1="165" y1="139" x2="165" y2="390"/>
+    <line class="grid" x1="254" y1="139" x2="254" y2="390"/>
+    <line class="grid" x1="343" y1="139" x2="343" y2="390"/>
+  </g>
+  <line class="axis" x1="76" y1="388" x2="443" y2="388"/>
+  <line class="axis" x1="76" y1="398" x2="76" y2="130"/>
+  <text class="small" x="438" y="411">x</text>
+  <text class="small" x="59" y="139">y</text>
+  <text class="small" x="68" y="410">0</text>
+  <text class="small" x="424" y="410">1</text>
+  <text class="small" x="54" y="147">1</text>
+
+  <path class="fn1" d="M76 388 L432 139"/>
+  <polyline class="fn4" points="76,388 120,388 165,387 209,382 254,372 298,348 343,309 387,241 432,139"/>
+  <polyline class="fn12" points="76,388 120,388 165,388 209,388 254,388 298,387 343,380 365,367 387,338 410,273 432,139"/>
+  <path class="limit-line" d="M76 388 H426 M432 139 v1"/>
+  <circle cx="432" cy="139" r="6" fill="#0f766e"/>
+  <circle cx="432" cy="388" r="6" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+
+  <rect x="92" y="153" width="126" height="78" rx="8" fill="#ffffff" fill-opacity=".92" stroke="#cbd5e1"/>
+  <line x1="106" y1="175" x2="138" y2="175" class="fn1"/>
+  <text class="small" x="147" y="180">n = 1</text>
+  <line x1="106" y1="197" x2="138" y2="197" class="fn4"/>
+  <text class="small" x="147" y="202">n = 4</text>
+  <line x1="106" y1="219" x2="138" y2="219" class="fn12"/>
+  <text class="small" x="147" y="224">n = 12</text>
+  <text class="formula" x="93" y="445">f(x) = 0（x &lt; 1）,  f(1) = 1</text>
+  <text class="small" x="93" y="472">極限関数は x = 1 で不連続</text>
+
+  <rect class="panel" x="492" y="60" width="444" height="445" rx="14"/>
+  <text class="label" x="514" y="91">一様収束でない：x が n とともに動く</text>
+  <text class="small" x="514" y="116">端点のすぐ左に、高さの消えない部分が残る</text>
+
+  <rect class="epsilon" x="540" y="177" width="350" height="110" rx="8" opacity=".58"/>
+  <line class="axis" x1="540" y1="388" x2="900" y2="388"/>
+  <line class="axis" x1="540" y1="398" x2="540" y2="130"/>
+  <text class="small" x="895" y="411">x</text>
+  <text class="small" x="523" y="139">y</text>
+  <text class="small" x="532" y="410">0</text>
+  <text class="small" x="882" y="410">1</text>
+  <text class="small" x="518" y="147">1</text>
+  <text class="small" x="503" y="270">1/2</text>
+
+  <polyline class="fn4" points="540,388 584,388 628,387 672,382 716,372 760,348 804,309 848,241 890,139"/>
+  <polyline class="fn12" points="540,388 584,388 628,388 672,388 716,388 760,387 804,380 826,366 848,334 870,265 882,201 890,139"/>
+  <text class="small blue" x="776" y="302">n = 4</text>
+  <text class="small violet" x="764" y="372">n = 12</text>
+  <line class="witness" x1="882" y1="201" x2="882" y2="388"/>
+  <line class="witness" x1="540" y1="201" x2="882" y2="201"/>
+  <circle cx="882" cy="201" r="6" fill="#be123c"/>
+  <text class="small red" x="802" y="190">(x₁₂, 3/4)</text>
+  <text class="small red" x="861" y="411">x₁₂</text>
+
+  <rect x="516" y="425" width="396" height="62" rx="9" fill="#ffffff" stroke="#cbd5e1"/>
+  <text class="compact" x="532" y="450">xₙ = (3/4)¹⁄ⁿ &lt; 1,　|fₙ(xₙ) − f(xₙ)| = 3/4</text>
+  <text class="text" x="532" y="476">実際、sup₀≤x≤1 |fₙ(x) − f(x)| = 1（各 n）</text>
+</svg>

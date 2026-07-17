@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="completeness-title completeness-desc">
+  <title id="completeness-title">上限性質から区間縮小と収束へ</title>
+  <desc id="completeness-desc">実数の上限性質を出発点に、閉区間を二分して必要な側を選び、入れ子になった閉区間の長さを0へ近づける流れを示す。下段では4本の閉区間が共通点xへ縮み、区間の共通部分がxただ1点になる様子を描く。</desc>
+  <defs>
+    <marker id="completeness-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L9,5 L0,10 Z" fill="#475569"/>
+    </marker>
+    <style>
+      .card { fill:#f8fafc; stroke:#94a3b8; stroke-width:1.5; }
+      .card-a { fill:#ecfeff; stroke:#0f766e; stroke-width:2; }
+      .card-b { fill:#eff6ff; stroke:#2563eb; stroke-width:2; }
+      .card-c { fill:#f5f3ff; stroke:#7c3aed; stroke-width:2; }
+      .flow { fill:none; stroke:#475569; stroke-width:2.5; marker-end:url(#completeness-arrow); }
+      .axis { stroke:#334155; stroke-width:2; }
+      .limit { stroke:#be123c; stroke-width:2.5; stroke-dasharray:7 5; }
+      .interval-0 { stroke:#0f766e; stroke-width:10; stroke-linecap:round; }
+      .interval-1 { stroke:#2563eb; stroke-width:10; stroke-linecap:round; }
+      .interval-2 { stroke:#7c3aed; stroke-width:10; stroke-linecap:round; }
+      .interval-3 { stroke:#d97706; stroke-width:10; stroke-linecap:round; }
+      .endpoint { stroke:#0f172a; stroke-width:2; }
+      .heading { fill:#0f172a; font:700 22px system-ui, sans-serif; }
+      .label { fill:#0f172a; font:700 18px system-ui, sans-serif; }
+      .text { fill:#334155; font:16px system-ui, sans-serif; }
+      .small { fill:#475569; font:14px system-ui, sans-serif; }
+      .formula { fill:#0f172a; font:700 17px system-ui, sans-serif; }
+      .accent { fill:#be123c; }
+    </style>
+  </defs>
+
+  <rect width="960" height="540" fill="#ffffff"/>
+  <text class="heading" x="36" y="38">完備性が「近づく列に行き先がある」ことを支える</text>
+
+  <rect class="card-a" x="36" y="62" width="248" height="108" rx="12"/>
+  <text class="label" x="56" y="91">① 上限性質</text>
+  <text class="text" x="56" y="119">空でなく上に有界な A ⊂ ℝ は</text>
+  <text class="formula" x="56" y="149">α = sup A ∈ ℝ</text>
+
+  <path class="flow" d="M292 116 H349"/>
+
+  <rect class="card-b" x="358" y="62" width="248" height="108" rx="12"/>
+  <text class="label" x="378" y="91">② 区間を縮める</text>
+  <text class="text" x="378" y="119">閉区間を二分し、条件を保つ側へ</text>
+  <text class="formula" x="378" y="149">I₀ ⊃ I₁ ⊃ I₂ ⊃ ⋯</text>
+
+  <path class="flow" d="M614 116 H671"/>
+
+  <rect class="card-c" x="680" y="62" width="244" height="108" rx="12"/>
+  <text class="label" x="700" y="91">③ ただ1点へ収束</text>
+  <text class="text" x="700" y="119">各 Iₙ は空でない閉区間</text>
+  <text class="formula" x="700" y="149">|Iₙ| → 0 ⇒ ⋂ Iₙ = {x}</text>
+
+  <rect class="card" x="36" y="195" width="888" height="310" rx="14"/>
+  <text class="label" x="60" y="228">入れ子になった閉区間</text>
+  <text class="small" x="677" y="228">包含と長さ→0の両方が必要</text>
+
+  <line class="axis" x1="112" y1="453" x2="866" y2="453"/>
+  <path d="M866 453 l-13 -7 v14 z" fill="#334155"/>
+  <text class="small" x="874" y="459">ℝ</text>
+
+  <line class="limit" x1="493" y1="246" x2="493" y2="470"/>
+  <circle cx="493" cy="453" r="7" fill="#be123c"/>
+  <text class="label accent" x="503" y="271">共通点 x</text>
+
+  <text class="formula" x="62" y="285">I₀</text>
+  <line class="interval-0" x1="132" y1="280" x2="852" y2="280"/>
+  <line class="endpoint" x1="132" y1="266" x2="132" y2="294"/>
+  <line class="endpoint" x1="852" y1="266" x2="852" y2="294"/>
+  <text class="small" x="121" y="311">a₀</text>
+  <text class="small" x="842" y="311">b₀</text>
+
+  <text class="formula" x="62" y="335">I₁</text>
+  <line class="interval-1" x1="244" y1="330" x2="714" y2="330"/>
+  <line class="endpoint" x1="244" y1="316" x2="244" y2="344"/>
+  <line class="endpoint" x1="714" y1="316" x2="714" y2="344"/>
+  <text class="small" x="233" y="361">a₁</text>
+  <text class="small" x="704" y="361">b₁</text>
+
+  <text class="formula" x="62" y="385">I₂</text>
+  <line class="interval-2" x1="348" y1="380" x2="618" y2="380"/>
+  <line class="endpoint" x1="348" y1="366" x2="348" y2="394"/>
+  <line class="endpoint" x1="618" y1="366" x2="618" y2="394"/>
+  <text class="small" x="337" y="411">a₂</text>
+  <text class="small" x="608" y="411">b₂</text>
+
+  <text class="formula" x="62" y="435">I₃</text>
+  <line class="interval-3" x1="425" y1="430" x2="552" y2="430"/>
+  <line class="endpoint" x1="425" y1="416" x2="425" y2="444"/>
+  <line class="endpoint" x1="552" y1="416" x2="552" y2="444"/>
+  <text class="small" x="414" y="472">a₃</text>
+  <text class="small" x="542" y="472">b₃</text>
+
+  <rect x="676" y="374" width="218" height="94" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text class="text" x="694" y="403">aₙ ≤ x ≤ bₙ</text>
+  <text class="text" x="694" y="430">bₙ − aₙ → 0</text>
+  <text class="formula" x="694" y="457">aₙ → x,  bₙ → x</text>
+</svg>

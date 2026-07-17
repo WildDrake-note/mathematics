@@ -22,6 +22,10 @@ $manifestPath = Join-Path $root 'metadata\rights.json'
 $ledgerPath = Join-Path $root 'RIGHTS.md'
 $sourcesPath = Join-Path $root 'SOURCES.md'
 $backlogPath = Join-Path $root 'BACKLOG.md'
+$licensePath = Join-Path $root 'LICENSE.md'
+$readmePath = Join-Path $root 'README.md'
+$contributingPath = Join-Path $root 'CONTRIBUTING.md'
+$pullRequestTemplatePath = Join-Path $root '.github\pull_request_template.md'
 $gitignorePath = Join-Path $root '.gitignore'
 $strictUtf8 = New-Object System.Text.UTF8Encoding($false, $true)
 $utf8NoBom = New-Object System.Text.UTF8Encoding($false)
@@ -282,8 +286,8 @@ Stop-OnErrors
 if ($publication.allTrackedFilesPublic -ne $true -or $publication.unresolvedTrackedPolicy -cne 'forbid') {
     Add-Error '全追跡ファイルを公開対象とし、要確認素材の追跡を禁止しなければなりません。'
 }
-if ($publication.outboundLicense -cne 'undecided' -or $publication.licenseTaskId -cne 'LEGAL-001') {
-    Add-Error '全体ライセンスはundecidedのままLEGAL-001で追跡しなければなりません。'
+if ($publication.outboundLicense -cne 'MIT' -or $publication.licenseTaskId -cne 'LEGAL-001') {
+    Add-Error '独自部分の全体ライセンスはMITで、決定記録はLEGAL-001でなければなりません。'
 }
 if ($publication.quarantineRoot -cne 'quarantine/' -or $publication.quarantineGitignoreRule -cne '/quarantine/') {
     Add-Error 'quarantineの規約が正本と一致しません。'
@@ -1130,12 +1134,83 @@ foreach ($path in $publicFiles) {
 
 $backlogText = Read-Utf8 -Path $backlogPath -DisplayPath 'BACKLOG.md'
 if ($null -ne $backlogText) {
-    if (-not [regex]::IsMatch($backlogText, '(?m)^- \[ \] \[P0\]\[R005\]\[LEGAL-001\]')) {
-        Add-Error 'LEGAL-001は未完了のまま追跡されなければなりません。'
+    if (-not [regex]::IsMatch($backlogText, '(?m)^- \[x\] \[P0\]\[R005\]\[LEGAL-001\]')) {
+        Add-Error 'LEGAL-001は完了済みとして追跡されなければなりません。'
     }
-    if (-not [regex]::IsMatch($backlogText, '(?s)\[LEGAL-001\].*?- 状態: blocked')) {
-        Add-Error 'LEGAL-001はblockedでなければなりません。'
+    if (-not [regex]::IsMatch($backlogText, '(?m)^- \[x\] \[P0\]\[R005\]\[LEGAL-001\][^\r\n]*\r?\n  - 状態: done\r?$')) {
+        Add-Error 'LEGAL-001はdoneでなければなりません。'
     }
+}
+
+$licenseText = Read-Utf8 -Path $licensePath -DisplayPath 'LICENSE.md'
+if ($null -ne $licenseText) {
+    $normalizedLicense = $licenseText -replace '\r\n?', $lf
+    $thirdPartyMarker = $lf + '## Third-party materials'
+    $thirdPartyIndex = $normalizedLicense.IndexOf($thirdPartyMarker, [StringComparison]::Ordinal)
+    if ($thirdPartyIndex -lt 0) {
+        Add-Error 'LICENSE.mdに第三者素材の分離区画がありません。'
+    }
+    else {
+        $actualMitBlock = $normalizedLicense.Substring(0, $thirdPartyIndex)
+        $expectedMitBlock = @'
+MIT License
+
+Copyright 2026 mathematics contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+'@
+        if ($actualMitBlock -cne ($expectedMitBlock + $lf)) {
+            Add-Error 'LICENSE.mdのMIT標準本文が、年・権利者欄を補った固定期待値と一致しません。'
+        }
+    }
+    $requiredThirdPartyFragments = @(
+        '## Third-party materials',
+        'Open Source Initiative, The MIT License'
+    )
+    foreach ($fragment in $requiredThirdPartyFragments) {
+        if (-not $licenseText.Contains($fragment)) {
+            Add-Error ('LICENSE.mdに第三者素材の分離または照合先の表示が不足しています: ' + $fragment)
+        }
+    }
+}
+
+$readmeText = Read-Utf8 -Path $readmePath -DisplayPath 'README.md'
+if ($null -ne $readmeText) {
+    foreach ($fragment in @('[MIT License](LICENSE.md)', '第三者素材', '[RIGHTS.md](RIGHTS.md)')) {
+        if (-not $readmeText.Contains($fragment)) {
+            Add-Error ('README.mdにライセンス範囲または第三者素材の案内が不足しています: ' + $fragment)
+        }
+    }
+}
+
+$contributingText = Read-Utf8 -Path $contributingPath -DisplayPath 'CONTRIBUTING.md'
+if ($null -ne $contributingText) {
+    foreach ($fragment in @('## 貢献時のライセンス同意', '貢献を提出する権利を持つことを表明', '当該貢献を本リポジトリの [MIT License](LICENSE.md) の下で提供することに同意', '第三者素材を含める必要がある場合')) {
+        if (-not $contributingText.Contains($fragment)) {
+            Add-Error ('CONTRIBUTING.mdに貢献時の権利表明、MIT同意、または第三者素材の分離方針が不足しています: ' + $fragment)
+        }
+    }
+}
+
+$pullRequestTemplateText = Read-Utf8 -Path $pullRequestTemplatePath -DisplayPath '.github/pull_request_template.md'
+if ($null -ne $pullRequestTemplateText -and -not $pullRequestTemplateText.Contains('独自の貢献はMIT Licenseで提供でき、第三者素材があれば個別条件と適用範囲を登録した。')) {
+    Add-Error '.github/pull_request_template.mdにMIT提供可否と第三者素材登録の確認項目がありません。'
 }
 
 $linesOut = New-Object System.Collections.Generic.List[string]
@@ -1146,7 +1221,7 @@ $linesOut = New-Object System.Collections.Generic.List[string]
 [void]$linesOut.Add('')
 [void]$linesOut.Add('全追跡ファイルは公開可能な権利状態として登録されています。要確認素材の本体は0件です。')
 [void]$linesOut.Add('')
-[void]$linesOut.Add('全体ライセンスは未決定であり、LEGAL-001で所有者判断を待っています。第三者素材区画には、全体ライセンスとは別に各ライセンス条件が適用されます。')
+[void]$linesOut.Add('リポジトリの独自部分にはMIT Licenseが適用され、LEGAL-001に所有者の決定を記録しています。第三者素材区画には、MIT Licenseとは別に各ライセンス条件が適用されます。')
 [void]$linesOut.Add('')
 [void]$linesOut.Add('## 集計')
 [void]$linesOut.Add('')
@@ -1266,14 +1341,14 @@ else {
 [void]$linesOut.Add('2. 通常ファイルの内容を変えたら、権利差分を再確認してGit blob OIDを更新する。検証がOIDの自動承認更新を行うことはない。')
 [void]$linesOut.Add('3. permissionには出典、ライセンス、帰属、改変、許諾範囲を記録し、quotationには引用範囲、目的、必要性、出典位置を記録する。')
 [void]$linesOut.Add('4. needs-reviewの素材本体は追跡しない。外部リンクは出典表示であり、複製許諾を意味しない。')
-[void]$linesOut.Add('5. 全体ライセンスの選択はこの台帳では行わず、LEGAL-001で所有者判断を待つ。')
+[void]$linesOut.Add('5. 独自部分はMIT Licenseで提供し、第三者素材の個別条件と適用範囲を分離して維持する。')
 [void]$linesOut.Add('<!-- END GENERATED RIGHTS -->')
 $generatedBlock = $linesOut -join $lf
 
 $preambleLines = @(
     '# 出典・権利状態監査台帳',
     '',
-    'この台帳は、リポジトリ内の本文、図、表、問題、解答、コード、生成物を素材単位で監査し、公開可能性を確認するためのものです。数学的主張の根拠を記録する [SOURCES.md](SOURCES.md) と、リポジトリ全体の将来ライセンスを扱う [LICENSE.md](LICENSE.md) とは役割を分けます。',
+    'この台帳は、リポジトリ内の本文、図、表、問題、解答、コード、生成物を素材単位で監査し、公開可能性を確認するためのものです。数学的主張の根拠を記録する [SOURCES.md](SOURCES.md) と、リポジトリの独自部分に適用するMIT Licenseを収録する [LICENSE.md](LICENSE.md) とは役割を分けます。',
     '',
     '現在の第三者素材区画、出典、適用条件、帰属、改変内容は、下の「第三者素材の許諾・引用区画」に正本から列挙します。',
     '',

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "ledgerPath": "RIGHTS.md",
-  "lastChecked": "2026-07-16",
+  "lastChecked": "2026-07-17",
   "publication": {
     "allTrackedFilesPublic": true,
     "unresolvedTrackedPolicy": "forbid",
-    "outboundLicense": "undecided",
+    "outboundLicense": "MIT",
     "licenseTaskId": "LEGAL-001",
     "quarantineRoot": "quarantine/",
     "quarantineGitignoreRule": "/quarantine/"
@@ -66,6 +66,7 @@
         "ops/runs/2026-07-16-HIGH-004.md",
         "ops/runs/2026-07-16-HIGH-005.md",
         "ops/runs/2026-07-16-HIGH-007.md",
+        "ops/runs/2026-07-16-UNI-001.md",
         "README.md",
         "ROADMAP.md",
         "SOURCES.md"
@@ -73,8 +74,8 @@
       "materialTypes": ["policy", "template", "project-metadata"],
       "rightsClass": "original",
       "sourceIds": [],
-      "provenanceJa": "プロジェクトの運用・構成・方針として本リポジトリ内で新規作成した。第三者の規約本文やライセンス全文は複製していない。",
-      "nextActionJa": "外部テンプレートを利用する場合は素材単位の記録を追加する。"
+      "provenanceJa": "プロジェクトの運用・構成・方針は本リポジトリ内で新規作成した。LICENSE.mdのMIT標準本文だけは別の許諾利用レコードで区画し、著作権表示をプロジェクト用に補った。",
+      "nextActionJa": "外部テンプレートや別ライセンス素材を利用する場合は素材単位の記録を追加する。"
     },
     {
       "id": "BASE-BOOK-ORIGINAL",
@@ -433,6 +434,33 @@
       "nextActionJa": "章内の点、式、焦点、準線、漸近線、辺集合、行列、描画範囲、ラベルまたは配色を変更するときに本文と同期する。"
     },
     {
+      "id": "BASE-BOOK-REAL-ANALYSIS-UNI001",
+      "paths": [
+        "book/14-実数と一変数解析.md"
+      ],
+      "materialTypes": ["book-text", "proofs", "examples", "problems", "answers", "tables"],
+      "rightsClass": "original",
+      "sourceIds": [
+        "SRC-LEBL-2021-BASIC-ANALYSIS-I",
+        "SRC-HUNTER-2014-INTRO-REAL-ANALYSIS"
+      ],
+      "provenanceJa": "実数の完備性、数列・級数、連続、微分、Riemann積分、関数列の事実関係と定理の仮定を二つの大学実解析資料で照合し、本文、証明表現、例、表、96問、全96解答を本書用に独自作成した。外部資料の文章、証明、例題、問題、解答、図、表、TeXを複製・翻訳・書換えしていない。",
+      "nextActionJa": "定理の仮定、反例、問題または解答を変更するときは、出典確認箇所と独自性レビューを同期する。"
+    },
+    {
+      "id": "BASE-BOOK-UNI001-ASSETS",
+      "paths": [
+        "book/assets/uni001-completeness-intervals.svg",
+        "book/assets/uni001-pointwise-uniform.svg",
+        "book/assets/uni001-darboux-sums.svg"
+      ],
+      "materialTypes": ["svg-diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "第14章の独自説明に合わせ、上限性質から区間縮小へ進む流れ、各点収束と一様収束の差、Darboux下和と上和を示す座標、区間、曲線、長方形、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、素材を利用・トレースしていない。",
+      "nextActionJa": "章内の定義、数式、区間、分割、描画範囲、ラベルまたは配色を変更するときに本文と同期する。"
+    },
+    {
       "id": "BASE-BOOK-FIELD-MAP",
       "paths": [
         "book/91-現代数学の分野地図.md"
@@ -539,6 +567,23 @@
   ],
   "embeddedUses": [
     {
+      "id": "USE-OSI-MIT-LICENSE",
+      "filePath": "LICENSE.md",
+      "locatorJa": "冒頭のMIT License標準本文から免責条項まで",
+      "materialTypes": ["license-text"],
+      "rightsClass": "permission",
+      "sourceIds": ["SRC-OSI-MIT-LICENSE"],
+      "currentPublicationAllowed": true,
+      "permissionBasis": "open-license",
+      "noticeMarker": "Open Source Initiative, The MIT License",
+      "licenseId": "MIT",
+      "licenseUrl": "https://opensource.org/license/mit",
+      "attributionJa": "Open Source Initiative掲載のThe MIT License",
+      "modificationsJa": "標準本文は言い換えず、年と権利者欄をCopyright 2026 mathematics contributorsとして補った。本文後に第三者素材の個別条件を追記した。",
+      "scopeOfPermissionJa": "本リポジトリの独自の文章、図、コードその他の対象をMIT Licenseで利用、複製、改変、頒布等できる。別途識別した第三者素材の条件は上書きしない。",
+      "nextActionJa": "著作権表示またはライセンス方針を変更するときは、所有者の明示的決定と標準本文との再照合を行う。"
+    },
+    {
       "id": "USE-MSC-BOOK-91",
       "filePath": "book/91-現代数学の分野地図.md",
       "locatorJa": "「MSC2020による網羅性の点検」節の2桁コード、領域要約、分類の配列",
@@ -553,7 +598,7 @@
       "attributionJa": "Mathematical Reviews と zbMATH の編集グループが共同刊行した Mathematics Subject Classification 2020",
       "modificationsJa": "2桁分類を本書用にグループ化し、日本語で要約して章の置き場所を追加した。",
       "scopeOfPermissionJa": "非営利目的での複製・翻案・共有。表示と継承条件を守り、追加制限を課さない。",
-      "nextActionJa": "この区画へCC BY-NC-SA 4.0を適用し、将来の本体ライセンスから切り分ける。"
+      "nextActionJa": "この区画へCC BY-NC-SA 4.0を適用し、独自部分のMIT Licenseから切り分ける。"
     },
     {
       "id": "USE-MSC-COVERAGE-JSON",
@@ -683,6 +728,16 @@
       "copiedOrTranslatedExpressionFound": false,
       "findingJa": "項目番号・用語名・概念の所在だけを確認し、定義文の逐語訳・書換え・図の複製はない。本文は測定例から独立に説明している。",
       "reviewedAt": "2026-07-13"
+    },
+    {
+      "id": "RESTRICTED-HUNTER-UNI001-BOOK-14",
+      "filePath": "book/14-実数と一変数解析.md",
+      "sourceIds": ["SRC-HUNTER-2014-INTRO-REAL-ANALYSIS"],
+      "comparedLocationJa": "Hunter『An Introduction to Real Analysis』Ch.2--4、Ch.5 §5.3、Ch.6--9、Ch.11--12と、第14章の完備性・数列・級数・連続・微分・関数列・Riemann積分・基本定理",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "定義と定理の所在、仮定、反例の妥当性だけを照合した。一文も転記・翻訳・書換えせず、章構成、証明表現、歴史記述、図、表、例、96問、全96解答は資料から利用していない。",
+      "reviewedAt": "2026-07-16"
     }
   ],
   "problemSetReview": {
@@ -708,11 +763,12 @@
       "book/11-確率とデータ.md",
       "book/12-極限と微積分.md",
       "book/13-構造と空間.md",
+      "book/14-実数と一変数解析.md",
       "book/90-大学数学への地図.md",
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答は、独自の数値・文脈・証明で作成し、文部科学省資料の例題・問題・証明・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -921,6 +977,33 @@
         "provenanceJa": "第10D章の独自な四頂点五辺の離散グラフに合わせ、頂点、辺、対応する対称隣接行列、強調成分、ラベル、title、descを新規作成し、外部図版・配置・素材・第三者メタデータを利用・トレースしていない。",
         "sourceIds": [],
         "nextActionJa": "頂点順、辺集合、隣接行列、配置、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni001-completeness-intervals.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第14章の上限性質、二分法、区間縮小定理の独自説明に合わせ、上限から閉区間を選び長さを0へ近づける流れと、四本の入れ子区間が一点xへ縮む配置、線、端点、矢印、ラベル、title、descを新規作成した。外部図版・配置・素材・第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "上限性質、区間列、共通点、描画範囲、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni001-pointwise-uniform.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第14章の関数列f_n(x)=x^nの独自説明に合わせ、区間[0,1]での各点極限と端点の跳び、x_n=(3/4)^(1/n)で誤差が残る非一様収束を示す座標、曲線、点、数式、ラベル、title、descを新規作成した。外部図版・座標・配置・素材・第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "関数列、誤差評価、代表点、描画範囲、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni001-darboux-sums.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第14章のDarboux積分の独自説明に合わせ、同じ正の有界関数と分割に対する下限m_i・上限M_iの長方形、下和・上和の比較、座標、曲線、数式、ラベル、title、descを新規作成した。外部図版・座標・配置・素材・第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "関数、分割、下限・上限、長方形、描画範囲、ラベルまたは配色を変更するときに本文と同期する。"
       }
     ],
     "embeddedDiagrams": [
@@ -953,9 +1036,11 @@
     {"path":"COVERAGE.md","url":"https://creativecommons.org/licenses/by-nc-sa/4.0/","purposeJa":"MSC2020適応物のライセンス表示","sourceIds":["SRC-MSC-2020"]},
     {"path":"COVERAGE.md","url":"https://msc2020.org/","purposeJa":"MSC2020公式出典","sourceIds":["SRC-MSC-2020"]},
     {"path":"LICENSE.md","url":"https://creativecommons.org/licenses/by-nc-sa/4.0/","purposeJa":"MSC2020適応物の個別ライセンス","sourceIds":["SRC-MSC-2020"]},
+    {"path":"LICENSE.md","url":"https://opensource.org/license/mit","purposeJa":"MIT License標準本文の公式照合先","sourceIds":["SRC-OSI-MIT-LICENSE"]},
     {"path":"SOURCES.md","url":"https://arxiv.org/archive/math","purposeJa":"arXiv Mathematics公式索引","sourceIds":["SRC-ARXIV-MATH"]},
     {"path":"SOURCES.md","url":"https://cir.nii.ac.jp/","purposeJa":"CiNii Research公式検索先","sourceIds":["SRC-CINII-RESEARCH"]},
-    {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-nc-sa/4.0/","purposeJa":"MSC2020のライセンス条件","sourceIds":["SRC-MSC-2020"]},
+    {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-nc-sa/4.0/","purposeJa":"MSC2020およびLebl実解析資料のライセンス条件","sourceIds":["SRC-MSC-2020","SRC-LEBL-2021-BASIC-ANALYSIS-I"]},
+    {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-sa/4.0/","purposeJa":"Lebl実解析資料の選択可能なライセンス条件","sourceIds":["SRC-LEBL-2021-BASIC-ANALYSIS-I"]},
     {"path":"SOURCES.md","url":"https://dlmf.nist.gov/","purposeJa":"NIST DLMF公式ページ","sourceIds":["SRC-NIST-DLMF"]},
     {"path":"SOURCES.md","url":"https://dlmf.nist.gov/about/notices","purposeJa":"NIST DLMF権利表示","sourceIds":["SRC-NIST-DLMF"]},
     {"path":"SOURCES.md","url":"https://docs.github.com/ja/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions","purposeJa":"GitHub数式Markdown仕様","sourceIds":["SRC-GITHUB-2026-MATH-MARKDOWN"]},
@@ -968,11 +1053,15 @@
     {"path":"SOURCES.md","url":"https://mathscinet.ams.org/mathscinet/","purposeJa":"MathSciNet公式ページ","sourceIds":["SRC-MATHSCINET"]},
     {"path":"SOURCES.md","url":"https://mathscinet.ams.org/mathscinet/2006/mathscinet/help/mathscinet_terms_of_use.html?version=2","purposeJa":"MathSciNet利用条件","sourceIds":["SRC-MATHSCINET"]},
     {"path":"SOURCES.md","url":"https://msc2020.org/","purposeJa":"MSC2020公式ページ","sourceIds":["SRC-MSC-2020"]},
+    {"path":"SOURCES.md","url":"https://opensource.org/license/mit","purposeJa":"OSI掲載のMIT License標準本文","sourceIds":["SRC-OSI-MIT-LICENSE"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/mit18_100af20_basic_analysis.pdf","purposeJa":"Lebl『Basic Analysis I』固定版PDF","sourceIds":["SRC-LEBL-2021-BASIC-ANALYSIS-I"]},
     {"path":"SOURCES.md","url":"https://www.bipm.org/en/copyright","purposeJa":"BIPM権利表示","sourceIds":["SRC-BIPM-2026-SI-9-401"]},
     {"path":"SOURCES.md","url":"https://www.bipm.org/en/doi/10.59161/jcgm200-2012","purposeJa":"VIM3公式公開ページ","sourceIds":["SRC-JCGM-2012-VIM3"]},
     {"path":"SOURCES.md","url":"https://www.bipm.org/en/publications/si-brochure/","purposeJa":"SI Brochure公式公開ページ","sourceIds":["SRC-BIPM-2026-SI-9-401"]},
     {"path":"SOURCES.md","url":"https://www.crossref.org/documentation/retrieve-metadata/rest-api/","purposeJa":"Crossref REST API公式文書","sourceIds":["SRC-CROSSREF"]},
     {"path":"SOURCES.md","url":"https://www.jstage.jst.go.jp/browse/-char/ja","purposeJa":"J-STAGE公式検索先","sourceIds":["SRC-JSTAGE"]},
+    {"path":"SOURCES.md","url":"https://www.math.ucdavis.edu/~hunter/intro_analysis_pdf/intro.pdf","purposeJa":"Hunter実解析資料の前付PDF","sourceIds":["SRC-HUNTER-2014-INTRO-REAL-ANALYSIS"]},
+    {"path":"SOURCES.md","url":"https://www.math.ucdavis.edu/~hunter/intro_analysis_pdf/intro_analysis.html","purposeJa":"Hunter実解析資料の公式目次","sourceIds":["SRC-HUNTER-2014-INTRO-REAL-ANALYSIS"]},
     {"path":"SOURCES.md","url":"https://www.mathunion.org/icm/proceedings","purposeJa":"ICM Proceedings公式索引","sourceIds":["SRC-IMU-ICM-PROCEEDINGS"]},
     {"path":"SOURCES.md","url":"https://www.mext.go.jp/a_menu/shotou/new-cs/1384661.htm","purposeJa":"文部科学省学習指導要領一覧","sourceIds":["SRC-MEXT-2017-2019-CURRICULUM","SRC-MEXT-2017-JUNIOR-CURRICULUM","SRC-MEXT-2018-HIGH-CURRICULUM","SRC-MEXT-2018-HIGH-MATH"]},
     {"path":"SOURCES.md","url":"https://www.mext.go.jp/a_menu/shotou/new-cs/1387014.htm","purposeJa":"文部科学省学習指導要領解説一覧","sourceIds":["SRC-MEXT-2017-ELEMENTARY-MATH"]},
@@ -997,9 +1086,9 @@
   "fileBlobOids": {
     ".github/ISSUE_TEMPLATE/content.yml": "77635f44da1d9fbdd3f38d7eee0e4f2139f10860",
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
-    ".github/pull_request_template.md": "e7cb9020e3e7c702ca0c1280f789ff74cc520144",
+    ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "1fdc2d3819de6582b873fa8e84b42093dcef2fe0",
+    "BACKLOG.md": "8b106bea974cd9e75fae5f637b85f1c2fb8d23cb",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "734747e5ecf76216d30de617bb346823df00c87b",
     "book/01-数えるということ.md": "7ea75020dd29ad75dfc51e610cfb42556164eb60",
@@ -1013,18 +1102,19 @@
     "book/07-論理と証明.md": "1f64f288a31f99e4e11957aac90840e632c1b675",
     "book/08-集合と写像.md": "7ea0a413be355b6f3dfbbcf1c6a142c735ae17bc",
     "book/09-座標・関数・変化.md": "077b95fd7d4aa2d3ca725312b5637e15a4e09cd6",
-    "book/10-数の世界を広げる.md": "1143c09ae5a6f82b1cf50465abc1c9318e1828c2",
-    "book/10B-多項式・複素数・数列.md": "5fd7b908d556164e1a4234ee00f34778b5a1cf6d",
+    "book/10-数の世界を広げる.md": "82b079b63e4569e4b203c4abf3452bbc68c41f4c",
+    "book/10B-多項式・複素数・数列.md": "06f196fbb82137f8e01b328126c465f7b3fd1ed2",
     "book/10A-作図とユークリッド幾何.md": "86c8c0367263b4159d24698edaee550ec619bc2a",
-    "book/10C-三角・指数・対数関数.md": "1718a15f4860caaea28b19bee8d9925d46125d26",
+    "book/10C-三角・指数・対数関数.md": "5d14101a01d0c2f1e435aa77ada2fcbc3b779692",
     "book/10D-ベクトル・行列・離散構造.md": "9fda1dcfc7b6a011c2a159acbb41e9e789691e11",
-    "book/11-確率とデータ.md": "4b06b1477a853e58e3af4c9a9e34db93322bd75a",
-    "book/12-極限と微積分.md": "38fa8381279d6587dd9050ffd81e521737df0a32",
-    "book/13-構造と空間.md": "7ddce887d15eadca5801bdf6dc0cd802346b65ae",
-    "book/90-大学数学への地図.md": "6856f1238db98c4ac23c7b3db7bebdc614315d14",
-    "book/91-現代数学の分野地図.md": "6c43536f401d2303153ac61d3ebea48903b7ebd2",
+    "book/11-確率とデータ.md": "0c66d410a55380992b5c5a219890b33e5daa0175",
+    "book/12-極限と微積分.md": "9c91b94354134bbdebe5af868ff734c09b2809a8",
+    "book/13-構造と空間.md": "002bf6f0339fdf2c961351e84b61ae41f5ce59d7",
+    "book/14-実数と一変数解析.md": "f7eb91615631a27354ca284c043acfdac25bb8c8",
+    "book/90-大学数学への地図.md": "0a2bbc7221df1e3d30ec6cd832e891d0bd1b77e5",
+    "book/91-現代数学の分野地図.md": "90206d25bbf94ad4c553a5a9d55ca1d8e7eaf27d",
     "book/92-研究最前線の読み方.md": "3e7cebc85fb544f90e6b3754c8aa98ca8c086ee6",
-    "book/SUMMARY.md": "a76414052f1919af4941d434e71b6dbb9aa7068e",
+    "book/SUMMARY.md": "6ee33527585518286a56e5a6cbcb3bc7eeea6e2b",
     "book/assets/elem11-inverse-proportion.svg": "2bb433c02638b87e2aebbd601804a194e7daf9a4",
     "book/assets/elem11-temperature-line.svg": "5bd80e502a6a44333b6b8f730f1dca10b2b04385",
     "book/assets/sec002-function-families.svg": "74b4f44a770392839eed2046714831035a2b3275",
@@ -1043,14 +1133,17 @@
     "book/assets/high005-conics-coordinates.svg": "6c1c158b479a580050025b1ef7f2f820d68ee1ee",
     "book/assets/high005-graph-matrix.svg": "2f633c738146265a2f9b107c0730f2efcbc6b3ad",
     "book/assets/high005-vector-affine.svg": "ec9b15528f19d7c78cb743c215afa215dd05a799",
-    "book/概念の地図.md": "c70517c2fd1a81e2f883a56a1cd2e5fb259314ba",
-    "book/記号と用語.md": "56cdece57fd95103475441cb21b7e49c74263f9c",
-    "CONTRIBUTING.md": "1763fcfcfa4a3ab4f21b3b3a7698671149b4bedf",
-    "COVERAGE.md": "139a18b26c9ed255e0d394a6f1296732c0859a2e",
-    "LICENSE.md": "38172fc064d8a2f56439c24e6480aa63e53fc5e8",
-    "metadata/coverage.json": "fa2875f89df93163a71f6cd85fd0c225c2345996",
-    "metadata/dependencies.json": "c041d5f3dafaa28c462d0399bf2327957278ed05",
-    "metadata/notation.json": "057ea425c987cde1fe772c4dc41560cc2dfa6deb",
+    "book/assets/uni001-completeness-intervals.svg": "b5a3b73abe64693606fe57558076dc607d54ef8e",
+    "book/assets/uni001-darboux-sums.svg": "e9f5b943efb292a58ef180fdc1d7852d54697b0f",
+    "book/assets/uni001-pointwise-uniform.svg": "edffbdad360f5154063d3a743d81c13dd76e72e0",
+    "book/概念の地図.md": "1ff75d2e0a1f99bc9815287ac933f7593aa0caf6",
+    "book/記号と用語.md": "6a85e6e1b83f804f64df5c2c189cb1bce409e39b",
+    "CONTRIBUTING.md": "d6981efc9cc9afc63d7ffcca2c51dbcdaebd5a26",
+    "COVERAGE.md": "a9122e6e926fa60d1a5651780d702e4d619038ce",
+    "LICENSE.md": "b180d8f0c701662214d10a939aee496b6420466b",
+    "metadata/coverage.json": "b1109e2588ea8fd5a63411900cab126cff1b4323",
+    "metadata/dependencies.json": "0a25b783a5e7e098f1734559543a6ce84ce40b97",
+    "metadata/notation.json": "3d75330327fd475bb9405ed09e9b758c8b26eae2",
     "ops/DAILY_TASK.md": "a40a5e527def4d7b781c40c44a3c558dd8efa730",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
@@ -1066,15 +1159,16 @@
     "ops/runs/2026-07-16-HIGH-004.md": "cbbd5cac2674e31c74fa6e30dd1cec3e38f2a5f3",
     "ops/runs/2026-07-16-HIGH-005.md": "a6002836fbbb36f20b7d2a198010a8200e414fce",
     "ops/runs/2026-07-16-HIGH-007.md": "8598e2e0a75c2b03d2bb8273a750a4be8bd95308",
+    "ops/runs/2026-07-16-UNI-001.md": "97292f068c457e9472618eb6cc6a3b513829e33f",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
-    "README.md": "075f136d9fa9dec675dd83e6cd9bcec0f0dd785b",
-    "ROADMAP.md": "8608730249c6114b45b0a6b46902d31160010570",
+    "README.md": "9ca7655d53f07fa6a805e8e0ee58d08eb99ae8ae",
+    "ROADMAP.md": "db4ba54e93449e7a8dcaacd9a9be095914f9cabf",
     "scripts/validate.ps1": "3d584d9b588acffc82c2f4a67ecb0c5be933630e",
     "scripts/validate_coverage.ps1": "8bc7200989fe3c57d3f262dee614907141d74687",
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
     "scripts/validate_notation.ps1": "560d589a97b2261549d1503093742f54e05a02dd",
-    "scripts/validate_rights.ps1": "f97d68bf297c969ecbab9c9791c012e617a0d8d0",
-    "SOURCES.md": "e530aa0909c681fb812641aee005288c6597857d"
+    "scripts/validate_rights.ps1": "e4fd3d837c4c5b3d636527abf484bb177d90b8cf",
+    "SOURCES.md": "097cf415575b131a6ccbc2a4103068273347e65c"
   },
   "unresolvedCandidates": []
 }

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 575" role="img" aria-labelledby="darboux-title darboux-desc">
+  <title id="darboux-title">同じ関数と分割によるダルブーの下和と上和</title>
+  <desc id="darboux-desc">同じ正の有界関数fと同じ分割Pを左右に描く。左では各小区間でのfの下限m_iを高さとする青い長方形を並べて下和を作り、右では上限M_iを高さとする橙色の長方形を並べて上和を作る。下和は積分以下、上和は積分以上であり、両者の差を任意に小さくできることがリーマン可積分性の判定になる。</desc>
+  <defs>
+    <marker id="darboux-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#334155"/>
+    </marker>
+    <style>
+      .panel { fill:#f8fafc; stroke:#94a3b8; stroke-width:1.5; }
+      .axis { stroke:#334155; stroke-width:2; marker-end:url(#darboux-arrow); }
+      .partition { stroke:#64748b; stroke-width:1.5; stroke-dasharray:5 4; }
+      .curve { fill:none; stroke:#0f766e; stroke-width:4; stroke-linecap:round; }
+      .lower { fill:#7dd3fc; fill-opacity:.62; stroke:#0284c7; stroke-width:1.5; }
+      .upper { fill:#fdba74; fill-opacity:.58; stroke:#ea580c; stroke-width:1.5; }
+      .heading { fill:#0f172a; font:700 22px system-ui, sans-serif; }
+      .label { fill:#0f172a; font:700 18px system-ui, sans-serif; }
+      .text { fill:#334155; font:16px system-ui, sans-serif; }
+      .small { fill:#475569; font:14px system-ui, sans-serif; }
+      .formula { fill:#0f172a; font:700 17px system-ui, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="960" height="560" fill="#ffffff"/>
+  <text class="heading" x="36" y="38">各小区間の最小の高さと最大の高さで、面積をはさむ</text>
+
+  <rect class="panel" x="20" y="60" width="450" height="424" rx="14"/>
+  <text class="label" x="42" y="91">下和 L(f, P)：各区間の下限 mᵢ</text>
+  <text class="small" x="42" y="116">長方形はグラフを越えない</text>
+
+  <g aria-hidden="true">
+    <rect class="lower" x="70" y="350" width="85" height="80"/>
+    <rect class="lower" x="155" y="340" width="100" height="90"/>
+    <rect class="lower" x="255" y="285" width="100" height="145"/>
+    <rect class="lower" x="355" y="310" width="70" height="120"/>
+    <line class="partition" x1="70" y1="140" x2="70" y2="430"/>
+    <line class="partition" x1="155" y1="140" x2="155" y2="430"/>
+    <line class="partition" x1="255" y1="140" x2="255" y2="430"/>
+    <line class="partition" x1="355" y1="140" x2="355" y2="430"/>
+    <line class="partition" x1="425" y1="140" x2="425" y2="430"/>
+  </g>
+  <line class="axis" x1="55" y1="430" x2="444" y2="430"/>
+  <line class="axis" x1="70" y1="445" x2="70" y2="130"/>
+  <path class="curve" d="M70 350 C84 326 96 190 112 190 C126 190 143 216 155 225 C175 240 199 340 215 340 C230 340 245 300 255 285 C270 263 290 125 305 125 C322 125 343 160 355 175 C370 194 377 310 390 310 C405 310 416 270 425 250"/>
+  <text class="small" x="438" y="453">x</text>
+  <text class="small" x="51" y="137">y</text>
+  <text class="small" x="63" y="451">a</text>
+  <text class="small" x="418" y="451">b</text>
+  <text class="small" x="108" y="373">m₁</text>
+  <text class="small" x="193" y="363">m₂</text>
+  <text class="small" x="293" y="308">m₃</text>
+  <text class="small" x="374" y="333">m₄</text>
+  <text class="formula" x="75" y="475">L(f, P) = Σ mᵢ Δxᵢ</text>
+
+  <rect class="panel" x="490" y="60" width="450" height="424" rx="14"/>
+  <text class="label" x="512" y="91">上和 U(f, P)：各区間の上限 Mᵢ</text>
+  <text class="small" x="512" y="116">長方形がグラフを覆う</text>
+
+  <g aria-hidden="true">
+    <rect class="upper" x="540" y="190" width="85" height="240"/>
+    <rect class="upper" x="625" y="225" width="100" height="205"/>
+    <rect class="upper" x="725" y="125" width="100" height="305"/>
+    <rect class="upper" x="825" y="175" width="70" height="255"/>
+    <line class="partition" x1="540" y1="140" x2="540" y2="430"/>
+    <line class="partition" x1="625" y1="140" x2="625" y2="430"/>
+    <line class="partition" x1="725" y1="140" x2="725" y2="430"/>
+    <line class="partition" x1="825" y1="140" x2="825" y2="430"/>
+    <line class="partition" x1="895" y1="140" x2="895" y2="430"/>
+  </g>
+  <line class="axis" x1="525" y1="430" x2="914" y2="430"/>
+  <line class="axis" x1="540" y1="445" x2="540" y2="130"/>
+  <path class="curve" d="M540 350 C554 326 566 190 582 190 C596 190 613 216 625 225 C645 240 669 340 685 340 C700 340 715 300 725 285 C740 263 760 125 775 125 C792 125 813 160 825 175 C840 194 847 310 860 310 C875 310 886 270 895 250"/>
+  <text class="small" x="908" y="453">x</text>
+  <text class="small" x="521" y="137">y</text>
+  <text class="small" x="533" y="451">a</text>
+  <text class="small" x="888" y="451">b</text>
+  <text class="small" x="578" y="213">M₁</text>
+  <text class="small" x="663" y="248">M₂</text>
+  <text class="small" x="763" y="148">M₃</text>
+  <text class="small" x="844" y="198">M₄</text>
+  <text class="formula" x="545" y="475">U(f, P) = Σ Mᵢ Δxᵢ</text>
+
+  <rect x="92" y="500" width="776" height="60" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text class="formula" x="118" y="525">L(f, P) ≤ ∫ₐᵇ f(x) dx ≤ U(f, P)</text>
+  <text class="formula" x="118" y="550">可積分 ⇔ ∀ε &gt; 0, ∃P：U(f, P) − L(f, P) &lt; ε</text>
+</svg>
