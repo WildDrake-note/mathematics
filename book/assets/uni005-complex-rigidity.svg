@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">実線形微分から複素線形微分を選ぶCauchy--Riemann方程式</title>
+  <desc id="desc">左に一般の二行二列実Jacobi行列、中央にCauchy--Riemann方程式、右に一つの複素数a+ibの掛け算を表す特別な行列を置く。下段では共役写像が実微分可能でも複素微分不能になる比較を示す。</desc>
+  <defs>
+    <marker id="arrowPurple" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#6d28d9"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="650" fill="#ffffff"/>
+  <text x="600" y="45" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="700" fill="#111827">複素微分は実微分より強い</text>
+  <text x="600" y="78" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#374151">全方向の差分商が、一つの複素数の掛け算に一致する</text>
+
+  <rect x="55" y="125" width="330" height="230" rx="22" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+  <text x="220" y="166" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="700" fill="#1e3a8a">一般の実全微分</text>
+  <text x="220" y="211" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#111827">J = [ uₓ  uᵧ ]</text>
+  <text x="220" y="242" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#111827">　 [ vₓ  vᵧ ]</text>
+  <text x="220" y="289" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1e40af">4個の実成分</text>
+  <text x="220" y="322" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#374151">ℝ² → ℝ² の実線形写像</text>
+
+  <rect x="445" y="145" width="310" height="190" rx="22" fill="#fffbeb" stroke="#b45309" stroke-width="3"/>
+  <text x="600" y="187" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#78350f">Cauchy--Riemann</text>
+  <text x="600" y="233" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#111827">uₓ = vᵧ</text>
+  <text x="600" y="270" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#111827">uᵧ = −vₓ</text>
+  <text x="600" y="308" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#78350f">実全微分可能性も必要</text>
+
+  <line x1="385" y1="240" x2="435" y2="240" stroke="#6d28d9" stroke-width="4" marker-end="url(#arrowPurple)"/>
+  <line x1="755" y1="240" x2="805" y2="240" stroke="#6d28d9" stroke-width="4" marker-end="url(#arrowPurple)"/>
+
+  <rect x="815" y="125" width="330" height="230" rx="22" fill="#f5f3ff" stroke="#7c3aed" stroke-width="3"/>
+  <text x="980" y="166" text-anchor="middle" font-family="sans-serif" font-size="23" font-weight="700" fill="#5b21b6">複素線形な微分</text>
+  <text x="980" y="211" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#111827">J = [ a  −b ]</text>
+  <text x="980" y="242" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#111827">　 [ b　 a ]</text>
+  <text x="980" y="289" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#6d28d9">2個の実成分</text>
+  <text x="980" y="322" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#374151">h ↦ (a+ib)h</text>
+
+  <rect x="85" y="405" width="1030" height="170" rx="22" fill="#f9fafb" stroke="#6b7280" stroke-width="2"/>
+  <text x="600" y="443" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#111827">境界例　f(z)=z̄</text>
+  <text x="325" y="493" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#1e3a8a">実Jacobi行列　[ 1　0 ]</text>
+  <text x="325" y="524" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#1e3a8a">　　　　　　　[ 0 −1 ]</text>
+  <line x1="520" y1="493" x2="680" y2="493" stroke="#dc2626" stroke-width="5"/>
+  <text x="600" y="480" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#991b1b">CRを満たさない</text>
+  <text x="875" y="501" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#991b1b">実微分可能</text>
+  <text x="875" y="535" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="700" fill="#991b1b">複素微分不能</text>
+  <text x="600" y="610" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#374151">一点で偏導関数が式を満たすだけでは不十分。実全微分可能性が線形誤差を制御する。</text>
+</svg>

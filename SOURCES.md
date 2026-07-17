@@ -521,6 +521,99 @@ DOI・恒久識別子:
 - 確認した主張・箇所: Ch.0（pp.1--20）のホモトピー、変形収縮、ホモトピー同値、Ch.1（pp.21--96）、特に§1.1（pp.25--39）の道、ホモトピー、基本群、円周の基本群、誘導準同型、§1.2（pp.40--55）のvan Kampen、§1.3（pp.56--82）の被覆空間と持ち上げを確認した。
 - 確認者メモ: Cambridgeの前付は初版刊行を2001年、著者公式ページは刊行を2002年と記載するため、双方の表示を残し、出典IDは著者公式ページと著作権表示の2002年に合わせる。第17章ではループ積のwell-defined性、基点依存性、連続写像の誘導準同型、ホモトピー不変性、円周の基本群と道の持ち上げを独立に照合する。原文、証明表現、図、例、演習、TeXを複製・翻訳・改変利用しない。
 
+### 大学多変数・複素・関数解析
+
+#### SRC-LEBL-2026-BASIC-ANALYSIS-II
+
+- 種別: 大学教科書・著者公式継続更新版
+- 書誌情報: Jiří Lebl, *Basic Analysis II: Introduction to Real Analysis, Volume II*
+- 版・更新日: version 6.3、2026-05-15
+- DOI・恒久識別子: なし。版番号、版日、著者公式URLを固定して識別する。
+- 著者公式ページ: https://www.jirka.org/ra/
+- 公式PDF: https://www.jirka.org/ra/realanal2.pdf
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。著者公式ページ、PDFの版表示、公式正誤表への導線を確認した。
+- 利用条件: PDFは [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) または [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) の二重許諾を表示する。本書のMIT License本文には表現を混在させず、参照・独立照合だけに使用する。
+- 使用箇所: `book/18-多変数・複素・関数解析.md`
+- 確認した主張・箇所: Ch.8の多変数微分、逆・陰関数定理、極値、Ch.9の多変数Riemann積分とFubini、変数変換、Ch.10の線積分とGreenの定理について、定義、仮定、有限次元での成立範囲を確認した。
+- 確認者メモ: 文章、証明表現、章構成、図、例、反例、演習、解答、TeXを複製・翻訳・改変利用せず、第18章の説明と演習は独立に構成する。
+
+#### SRC-MIT-OCW-2010-18-02SC
+
+- 種別: 大学公開講義資料
+- 書誌情報: Denis Aurouxほか, MIT OpenCourseWare 18.02SC, *Multivariable Calculus*, Fall 2010
+- 版・更新日: Fall 2010。ページ単位の版番号なし。
+- DOI・恒久識別子: なし
+- 公式コース: https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/
+- 利用条件URL: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。MIT OpenCourseWare公式ページで担当者、開講期、単元構成を確認した。
+- 利用条件: MIT OpenCourseWareは [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) を表示する。個別の第三者素材は別条件になり得るため、講義範囲と数学的事実の照合だけに使用する。
+- 使用箇所: `book/18-多変数・複素・関数解析.md`
+- 確認した主張・箇所: Unit 2の偏微分、勾配、Taylor近似、極値、Unit 3の二重積分、変数変換、線積分、Greenの定理を確認範囲とした。
+- 確認者メモ: 講義ノート、動画、図、問題、解答、TeXを転載・翻訳せず、第18章の順序、証明、反例、演習を独立に作成する。
+
+#### SRC-LEBL-2026-COMPLEX-ANALYSIS
+
+- 種別: 大学教科書・著者公式継続更新版
+- 書誌情報: Jiří Lebl, *Guide to Cultivating Complex Analysis: Working the Complex Field*
+- 版・更新日: version 1.9、2026-07-11
+- DOI・恒久識別子: なし。版番号、版日、著者公式URLを固定して識別する。
+- 著者公式ページ: https://www.jirka.org/ca/
+- 公式PDF: https://www.jirka.org/ca/ca.pdf
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。著者公式ページとPDFの版表示を確認した。
+- 利用条件: PDFは [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) または [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) の二重許諾を表示する。本書には表現を組み込まず、参照・独立照合だけに使用する。
+- 使用箇所: `book/18-多変数・複素・関数解析.md`
+- 確認した主張・箇所: Ch.1--5とCh.7の複素微分、Cauchy--Riemann方程式、冪級数、経路積分、Cauchy理論、零点、Laurent級数、留数、偏角原理、調和関数について、定義と定理の仮定を確認した。
+- 確認者メモ: 文章、証明、図、例、問題、解答、TeXを複製・翻訳・改変利用せず、第18章の構成と演習を独立に作成する。
+
+#### SRC-MIT-OCW-2018-18-04
+
+- 種別: 大学公開講義資料
+- 書誌情報: Jeremy Orloff, MIT OpenCourseWare 18.04, *Complex Variables with Applications*, Spring 2018
+- 版・更新日: Spring 2018。ページ単位の版番号なし。
+- DOI・恒久識別子: なし
+- 公式コース: https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/
+- 利用条件URL: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。MIT OpenCourseWare公式ページで担当者、開講期、講義範囲を確認した。
+- 利用条件: MIT OpenCourseWareは [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) を表示する。講義構成と定理の成立範囲の照合だけに使用する。
+- 使用箇所: `book/18-多変数・複素・関数解析.md`
+- 確認した主張・箇所: 正則関数、複素線積分、Cauchyの定理と積分公式、Taylor・Laurent級数、留数と実積分、偏角原理、調和関数を確認範囲とした。
+- 確認者メモ: 講義資料の文章、証明表現、図、例題、問題、解答、TeXを転載・翻訳せず、第18章では独自の順序と説明を用いる。
+
+#### SRC-MIT-OCW-2021-18-102
+
+- 種別: 大学公開講義資料
+- 書誌情報: Casey Rodriguez, MIT OpenCourseWare 18.102, *Introduction to Functional Analysis*, Spring 2021
+- 版・更新日: Spring 2021。統合講義ノートはコース公開版。
+- DOI・恒久識別子: なし
+- 公式シラバス: https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/pages/syllabus/
+- 公式講義ノート一覧: https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/pages/lecture-notes-and-readings/
+- 公式統合PDF: https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/8fb8d5c170f1613151aca71de21027bc_MIT18_102s21_full_lec.pdf
+- 利用条件URL: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。MIT OpenCourseWare公式ページで担当者、開講期、講義ノート一覧、統合PDFへの導線を確認した。
+- 利用条件: MIT OpenCourseWareは [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) を表示する。本書のMIT License本文へ講義資料の表現を混在させず、定義と仮定の確認だけに使用する。
+- 使用箇所: `book/18-多変数・複素・関数解析.md`
+- 確認した主張・箇所: Weeks 1--3のノルム・Banach空間と有界作用素、Week 8のBaireカテゴリーと一様有界性、Weeks 10--12のHilbert空間、Riesz表現、コンパクト作用素を確認範囲とした。
+- 確認者メモ: 文章、証明、章構成、例、問題、解答、TeXを複製・翻訳・改変利用せず、第18章の有限次元との比較、反例、演習を独立に作成する。
+
+#### SRC-BOTELHO-PELLEGRINO-TEIXEIRA-2025-FA
+
+- 種別: 大学教科書・出版社刊行書
+- 書誌情報: Geraldo Botelho, Daniel Pellegrino, Eduardo Teixeira, *Introduction to Functional Analysis*, Springer, first edition
+- 版・更新日: 第1版、© 2025
+- DOI・恒久識別子: https://doi.org/10.1007/978-3-031-81791-5
+- 出版社公式ページ: https://link.springer.com/book/10.1007/978-3-031-81791-5
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Springer公式書誌で著者、版、刊行年、章構成、ページ範囲を確認した。
+- 利用条件: Springer Nature Switzerland AG © 2025。一般的なオープンライセンス表示はなく、権利留保資料として扱う。出版社書誌と数学的事実の照合だけに使用する。
+- 使用箇所: `book/18-多変数・複素・関数解析.md`
+- 確認した主張・箇所: Ch.1--7（pp.1--178）のノルム空間、有界作用素、Hahn--Banach、Baireカテゴリー、一様有界性、開写像・閉グラフ、Hilbert空間について、章範囲と定理の仮定を確認した。
+- 確認者メモ: 書籍本文の文章、証明表現、図、表、例、問題、解答、TeXを複製・翻訳・改変利用せず、MIT License本文の説明は独立に構成する。
+
 ### 分野分類と文献探索
 
 #### SRC-MSC-2020

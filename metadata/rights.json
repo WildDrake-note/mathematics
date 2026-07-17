@@ -70,6 +70,7 @@
         "ops/runs/2026-07-17-UNI-002.md",
         "ops/runs/2026-07-18-UNI-003.md",
         "ops/runs/2026-07-18-UNI-004.md",
+        "ops/runs/2026-07-18-UNI-005.md",
         "README.md",
         "ROADMAP.md",
         "SOURCES.md"
@@ -552,6 +553,37 @@
       "nextActionJa": "章内の距離・位相・貼り合わせ・チャート、数式、描画範囲、ラベルまたは配色を変更するときに本文と同期する。"
     },
     {
+      "id": "BASE-BOOK-MULTIVARIABLE-COMPLEX-FUNCTIONAL-UNI005",
+      "paths": [
+        "book/18-多変数・複素・関数解析.md"
+      ],
+      "materialTypes": ["book-text", "proofs", "examples", "problems", "answers", "tables", "diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [
+        "SRC-LEBL-2026-BASIC-ANALYSIS-II",
+        "SRC-MIT-OCW-2010-18-02SC",
+        "SRC-LEBL-2026-COMPLEX-ANALYSIS",
+        "SRC-MIT-OCW-2018-18-04",
+        "SRC-MIT-OCW-2021-18-102",
+        "SRC-BOTELHO-PELLEGRINO-TEIXEIRA-2025-FA"
+      ],
+      "provenanceJa": "多変数解析、複素解析、関数解析の定義、定理の仮定、反例、成立範囲を著者公式資料、大学公式講義資料、出版社公式書誌で独立照合し、本文の順序、説明、証明表現、例、反例、表、96問、全96解答を本書用に新規作成した。第三者資料の文章、証明、章構成、図、例題、問題、解答、TeXを複製・翻訳・書換えしていない。",
+      "nextActionJa": "定理の仮定、反例、問題、解答または参照版を変更するときは、出典確認箇所と独自性レビューを同期する。"
+    },
+    {
+      "id": "BASE-BOOK-UNI005-ASSETS",
+      "paths": [
+        "book/assets/uni005-complex-rigidity.svg",
+        "book/assets/uni005-finite-infinite.svg",
+        "book/assets/uni005-linearization.svg"
+      ],
+      "materialTypes": ["svg-diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "第18章の独自説明に合わせ、線形化で三分野を結ぶ関係、Cauchy--Riemann方程式による複素線形性、有限次元と無限次元の差を示す箱、行列、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
+      "nextActionJa": "章内の定義、反例、数式、対応関係、描画範囲、ラベルまたは配色を変更するときに本文と同期する。"
+    },
+    {
       "id": "BASE-BOOK-FIELD-MAP",
       "paths": [
         "book/91-現代数学の分野地図.md"
@@ -949,6 +981,66 @@
       "copiedOrTranslatedExpressionFound": false,
       "findingJa": "非商用個人用コピー以外を権利留保する資料として、定義、定理の仮定、訂正状態だけを照合した。原文、証明表現、図、例、演習、TeXを複製・翻訳・改変利用していない。",
       "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-LEBL-BASIC-ANALYSIS-II-UNI005-BOOK-18",
+      "filePath": "book/18-多変数・複素・関数解析.md",
+      "sourceIds": ["SRC-LEBL-2026-BASIC-ANALYSIS-II"],
+      "comparedLocationJa": "Lebl『Basic Analysis II』v6.3 Ch.8--10と、第18章の多変数微分、局所定理、多重Riemann積分、線積分、Greenの定理",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "CC BY-SAまたはCC BY-NC-SA資料として、定義、仮定、成立範囲だけを独立照合した。文章、証明、章構成、図、例、問題、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-MIT-OCW-MULTIVARIABLE-UNI005-BOOK-18",
+      "filePath": "book/18-多変数・複素・関数解析.md",
+      "sourceIds": ["SRC-MIT-OCW-2010-18-02SC"],
+      "comparedLocationJa": "MIT OCW 18.02SC Units 2--3と、第18章の偏微分、Taylor近似、極値、多重積分、変数変換、線積分、Greenの定理",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "CC BY-NC-SA講義資料として、講義範囲と数学的事実だけを独立照合した。文章、講義構成、動画、図、問題、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-LEBL-COMPLEX-UNI005-BOOK-18",
+      "filePath": "book/18-多変数・複素・関数解析.md",
+      "sourceIds": ["SRC-LEBL-2026-COMPLEX-ANALYSIS"],
+      "comparedLocationJa": "Lebl『Guide to Cultivating Complex Analysis』v1.9 Ch.1--5、7と、第18章の複素微分、Cauchy理論、零点、Laurent級数、留数、調和関数",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "CC BY-SAまたはCC BY-NC-SA資料として、定義、定理の仮定、成立範囲だけを独立照合した。文章、証明、章構成、図、例、問題、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-MIT-OCW-COMPLEX-UNI005-BOOK-18",
+      "filePath": "book/18-多変数・複素・関数解析.md",
+      "sourceIds": ["SRC-MIT-OCW-2018-18-04"],
+      "comparedLocationJa": "MIT OCW 18.04の正則関数、Cauchy理論、級数、留数、偏角原理、調和関数と、第18章の対応範囲",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "CC BY-NC-SA講義資料として、定義、定理の仮定、講義範囲だけを独立照合した。文章、証明、図、例題、問題、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-MIT-OCW-FUNCTIONAL-UNI005-BOOK-18",
+      "filePath": "book/18-多変数・複素・関数解析.md",
+      "sourceIds": ["SRC-MIT-OCW-2021-18-102"],
+      "comparedLocationJa": "MIT OCW 18.102 Weeks 1--3、8、10--12と、第18章のノルム・Banach空間、有界作用素、Baire系定理、Hilbert空間、Riesz表現、コンパクト作用素",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "CC BY-NC-SA講義資料として、定義、仮定、成立範囲だけを独立照合した。文章、証明、章構成、例、問題、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-BOTELHO-FA-UNI005-BOOK-18",
+      "filePath": "book/18-多変数・複素・関数解析.md",
+      "sourceIds": ["SRC-BOTELHO-PELLEGRINO-TEIXEIRA-2025-FA"],
+      "comparedLocationJa": "Botelho--Pellegrino--Teixeira『Introduction to Functional Analysis』Ch.1--7、pp.1--178と、第18章のBanach・Hilbert空間、有界作用素、Hahn--Banach、Baire系定理",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "出版社の権利留保資料として、書誌、章範囲、定義、定理の仮定だけを照合した。文章、証明、図、表、例、問題、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
     }
   ],
   "problemSetReview": {
@@ -978,11 +1070,12 @@
       "book/15-線形写像と線形代数.md",
       "book/16-群・環・体・加群.md",
       "book/17-距離・位相・多様体.md",
+      "book/18-多変数・複素・関数解析.md",
       "book/90-大学数学への地図.md",
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -1299,6 +1392,33 @@
         "provenanceJa": "第17章の独自説明に合わせ、球面上の二つの重なる座標近傍、二つの座標面、チャート、重なり上の座標変換を示す曲線、領域、点、矢印、ラベル、title、descを新規作成した。外部図版・配置・配色・素材・第三者メタデータを利用・トレースしていない。",
         "sourceIds": [],
         "nextActionJa": "座標近傍、重なり、座標変換、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni005-linearization.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第18章の独自説明に合わせ、全微分の線形近似から多変数解析のJacobi行列、複素解析の複素線形微分、関数解析の有界線形作用素へ分岐する箱、矢印、数式、ラベル、title、descを新規作成した。外部図版、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "線形化式、三分野の対応、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni005-complex-rigidity.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第18章の独自説明に合わせ、実Jacobi行列、Cauchy--Riemann条件、複素線形行列、共役写像が条件を満たさない例を示す箱、行列、矢印、数式、ラベル、title、descを新規作成した。外部図版、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "Cauchy--Riemann条件、行列、反例、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni005-finite-infinite.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第18章の独自説明に合わせ、有限次元で自動な性質、無限次元の反例、Banach・Baire・Hilbert・コンパクト作用素による回復を示す箱、矢印、数式、ラベル、title、descを新規作成した。外部図版、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "有限次元と無限次元の比較、回復条件、反例、ラベルまたは配色を変更するときに本文と同期する。"
       }
     ],
     "embeddedDiagrams": [
@@ -1335,13 +1455,14 @@
     {"path":"COVERAGE.md","url":"https://msc2020.org/","purposeJa":"MSC2020公式出典","sourceIds":["SRC-MSC-2020"]},
     {"path":"SOURCES.md","url":"https://arxiv.org/archive/math","purposeJa":"arXiv Mathematics公式索引","sourceIds":["SRC-ARXIV-MATH"]},
     {"path":"SOURCES.md","url":"https://cir.nii.ac.jp/","purposeJa":"CiNii Research公式検索先","sourceIds":["SRC-CINII-RESEARCH"]},
-    {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-nc-sa/4.0/","purposeJa":"MSC2020、Lebl実解析資料、MIT OpenCourseWare、Milne体論資料のライセンス条件","sourceIds":["SRC-MSC-2020","SRC-LEBL-2021-BASIC-ANALYSIS-I","SRC-MIT-OCW-2019-18-335J","SRC-MILNE-2022-FT510"]},
+    {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-nc-sa/4.0/","purposeJa":"MSC2020、Lebl実・複素解析資料、MIT OpenCourseWare、Milne体論資料のライセンス条件","sourceIds":["SRC-MSC-2020","SRC-LEBL-2021-BASIC-ANALYSIS-I","SRC-MIT-OCW-2019-18-335J","SRC-MILNE-2022-FT510","SRC-LEBL-2026-BASIC-ANALYSIS-II","SRC-MIT-OCW-2010-18-02SC","SRC-LEBL-2026-COMPLEX-ANALYSIS","SRC-MIT-OCW-2018-18-04","SRC-MIT-OCW-2021-18-102"]},
     {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-nc/4.0/","purposeJa":"Axler線形代数資料のライセンス条件","sourceIds":["SRC-AXLER-2026-LADR4E"]},
-    {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-sa/4.0/","purposeJa":"Lebl実解析資料の選択可能なライセンス条件","sourceIds":["SRC-LEBL-2021-BASIC-ANALYSIS-I"]},
+    {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-sa/4.0/","purposeJa":"Lebl実・複素解析資料の選択可能なライセンス条件","sourceIds":["SRC-LEBL-2021-BASIC-ANALYSIS-I","SRC-LEBL-2026-BASIC-ANALYSIS-II","SRC-LEBL-2026-COMPLEX-ANALYSIS"]},
     {"path":"SOURCES.md","url":"https://dlmf.nist.gov/","purposeJa":"NIST DLMF公式ページ","sourceIds":["SRC-NIST-DLMF"]},
     {"path":"SOURCES.md","url":"https://dlmf.nist.gov/about/notices","purposeJa":"NIST DLMF権利表示","sourceIds":["SRC-NIST-DLMF"]},
     {"path":"SOURCES.md","url":"https://docs.github.com/ja/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions","purposeJa":"GitHub数式Markdown仕様","sourceIds":["SRC-GITHUB-2026-MATH-MARKDOWN"]},
     {"path":"SOURCES.md","url":"https://doi.org/","purposeJa":"DOI公式解決先","sourceIds":["SRC-DOI-RESOLVER"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-3-031-81791-5","purposeJa":"Botelho--Pellegrino--Teixeira『Introduction to Functional Analysis』DOI","sourceIds":["SRC-BOTELHO-PELLEGRINO-TEIXEIRA-2025-FA"]},
     {"path":"SOURCES.md","url":"https://doi.org/10.59161/AUEZ1291","purposeJa":"SI BrochureのDOI","sourceIds":["SRC-BIPM-2026-SI-9-401"]},
     {"path":"SOURCES.md","url":"https://doi.org/10.59161/JCGM200-2012","purposeJa":"VIM3のDOI","sourceIds":["SRC-JCGM-2012-VIM3"]},
     {"path":"SOURCES.md","url":"https://github.com/github/docs/blob/main/LICENSE","purposeJa":"GitHub Docs文章ライセンス","sourceIds":["SRC-GITHUB-2026-MATH-MARKDOWN"]},
@@ -1352,6 +1473,10 @@
     {"path":"SOURCES.md","url":"https://math.ucla.edu/~sharifi/","purposeJa":"Sharifi著者公式ページ","sourceIds":["SRC-SHARIFI-ND-ABSTRACT-ALGEBRA"]},
     {"path":"SOURCES.md","url":"https://math.ucla.edu/~sharifi/lecnotes.html","purposeJa":"Sharifi公式講義ノート一覧と未完成・無保証表示","sourceIds":["SRC-SHARIFI-ND-ABSTRACT-ALGEBRA"]},
     {"path":"SOURCES.md","url":"https://math.ucla.edu/~sharifi/algebra.pdf","purposeJa":"Sharifi抽象代数講義ノートPDF","sourceIds":["SRC-SHARIFI-ND-ABSTRACT-ALGEBRA"]},
+    {"path":"SOURCES.md","url":"https://www.jirka.org/ra/","purposeJa":"Lebl『Basic Analysis II』著者公式ページ","sourceIds":["SRC-LEBL-2026-BASIC-ANALYSIS-II"]},
+    {"path":"SOURCES.md","url":"https://www.jirka.org/ra/realanal2.pdf","purposeJa":"Lebl『Basic Analysis II』v6.3公式PDF","sourceIds":["SRC-LEBL-2026-BASIC-ANALYSIS-II"]},
+    {"path":"SOURCES.md","url":"https://www.jirka.org/ca/","purposeJa":"Lebl『Guide to Cultivating Complex Analysis』著者公式ページ","sourceIds":["SRC-LEBL-2026-COMPLEX-ANALYSIS"]},
+    {"path":"SOURCES.md","url":"https://www.jirka.org/ca/ca.pdf","purposeJa":"Lebl『Guide to Cultivating Complex Analysis』v1.9公式PDF","sourceIds":["SRC-LEBL-2026-COMPLEX-ANALYSIS"]},
     {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/","purposeJa":"Stacks Project公式ページ","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS"]},
     {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/about","purposeJa":"Stacks Project公式説明","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS"]},
     {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/download/algebra.pdf","purposeJa":"Stacks Project Commutative Algebra PDF","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS"]},
@@ -1370,10 +1495,16 @@
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/pages/lecture-notes/","purposeJa":"MIT OCW 18.901公式講義資料一覧","sourceIds":["SRC-MIT-OCW-2004-18-901"]},
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/pages/readings/","purposeJa":"MIT OCW 18.901公式読書対応表","sourceIds":["SRC-MIT-OCW-2004-18-901"]},
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/0f117279ece6ee58d3b2d59435a84bd7_notes_f.pdf","purposeJa":"MIT OCW 18.901分離公理Notes F","sourceIds":["SRC-MIT-OCW-2004-18-901"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/","purposeJa":"MIT OCW 18.02SC多変数微積分公式コース","sourceIds":["SRC-MIT-OCW-2010-18-02SC"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/","purposeJa":"MIT OCW 18.04複素解析公式コース","sourceIds":["SRC-MIT-OCW-2018-18-04"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/pages/syllabus/","purposeJa":"MIT OCW 18.102関数解析シラバス","sourceIds":["SRC-MIT-OCW-2021-18-102"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/pages/lecture-notes-and-readings/","purposeJa":"MIT OCW 18.102公式講義ノート一覧","sourceIds":["SRC-MIT-OCW-2021-18-102"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/8fb8d5c170f1613151aca71de21027bc_MIT18_102s21_full_lec.pdf","purposeJa":"MIT OCW 18.102統合講義ノートPDF","sourceIds":["SRC-MIT-OCW-2021-18-102"]},
     {"path":"SOURCES.md","url":"https://www.topologywithouttears.net/","purposeJa":"Morris『Topology Without Tears』著者公式サイト","sourceIds":["SRC-MORRIS-2024-TOPOLOGY-WITHOUT-TEARS"]},
     {"path":"SOURCES.md","url":"https://www.topologywithouttears.net/topbook.pdf","purposeJa":"Morris『Topology Without Tears』公式PDF","sourceIds":["SRC-MORRIS-2024-TOPOLOGY-WITHOUT-TEARS"]},
     {"path":"SOURCES.md","url":"https://sites.math.washington.edu/~lee/Books/ITM/","purposeJa":"Lee『Introduction to Topological Manifolds』著者公式ページ","sourceIds":["SRC-LEE-2011-ITM2"]},
     {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-1-4419-7940-7","purposeJa":"Lee『Introduction to Topological Manifolds』出版社公式ページ","sourceIds":["SRC-LEE-2011-ITM2"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-3-031-81791-5","purposeJa":"Botelho--Pellegrino--Teixeira『Introduction to Functional Analysis』出版社公式ページ","sourceIds":["SRC-BOTELHO-PELLEGRINO-TEIXEIRA-2025-FA"]},
     {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-1-4419-7940-7","purposeJa":"Lee『Introduction to Topological Manifolds』DOI","sourceIds":["SRC-LEE-2011-ITM2"]},
     {"path":"SOURCES.md","url":"https://sites.math.washington.edu/~lee/Books/ITM/errata.pdf","purposeJa":"Lee『Introduction to Topological Manifolds』著者公式正誤表","sourceIds":["SRC-LEE-2011-ITM2"]},
     {"path":"SOURCES.md","url":"https://pi.math.cornell.edu/~hatcher/AT/ATpage.html","purposeJa":"Hatcher『Algebraic Topology』著者公式ページ","sourceIds":["SRC-HATCHER-2002-ALGEBRAIC-TOPOLOGY"]},
@@ -1402,7 +1533,7 @@
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/pages/week-2/","purposeJa":"MIT OCW 18.335J Week 2","sourceIds":["SRC-MIT-OCW-2019-18-335J"]},
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/pages/week-3/","purposeJa":"MIT OCW 18.335J Week 3","sourceIds":["SRC-MIT-OCW-2019-18-335J"]},
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/pages/week-4/","purposeJa":"MIT OCW 18.335J Week 4","sourceIds":["SRC-MIT-OCW-2019-18-335J"]},
-    {"path":"SOURCES.md","url":"https://ocw.mit.edu/pages/privacy-and-terms-of-use/","purposeJa":"MIT OpenCourseWare利用条件","sourceIds":["SRC-MIT-OCW-2019-18-335J"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/pages/privacy-and-terms-of-use/","purposeJa":"MIT OpenCourseWare利用条件","sourceIds":["SRC-MIT-OCW-2019-18-335J","SRC-MIT-OCW-2010-18-02SC","SRC-MIT-OCW-2018-18-04","SRC-MIT-OCW-2021-18-102"]},
     {"path":"SOURCES.md","url":"https://www.mathunion.org/icm/proceedings","purposeJa":"ICM Proceedings公式索引","sourceIds":["SRC-IMU-ICM-PROCEEDINGS"]},
     {"path":"SOURCES.md","url":"https://www.mext.go.jp/a_menu/shotou/new-cs/1384661.htm","purposeJa":"文部科学省学習指導要領一覧","sourceIds":["SRC-MEXT-2017-2019-CURRICULUM","SRC-MEXT-2017-JUNIOR-CURRICULUM","SRC-MEXT-2018-HIGH-CURRICULUM","SRC-MEXT-2018-HIGH-MATH"]},
     {"path":"SOURCES.md","url":"https://www.mext.go.jp/a_menu/shotou/new-cs/1387014.htm","purposeJa":"文部科学省学習指導要領解説一覧","sourceIds":["SRC-MEXT-2017-ELEMENTARY-MATH"]},
@@ -1423,6 +1554,7 @@
     {"path":"ops/runs/2026-07-18-UNI-003.md","url":"https://github.com/kamoyouhei/mathematics/pull/4","purposeJa":"UNI-003積み重ね型ドラフトプルリクエストの追跡先","sourceIds":[]},
     {"path":"ops/runs/2026-07-18-UNI-004.md","url":"https://github.com/kamoyouhei/mathematics/pull/4","purposeJa":"UNI-004積み重ね型ドラフトプルリクエストの基点","sourceIds":[]},
     {"path":"ops/runs/2026-07-18-UNI-004.md","url":"https://github.com/kamoyouhei/mathematics/pull/5","purposeJa":"UNI-004積み重ね型ドラフトプルリクエストの追跡先","sourceIds":[]},
+    {"path":"ops/runs/2026-07-18-UNI-005.md","url":"https://github.com/kamoyouhei/mathematics/pull/5","purposeJa":"UNI-005積み重ね型ドラフトプルリクエストの基点","sourceIds":[]},
     {"path":"scripts/validate_rights.ps1","url":"https://\\S+$","purposeJa":"https参照だけを認める検証正規表現のテキスト","sourceIds":[]}
   ],
   "contentVerificationExceptions": {
@@ -1434,7 +1566,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "d59a83e2796a1a0327839e1442d5ef8049bd194f",
+    "BACKLOG.md": "26d20121f9f16a529670174eeaba269fdeae5a8d",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -1460,10 +1592,11 @@
     "book/15-線形写像と線形代数.md": "17a55ecf3464d6de85d751e60cff58a20bd7f3b3",
     "book/16-群・環・体・加群.md": "0dee0d08366f5542a1b94175819bd3826c1a5bff",
     "book/17-距離・位相・多様体.md": "57c7b74f5ad0b6a6ab13daa06f0fd2404d503186",
+    "book/18-多変数・複素・関数解析.md": "dbde88934e445be056158220d38569ea25c65e93",
     "book/90-大学数学への地図.md": "0a2bbc7221df1e3d30ec6cd832e891d0bd1b77e5",
     "book/91-現代数学の分野地図.md": "90206d25bbf94ad4c553a5a9d55ca1d8e7eaf27d",
     "book/92-研究最前線の読み方.md": "3e7cebc85fb544f90e6b3754c8aa98ca8c086ee6",
-    "book/SUMMARY.md": "d0c143aa62f26d092dba9740a3978f3a842710cd",
+    "book/SUMMARY.md": "71381dd185e8e6e3010b3106d0e6011664ee9f84",
     "book/assets/elem11-inverse-proportion.svg": "2bb433c02638b87e2aebbd601804a194e7daf9a4",
     "book/assets/elem11-temperature-line.svg": "5bd80e502a6a44333b6b8f730f1dca10b2b04385",
     "book/assets/sec002-function-families.svg": "74b4f44a770392839eed2046714831035a2b3275",
@@ -1494,14 +1627,17 @@
     "book/assets/uni004-manifold-charts.svg": "c8bf7ccdf06625a778586213001545880ac6f368",
     "book/assets/uni004-metric-topology.svg": "64052500883d3a24ca5ae02565331598487b82d3",
     "book/assets/uni004-quotient-gluing.svg": "8741931b624aab4620512faddf1f0e7ea08c51e9",
-    "book/概念の地図.md": "c1ccfda3d2a08a04997a944437dc5a7b2b6123b1",
-    "book/記号と用語.md": "ca6b68396abe574b685a30f2e6e854c0531f5527",
+    "book/assets/uni005-complex-rigidity.svg": "002d94c62e2be6cf612fdb371cabf72f3e25feef",
+    "book/assets/uni005-finite-infinite.svg": "8e910c56a42e9d800c3e089b2aaaf91b7e5781c9",
+    "book/assets/uni005-linearization.svg": "b73b967d875d217fae0d56080e34063ffd10bce2",
+    "book/概念の地図.md": "075516b594c622f346068e41443641ad50d1963d",
+    "book/記号と用語.md": "56a7356180e837f9641a15f2847ee21e6e36488c",
     "CONTRIBUTING.md": "d6981efc9cc9afc63d7ffcca2c51dbcdaebd5a26",
-    "COVERAGE.md": "c7870ef9e50f8b141e10cfe3e838714a8e797e68",
+    "COVERAGE.md": "bda4d430f317e3dbe3cfbc51e23c509a048bac62",
     "LICENSE.md": "e07a7a6f8641be30614b72f3bbfb3d662e337e32",
-    "metadata/coverage.json": "cc8d1bbbe0130a1244fdf52ccb4addcec0d21ad8",
-    "metadata/dependencies.json": "e684c7cc77f281b098083f491ebd86525d87e8e5",
-    "metadata/notation.json": "b8382ce142405cd365a8423fcde0b777477a7d48",
+    "metadata/coverage.json": "90b7f3ec842373b36320dd85db1de164656fe621",
+    "metadata/dependencies.json": "557cdcfe892cdab84688aa35e5bbce81e953e4a5",
+    "metadata/notation.json": "40166e7a21125053988245c4f341ef7a7ac2016a",
     "ops/DAILY_TASK.md": "a40a5e527def4d7b781c40c44a3c558dd8efa730",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
@@ -1521,15 +1657,16 @@
     "ops/runs/2026-07-17-UNI-002.md": "17d7742845805ce1b5775f885414365f4a7479a4",
     "ops/runs/2026-07-18-UNI-003.md": "9c4b86378c2a05955ab121d460f3bac1645bee5e",
     "ops/runs/2026-07-18-UNI-004.md": "57e90baffd9f10e3203b664e77a957c2c3a25538",
+    "ops/runs/2026-07-18-UNI-005.md": "c95aaf409b5b07591c5e5434f53e44f5ec9062fa",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
     "README.md": "9ca7655d53f07fa6a805e8e0ee58d08eb99ae8ae",
-    "ROADMAP.md": "0c3297e6b8eb0cde38065843e84e45d6c0a3fd75",
+    "ROADMAP.md": "47ef0ed770c7e4035a7a3832f3ef13f5f00dd13b",
     "scripts/validate.ps1": "225af356cc6fc137d16a07486d2332f68f1ff87d",
     "scripts/validate_coverage.ps1": "8bc7200989fe3c57d3f262dee614907141d74687",
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
     "scripts/validate_notation.ps1": "560d589a97b2261549d1503093742f54e05a02dd",
     "scripts/validate_rights.ps1": "c897cce7e0d6794ede557cdbc8ae23aa0a3c1445",
-    "SOURCES.md": "7c0397640d0764dc02b9dc18c3d9d58e4472dbf5"
+    "SOURCES.md": "9883b2e07b677bbf95380b1ddaae97f19757cd90"
   },
   "unresolvedCandidates": []
 }

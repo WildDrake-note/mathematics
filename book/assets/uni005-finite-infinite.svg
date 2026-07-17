@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">有限次元から無限次元で失われる性質と回復する定理</title>
+  <desc id="desc">左列に有限次元で自動的に成り立つノルム同値、コンパクト性、線形写像の連続性を置き、中央列に無限次元での標準基底や非有界微分作用素による反例、右列にBanach性、Baireの定理、コンパクト作用素など性質を回復する条件を示す。</desc>
+  <defs>
+    <marker id="arrowGray" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#4b5563"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="700" fill="#ffffff"/>
+  <text x="600" y="45" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="700" fill="#111827">有限次元で自動、無限次元では仮定</text>
+  <text x="600" y="78" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#374151">反例を見てから、どの条件で性質を回復するかを選ぶ</text>
+
+  <rect x="45" y="112" width="330" height="485" rx="24" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+  <text x="210" y="154" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#1e3a8a">有限次元</text>
+  <rect x="78" y="187" width="264" height="91" rx="15" fill="#dbeafe" stroke="#60a5fa" stroke-width="2"/>
+  <text x="210" y="224" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="700" fill="#111827">全ノルムが同値</text>
+  <text x="210" y="253" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#374151">同じ収束・完備性</text>
+  <rect x="78" y="301" width="264" height="91" rx="15" fill="#dbeafe" stroke="#60a5fa" stroke-width="2"/>
+  <text x="210" y="338" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="700" fill="#111827">閉＋有界 ⇒ compact</text>
+  <text x="210" y="367" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#374151">単位球面で極値を取る</text>
+  <rect x="78" y="415" width="264" height="91" rx="15" fill="#dbeafe" stroke="#60a5fa" stroke-width="2"/>
+  <text x="210" y="452" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="700" fill="#111827">全線形写像が連続</text>
+  <text x="210" y="481" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#374151">単射 ⇔ 全射</text>
+  <text x="210" y="557" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#1e40af">有限行列が全体を表す</text>
+
+  <rect x="435" y="112" width="330" height="485" rx="24" fill="#fef2f2" stroke="#dc2626" stroke-width="3"/>
+  <text x="600" y="154" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#991b1b">無限次元の反例</text>
+  <rect x="468" y="187" width="264" height="91" rx="15" fill="#fee2e2" stroke="#f87171" stroke-width="2"/>
+  <text x="600" y="224" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="700" fill="#111827">c₀₀ の ‖·‖₁ と ‖·‖∞</text>
+  <text x="600" y="253" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#374151">同値でなく、不完備にもなる</text>
+  <rect x="468" y="301" width="264" height="91" rx="15" fill="#fee2e2" stroke="#f87171" stroke-width="2"/>
+  <text x="600" y="338" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="700" fill="#111827">ℓ² の標準基底 eₙ</text>
+  <text x="600" y="367" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#374151">‖eₙ−eₘ‖=√2</text>
+  <rect x="468" y="415" width="264" height="91" rx="15" fill="#fee2e2" stroke="#f87171" stroke-width="2"/>
+  <text x="600" y="452" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="700" fill="#111827">微分作用素・左右シフト</text>
+  <text x="600" y="481" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#374151">非有界、単射と全射の分離</text>
+  <text x="600" y="557" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#991b1b">有限次元の直感だけでは足りない</text>
+
+  <rect x="825" y="112" width="330" height="485" rx="24" fill="#f0fdf4" stroke="#15803d" stroke-width="3"/>
+  <text x="990" y="154" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#14532d">性質を回復する条件</text>
+  <rect x="858" y="187" width="264" height="91" rx="15" fill="#dcfce7" stroke="#4ade80" stroke-width="2"/>
+  <text x="990" y="224" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="700" fill="#111827">Banach性</text>
+  <text x="990" y="253" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#374151">極限が空間内に残る</text>
+  <rect x="858" y="301" width="264" height="91" rx="15" fill="#dcfce7" stroke="#4ade80" stroke-width="2"/>
+  <text x="990" y="338" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="700" fill="#111827">Baireの定理</text>
+  <text x="990" y="367" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#374151">一様有界・開写像・閉グラフ</text>
+  <rect x="858" y="415" width="264" height="91" rx="15" fill="#dcfce7" stroke="#4ade80" stroke-width="2"/>
+  <text x="990" y="452" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="700" fill="#111827">Hilbert・compact作用素</text>
+  <text x="990" y="481" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#374151">直交と部分列を取り戻す</text>
+  <text x="990" y="557" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#166534">必要な仮定を定理ごとに選ぶ</text>
+
+  <line x1="375" y1="355" x2="425" y2="355" stroke="#4b5563" stroke-width="4" marker-end="url(#arrowGray)"/>
+  <line x1="765" y1="355" x2="815" y2="355" stroke="#4b5563" stroke-width="4" marker-end="url(#arrowGray)"/>
+  <rect x="205" y="628" width="790" height="46" rx="15" fill="#fffbeb" stroke="#b45309" stroke-width="2"/>
+  <text x="600" y="658" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#78350f">「何が壊れるか」から「どの仮定が必要か」へ進む</text>
+</svg>
