@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "ledgerPath": "RIGHTS.md",
-  "lastChecked": "2026-07-17",
+  "lastChecked": "2026-07-18",
   "publication": {
     "allTrackedFilesPublic": true,
     "unresolvedTrackedPolicy": "forbid",
@@ -68,6 +68,7 @@
         "ops/runs/2026-07-16-HIGH-007.md",
         "ops/runs/2026-07-16-UNI-001.md",
         "ops/runs/2026-07-17-UNI-002.md",
+        "ops/runs/2026-07-18-UNI-003.md",
         "README.md",
         "ROADMAP.md",
         "SOURCES.md"
@@ -490,6 +491,35 @@
       "nextActionJa": "章内の写像、基底、座標、射影、数式、描画範囲、ラベルまたは配色を変更するときに本文と同期する。"
     },
     {
+      "id": "BASE-BOOK-ABSTRACT-ALGEBRA-UNI003",
+      "paths": [
+        "book/16-群・環・体・加群.md"
+      ],
+      "materialTypes": ["book-text", "proofs", "examples", "problems", "answers", "tables"],
+      "rightsClass": "original",
+      "sourceIds": [
+        "SRC-JUDSON-BEEZER-2025-AATA",
+        "SRC-SHARIFI-ND-ABSTRACT-ALGEBRA",
+        "SRC-MILNE-2022-FT510",
+        "SRC-STACKS-2026-ALGEBRA-FIELDS"
+      ],
+      "provenanceJa": "群、群作用、環、イデアル、加群、商構造、同型定理、体拡大、有限体、Galois理論の事実関係と仮定を公式公開資料で照合し、本文の順序、説明、証明表現、例、反例、表、96問、全96解答を本書用に独自作成した。外部資料の文章、証明、例題、問題、解答、図、表、TeXを複製・翻訳・書換えしていない。",
+      "nextActionJa": "定理の仮定、商のwell-defined性、体拡大の主張、問題または解答を変更するときは、出典確認箇所と独自性レビューを同期する。"
+    },
+    {
+      "id": "BASE-BOOK-UNI003-ASSETS",
+      "paths": [
+        "book/assets/uni003-structure-homomorphism.svg",
+        "book/assets/uni003-group-action.svg",
+        "book/assets/uni003-field-extension.svg"
+      ],
+      "materialTypes": ["svg-diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "第16章の独自説明に合わせ、準同型・核・商・像の共通パターン、正方形への群作用、QからQ(sqrt2)への体拡大を示す対象、矢印、剰余類、図形、数式、ラベル、title、descを新規作成した。外部図版、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
+      "nextActionJa": "章内の準同型、作用、商、体拡大、数式、描画範囲、ラベルまたは配色を変更するときに本文と同期する。"
+    },
+    {
       "id": "BASE-BOOK-FIELD-MAP",
       "paths": [
         "book/91-現代数学の分野地図.md"
@@ -797,6 +827,46 @@
       "copiedOrTranslatedExpressionFound": false,
       "findingJa": "数値計算上の注意と用語の使い分けだけを照合した。講義文章、配布PDF、ノートブック、図、問題、解答を転載・翻訳・改変利用していない。",
       "reviewedAt": "2026-07-17"
+    },
+    {
+      "id": "RESTRICTED-JUDSON-UNI003-BOOK-16",
+      "filePath": "book/16-群・環・体・加群.md",
+      "sourceIds": ["SRC-JUDSON-BEEZER-2025-AATA"],
+      "comparedLocationJa": "Judson--Beezer『Abstract Algebra: Theory and Applications』Annual Edition 2025の群・剰余類・同型定理・群作用・環・多項式・体拡大の指定章節と、第16章の対応する定義・仮定",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "定義、定理の仮定と結論、扱う範囲だけを照合した。文章、証明表現、章構成、図、表、例題、問題、解答、TeXを転記・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-SHARIFI-UNI003-BOOK-16",
+      "filePath": "book/16-群・環・体・加群.md",
+      "sourceIds": ["SRC-SHARIFI-ND-ABSTRACT-ALGEBRA"],
+      "comparedLocationJa": "Sharifi『Abstract Algebra』Ch.2--6の群・環・加群・商・同型定理・体拡大と、第16章のwell-defined性および仮定",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "版・ライセンスが明示されない権利留保資料として、定義と定理の独立照合に限った。一文も引用・翻訳せず、文章、証明、例、図、表、問題、解答を利用していない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-MILNE-UNI003-BOOK-16",
+      "filePath": "book/16-群・環・体・加群.md",
+      "sourceIds": ["SRC-MILNE-2022-FT510"],
+      "comparedLocationJa": "Milne『Fields and Galois Theory』v5.10 Ch.1--3と、第16章の体拡大・最小多項式・分離性・正規性・Galois対応",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "定義、定理の仮定、成立範囲だけを照合した。文章、証明表現、図、表、例題、問題、解答、TeXを転記・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-STACKS-UNI003-BOOK-16",
+      "filePath": "book/16-群・環・体・加群.md",
+      "sourceIds": ["SRC-STACKS-2026-ALGEBRA-FIELDS"],
+      "comparedLocationJa": "Stacks Project tags 00AO, 00AR, 09FA, 09G2と、第16章の可換環・イデアル・加群・体拡大・有限拡大",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "恒久タグで事実と規約を独立照合し、非可換環の単独根拠には使わなかった。文章、証明、章構成、図、表、例、問題、TeXを転記・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
     }
   ],
   "problemSetReview": {
@@ -824,11 +894,12 @@
       "book/13-構造と空間.md",
       "book/14-実数と一変数解析.md",
       "book/15-線形写像と線形代数.md",
+      "book/16-群・環・体・加群.md",
       "book/90-大学数学への地図.md",
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -1091,6 +1162,33 @@
         "provenanceJa": "第15章の独自説明に合わせ、像空間、データ、直交射影、残差、最小二乗解の関係を示す点、直線、直角記号、矢印、数式、ラベル、title、descを新規作成した。外部図版・座標・配置・素材・第三者メタデータを利用・トレースしていない。",
         "sourceIds": [],
         "nextActionJa": "射影、残差、点、直線、数式、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni003-structure-homomorphism.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第16章の独自説明に合わせ、群・環・加群に共通する準同型、単位元または加法零元への核、商、像、第一同型定理を示す箱、剰余類、矢印、数式、ラベル、title、descを新規作成した。外部図版・配置・素材・第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "準同型、核、商、像、数式、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni003-group-action.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第16章の独自な正方形D4作用に合わせ、正方形、頂点、回転・反転、軌道、安定化部分群、矢印、ラベル、title、descを新規作成した。外部図版・配置・素材・第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "作用、頂点、軌道、安定化部分群、配置、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni003-field-extension.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第16章の独自説明に合わせ、有理数体、多項式剰余環、Q(sqrt2)、二次拡大、基底、対応矢印、数式、ラベル、title、descを新規作成した。外部図版・配置・素材・第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "体、商、基底、拡大次数、数式、ラベルまたは配色を変更するときに本文と同期する。"
       }
     ],
     "embeddedDiagrams": [
@@ -1125,7 +1223,7 @@
     {"path":"COVERAGE.md","url":"https://msc2020.org/","purposeJa":"MSC2020公式出典","sourceIds":["SRC-MSC-2020"]},
     {"path":"SOURCES.md","url":"https://arxiv.org/archive/math","purposeJa":"arXiv Mathematics公式索引","sourceIds":["SRC-ARXIV-MATH"]},
     {"path":"SOURCES.md","url":"https://cir.nii.ac.jp/","purposeJa":"CiNii Research公式検索先","sourceIds":["SRC-CINII-RESEARCH"]},
-    {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-nc-sa/4.0/","purposeJa":"MSC2020、Lebl実解析資料、MIT OpenCourseWareのライセンス条件","sourceIds":["SRC-MSC-2020","SRC-LEBL-2021-BASIC-ANALYSIS-I","SRC-MIT-OCW-2019-18-335J"]},
+    {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-nc-sa/4.0/","purposeJa":"MSC2020、Lebl実解析資料、MIT OpenCourseWare、Milne体論資料のライセンス条件","sourceIds":["SRC-MSC-2020","SRC-LEBL-2021-BASIC-ANALYSIS-I","SRC-MIT-OCW-2019-18-335J","SRC-MILNE-2022-FT510"]},
     {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-nc/4.0/","purposeJa":"Axler線形代数資料のライセンス条件","sourceIds":["SRC-AXLER-2026-LADR4E"]},
     {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-sa/4.0/","purposeJa":"Lebl実解析資料の選択可能なライセンス条件","sourceIds":["SRC-LEBL-2021-BASIC-ANALYSIS-I"]},
     {"path":"SOURCES.md","url":"https://dlmf.nist.gov/","purposeJa":"NIST DLMF公式ページ","sourceIds":["SRC-NIST-DLMF"]},
@@ -1136,6 +1234,24 @@
     {"path":"SOURCES.md","url":"https://doi.org/10.59161/JCGM200-2012","purposeJa":"VIM3のDOI","sourceIds":["SRC-JCGM-2012-VIM3"]},
     {"path":"SOURCES.md","url":"https://github.com/github/docs/blob/main/LICENSE","purposeJa":"GitHub Docs文章ライセンス","sourceIds":["SRC-GITHUB-2026-MATH-MARKDOWN"]},
     {"path":"SOURCES.md","url":"https://github.com/github/docs/blob/main/LICENSE-CODE","purposeJa":"GitHub Docsコードライセンス","sourceIds":["SRC-GITHUB-2026-MATH-MARKDOWN"]},
+    {"path":"SOURCES.md","url":"https://judsonbooks.org/abstract-algebra-theory-and-applications/","purposeJa":"Judson--Beezer抽象代数2025年版の公式案内","sourceIds":["SRC-JUDSON-BEEZER-2025-AATA"]},
+    {"path":"SOURCES.md","url":"https://judsonbooks.org/aata-files/aata-20250801.pdf","purposeJa":"Judson--Beezer抽象代数Annual Edition 2025 PDF","sourceIds":["SRC-JUDSON-BEEZER-2025-AATA"]},
+    {"path":"SOURCES.md","url":"https://judsonbooks.org/aata-files/aata-html/aata.html","purposeJa":"Judson--Beezer抽象代数Annual Edition 2025 HTML","sourceIds":["SRC-JUDSON-BEEZER-2025-AATA"]},
+    {"path":"SOURCES.md","url":"https://math.ucla.edu/~sharifi/","purposeJa":"Sharifi著者公式ページ","sourceIds":["SRC-SHARIFI-ND-ABSTRACT-ALGEBRA"]},
+    {"path":"SOURCES.md","url":"https://math.ucla.edu/~sharifi/lecnotes.html","purposeJa":"Sharifi公式講義ノート一覧と未完成・無保証表示","sourceIds":["SRC-SHARIFI-ND-ABSTRACT-ALGEBRA"]},
+    {"path":"SOURCES.md","url":"https://math.ucla.edu/~sharifi/algebra.pdf","purposeJa":"Sharifi抽象代数講義ノートPDF","sourceIds":["SRC-SHARIFI-ND-ABSTRACT-ALGEBRA"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/","purposeJa":"Stacks Project公式ページ","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/about","purposeJa":"Stacks Project公式説明","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/download/algebra.pdf","purposeJa":"Stacks Project Commutative Algebra PDF","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/download/introduction.pdf","purposeJa":"Stacks Project版・権利表示を含むIntroduction PDF","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/00AO","purposeJa":"Stacks Project Commutative Algebra恒久タグ","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/00AR","purposeJa":"Stacks Project Basic notions恒久タグ","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/09FA","purposeJa":"Stacks Project Fields恒久タグ","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/09G2","purposeJa":"Stacks Project Finite extensions恒久タグ","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS"]},
+    {"path":"SOURCES.md","url":"https://www.gnu.org/licenses/old-licenses/fdl-1.2.html","purposeJa":"Judson--BeezerおよびStacks ProjectのGNU FDL 1.2条件","sourceIds":["SRC-JUDSON-BEEZER-2025-AATA","SRC-STACKS-2026-ALGEBRA-FIELDS"]},
+    {"path":"SOURCES.md","url":"https://www.jmilne.org/math/CourseNotes/ft.html","purposeJa":"Milne Fields and Galois Theory v5.10公式案内","sourceIds":["SRC-MILNE-2022-FT510"]},
+    {"path":"SOURCES.md","url":"https://jmilne.org/math/CourseNotes/FT.pdf","purposeJa":"Milne Fields and Galois Theory v5.10講義ノートPDF","sourceIds":["SRC-MILNE-2022-FT510"]},
+    {"path":"SOURCES.md","url":"https://www.jmilne.org/math/Books/FT0.pdf","purposeJa":"Milne Fields and Galois Theory 2022年書籍PDF","sourceIds":["SRC-MILNE-2022-FT510"]},
     {"path":"SOURCES.md","url":"https://info.arxiv.org/help/license/index.html","purposeJa":"arXivライセンス説明","sourceIds":["SRC-ARXIV-MATH"]},
     {"path":"SOURCES.md","url":"https://mathscinet.ams.org/mathscinet/","purposeJa":"MathSciNet公式ページ","sourceIds":["SRC-MATHSCINET"]},
     {"path":"SOURCES.md","url":"https://mathscinet.ams.org/mathscinet/2006/mathscinet/help/mathscinet_terms_of_use.html?version=2","purposeJa":"MathSciNet利用条件","sourceIds":["SRC-MATHSCINET"]},
@@ -1185,7 +1301,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "141cb296c95274c2fc04d3ffe31549acd4bef78b",
+    "BACKLOG.md": "94a38e82dc5a6a7784a3fc560883222c0163ec55",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -1209,10 +1325,11 @@
     "book/13-構造と空間.md": "6596cacd87d1e6c5ff011a636dbc3f6726c7b8d9",
     "book/14-実数と一変数解析.md": "41ee40eef76e5f0a5ec44bc3edd824a12483555e",
     "book/15-線形写像と線形代数.md": "17a55ecf3464d6de85d751e60cff58a20bd7f3b3",
+    "book/16-群・環・体・加群.md": "0dee0d08366f5542a1b94175819bd3826c1a5bff",
     "book/90-大学数学への地図.md": "0a2bbc7221df1e3d30ec6cd832e891d0bd1b77e5",
     "book/91-現代数学の分野地図.md": "90206d25bbf94ad4c553a5a9d55ca1d8e7eaf27d",
     "book/92-研究最前線の読み方.md": "3e7cebc85fb544f90e6b3754c8aa98ca8c086ee6",
-    "book/SUMMARY.md": "ba7a950e0694b4660a1d980cc450070ab399dab2",
+    "book/SUMMARY.md": "f55cf6db63b7ffd6e24b5850b29ade59e6c8b11e",
     "book/assets/elem11-inverse-proportion.svg": "2bb433c02638b87e2aebbd601804a194e7daf9a4",
     "book/assets/elem11-temperature-line.svg": "5bd80e502a6a44333b6b8f730f1dca10b2b04385",
     "book/assets/sec002-function-families.svg": "74b4f44a770392839eed2046714831035a2b3275",
@@ -1237,14 +1354,17 @@
     "book/assets/uni002-basis-coordinates.svg": "e0c1624aaaf5412937aaf41c9c2f0352fef53aa1",
     "book/assets/uni002-kernel-image.svg": "410c9f2796e9833fd0d40fae49bba08e4a1806a0",
     "book/assets/uni002-projection-least-squares.svg": "fb574fcf53a1a288db19301dfdbbe19d9174a7c9",
-    "book/概念の地図.md": "6656619b051b1555e2fe28ae054168f7040b9caf",
-    "book/記号と用語.md": "7d8db16cb8504085eac97afd7ae2375871d8942b",
+    "book/assets/uni003-field-extension.svg": "6a1a2bd422608fa06388ae04d1e35eb5ff50b896",
+    "book/assets/uni003-group-action.svg": "76737a8b3e6de87550d3a31de58a0b0af63a2307",
+    "book/assets/uni003-structure-homomorphism.svg": "499ca33464a105ca25bef6246091e6aa10d311b9",
+    "book/概念の地図.md": "b2c803b67e5381c99fd079531fad266ee9a99d51",
+    "book/記号と用語.md": "4935e81619f1804abe814f8514ba1c8b08df87bf",
     "CONTRIBUTING.md": "d6981efc9cc9afc63d7ffcca2c51dbcdaebd5a26",
-    "COVERAGE.md": "8c1e882dbe3004a1aa5395bbbf319e72ea9a9673",
+    "COVERAGE.md": "31d095a0697d213c65f35322a9b4cfb75cb1ed94",
     "LICENSE.md": "e07a7a6f8641be30614b72f3bbfb3d662e337e32",
-    "metadata/coverage.json": "04f8b410d096a4298c0d81950eb068954d20dd35",
-    "metadata/dependencies.json": "d358a546e9a6cfdba81ebaaad65483e310319607",
-    "metadata/notation.json": "5241a446ed0e187241053e0367c94a863316db1d",
+    "metadata/coverage.json": "9bb5afea445c3542003553d25a2cef4ad452ff68",
+    "metadata/dependencies.json": "6eacbf417fb0bab4b959c02949f5d758b62914b7",
+    "metadata/notation.json": "45cc2afd4ee1d4fd4c35e7b94657b49a8fe4582f",
     "ops/DAILY_TASK.md": "a40a5e527def4d7b781c40c44a3c558dd8efa730",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
@@ -1262,15 +1382,16 @@
     "ops/runs/2026-07-16-HIGH-007.md": "8598e2e0a75c2b03d2bb8273a750a4be8bd95308",
     "ops/runs/2026-07-16-UNI-001.md": "4d3e3d89c1b71b314e68e91bcdc878433a1fa7b9",
     "ops/runs/2026-07-17-UNI-002.md": "17d7742845805ce1b5775f885414365f4a7479a4",
+    "ops/runs/2026-07-18-UNI-003.md": "2b2f054e99be5c8c8dbbfa9e3a271b233af40c84",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
     "README.md": "9ca7655d53f07fa6a805e8e0ee58d08eb99ae8ae",
-    "ROADMAP.md": "a6c451e58bbcdff1c2519a16b549365f2a9c48cd",
+    "ROADMAP.md": "0b0473072afdf0e1e61603259d5fd9b6f26a3ebf",
     "scripts/validate.ps1": "225af356cc6fc137d16a07486d2332f68f1ff87d",
     "scripts/validate_coverage.ps1": "8bc7200989fe3c57d3f262dee614907141d74687",
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
     "scripts/validate_notation.ps1": "560d589a97b2261549d1503093742f54e05a02dd",
     "scripts/validate_rights.ps1": "c897cce7e0d6794ede557cdbc8ae23aa0a3c1445",
-    "SOURCES.md": "f3a166e4500fc7be68dfaddcc807efc20a689668"
+    "SOURCES.md": "909a5408b766eb6813b38cec53425e264f17d943"
   },
   "unresolvedCandidates": []
 }

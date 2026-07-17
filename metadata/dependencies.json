@@ -143,10 +143,16 @@
       "prerequisites": ["90"]
     },
     {
+      "id": "16",
+      "title": "群・環・体・加群",
+      "path": "book/16-群・環・体・加群.md",
+      "prerequisites": ["07", "08", "10B", "15"]
+    },
+    {
       "id": "91",
       "title": "現代数学の分野地図",
       "path": "book/91-現代数学の分野地図.md",
-      "prerequisites": ["14", "15"]
+      "prerequisites": ["14", "15", "16"]
     },
     {
       "id": "92",

@@ -9,7 +9,7 @@
 要確認素材の本体はGitへ追加しません。調査中にローカル保存が必要な場合は、追跡対象外の quarantine/ に隔離し、台帳またはIssueにはURL、理由、必要な次作業だけを残します。
 
 <!-- BEGIN GENERATED RIGHTS -->
-最終監査日: 2026-07-17
+最終監査日: 2026-07-18
 
 ## 判定
 
@@ -21,17 +21,17 @@
 
 | 項目 | 件数 |
 |---|---:|
-| 監査対象ファイル | 92 |
-| 自作を既定とするファイル | 92 |
+| 監査対象ファイル | 97 |
+| 自作を既定とするファイル | 97 |
 | 利用許諾済みの埋込区画 | 8 |
 | 適法な引用区画 | 0 |
 | 要確認候補 | 0 |
-| 問題・練習を含むファイル | 25 |
+| 問題・練習を含むファイル | 26 |
 | Markdown引用枠の確認 | 5 |
-| 追跡バイナリ素材 | 24 |
+| 追跡バイナリ素材 | 27 |
 | 自作Mermaid図 | 1 |
-| Markdown画像参照 | 24 |
-| 外部URL参照の個別確認 | 71 |
+| Markdown画像参照 | 27 |
+| 外部URL参照の個別確認 | 89 |
 
 ## 来歴と制限資料の確認
 
@@ -42,7 +42,11 @@
 - RESTRICTED-BOYD-VMLS-UNI002-BOOK-15: 応用的な見方と計算法の所在だけを照合した。文章、図、数値、表、アルゴリズム記述、例題、問題、解答を利用していない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-HUNTER-UNI001-BOOK-14: 定義と定理の所在、仮定、反例の妥当性だけを照合した。一文も転記・翻訳・書換えせず、章構成、証明表現、歴史記述、図、表、例、96問、全96解答は資料から利用していない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-JCGM-VIM3-BOOK-04: 項目番号・用語名・概念の所在だけを確認し、定義文の逐語訳・書換え・図の複製はない。本文は測定例から独立に説明している。 / 判定: 第三者表現の複製・翻訳なし。
+- RESTRICTED-JUDSON-UNI003-BOOK-16: 定義、定理の仮定と結論、扱う範囲だけを照合した。文章、証明表現、章構成、図、表、例題、問題、解答、TeXを転記・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
+- RESTRICTED-MILNE-UNI003-BOOK-16: 定義、定理の仮定、成立範囲だけを照合した。文章、証明表現、図、表、例題、問題、解答、TeXを転記・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-MIT-OCW-UNI002-BOOK-15: 数値計算上の注意と用語の使い分けだけを照合した。講義文章、配布PDF、ノートブック、図、問題、解答を転載・翻訳・改変利用していない。 / 判定: 第三者表現の複製・翻訳なし。
+- RESTRICTED-SHARIFI-UNI003-BOOK-16: 版・ライセンスが明示されない権利留保資料として、定義と定理の独立照合に限った。一文も引用・翻訳せず、文章、証明、例、図、表、問題、解答を利用していない。 / 判定: 第三者表現の複製・翻訳なし。
+- RESTRICTED-STACKS-UNI003-BOOK-16: 恒久タグで事実と規約を独立照合し、非可換環の単独根拠には使わなかった。文章、証明、章構成、図、表、例、問題、TeXを転記・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 
 ## 四つの権利分類
 
@@ -85,6 +89,7 @@
 | [book/13-構造と空間.md](book/13-構造と空間.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
 | [book/14-実数と一変数解析.md](book/14-実数と一変数解析.md) | book-text、proofs、examples、problems、answers、tables | 自作 | SRC-LEBL-2021-BASIC-ANALYSIS-I<br>SRC-HUNTER-2014-INTRO-REAL-ANALYSIS |  | Git blob OID確認済み |
 | [book/15-線形写像と線形代数.md](book/15-線形写像と線形代数.md) | book-text、proofs、examples、problems、answers、tables | 自作 | SRC-AXLER-2026-LADR4E<br>SRC-BOYD-VANDENBERGHE-2018-VMLS<br>SRC-MIT-OCW-2019-18-335J |  | Git blob OID確認済み |
+| [book/16-群・環・体・加群.md](book/16-群・環・体・加群.md) | book-text、proofs、examples、problems、answers、tables | 自作 | SRC-JUDSON-BEEZER-2025-AATA<br>SRC-SHARIFI-ND-ABSTRACT-ALGEBRA<br>SRC-MILNE-2022-FT510<br>SRC-STACKS-2026-ALGEBRA-FIELDS |  | Git blob OID確認済み |
 | [book/90-大学数学への地図.md](book/90-大学数学への地図.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
 | [book/91-現代数学の分野地図.md](book/91-現代数学の分野地図.md) | book-text、tables、problems、answers、bibliographic-guidance | 自作 | SRC-MSC-2020 | USE-MSC-BOOK-91 | Git blob OID確認済み |
 | [book/92-研究最前線の読み方.md](book/92-研究最前線の読み方.md) | book-text、tables、problems、answers、bibliographic-guidance | 自作 | SRC-MSC-2020<br>SRC-ZBMATH-OPEN<br>SRC-MATHSCINET<br>SRC-ARXIV-MATH<br>SRC-CROSSREF<br>SRC-DOI-RESOLVER<br>SRC-IMU-ICM-PROCEEDINGS |  | Git blob OID確認済み |
@@ -112,6 +117,9 @@
 | [book/assets/uni002-basis-coordinates.svg](book/assets/uni002-basis-coordinates.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
 | [book/assets/uni002-kernel-image.svg](book/assets/uni002-kernel-image.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
 | [book/assets/uni002-projection-least-squares.svg](book/assets/uni002-projection-least-squares.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
+| [book/assets/uni003-field-extension.svg](book/assets/uni003-field-extension.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
+| [book/assets/uni003-group-action.svg](book/assets/uni003-group-action.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
+| [book/assets/uni003-structure-homomorphism.svg](book/assets/uni003-structure-homomorphism.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
 | [book/SUMMARY.md](book/SUMMARY.md) | navigation、dependency-map、mermaid-diagram | 自作 |  |  | Git blob OID確認済み |
 | [book/概念の地図.md](book/概念の地図.md) | navigation、dependency-map、mermaid-diagram | 自作 |  |  | Git blob OID確認済み |
 | [book/記号と用語.md](book/記号と用語.md) | generated-reference、machine-readable-metadata、validation-code | 自作 | SRC-BIPM-2026-SI-9-401<br>SRC-GITHUB-2026-MATH-MARKDOWN |  | Git blob OID確認済み |
@@ -140,6 +148,7 @@
 | [ops/runs/2026-07-16-HIGH-007.md](ops/runs/2026-07-16-HIGH-007.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-16-UNI-001.md](ops/runs/2026-07-16-UNI-001.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-17-UNI-002.md](ops/runs/2026-07-17-UNI-002.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [ops/runs/2026-07-18-UNI-003.md](ops/runs/2026-07-18-UNI-003.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [README.md](README.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [RIGHTS.md](RIGHTS.md) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2026-WEB-TERMS |  | generated-ledger |
 | [ROADMAP.md](ROADMAP.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
@@ -176,9 +185,9 @@
 
 ## 問題・引用枠・図版の監査
 
-- 問題・練習: 25ファイル。すべて自作として確認。
+- 問題・練習: 26ファイル。すべて自作として確認。
 - Markdown引用枠: 5件（自作5件、適法な引用0件）。
-- 追跡画像・PDF・文書・音声・動画: 24件。Markdown画像参照: 24件。
+- 追跡画像・PDF・文書・音声・動画: 27件。Markdown画像参照: 27件。
 - Mermaid図: 1件。本書の依存関係から作成した自作図。
 
 ## 要確認素材の分離

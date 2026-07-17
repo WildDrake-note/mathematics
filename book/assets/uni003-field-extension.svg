@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">有理数体から二次体への拡大と多項式商環</title>
+  <desc id="desc">有理数体Qを係数とする多項式環から平方根2を代入する評価写像を取り、その核がx二乗マイナス2で生成されるイデアルであるため、商環Q[x]割るそのイデアルがQ平方根2と同型になる流れを示す。</desc>
+  <defs>
+    <marker id="arrowGray" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#374151"/>
+    </marker>
+    <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#15803d"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="600" fill="#ffffff"/>
+  <text x="600" y="45" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="700" fill="#111827">体拡大を「最小多項式で割る」構成から読む</text>
+
+  <rect x="55" y="102" width="210" height="132" rx="20" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+  <text x="160" y="150" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="700" fill="#1e3a8a">ℚ</text>
+  <text x="160" y="185" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1f2937">有理数体</text>
+  <text x="160" y="214" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#374151">係数を置く出発点</text>
+
+  <rect x="360" y="102" width="265" height="132" rx="20" fill="#f9fafb" stroke="#4b5563" stroke-width="3"/>
+  <text x="492" y="150" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="700" fill="#111827">ℚ[x]</text>
+  <text x="492" y="185" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#1f2937">有理数係数多項式環</text>
+  <text x="492" y="214" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#374151">未知元 x に関する式</text>
+
+  <rect x="740" y="102" width="405" height="132" rx="20" fill="#f0fdf4" stroke="#15803d" stroke-width="3"/>
+  <text x="942" y="150" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="700" fill="#14532d">ℚ(√2)</text>
+  <text x="942" y="185" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#1f2937">{a + b√2 : a, b ∈ ℚ}</text>
+  <text x="942" y="214" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#374151">√2 を加えて得られる体</text>
+
+  <line x1="265" y1="168" x2="350" y2="168" stroke="#374151" stroke-width="4" marker-end="url(#arrowGray)"/>
+  <text x="307" y="150" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#374151">定数として</text>
+  <line x1="625" y1="168" x2="730" y2="168" stroke="#1d4ed8" stroke-width="4" marker-end="url(#arrowBlue)"/>
+  <text x="678" y="142" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="700" fill="#1e40af">評価写像</text>
+  <text x="678" y="163" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#1e40af">f(x) ↦ f(√2)</text>
+
+  <path d="M160 234 V286 H942 V244" fill="none" stroke="#15803d" stroke-width="3" stroke-dasharray="10 7" marker-end="url(#arrowGreen)"/>
+  <text x="510" y="278" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#166534">有理数は a + 0√2 として埋め込まれる</text>
+
+  <rect x="95" y="330" width="405" height="122" rx="18" fill="#fef2f2" stroke="#dc2626" stroke-width="3"/>
+  <text x="297" y="369" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#991b1b">評価写像の核</text>
+  <text x="297" y="407" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#111827">ker(ev√2) = (x² − 2)</text>
+  <text x="297" y="436" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#374151">√2 で 0 になる多項式のイデアル</text>
+
+  <rect x="590" y="330" width="515" height="122" rx="18" fill="#fffbeb" stroke="#b45309" stroke-width="3"/>
+  <text x="847" y="369" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#78350f">核で割って同じ値をもつ式をまとめる</text>
+  <text x="847" y="410" text-anchor="middle" font-family="sans-serif" font-size="25" fill="#111827">ℚ[x] / (x² − 2) ≅ ℚ(√2)</text>
+  <text x="847" y="438" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#374151">x の剰余類が √2 に対応する</text>
+
+  <path d="M500 391 H580" fill="none" stroke="#374151" stroke-width="4" marker-end="url(#arrowGray)"/>
+  <text x="540" y="374" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#374151">商を作る</text>
+
+  <rect x="280" y="493" width="640" height="70" rx="17" fill="#ecfdf5" stroke="#15803d" stroke-width="2"/>
+  <text x="600" y="523" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="700" fill="#14532d">ℚ 上の基底 {1, √2}　　拡大次数 [ℚ(√2) : ℚ] = 2</text>
+  <text x="600" y="550" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#374151">x² − 2 は ℚ[x] で既約なので、この商は体になる</text>
+</svg>

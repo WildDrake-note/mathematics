@@ -2,7 +2,7 @@
 
 このファイルは、本文の数学的主張を追跡可能にし、教育課程と研究動向を継続的に更新するための基準です。リンクが存在すること、検索上位に出ること、広く読まれていることだけでは、主張の正しさや複製許可の根拠になりません。
 
-最終確認日: 2026-07-17
+最終確認日: 2026-07-18
 
 各リポジトリファイル、問題、図、引用候補、第三者ライセンス区画の公開可否は [RIGHTS.md](RIGHTS.md) に記録します。この資料台帳は主張の根拠、権利台帳は素材の利用可否を扱い、相互に参照します。
 
@@ -365,6 +365,77 @@ DOI・恒久識別子:
 - 使用箇所: `book/15-線形写像と線形代数.md`、`ops/runs/2026-07-17-UNI-002.md`
 - 確認した主張・箇所: Week 2 Lecture 3の前進安定性・後退安定性と浮動小数点加算、Week 3 Lectures 7--8のSVD、条件数、QRまたはSVDによる最小二乗、Week 4 Lectures 9--10の正規方程式による条件数の平方、古典Gram--Schmidt法の直交性喪失、修正法、Householder QRの安定性を確認した。
 - 確認者メモ: 数値計算上の注意と用語の使い分けだけを照合した。講義文章、配布PDF、ノートブック、図、問題、解答を転載・翻訳・改変利用していない。
+
+### 大学抽象代数
+
+#### SRC-JUDSON-BEEZER-2025-AATA
+
+- 種別: 大学教科書・著者公式公開版
+- 書誌情報: Thomas W. Judson, *Abstract Algebra: Theory and Applications*, Annual Edition 2025。著作権表示はThomas W. JudsonおよびRobert A. Beezer。
+- 版・更新日: Annual Edition 2025、2025-08-01
+- DOI・恒久識別子: なし。年次版、版日、著者公式URLを固定して識別する。
+- 公式ページ: https://judsonbooks.org/abstract-algebra-theory-and-applications/
+- 公式PDF: https://judsonbooks.org/aata-files/aata-20250801.pdf
+- 公式HTML: https://judsonbooks.org/aata-files/aata-html/aata.html
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。著者公式ページで2025年版とPDF・HTMLへの導線を確認し、版日はPDF標題紙で確認した。
+- 利用条件: PDF p.iiはCopyright © 1997--2025 Thomas W. Judson, Robert A. Beezerとし、[GNU Free Documentation License 1.2](https://www.gnu.org/licenses/old-licenses/fdl-1.2.html)またはそれ以降、Invariant Sectionsなし、Front-Cover Textsなし、Back-Cover Textsなしと明記する。MIT Licenseだけで配布する本書には同資料の表現を組み込まず、数学的事実の参照・照合だけに使用する。
+- 使用箇所: `book/16-群・環・体・加群.md`、`ops/runs/2026-07-18-UNI-003.md`
+- 確認した主張・箇所: Ch.3 §§3.1--3.3（pp.39--50）の群、Ch.6 §§6.1--6.3（pp.110--114）の剰余類とLagrangeの定理、Ch.9 §§9.1--9.2（pp.166--173）の同型と直積、Ch.10 §10.1（pp.183--185）の正規部分群と剰余群、Ch.11 §§11.1--11.2（pp.196--201）の準同型と同型定理、Ch.14 §§14.1--14.3（pp.239--249）の群作用・類等式・Burnsideの補題、Ch.16 §§16.1--16.4（pp.276--286）の環・整域・体・環準同型・イデアル、Ch.17 §§17.1--17.3（pp.305--316）の多項式環、Ch.18 §§18.1--18.2（pp.327--337）の分数体と一意分解、Ch.21 §§21.1--21.3（pp.381--396）の体拡大・分解体、Ch.22 §22.1（pp.408--412）の有限体を確認した。必要に応じてCh.23 §§23.1--23.3（pp.427--441）のGalois理論も参照するが、加群論の主資料にはしない。
+- 確認者メモ: 定義、定理の仮定と結論、商構成のwell-defined性、反例の必要箇所だけを照合する。文章、証明表現、章構成、図、表、例題、演習、解答、TeXを複製、翻訳または改変利用せず、本文、証明、例、反例、問題は独立に構成する。
+
+#### SRC-SHARIFI-ND-ABSTRACT-ALGEBRA
+
+- 種別: 大学公開講義資料
+- 書誌情報: Romyar Sharifi, *Abstract Algebra*, Department of Mathematics, University of California, Los Angeles
+- 版・更新日: PDF内に版番号・更新日の記載なし。2026-07-18確認版。
+- DOI・恒久識別子: なし
+- 著者公式ページ: https://math.ucla.edu/~sharifi/
+- 公式講義ノート一覧: https://math.ucla.edu/~sharifi/lecnotes.html
+- 公式PDF: https://math.ucla.edu/~sharifi/algebra.pdf
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。UCLA数学科の著者公式講義ノート一覧からAbstract Algebra PDFへの導線を確認した。同一覧は講義ノートが未完成で無保証であると明記するため、完成教科書ではなく補助的な独立照合資料として扱う。
+- 利用条件: PDFおよび著者公式ページに明示的なオープンライセンスを確認できない。権利状態が不明であるため、保守的に権利留保資料として扱い、参照・事実照合だけに使用する。
+- 使用箇所: `book/16-群・環・体・加群.md`、`ops/runs/2026-07-18-UNI-003.md`
+- 確認した主張・箇所: Ch.2 §§2.1--2.13（pp.25--64）の群から剰余群、§4.1（pp.101--104）の同型定理、§§4.6--4.8（pp.117--123）の群作用・置換表現・Burnsideの補題、Ch.3 §§3.1--3.11（pp.65--100）の環から分数体、特に§3.5（pp.75--77）の環準同型、§3.7（pp.80--84）のイデアルと剰余環、§3.10（pp.92--94）の極大・素イデアルを確認した。加群は§§5.6--5.7（pp.161--168）を確認し、特にp.162の剰余加群のスカラー作用のwell-defined性と、pp.163--164のTheorems 5.6.29--5.6.32にある加群の同型定理・対応定理を照合した。体拡大は§§6.1--6.3（pp.175--183）および§§6.8--6.12（pp.194--212）を確認した。
+- 確認者メモ: JudsonおよびMilneから独立した仮定・構成の照合、とりわけ加群と剰余構成の検証に限る。一文も引用・翻訳せず、文章、証明、章構成、図、表、例題、演習、解答、TeXを複製または改変利用しない。
+
+#### SRC-MILNE-2022-FT510
+
+- 種別: 大学講義ノート・著者公式公開書籍
+- 書誌情報: J. S. Milne, *Fields and Galois Theory*, Kea Books, 2022
+- 版・更新日: version 5.10、2022-09。著者公式ページはv5.10以降を凍結版とし、2022年刊書籍とページ付けを除いて同一と説明する。
+- DOI・恒久識別子: なし。版番号、版日、著者公式URLを固定して識別する。
+- 公式ページ: https://www.jmilne.org/math/CourseNotes/ft.html
+- 公式講義ノートPDF: https://jmilne.org/math/CourseNotes/FT.pdf
+- 公式書籍PDF: https://www.jmilne.org/math/Books/FT0.pdf
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。著者公式ページで版、刊行情報、PDFへの導線を確認した。
+- 利用条件: 講義ノートv5.10はCopyright © 1996--2022 J. S. Milne、2022年書籍PDFはCopyright © 2022 J. S. Milne。[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) と公式ページおよびPDFに明記される。非営利・表示・継承条件をMIT Licenseだけの本書へ持ち込まないため、数学的事実の参照・照合だけに使用する。
+- 使用箇所: `book/16-群・環・体・加群.md`、`ops/runs/2026-07-18-UNI-003.md`
+- 確認した主張・箇所: ページ付けが安定した公式書籍PDF（FT0.pdf）で、Ch.1（pp.1--26）の環・体（pp.1--3）、体拡大（p.10以降）、生成部分環・生成部分体（pp.12--13）、拡大体の構成（p.13）、代数的元・超越的元（pp.16--19）、代数閉包（p.24）を確認した。Ch.2（pp.29--38）の単拡大からの準同型、分解体、埋め込み、多重根、分離性、完全体、および必要に応じてCh.3（pp.41--56）の自己同型群、分離・正規・Galois拡大、基本定理（p.47以降）を照合した。
+- 確認者メモ: UNI-003では主にCh.1 pp.10--25とCh.2 pp.29--38で体拡大の定義と仮定を検証する。文章、証明表現、図、表、例題、演習、解答、TeXを複製、翻訳または改変利用せず、説明、証明、例、問題を独立に作成する。
+
+#### SRC-STACKS-2026-ALGEBRA-FIELDS
+
+- 種別: 専門家が維持するオンライン数学リファレンス
+- 書誌情報: The Stacks Project, Chapters “Commutative Algebra” and “Fields”
+- 版・更新日: version `ed88ff78`、compiled 2026-07-14
+- DOI・恒久識別子: 節ごとの恒久タグを使用する。
+- 公式ページ: https://stacks.math.columbia.edu/
+- 公式説明: https://stacks.math.columbia.edu/about
+- Commutative Algebra恒久タグ: https://stacks.math.columbia.edu/tag/00AO
+- Basic notions §10.3恒久タグ: https://stacks.math.columbia.edu/tag/00AR
+- Fields恒久タグ: https://stacks.math.columbia.edu/tag/09FA
+- Finite extensions §9.7恒久タグ: https://stacks.math.columbia.edu/tag/09G2
+- 公式Commutative Algebra PDF: https://stacks.math.columbia.edu/download/algebra.pdf
+- 権利表示を含む公式Introduction PDF: https://stacks.math.columbia.edu/download/introduction.pdf
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 査読論文ではなく継続更新される共同リファレンスである。公式About、恒久タグ、PDFの版ハッシュとコンパイル日を確認した。
+- 利用条件: Copyright © 2005--2025 Johan de Jong。[GNU Free Documentation License 1.2](https://www.gnu.org/licenses/old-licenses/fdl-1.2.html)またはそれ以降、Invariant Sectionsなし、Front-Cover Textsなし、Back-Cover Textsなしと公式Introduction PDFに明記される。MIT Licenseだけの本書には表現を組み込まず、恒久タグを用いた定義・定理の独立照合だけに使用する。
+- 使用箇所: `book/16-群・環・体・加群.md`、`ops/runs/2026-07-18-UNI-003.md`
+- 確認した主張・箇所: Commutative Algebraのtag `00AO`、Basic notions §10.3のtag `00AR`で可換単位環、イデアル、加群等の規約を、Fieldsのtag `09FA`とFinite extensions §9.7のtag `09G2`で体拡大・有限拡大の定義と基本命題を確認した。PDFページは更新で変わり得るため、本文からは恒久タグを優先して参照する。
+- 確認者メモ: Stacks Projectでは「環」を可換単位環、「加群」を単位的加群とするため、非可換環・非単位環の主張の単独根拠にはしない。文章、証明、章構成、図、表、例、演習、TeXを複製、翻訳または改変利用せず、Judson、Sharifi、Milneとの独立照合に限る。
 
 ### 分野分類と文献探索
 
