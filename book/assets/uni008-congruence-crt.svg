@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460" role="img" aria-labelledby="title desc">
+  <title id="title">三つの合同条件を中国剰余定理で統合する</title>
+  <desc id="desc">法3で2、法5で3、法7で2となる整数の等差数列が23で交わり、法が互いに素なので解全体が法105で23と合同になる流れ。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#315a7d"/>
+    </marker>
+    <style>
+      .condition { fill: #f7fbff; stroke: #315a7d; stroke-width: 2.5; rx: 15; }
+      .intersection { fill: #fff6df; stroke: #a86700; stroke-width: 2.7; rx: 16; }
+      .result { fill: #edf8ef; stroke: #337a46; stroke-width: 2.7; rx: 16; }
+      .note { fill: #f4f1fa; stroke: #6b4c8f; stroke-width: 2.2; rx: 14; }
+      .label { font-family: sans-serif; font-size: 22px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .formula { font-family: sans-serif; font-size: 20px; fill: #16324a; text-anchor: middle; }
+      .small { font-family: sans-serif; font-size: 15px; fill: #31485a; text-anchor: middle; }
+      .edge { fill: none; stroke: #315a7d; stroke-width: 2.5; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <text x="170" y="35" class="label">各合同式が選ぶ等差数列</text>
+
+  <rect x="25" y="58" width="310" height="82" class="condition"/>
+  <text x="180" y="89" class="formula">x ≡ 2 (mod 3)</text>
+  <text x="180" y="119" class="small">…, 2, 5, 8, 11, 14, 17, 20, 23, …</text>
+
+  <rect x="25" y="174" width="310" height="82" class="condition"/>
+  <text x="180" y="205" class="formula">x ≡ 3 (mod 5)</text>
+  <text x="180" y="235" class="small">…, 3, 8, 13, 18, 23, 28, …</text>
+
+  <rect x="25" y="290" width="310" height="82" class="condition"/>
+  <text x="180" y="321" class="formula">x ≡ 2 (mod 7)</text>
+  <text x="180" y="351" class="small">…, 2, 9, 16, 23, 30, …</text>
+
+  <rect x="430" y="155" width="235" height="120" class="intersection"/>
+  <text x="548" y="193" class="label">共通部分</text>
+  <text x="548" y="229" class="formula">最小非負値は 23</text>
+  <text x="548" y="255" class="small">三条件を同時に満たす</text>
+
+  <path d="M335 99 C385 99 390 181 425 192" class="edge"/>
+  <path d="M335 215 H425" class="edge"/>
+  <path d="M335 331 C385 331 390 249 425 238" class="edge"/>
+
+  <rect x="755" y="155" width="220" height="120" class="result"/>
+  <text x="865" y="193" class="label">解全体</text>
+  <text x="865" y="229" class="formula">x ≡ 23 (mod 105)</text>
+  <text x="865" y="255" class="small">23 + 105k, k は整数</text>
+  <path d="M665 215 H750" class="edge"/>
+
+  <rect x="390" y="342" width="270" height="84" class="note"/>
+  <text x="525" y="375" class="formula">3, 5, 7 は互いに素</text>
+  <text x="525" y="403" class="small">拡張Euclidで逆元を作れる</text>
+
+  <rect x="700" y="342" width="275" height="84" class="note"/>
+  <text x="838" y="375" class="formula">統合後の周期 3·5·7</text>
+  <text x="838" y="403" class="small">積 105 を法として一意</text>
+
+  <path d="M660 384 H695" class="edge"/>
+</svg>

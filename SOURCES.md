@@ -792,6 +792,132 @@ DOI・恒久識別子:
 - 確認した主張・箇所: Ch.I--IIのHamilton系と数値積分法、Ch.IVの第一積分、Ch.VIのシンプレクティック積分、Ch.IXの修正方程式・後方誤差解析について、元のエネルギーの厳密保存とシンプレクティック性、長時間の近保存を区別して確認した。
 - 確認者メモ: 文章、章構成、図、表、数値実験、コード、例題、演習、解答を利用していない。調和振動子の更新式、修正エネルギー、図、計算値は本書用に独立に導出・作成した。
 
+### 大学整数論・組合せ論・グラフ理論
+
+#### SRC-STEIN-2017-ENT
+
+- 種別: 初等・計算数論教科書、出版社刊行書、著者公式改訂電子版
+- 書誌情報: William Stein, *Elementary Number Theory: Primes, Congruences, and Secrets: A Computational Approach*, Undergraduate Texts in Mathematics, Springer, 2009
+- 版・更新日: 出版社版は第1版、Copyright 2009、x+168ページ。ハードカバーは2008-12-03刊。著者公式PDFは2017-01-23版、172 PDFページであり、版日を固定する。
+- DOI: https://doi.org/10.1007/b13279
+- 恒久識別子: eISBN 978-0-387-85525-7
+- 著者公式入口: https://wstein.org/ent/
+- 著者公式電子版: https://wstein.org/ent/ent.pdf
+- 出版社公式ページ: https://link.springer.com/book/10.1007/b13279
+- 著者公式ソース置場: https://github.com/williamstein/ent
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Springer公式書誌で版、刊行日、ISBN、DOI、章別目次を照合し、著者公式PDFの表紙日付と著者公式入口が案内する改訂ソースを確認した。撤回表示は確認していないが、継続改訂版なので版日を固定する。
+- 利用条件: 著者公式入口はSpringerの許可を得た「Free Legal PDF」と説明するが、CC等のオープンライセンス表示はない。公開GitHubにも本書本文の再利用条件を定める明示的ライセンスを確認できないため、無料閲覧やソース公開を翻訳・改変・再配布の許諾とはみなさず、権利留保資料として扱う。
+- 使用箇所: `book/21-整数論・組合せ論・グラフ理論.md`、`ops/runs/2026-07-18-UNI-008.md`
+- 確認した主張・箇所: Ch.1 §§1.1--1.2の整除、Euclid算法、算術基本定理、素数分布、Ch.2 §§2.1--2.5の合同式、中国剰余定理、逆元、高速冪、素数判定、単元群、Ch.4 §§4.1--4.5のEuler規準、平方剰余相互法則、Gauss和、平方根算法、Ch.5 §§5.1--5.7の連分数、有理近似、二平方和を確認した。Ch.3の公開鍵暗号とCh.6の楕円曲線は計算数論・後続数論への接続として位置付けた。
+- 確認者メモ: 数論的事実と算法の計算量を分け、Sage固有の表示を数学的算法そのものとみなしていない。文章、証明表現、章構成、図、Sageコード、例題、演習、解答、TeXを利用せず、説明、証明、演習、計算例を独立に作成する。
+
+#### SRC-WILF-1994-GF2
+
+- 種別: 生成関数・列挙組合せ論教科書、出版社刊行書、著者公式Internet Edition
+- 書誌情報: Herbert S. Wilf, *generatingfunctionology*, second edition, Academic Press, 1994
+- 版・更新日: 第2版、1994年、ix+228ページ。著者公式Internet Editionは231 PDFページで、表紙にCopyright 1990 and 1994と表示する。
+- DOI: https://doi.org/10.1016/C2009-0-02369-1
+- 恒久識別子: ISBN 978-0-12-751956-2、電子ISBN 978-0-08-057151-5
+- 著者公式入口・利用条件: https://www2.math.upenn.edu/~wilf/DownldGF.html
+- 著者公式電子版: https://www2.math.upenn.edu/~wilf/gfologyLinked2.pdf
+- 出版社公式ページ: https://www.sciencedirect.com/book/9780080571515/generatingfunctionology
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。著者公式入口、Internet Editionの表紙・目次、ScienceDirect公式書誌で著者、版、刊行年、ISBN、DOIを照合した。第3版ではなく、利用条件と全文を確認できる第2版を参照版として固定する。
+- 利用条件: Copyright 1990, 1994 Academic Press, Inc. 著者公式入口は、教育機関の正当な教育目的について合理的な複製費だけを課す複製を認める一方、営利・商用目的の複製と、他サイトがPDFを直接配布することを禁止する。一般的なオープンライセンスではなく、MIT Licenseの本リポジトリへ本文を取り込める条件とはみなさない。
+- 使用箇所: `book/21-整数論・組合せ論・グラフ理論.md`、`ops/runs/2026-07-18-UNI-008.md`
+- 確認した主張・箇所: Ch.1の漸化式から母関数への変換、Ch.2 §§2.1--2.6の形式冪級数、通常・指数母関数、解析的冪級数、Dirichlet級数、Ch.3 §§3.4--3.17の指数公式、置換、集合分割、木、整数分割、Ch.4の篩、恒等式、cycle index、合同式、Ch.5 §§5.1--5.4のLagrange反転と特異点による漸近評価を確認した。
+- 確認者メモ: 形式冪級数としての等式と、収束する解析関数の等式を区別した。PDFを保存・再配布せず公式入口へリンクし、文章、証明表現、比喩、図、表、例題、演習、解答、TeXを利用しない。
+
+#### SRC-STANLEY-2012-EC1-2E
+
+- 種別: 列挙組合せ論・半順序集合専門教科書、出版社刊行書、著者公式刊行前原稿
+- 書誌情報: Richard P. Stanley, *Enumerative Combinatorics, Volume 1*, second edition, Cambridge Studies in Advanced Mathematics 49, Cambridge University Press, 2012
+- 版・更新日: 第2版。印刷版は2011-12-12、オンライン版は2012-06-05刊、出版社版642ページ。著者公式原稿は2011-07-15版、著者公式正誤表は2025-08-17版である。
+- DOI: https://doi.org/10.1017/CBO9781139058520
+- 恒久識別子: ISBN 978-1-107-60262-5
+- 著者公式入口: https://math.mit.edu/~rstan/ec/ec1/
+- 著者公式原稿: https://math.mit.edu/~rstan/ec/ec1.pdf
+- 著者公式正誤表: https://math.mit.edu/~rstan/ec/errata_2ed.pdf
+- 出版社公式ページ: https://www.cambridge.org/core/books/enumerative-combinatorics/3155CDE1D973D49F873BDE2EAF8D7651
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Cambridge公式書誌と章別目次で版、刊行日、ISBN、DOI、ページ数を照合し、著者公式入口で刊行経緯と正誤表の版日を確認した。定理を参照するときは出版社版の番号と最新正誤表を併用する。
+- 利用条件: Cambridge公式ページはデジタル版を有料アクセスとして提供し、著者公式原稿にもCC等のオープンライセンス表示を確認できない。原稿が著者サイトで閲覧できることを、出版本文・演習・解答の翻訳、改変、再配布許諾とはみなさず、権利留保資料として扱う。
+- 使用箇所: `book/21-整数論・組合せ論・グラフ理論.md`、`ops/runs/2026-07-18-UNI-008.md`
+- 確認した主張・箇所: Ch.1の基本計数、集合・多重集合、置換統計、十二通りの道、q類似、Ch.2の包除原理と制限付き置換、Ch.3 §§3.1--3.10の半順序、束、incidence algebra、Möbius反転、Ch.4 §§4.1--4.7の有理母関数、準多項式、線形斉次ディオファントス方程式、transfer-matrix法を確認した。
+- 確認者メモ: 数え上げの閉形式、漸化式、母関数、算法、漸近式を別の回答形式として区別した。定義文、証明表現、表、図、例題、演習、解答を複製せず、定理の条件を正誤表込みで照合して独自の説明・証明・演習を作成する。
+
+#### SRC-STANLEY-2023-EC2-2E
+
+- 種別: 列挙的・代数的組合せ論専門教科書、出版社刊行書、著者公式目次・正誤表
+- 書誌情報: Richard P. Stanley, *Enumerative Combinatorics, Volume 2*, second edition, Cambridge Studies in Advanced Mathematics 208, Cambridge University Press, 2023
+- 版・更新日: 第2版。オンライン版は2023-07-20、印刷版は2023-08-17刊。出版社版は判型により788ページまたは800ページと表示される。著者公式正誤表は「Second Edition (2024)」表記の2026-06-17版であるため、刊行年と正誤表の版表示を区別する。
+- DOI: https://doi.org/10.1017/9781009262538
+- 恒久識別子: eISBN 978-1-009-26253-8、ハードカバーISBN 978-1-009-26249-1、ペーパーバックISBN 978-1-009-26248-4
+- 著者公式入口: https://math.mit.edu/~rstan/ec/
+- 著者公式目次: https://math.mit.edu/~rstan/ec/ec2toc.html
+- 著者公式正誤表: https://math.mit.edu/~rstan/ec/ec2supp3.pdf
+- 出版社公式ページ: https://www.cambridge.org/core/books/enumerative-combinatorics/360F1EEA6B91AE359EE489AC4145EF49
+- 出版社公式第5章ページ: https://www.cambridge.org/core/books/enumerative-combinatorics/trees-and-the-composition-of-generating-functions/4D1B4234F8D02F44A0B0D53C6BCE5470
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Cambridge公式書誌で著者、版、刊行日、ISBN、DOI、ページ数を照合し、著者公式入口・目次で第5章第6節「Oriented trees and the Matrix-Tree Theorem」と継続訂正への導線を確認した。参照時には最新版正誤表を再確認する。
+- 利用条件: Cambridge公式ページはデジタル版を有料アクセスとして提供し、著者公式ページにも本書本文のCC等のオープンライセンス表示を確認できない。公式目次と限定的なpreviewの公開を、本文、証明、図、演習、解答の翻訳・改変・再配布許諾とはみなさず、権利留保資料として扱う。
+- 使用箇所: `book/21-整数論・組合せ論・グラフ理論.md`、`ops/runs/2026-07-18-UNI-008.md`
+- 確認した主張・箇所: Ch.5 §§5.1--5.6の指数公式、木の列挙、Cayleyの木公式、Lagrange反転、向き付き木、Laplacian余因子によるMatrix-Tree定理を確認した。Laplacianの核と連結成分数の関係は、本章で二次形式を直接計算して証明する。
+- 確認者メモ: CayleyグラフとCayleyの木公式を区別する。行列木定理の対象が無向か有向か、重み付きか、どの行・列を除くかを明記する。文章、証明表現、図、表、例題、演習、解答を複製せず、定義・証明・計算例を独立に作成する。
+
+#### SRC-DIESTEL-2025-GT6
+
+- 種別: 構造的グラフ理論専門教科書、出版社刊行書、著者公式閲覧版・正誤表
+- 書誌情報: Reinhard Diestel, *Graph Theory*, sixth edition, Graduate Texts in Mathematics 173, Springer, 2025
+- 版・更新日: 第6版、Copyright 2025。ハードカバーは2024-12-13、eBookは2025-01-20刊、出版社版xx+455ページ。著者公式サイトは第6版2025と継続訂正ページを示す。
+- DOI: https://doi.org/10.1007/978-3-662-70107-2
+- 恒久識別子: eISBN 978-3-662-70107-2
+- 著者公式入口: https://diestel-graph-theory.com/
+- 著者公式目次: https://diestel-graph-theory.com/Contents.pdf
+- 著者公式閲覧版: https://diestel-graph-theory.com/basic.html
+- 著者公式訂正表: https://diestel-graph-theory.com/GrTh6_corrections.pdf
+- 出版社公式ページ: https://link.springer.com/book/10.1007/978-3-662-70107-2
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Springer公式書誌で最新版、版、刊行日、ISBN、DOI、章別ページを照合し、著者公式入口で目次、無料閲覧版、報告済み訂正への導線を確認した。参照時には継続更新される訂正表を再確認する。
+- 利用条件: SpringerはCopyright © Reinhard Diestel, under licence for the print edition 2025と表示する。著者公式サイトの無料版はオンライン閲覧用previewであり、完全版PDFは個人購入型、演習等の授業用配布は別のcourse licenceとして案内される。無料閲覧をオープンライセンスや再配布許諾とはみなさない。
+- 使用箇所: `book/21-整数論・組合せ論・グラフ理論.md`、`ops/runs/2026-07-18-UNI-008.md`
+- 確認した主張・箇所: Ch.1の次数、道・閉路、連結性、木、二部グラフ、minor、Ch.2のmatching、covering、packing、Ch.3のMenger定理、Ch.4--6の平面性、彩色、ネットワーク流、Ch.7の極値グラフ理論、Ch.9のRamsey理論、Ch.11のランダムグラフを確認した。Ch.12のtree-widthとgraph minorは後続専門経路として位置付けた。
+- 確認者メモ: 単純グラフ、有向グラフ、多重グラフの対象範囲と、有限・無限グラフの仮定を明記する。文章、証明表現、図、表、例題、演習、ヒントを複製せず、グラフ図は頂点配置を含めて独自に作成する。
+
+#### SRC-ERICKSON-2019-ALGORITHMS
+
+- 種別: 算法設計・グラフアルゴリズム教科書、著者公式電子版、公式正誤追跡
+- 書誌情報: Jeff Erickson, *Algorithms*, first paperback edition, self-published, 2019
+- 版・更新日: 第1版、2019-06-13、472ページ。公式GitHubは第1版の固定スナップショットと、その後の最新修正・正誤表を分けて提供する。
+- DOI・恒久識別子: DOIなし。ISBN 978-1-792-64483-2、版日、著者公式URLを固定して識別する。
+- 著者公式入口: https://jeffe.cs.illinois.edu/teaching/algorithms/
+- 著者公式電子版: https://jeffe.cs.illinois.edu/teaching/algorithms/book/Algorithms-JeffE.pdf
+- 著者公式表紙・利用条件: https://jeffe.cs.illinois.edu/teaching/algorithms/book/%21%21-frontmatter.pdf
+- 著者公式正誤追跡: https://github.com/jeffgerickson/algorithms
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。著者公式入口と表紙で版、日付、ページ数、ISBN、ライセンスを確認し、公式GitHubで刊行履歴、正誤表、最新版と固定版の区別を確認した。
+- 利用条件: 書籍本体はCopyright © 2019 Jeff Erickson、Creative Commons Attribution 4.0 International License（CC BY 4.0）。共有・翻案には適切な帰属、ライセンスへのリンク、変更表示が必要である。著者公式入口が別途公開する書籍外の講義ノートはCC BY-NC-SA 4.0と説明されるため、書籍本体の条件を周辺資料へ一般化しない。
+- 使用箇所: `book/21-整数論・組合せ論・グラフ理論.md`、`ops/runs/2026-07-18-UNI-008.md`
+- 確認した主張・箇所: Ch.0の問題仕様、正しさ、実行時間、Ch.5--6のグラフ表現、BFS、DFS、連結成分、DAG、Ch.7の最小全域木、Ch.8--9の単一始点・全点対最短路、Ch.10--11の最大流・最小カットと応用、Ch.12のNP困難性を確認した。
+- 確認者メモ: 利用可能なCC BY資料であっても、本文、疑似コード、図、例、演習は原則として独立作成する。特定部分を翻案する場合は第三者資料として区画し、著者、書名、公式URL、CC BY 4.0、変更内容を表示して、本リポジトリのMIT Licenseへ再許諾したように見せない。
+
+#### SRC-ALON-SPENCER-2016-PM4
+
+- 種別: 確率的組合せ論専門書、出版社刊行書、出版社公式抜粋
+- 書誌情報: Noga Alon, Joel H. Spencer, *The Probabilistic Method*, fourth edition, Wiley Series in Discrete Mathematics and Optimization, John Wiley & Sons, 2016
+- 版・更新日: 第4版。標題紙の版日は2015年7月、出版社はeBookを2015年11月、ハードカバーを2016年1月刊とし、Copyright 2016、400ページと表示する。
+- DOI・恒久識別子: 出版社公式ページで第4版のDOIを確認できないため記録しない。ハードカバーISBN 978-1-119-06195-3、eBook ISBN 978-1-119-06207-3。
+- 出版社公式ページ: https://www.wiley-vch.de/en/areas-interest/mathematics-statistics/mathematics-16ma/discrete-mathematics-16ma9/the-probabilistic-method-978-1-119-06195-3
+- 出版社公式第1章抜粋: https://catalogimages.wiley.com/images/db/pdf/9781119061953.excerpt.pdf
+- 著者公式講義案内: https://www.tau.ac.il/~nogaa/combinatorics.html
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Wiley公式書誌で著者、版、刊行時期、ISBN、ページ数、改訂内容を照合し、出版社公式抜粋で版、Copyright表示、Ch.1の定義と適用範囲を確認した。著者公式講義案内で主要手法の範囲を独立に照合した。
+- 利用条件: Copyright © 2016 John Wiley & Sons, Inc. 出版社公式抜粋はCopyrighted Materialと表示し、一般的なオープンライセンスを示さない。購入・閲覧可能であることや公式抜粋の公開を、本文、証明、図、演習の再利用許諾とはみなさず、権利留保資料として扱う。
+- 使用箇所: `book/21-整数論・組合せ論・グラフ理論.md`、`ops/runs/2026-07-18-UNI-008.md`
+- 確認した主張・箇所: Ch.1--5の正確率による存在証明、期待値の線形性、alteration、第二モーメント法、Lovász局所補題、Ch.7とApp. Aの集中不等式、Ch.9--11のquasirandomness、ランダムグラフ、Erdős--Rényi相転移、Ch.16の条件付き確率法による乱択解除を確認対象とした。公式抜粋でCh.1の非構成的存在と効率的構成の区別を直接確認した。
+- 確認者メモ: 正確率による存在証明、乱択算法、高確率保証、決定的多項式時間算法を区別し、確率空間、独立性、漸近範囲、計算モデルを明示する。文章、証明表現、図、表、例題、演習、解答を複製せず、証明と計算例を独立に作成する。
+
 ### 分野分類と文献探索
 
 #### SRC-MSC-2020

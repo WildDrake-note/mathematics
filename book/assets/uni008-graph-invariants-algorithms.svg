@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
+  <title id="title">グラフの表現から不変量、アルゴリズム、正しさの証明へ進む</title>
+  <desc id="desc">頂点、辺、隣接、容量として表したグラフから、次数和、木の辺数、カット容量などの不変量を取り出し、Prüfer符号化、探索、最大流算法の出力を検算して正しさの証明へ結ぶ関係。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#315a7d"/>
+    </marker>
+    <style>
+      .input { fill: #f7fbff; stroke: #315a7d; stroke-width: 2.7; rx: 16; }
+      .invariant { fill: #fff6df; stroke: #a86700; stroke-width: 2.5; rx: 15; }
+      .algorithm { fill: #f4f1fa; stroke: #6b4c8f; stroke-width: 2.5; rx: 15; }
+      .certificate { fill: #edf8ef; stroke: #337a46; stroke-width: 2.7; rx: 15; }
+      .label { font-family: sans-serif; font-size: 21px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .formula { font-family: sans-serif; font-size: 18px; fill: #16324a; text-anchor: middle; }
+      .small { font-family: sans-serif; font-size: 14px; fill: #31485a; text-anchor: middle; }
+      .edge { fill: none; stroke: #315a7d; stroke-width: 2.4; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect x="25" y="178" width="205" height="150" class="input"/>
+  <text x="128" y="214" class="label">グラフの入力</text>
+  <text x="128" y="249" class="formula">頂点・辺・向き</text>
+  <text x="128" y="278" class="formula">隣接・重み・容量</text>
+  <text x="128" y="306" class="small">表現と仮定を先に固定</text>
+
+  <text x="405" y="26" class="label">不変量・構造</text>
+  <text x="800" y="26" class="label">アルゴリズムと証明書</text>
+
+  <rect x="300" y="46" width="250" height="118" class="invariant"/>
+  <text x="425" y="78" class="label">次数と辺</text>
+  <text x="425" y="110" class="formula">Σ deg(v) = 2|E|</text>
+  <text x="425" y="138" class="small">局所量の和が大域量を検算</text>
+
+  <rect x="300" y="194" width="250" height="118" class="invariant"/>
+  <text x="425" y="226" class="label">木の構造</text>
+  <text x="425" y="258" class="formula">連結かつ |E|=|V|−1</text>
+  <text x="425" y="286" class="small">閉路の有無と一意な道</text>
+
+  <rect x="300" y="342" width="250" height="118" class="invariant"/>
+  <text x="425" y="374" class="label">フローとカット</text>
+  <text x="425" y="406" class="formula">流量 ≤ 任意のカット容量</text>
+  <text x="425" y="434" class="small">上界が最適性の証明になる</text>
+
+  <rect x="645" y="46" width="330" height="118" class="algorithm"/>
+  <text x="810" y="78" class="label">Prüfer符号化</text>
+  <text x="810" y="108" class="formula">長さ n−2 の列 ↔ ラベル付き木</text>
+  <text x="810" y="137" class="small">deg(v)=出現回数+1、木は nⁿ⁻² 個</text>
+
+  <rect x="645" y="194" width="330" height="118" class="algorithm"/>
+  <text x="810" y="226" class="label">BFS・DFS</text>
+  <text x="810" y="258" class="formula">到達可能性・連結性・閉路</text>
+  <text x="810" y="286" class="small">探索済み集合を不変条件として保つ</text>
+
+  <rect x="645" y="342" width="330" height="118" class="algorithm"/>
+  <text x="810" y="374" class="label">Edmonds–Karp法</text>
+  <text x="810" y="404" class="formula">残余グラフで最短増加路を反復</text>
+  <text x="810" y="433" class="small">増加路なし ⇒ 最大流 = 最小カット</text>
+
+  <path d="M230 220 C265 220 260 105 295 105" class="edge"/>
+  <path d="M230 253 H295" class="edge"/>
+  <path d="M230 286 C265 286 260 401 295 401" class="edge"/>
+
+  <path d="M550 105 H640" class="edge"/>
+  <path d="M550 253 H640" class="edge"/>
+  <path d="M550 401 H640" class="edge"/>
+
+  <rect x="210" y="480" width="765" height="32" class="certificate"/>
+  <text x="593" y="502" class="small">不変量は「何を保つか」を定め、独立な等式・上界・到達集合が算法の正しさを証明する</text>
+</svg>

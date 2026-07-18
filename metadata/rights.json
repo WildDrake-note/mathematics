@@ -73,6 +73,7 @@
         "ops/runs/2026-07-18-UNI-005.md",
         "ops/runs/2026-07-18-UNI-006.md",
         "ops/runs/2026-07-18-UNI-007.md",
+        "ops/runs/2026-07-18-UNI-008.md",
         "README.md",
         "ROADMAP.md",
         "SOURCES.md"
@@ -669,6 +670,49 @@
       "nextActionJa": "章内の定義、安定性分類、誤差分類、数式、ラベルまたは配色を変更するときに本文と同期する。"
     },
     {
+      "id": "BASE-BOOK-NUMBER-THEORY-COMBINATORICS-GRAPHS-UNI008",
+      "paths": [
+        "book/21-整数論・組合せ論・グラフ理論.md"
+      ],
+      "materialTypes": ["book-text", "proofs", "examples", "problems", "answers", "tables", "algorithms", "diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [
+        "SRC-STEIN-2017-ENT",
+        "SRC-WILF-1994-GF2",
+        "SRC-STANLEY-2012-EC1-2E",
+        "SRC-STANLEY-2023-EC2-2E",
+        "SRC-DIESTEL-2025-GT6",
+        "SRC-ERICKSON-2019-ALGORITHMS",
+        "SRC-ALON-SPENCER-2016-PM4"
+      ],
+      "provenanceJa": "整数論、数え上げ、生成関数、グラフ理論、グラフ算法、確率的手法の定義、定理の仮定、反例、適用範囲を著者・出版社の公式資料で独立照合し、本文、証明表現、固定数値例、表、算法、96問と全96解答を本書用に新規作成した。第三者資料の文章、証明、章構成、図、表、数値例、問題、解答、コード、TeXを複製・翻訳・書換えしていない。",
+      "nextActionJa": "定理の仮定、計算量、問題、解答、算法、数値例または参照版を変更するときに出典確認と独自性レビューを同期する。"
+    },
+    {
+      "id": "BASE-EXAMPLE-DISCRETE-STRUCTURES-UNI008",
+      "paths": [
+        "examples/uni008-discrete-structures.ps1"
+      ],
+      "materialTypes": ["examples", "algorithms"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "拡張Euclid法によるBézout係数、CRT、高速剰余冪、Eratosthenesの篩、生成関数と包除原理による上限付き数え上げ、Prüfer列によるラベル付き木の列挙、最大フローと最小カットを固定入力で検算するPowerShellコードとして新規作成した。第三者コード、外部データ、乱数、外部パッケージを利用していない。",
+      "nextActionJa": "章内の算法、固定入力、期待値または許容条件を変更するときにコード、実行結果、OIDを同期する。"
+    },
+    {
+      "id": "BASE-BOOK-UNI008-ASSETS",
+      "paths": [
+        "book/assets/uni008-congruence-crt.svg",
+        "book/assets/uni008-generating-double-counting.svg",
+        "book/assets/uni008-graph-invariants-algorithms.svg"
+      ],
+      "materialTypes": ["svg-diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "第21章の独自説明に合わせ、三つの合同条件をCRTで統合する流れ、二重計数と生成関数による数え上げ、グラフ表現から不変量・算法・検証へ進む関係を示す箱、円、頂点、辺、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
+      "nextActionJa": "章内の合同条件、数え上げ、グラフ表現、算法、数式、ラベルまたは配色を変更するときに本文と同期する。"
+    },
+    {
       "id": "BASE-BOOK-FIELD-MAP",
       "paths": [
         "book/91-現代数学の分野地図.md"
@@ -1236,6 +1280,76 @@
       "copiedOrTranslatedExpressionFound": false,
       "findingJa": "出版社・大学公式リポジトリが権利を留保する専門書として、数学的事実、定義、性質の成立範囲だけを独立照合した。文章、章構成、証明、図、表、数値実験、コード、例題、演習、解答を複製・翻訳・書換えしていない。",
       "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-STEIN-ENT-UNI008-BOOK-21",
+      "filePath": "book/21-整数論・組合せ論・グラフ理論.md",
+      "sourceIds": ["SRC-STEIN-2017-ENT"],
+      "comparedLocationJa": "Stein『Elementary Number Theory』Ch.1 §§1.1--1.2、Ch.2 §§2.1--2.5、Ch.4 §§4.1--4.5、Ch.5 §§5.1--5.7と、第21章の整除、Euclid法、合同式、CRT、高速冪、素数判定、平方剰余、連分数",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "無料閲覧可能だが明示的なオープンライセンスを確認できない著者公式改訂電子版と出版社刊行書を権利留保資料として扱い、数学的事実、標準算法、定理の仮定、成立範囲だけを独立照合した。文章、証明、章構成、図、表、Sageコード、数値例、例題、演習、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-WILF-GF2-UNI008-BOOK-21",
+      "filePath": "book/21-整数論・組合せ論・グラフ理論.md",
+      "sourceIds": ["SRC-WILF-1994-GF2"],
+      "comparedLocationJa": "Wilf『generatingfunctionology』2nd ed. Ch.1、Ch.2 §§2.1--2.6、Ch.3 §§3.4--3.17、Ch.4、Ch.5 §§5.1--5.4と、第21章の漸化式、形式的冪級数、通常・指数生成関数、整数分割、篩、Lagrange反転",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "教育目的の限定的複製条件を持つものの一般的なオープンライセンスではない著者公式Internet Editionを権利留保資料として扱い、数学的事実、標準恒等式、定理の仮定、適用範囲だけを独立照合した。文章、証明、比喩、章構成、図、表、数値例、例題、演習、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-STANLEY-EC1-UNI008-BOOK-21",
+      "filePath": "book/21-整数論・組合せ論・グラフ理論.md",
+      "sourceIds": ["SRC-STANLEY-2012-EC1-2E"],
+      "comparedLocationJa": "Stanley『Enumerative Combinatorics, Volume 1』2nd ed. Ch.1--4と、第21章の基本計数、包除原理、半順序集合、incidence algebra、Möbius反転、有理生成関数、線形斉次不定方程式",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "オープンライセンス表示のない出版社刊行書、著者公式刊行前原稿、正誤表を権利留保資料として扱い、数学的事実、定理の仮定、成立範囲、正誤情報だけを独立照合した。文章、証明、章構成、図、表、数値例、例題、演習、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-STANLEY-EC2-UNI008-BOOK-21",
+      "filePath": "book/21-整数論・組合せ論・グラフ理論.md",
+      "sourceIds": ["SRC-STANLEY-2023-EC2-2E"],
+      "comparedLocationJa": "Stanley『Enumerative Combinatorics, Volume 2』2nd ed. Ch.5 §§5.1--5.6と、第21章およびUNI-008実行記録の指数公式、木の列挙、Cayleyの木公式、Lagrange反転、向き付き木、行列木定理",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "オープンライセンス表示のないCambridge刊行書、著者公式目次、正誤表、出版社previewを権利留保資料として扱い、数学的事実、定理の仮定、成立範囲、正誤情報だけを独立照合した。第21章とUNI-008実行記録では文章、証明、章構成、図、表、数値例、例題、演習、解答、TeXを複製・翻訳・書換えしておらず、実際の表現再利用はない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-DIESTEL-GT6-UNI008-BOOK-21",
+      "filePath": "book/21-整数論・組合せ論・グラフ理論.md",
+      "sourceIds": ["SRC-DIESTEL-2025-GT6"],
+      "comparedLocationJa": "Diestel『Graph Theory』6th ed. Ch.1--7、9、11と、第21章の道・閉路・連結性・木・二部グラフ・matching・平面性・彩色・ネットワーク流・極値・Ramsey・ランダムグラフ",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "オンライン閲覧用previewを含む出版社・著者公式の権利留保資料として、数学的事実、定義、定理の仮定、対象範囲だけを独立照合した。文章、証明、章構成、図、頂点配置、表、数値例、例題、演習、ヒント、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-ERICKSON-ALGORITHMS-UNI008-BOOK-21",
+      "filePath": "book/21-整数論・組合せ論・グラフ理論.md",
+      "sourceIds": ["SRC-ERICKSON-2019-ALGORITHMS"],
+      "comparedLocationJa": "Erickson『Algorithms』Ch.0、5--12と、第21章の問題仕様、正当性、計算量、BFS、DFS、最小全域木、最短路、最大流・最小カット、NP困難性",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "書籍本体がCC BY 4.0で利用可能であることを確認したが、本リポジトリではライセンス上利用可能な表現も実際には再利用・翻案していない。数学的事実、標準算法、正当性条件、計算量だけを独立照合し、文章、疑似コード、章構成、図、表、数値例、例題、演習、解答、コード、TeXを複製・翻訳・書換えしていないため、第21章はoriginalとして扱う。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-ALON-SPENCER-PM4-UNI008-BOOK-21",
+      "filePath": "book/21-整数論・組合せ論・グラフ理論.md",
+      "sourceIds": ["SRC-ALON-SPENCER-2016-PM4"],
+      "comparedLocationJa": "Alon--Spencer『The Probabilistic Method』4th ed. Ch.1--5、7、9--11、16、App. Aと、第21章の存在証明、期待値、alteration、第二モーメント法、局所補題、集中不等式、ランダムグラフ、条件付き期待値法",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "出版社刊行書とCopyrighted Material表示のある公式抜粋を権利留保資料として扱い、数学的事実、確率的手法の仮定、成立範囲だけを独立照合した。文章、証明、章構成、図、表、数値例、例題、演習、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
     }
   ],
   "problemSetReview": {
@@ -1268,11 +1382,12 @@
       "book/18-多変数・複素・関数解析.md",
       "book/19-測度・確率・統計推測.md",
       "book/20-微分方程式・力学系・数値解析.md",
+      "book/21-整数論・組合せ論・グラフ理論.md",
       "book/90-大学数学への地図.md",
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答、第21章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -1691,6 +1806,33 @@
         "provenanceJa": "第20章の独自説明に合わせ、モデル誤差、入力感度、離散化誤差、丸め・反復・実装誤差とアルゴリズム安定性を分けて総合誤差へ結ぶ関係を示す箱、矢印、数式、ラベル、title、descを新規作成した。外部図版、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
         "sourceIds": [],
         "nextActionJa": "誤差分類、入力感度、安定性、数式、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni008-congruence-crt.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第21章の独自な三合同式の数値例に合わせ、法3・5・7の剰余条件が23で交わり、解全体が法105の等差数列になる流れを示す箱、円、線、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "合同条件、構成解、解の法、数式、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni008-generating-double-counting.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第21章の独自な上限付き非負整数解の数値例に合わせ、同じ有限集合を生成関数の係数抽出と包除原理で数えて30へ一致させる箱、集合、矢印、数式、ラベル、title、descを新規作成した。外部図版、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "変数個数、上限、和、係数計算、数式、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni008-graph-invariants-algorithms.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第21章の独自説明に合わせ、頂点・辺・隣接・容量によるグラフ表現から、次数和・木の辺数・カット容量などの不変量を取り出し、Prüfer符号化・探索・最大流算法の出力検算へ進む箱、頂点、辺、矢印、数式、ラベル、title、descを新規作成した。外部図版、頂点配置、配色、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "グラフ表現、不変量、算法、検算条件、数式、ラベルまたは配色を変更するときに本文と同期する。"
       }
     ],
     "embeddedDiagrams": [
@@ -1846,6 +1988,39 @@
     {"path":"SOURCES.md","url":"https://doi.org/10.1007/3-540-30666-8","purposeJa":"Hairer--Lubich--Wanner『Geometric Numerical Integration』第2版DOI","sourceIds":["SRC-HAIRER-LUBICH-WANNER-2006-GNI2"]},
     {"path":"SOURCES.md","url":"https://archive-ouverte.unige.ch/unige:12343","purposeJa":"Hairer--Lubich--Wanner『Geometric Numerical Integration』大学公式リポジトリ書誌","sourceIds":["SRC-HAIRER-LUBICH-WANNER-2006-GNI2"]},
     {"path":"SOURCES.md","url":"https://www.unige.ch/~hairer/books.html","purposeJa":"Hairer公式書籍・正誤表案内","sourceIds":["SRC-HAIRER-LUBICH-WANNER-2006-GNI2"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/b13279","purposeJa":"Stein『Elementary Number Theory』DOI","sourceIds":["SRC-STEIN-2017-ENT"]},
+    {"path":"SOURCES.md","url":"https://wstein.org/ent/","purposeJa":"Stein『Elementary Number Theory』著者公式入口","sourceIds":["SRC-STEIN-2017-ENT"]},
+    {"path":"SOURCES.md","url":"https://wstein.org/ent/ent.pdf","purposeJa":"Stein『Elementary Number Theory』著者公式改訂電子版","sourceIds":["SRC-STEIN-2017-ENT"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/b13279","purposeJa":"Stein『Elementary Number Theory』Springer公式書誌","sourceIds":["SRC-STEIN-2017-ENT"]},
+    {"path":"SOURCES.md","url":"https://github.com/williamstein/ent","purposeJa":"Stein『Elementary Number Theory』著者公式ソース置場","sourceIds":["SRC-STEIN-2017-ENT"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1016/C2009-0-02369-1","purposeJa":"Wilf『generatingfunctionology』第2版DOI","sourceIds":["SRC-WILF-1994-GF2"]},
+    {"path":"SOURCES.md","url":"https://www2.math.upenn.edu/~wilf/DownldGF.html","purposeJa":"Wilf『generatingfunctionology』著者公式入口・利用条件","sourceIds":["SRC-WILF-1994-GF2"]},
+    {"path":"SOURCES.md","url":"https://www2.math.upenn.edu/~wilf/gfologyLinked2.pdf","purposeJa":"Wilf『generatingfunctionology』著者公式Internet Edition","sourceIds":["SRC-WILF-1994-GF2"]},
+    {"path":"SOURCES.md","url":"https://www.sciencedirect.com/book/9780080571515/generatingfunctionology","purposeJa":"Wilf『generatingfunctionology』ScienceDirect公式書誌","sourceIds":["SRC-WILF-1994-GF2"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1017/CBO9781139058520","purposeJa":"Stanley『Enumerative Combinatorics, Volume 1』第2版DOI","sourceIds":["SRC-STANLEY-2012-EC1-2E"]},
+    {"path":"SOURCES.md","url":"https://math.mit.edu/~rstan/ec/ec1/","purposeJa":"Stanley『Enumerative Combinatorics, Volume 1』著者公式入口","sourceIds":["SRC-STANLEY-2012-EC1-2E"]},
+    {"path":"SOURCES.md","url":"https://math.mit.edu/~rstan/ec/ec1.pdf","purposeJa":"Stanley『Enumerative Combinatorics, Volume 1』著者公式刊行前原稿","sourceIds":["SRC-STANLEY-2012-EC1-2E"]},
+    {"path":"SOURCES.md","url":"https://math.mit.edu/~rstan/ec/errata_2ed.pdf","purposeJa":"Stanley『Enumerative Combinatorics, Volume 1』著者公式正誤表","sourceIds":["SRC-STANLEY-2012-EC1-2E"]},
+    {"path":"SOURCES.md","url":"https://www.cambridge.org/core/books/enumerative-combinatorics/3155CDE1D973D49F873BDE2EAF8D7651","purposeJa":"Stanley『Enumerative Combinatorics, Volume 1』Cambridge公式書誌","sourceIds":["SRC-STANLEY-2012-EC1-2E"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1017/9781009262538","purposeJa":"Stanley『Enumerative Combinatorics, Volume 2』第2版DOI","sourceIds":["SRC-STANLEY-2023-EC2-2E"]},
+    {"path":"SOURCES.md","url":"https://math.mit.edu/~rstan/ec/","purposeJa":"Stanley『Enumerative Combinatorics』著者公式入口","sourceIds":["SRC-STANLEY-2023-EC2-2E"]},
+    {"path":"SOURCES.md","url":"https://math.mit.edu/~rstan/ec/ec2toc.html","purposeJa":"Stanley『Enumerative Combinatorics, Volume 2』第2版著者公式目次","sourceIds":["SRC-STANLEY-2023-EC2-2E"]},
+    {"path":"SOURCES.md","url":"https://math.mit.edu/~rstan/ec/ec2supp3.pdf","purposeJa":"Stanley『Enumerative Combinatorics, Volume 2』第2版著者公式正誤表","sourceIds":["SRC-STANLEY-2023-EC2-2E"]},
+    {"path":"SOURCES.md","url":"https://www.cambridge.org/core/books/enumerative-combinatorics/360F1EEA6B91AE359EE489AC4145EF49","purposeJa":"Stanley『Enumerative Combinatorics, Volume 2』第2版Cambridge公式書誌","sourceIds":["SRC-STANLEY-2023-EC2-2E"]},
+    {"path":"SOURCES.md","url":"https://www.cambridge.org/core/books/enumerative-combinatorics/trees-and-the-composition-of-generating-functions/4D1B4234F8D02F44A0B0D53C6BCE5470","purposeJa":"Stanley『Enumerative Combinatorics, Volume 2』第5章Cambridge公式ページ","sourceIds":["SRC-STANLEY-2023-EC2-2E"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-3-662-70107-2","purposeJa":"Diestel『Graph Theory』第6版DOI","sourceIds":["SRC-DIESTEL-2025-GT6"]},
+    {"path":"SOURCES.md","url":"https://diestel-graph-theory.com/","purposeJa":"Diestel『Graph Theory』著者公式入口","sourceIds":["SRC-DIESTEL-2025-GT6"]},
+    {"path":"SOURCES.md","url":"https://diestel-graph-theory.com/Contents.pdf","purposeJa":"Diestel『Graph Theory』第6版公式目次","sourceIds":["SRC-DIESTEL-2025-GT6"]},
+    {"path":"SOURCES.md","url":"https://diestel-graph-theory.com/basic.html","purposeJa":"Diestel『Graph Theory』著者公式閲覧版","sourceIds":["SRC-DIESTEL-2025-GT6"]},
+    {"path":"SOURCES.md","url":"https://diestel-graph-theory.com/GrTh6_corrections.pdf","purposeJa":"Diestel『Graph Theory』第6版公式訂正表","sourceIds":["SRC-DIESTEL-2025-GT6"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-3-662-70107-2","purposeJa":"Diestel『Graph Theory』第6版Springer公式書誌","sourceIds":["SRC-DIESTEL-2025-GT6"]},
+    {"path":"SOURCES.md","url":"https://jeffe.cs.illinois.edu/teaching/algorithms/","purposeJa":"Erickson『Algorithms』著者公式入口","sourceIds":["SRC-ERICKSON-2019-ALGORITHMS"]},
+    {"path":"SOURCES.md","url":"https://jeffe.cs.illinois.edu/teaching/algorithms/book/Algorithms-JeffE.pdf","purposeJa":"Erickson『Algorithms』著者公式電子版","sourceIds":["SRC-ERICKSON-2019-ALGORITHMS"]},
+    {"path":"SOURCES.md","url":"https://jeffe.cs.illinois.edu/teaching/algorithms/book/%21%21-frontmatter.pdf","purposeJa":"Erickson『Algorithms』公式表紙・CC BY 4.0表示","sourceIds":["SRC-ERICKSON-2019-ALGORITHMS"]},
+    {"path":"SOURCES.md","url":"https://github.com/jeffgerickson/algorithms","purposeJa":"Erickson『Algorithms』公式正誤・改訂追跡","sourceIds":["SRC-ERICKSON-2019-ALGORITHMS"]},
+    {"path":"SOURCES.md","url":"https://www.wiley-vch.de/en/areas-interest/mathematics-statistics/mathematics-16ma/discrete-mathematics-16ma9/the-probabilistic-method-978-1-119-06195-3","purposeJa":"Alon--Spencer『The Probabilistic Method』第4版Wiley公式書誌","sourceIds":["SRC-ALON-SPENCER-2016-PM4"]},
+    {"path":"SOURCES.md","url":"https://catalogimages.wiley.com/images/db/pdf/9781119061953.excerpt.pdf","purposeJa":"Alon--Spencer『The Probabilistic Method』第4版出版社公式抜粋","sourceIds":["SRC-ALON-SPENCER-2016-PM4"]},
+    {"path":"SOURCES.md","url":"https://www.tau.ac.il/~nogaa/combinatorics.html","purposeJa":"Alon公式組合せ論講義案内","sourceIds":["SRC-ALON-SPENCER-2016-PM4"]},
     {"path":"SOURCES.md","url":"https://www.mathunion.org/icm/proceedings","purposeJa":"ICM Proceedings公式索引","sourceIds":["SRC-IMU-ICM-PROCEEDINGS"]},
     {"path":"SOURCES.md","url":"https://www.mext.go.jp/a_menu/shotou/new-cs/1384661.htm","purposeJa":"文部科学省学習指導要領一覧","sourceIds":["SRC-MEXT-2017-2019-CURRICULUM","SRC-MEXT-2017-JUNIOR-CURRICULUM","SRC-MEXT-2018-HIGH-CURRICULUM","SRC-MEXT-2018-HIGH-MATH"]},
     {"path":"SOURCES.md","url":"https://www.mext.go.jp/a_menu/shotou/new-cs/1387014.htm","purposeJa":"文部科学省学習指導要領解説一覧","sourceIds":["SRC-MEXT-2017-ELEMENTARY-MATH"]},
@@ -1883,7 +2058,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "daeb8c14eeec189acdfe8d2d0df437f603aa6078",
+    "BACKLOG.md": "aff1e47931f45ee916822d57a1b0d996a96bf7f9",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -1912,10 +2087,11 @@
     "book/18-多変数・複素・関数解析.md": "a72e73fe34af9d892ab5cdf6c7868f34d6310bb8",
     "book/19-測度・確率・統計推測.md": "e47e9a391524acb0938251c8c1365618ae8f9577",
     "book/20-微分方程式・力学系・数値解析.md": "482438c3de3a5f4f377654dbfc18f463b2e5fafd",
-    "book/90-大学数学への地図.md": "6a916637b6b96e3e81a3d3ba9ab9ac7c6e411727",
-    "book/91-現代数学の分野地図.md": "6cc58d241e0eaa6afed512eb44b2ff08bf189da2",
+    "book/21-整数論・組合せ論・グラフ理論.md": "72f77f49b461458ea4e6c4556129ec192873074e",
+    "book/90-大学数学への地図.md": "147e6727991146eb0219926b71eb266534fe3250",
+    "book/91-現代数学の分野地図.md": "cc9d783256e51a98b57b856e3a7788fb1a427fe6",
     "book/92-研究最前線の読み方.md": "3e7cebc85fb544f90e6b3754c8aa98ca8c086ee6",
-    "book/SUMMARY.md": "57387b85943bb2ceb1b81488add4993205a71999",
+    "book/SUMMARY.md": "abf762fff85493975426967c124198b551a01641",
     "book/assets/elem11-inverse-proportion.svg": "2bb433c02638b87e2aebbd601804a194e7daf9a4",
     "book/assets/elem11-temperature-line.svg": "5bd80e502a6a44333b6b8f730f1dca10b2b04385",
     "book/assets/sec002-function-families.svg": "74b4f44a770392839eed2046714831035a2b3275",
@@ -1955,16 +2131,20 @@
     "book/assets/uni007-discretization-errors.svg": "b9fbaa270a110f8ab19a8fcd4d2499e79eb2a4de",
     "book/assets/uni007-phase-stability.svg": "4829b707feed73311b83fe72a0dd4459cd483184",
     "book/assets/uni007-well-posedness.svg": "baaa842c78c1f5f1352e9e6ac80421e8819293a6",
-    "book/概念の地図.md": "8265ff6653cec236c88c29053fca49cc58a17627",
-    "book/記号と用語.md": "11f1c773b9ff4901d9439c7c70802c8acd362849",
+    "book/assets/uni008-congruence-crt.svg": "addfc33ce776122517469bed686b271b69ca249f",
+    "book/assets/uni008-generating-double-counting.svg": "47cc08543a9369e4703b28695244ad247376f0ae",
+    "book/assets/uni008-graph-invariants-algorithms.svg": "bfcc81d122e6edbd13424933c2945909bd8b7a75",
+    "book/概念の地図.md": "8254ee4526d99d84687a77f02cc66d54c5c43e20",
+    "book/記号と用語.md": "dd744f42cd97291efb640bc9bb8d73345c075a4a",
     "CONTRIBUTING.md": "d6981efc9cc9afc63d7ffcca2c51dbcdaebd5a26",
-    "COVERAGE.md": "3504b5a4be1673ab0c9bdd4bdfe21622e35c3050",
+    "COVERAGE.md": "8d0d60432e7acf7b1b32b47b25edc754a0080726",
     "examples/uni006-bernoulli.ps1": "b1986868eeef6e2816998ce9f54f3b180c1677e6",
     "examples/uni007-ode-methods.ps1": "ca5b57024eeca9b5e883ef2d950b68b7a52a55b3",
+    "examples/uni008-discrete-structures.ps1": "9aaaf4fbd18e1323248189ac404c50afe4961db7",
     "LICENSE.md": "e07a7a6f8641be30614b72f3bbfb3d662e337e32",
-    "metadata/coverage.json": "cf6e3b18551c7079a987a0a1f6f322608e4fa079",
-    "metadata/dependencies.json": "3250e02b3ca3c87d2880e3daa261484b777dbbf9",
-    "metadata/notation.json": "ab30307164a3e78b77f3c2910dcfcecf70cb9f2a",
+    "metadata/coverage.json": "d2dc2f2d0ce40c641927ce370a6145f0bdb5c4e3",
+    "metadata/dependencies.json": "d552d43bd0e64d7a585216683adacd94a3b9ab9c",
+    "metadata/notation.json": "7664191b4491eb0114e6e32eaa7e9139f8b2034a",
     "ops/DAILY_TASK.md": "a40a5e527def4d7b781c40c44a3c558dd8efa730",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
@@ -1987,15 +2167,16 @@
     "ops/runs/2026-07-18-UNI-005.md": "338e82ff135ba66033da5f9bceb28036664fafa3",
     "ops/runs/2026-07-18-UNI-006.md": "fceebaaca9be05e3e6321c66f2cb4f9f7184be5e",
     "ops/runs/2026-07-18-UNI-007.md": "84287f2a98b8b413dd69e2edcb93716b6eae2220",
+    "ops/runs/2026-07-18-UNI-008.md": "647135368c00889a06c252ab943c59c8a98082da",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
     "README.md": "9ca7655d53f07fa6a805e8e0ee58d08eb99ae8ae",
-    "ROADMAP.md": "fb29e465a47bcba295b11c797d4faef5f466cda8",
+    "ROADMAP.md": "bff7fac2f95477f98b21e5bfd390f7039d6079cb",
     "scripts/validate.ps1": "225af356cc6fc137d16a07486d2332f68f1ff87d",
     "scripts/validate_coverage.ps1": "8bc7200989fe3c57d3f262dee614907141d74687",
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
     "scripts/validate_notation.ps1": "560d589a97b2261549d1503093742f54e05a02dd",
     "scripts/validate_rights.ps1": "c897cce7e0d6794ede557cdbc8ae23aa0a3c1445",
-    "SOURCES.md": "ab30cf91e62c5f4e4a3578dc2472ca747859ab36"
+    "SOURCES.md": "e0d8fcd4f4a7f69d530a8d41c5b29de000ea7c3f"
   },
   "unresolvedCandidates": []
 }
