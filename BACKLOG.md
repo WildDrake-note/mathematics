@@ -388,6 +388,7 @@
   - 実行記録: [2026-07-18 UNI-013](ops/runs/2026-07-18-UNI-013.md)
   - 完了日: 2026-07-18
   - 完了記録: 一つの根から埋め込みと分解体へ進み、形式微分による分離性、純非分離拡大と完全体、正規性、有限Galois拡大の同値条件、根への忠実な置換作用、判別式、有限Galois対応を第26章にまとめた。有限体の存在・一意性、Frobenius、部分体、乗法群、トレース・ノルム、超越基底・超越次数、Cardano・Ferrariの方法、根号可解性とAbel--Ruffiniの定理までを仮定・反例付きで接続した。独自演習96問と全96解答、自作SVG図2点、外部依存のないPowerShell検算例を収録し、無限Galois理論をUNI-035、付値体・局所体をUNI-036、発展的超越理論をUNI-037、Kummer・Artin--Schreier理論とGaloisコホモロジーをUNI-038へ分離した。
+  - 追跡先: https://github.com/kamoyouhei/mathematics/pull/14
 
 - [ ] [P2][R394][UNI-014] 結合・非結合・普遍代数を整備する
   - 状態: ready
