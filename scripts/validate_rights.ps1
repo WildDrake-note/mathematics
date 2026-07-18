@@ -327,7 +327,7 @@ finally {
 $sourcesText = Read-Utf8 -Path $sourcesPath -DisplayPath 'SOURCES.md'
 $sourceIds = @()
 if ($null -ne $sourcesText) {
-    $sourceIds = @([regex]::Matches($sourcesText, '(?m)^#### (SRC-[A-Z0-9-]+)\s*$') | ForEach-Object { $_.Groups[1].Value })
+    $sourceIds = @([regex]::Matches($sourcesText, '(?m)^#### (SRC-[A-Z0-9]+(?:[.-][A-Z0-9]+)*)\s*$') | ForEach-Object { $_.Groups[1].Value })
     foreach ($duplicate in @($sourceIds | Group-Object | Where-Object { $_.Count -gt 1 })) {
         Add-Error ('SOURCES.mdに出典IDが重複しています: ' + $duplicate.Name)
     }

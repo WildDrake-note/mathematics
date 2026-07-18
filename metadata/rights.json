@@ -76,6 +76,7 @@
         "ops/runs/2026-07-18-UNI-008.md",
         "ops/runs/2026-07-18-UNI-009.md",
         "ops/runs/2026-07-18-UNI-010.md",
+        "ops/runs/2026-07-18-UNI-011.md",
         "README.md",
         "ROADMAP.md",
         "SOURCES.md"
@@ -797,6 +798,50 @@
       "sourceIds": [],
       "provenanceJa": "第23章の独自説明に合わせ、対象言語、意味論、証明体系、メタ理論を四層に分け、意味論的帰結と形式的導出の比較から健全性・完全性・無矛盾性・決定可能性へ進む関係を示す箱、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
       "nextActionJa": "四層の区別、意味論的帰結、形式的導出、メタ理論の用語、数式、ラベルまたは配色を変更するときに本文と同期する。"
+    },
+    {
+      "id": "BASE-BOOK-FINITE-GROUPS-REPRESENTATION-UNI011",
+      "paths": [
+        "book/24-有限群と表現論.md"
+      ],
+      "materialTypes": ["book-text", "proofs", "examples", "problems", "answers", "tables", "algorithms", "diagrams", "code-fragments"],
+      "rightsClass": "original",
+      "sourceIds": [
+        "SRC-JUDSON-BEEZER-2025-AATA",
+        "SRC-MILNE-2025-GT401",
+        "SRC-ROTMAN-1995-GROUPS4",
+        "SRC-ETINGOF-ETAL-2011-IRT",
+        "SRC-WEBB-2016-FGRT",
+        "SRC-SERRE-1977-LRFG",
+        "SRC-ISAACS-1976-CTFG-CORR",
+        "SRC-GLS-1994-CFSG1",
+        "SRC-GAP-REF-4.16.0"
+      ],
+      "provenanceJa": "有限p群の作用、Sylow理論、有限アーベル群、自由群と群表示、組成列、有限単純群分類の射程、有限群表現、群代数、Maschke・Schurの定理、複素指標、誘導・制限、モジュラー表現の境界について、公式・著者・出版社資料から数学的事実、定義、定理の仮定、版、計算仕様だけを独立照合した。群作用から素数ごとの構造、生成元と関係式、線形化、平均化、指標分解へ進む説明順、本文、証明、固定例、表、コード断片、独自96問と全96解答を本書用に新規作成した。第三者資料の文章、証明表現、章構成、比喩、図、表、コード、数値例、例題、演習、解答、TeXを複製・翻訳・書換えしていない。",
+      "nextActionJa": "群・係数体・標数・有限性・半単純性の仮定、分類の射程、問題、解答、表、コード断片または参照版を変更するときに出典確認と独自性レビューを同期する。"
+    },
+    {
+      "id": "BASE-EXAMPLE-FINITE-GROUPS-UNI011",
+      "paths": [
+        "examples/uni011-finite-groups.ps1"
+      ],
+      "materialTypes": ["examples", "algorithms", "verification-code"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "S3の群公理・部分群・共役類・Sylow部分群、既約指標の直交性・テンソル平方・正則表現、標数3の非分裂加群、位数8の有限アーベル群三種を、固定入力と明示した期待値で検算するPowerShellコードとして新規作成した。第三者コード、外部データ、乱数、ネットワーク、ファイル入力、外部パッケージを利用していない。",
+      "nextActionJa": "章内の群、表現、係数体、固定入力、期待値、CHECKまたはSUMMARY条件を変更するときにコード、実行結果、OIDを同期する。"
+    },
+    {
+      "id": "BASE-BOOK-UNI011-ASSETS",
+      "paths": [
+        "book/assets/uni011-character-decomposition.svg",
+        "book/assets/uni011-linearization.svg"
+      ],
+      "materialTypes": ["svg-diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "第24章の独自説明に合わせ、群作用から置換表現・群代数加群・既約分解へ進む流れと標数による分岐、およびS3の共役類上の指標値から重み付き内積で重複度を求める流れを示す箱、矢印、数式、指標表、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+      "nextActionJa": "群作用、線形化、標数条件、指標値、重複度、数式、ラベル、title、descまたは配色を変更するときに本文と同期する。"
     },
     {
       "id": "BASE-BOOK-FIELD-MAP",
@@ -1576,6 +1621,96 @@
       "copiedOrTranslatedExpressionFound": false,
       "findingJa": "Clay Mathematics Instituteの公式ページとPDFを権利留保資料として扱い、P対NPが確認日時点の未解決一覧にあることと問題の形式的範囲だけを独立照合した。文章、公式問題記述、図、写真、例、TeXを複製・翻訳・書換えせず、第23章の定義、説明、例、演習、解答を独自に作成した。",
       "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-JUDSON-BEEZER-AATA-UNI011-BOOK-24",
+      "filePath": "book/24-有限群と表現論.md",
+      "sourceIds": ["SRC-JUDSON-BEEZER-2025-AATA"],
+      "comparedLocationJa": "Judson--Beezer『Abstract Algebra: Theory and Applications』Annual Edition 2025のCh.3、6、13--15と、第24章の有限群の位数・剰余類、群作用・類等式、有限アーベル群、Sylowの定理",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "GNU FDL 1.2以降の著者公式資料であるが、GFDL表現をMIT本文へ混在させず、数学的事実、定義、定理の仮定と結論だけを独立照合した。自由群・群表示・語の問題の根拠には用いていない。第24章の文章、証明表現、章構成、例題、演習、図、表、解答、TeX、コードは独自作成し、複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-MILNE-GT401-UNI011-BOOK-24",
+      "filePath": "book/24-有限群と表現論.md",
+      "sourceIds": ["SRC-MILNE-2025-GT401"],
+      "comparedLocationJa": "Milne『Group Theory』version 4.01のCh.1--2、4--7と、第24章の有限アーベル群、自由群・群表示、群作用、Sylow理論、正規列、有限群表現、Maschkeの定理、群代数、指標",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "CC BY-NC-SA 4.0の著者公式資料として版と訂正状態を確認したが、非営利・表示・継承条件をMIT本文へ持ち込まず、数学的事実、定義、普遍性、定理の仮定と適用範囲だけを独立照合した。第24章の文章、証明表現、章構成、例題、演習、図、表、解答、TeX、コードは独自作成し、複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-ROTMAN-GROUPS4-UNI011-BOOK-24",
+      "filePath": "book/24-有限群と表現論.md",
+      "sourceIds": ["SRC-ROTMAN-1995-GROUPS4"],
+      "comparedLocationJa": "Rotman『An Introduction to the Theory of Groups』第4版のG-sets、Sylow理論、正規列、有限直積、アーベル群、自由群・自由積、語の問題と、第24章の有限群構造・表示・決定可能性の境界",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springerの権利留保資料として、数学的事実、定義、定理の仮定、有限生成・有限表示・有限群の区別、一般の語の問題の非決定可能性だけを独立照合した。第24章の文章、証明表現、章構成、例題、演習、図、表、解答、TeX、コードは独自作成し、複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-ETINGOF-ETAL-IRT-UNI011-BOOK-24",
+      "filePath": "book/24-有限群と表現論.md",
+      "sourceIds": ["SRC-ETINGOF-ETAL-2011-IRT"],
+      "comparedLocationJa": "Etingofほか『Introduction to Representation Theory』AMS刊行版・著者公式原稿のCh.2--4、§§5.8--5.10と、第24章の群表現と群代数加群、半単純性、Maschkeの定理、指標直交関係、誘導表現、Frobenius相互律",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "AMS刊行版は権利留保資料で、著者公式ページも公開PDFの非著者サイトへの再掲を認めない。閲覧可能性を再利用許諾と解釈せず、数学的事実、定義、定理の仮定、標数条件だけを独立照合した。第24章の文章、証明表現、章構成、例題、演習、図、表、解答、TeX、コードは独自作成し、複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-WEBB-FGRT-UNI011-BOOK-24",
+      "filePath": "book/24-有限群と表現論.md",
+      "sourceIds": ["SRC-WEBB-2016-FGRT"],
+      "comparedLocationJa": "Webb『A Course in Finite Group Representation Theory』のCh.1--12と、第24章の半単純表現、通常指標、誘導・制限、標数pのp群、射影加群、Brauer指標、ブロックへの境界",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Cambridge University Press刊行版と一般的なオープンライセンスを確認できない著者公式原稿を権利留保資料として扱い、数学的事実、定義、定理の仮定、通常表現論とモジュラー表現論の境界だけを独立照合した。付録の指標表を含む文章、証明表現、章構成、例題、演習、図、表、解答、TeX、コードは複製・翻訳・書換えせず、第24章で独自作成した。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-SERRE-LRFG-UNI011-BOOK-24",
+      "filePath": "book/24-有限群と表現論.md",
+      "sourceIds": ["SRC-SERRE-1977-LRFG"],
+      "comparedLocationJa": "Serre『Linear Representations of Finite Groups』のPart I--IIIと、第24章の有限群線形表現、群代数、複素指標、誘導、Mackey理論、Frobenius相互律、Brauer理論への入口",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springerの権利留保資料として、数学的事実、定義、定理の仮定、複素表現論とBrauer理論の適用範囲だけを独立照合した。第24章の文章、証明表現、章構成、例題、演習、図、表、解答、TeX、コードは独自作成し、複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-ISAACS-CTFG-CORR-UNI011-BOOK-24",
+      "filePath": "book/24-有限群と表現論.md",
+      "sourceIds": ["SRC-ISAACS-1976-CTFG-CORR"],
+      "comparedLocationJa": "Isaacs『Character Theory of Finite Groups』1976年原著のcorrected reprintのCh.1--6、8--10、12、15と、第24章の複素指標、整性・次数、誘導、係数体・標数の変更、指標から群構造を読み取れる範囲",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "AMSの権利留保資料として、数学的事実、定義、定理の仮定、指標が与える情報と与えない情報だけを独立照合した。付録の指標表を含む文章、証明表現、章構成、例題、演習、図、表、解答、TeX、コードは複製・翻訳・書換えせず、第24章で独自作成した。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-GLS-CFSG1-UNI011-BOOK-24",
+      "filePath": "book/24-有限群と表現論.md",
+      "sourceIds": ["SRC-GLS-1994-CFSG1"],
+      "comparedLocationJa": "Gorenstein--Lyons--Solomon『The Classification of the Finite Simple Groups』Number 1、Part I Ch.1--2と、第24章の有限単純群分類の群族一覧、一般有限群構造との関係、証明の規模・分岐・文献上の射程",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "AMSの権利留保資料を分類定理の主張と射程の照合に限って使用し、同巻を分類証明の単独根拠にせず、証明の要約転載もしていない。有限単純群の分類を全有限群の同型分類へ拡張せず、拡大問題が残ることを独自に説明した。文章、証明表現、章構成、例題、演習、図、表、解答、TeX、コードは複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-GAP-REF-4-16-0-UNI011-BOOK-24",
+      "filePath": "book/24-有限群と表現論.md",
+      "sourceIds": ["SRC-GAP-REF-4.16.0"],
+      "comparedLocationJa": "GAP Reference Manual Release 4.16.0の§39.13、§39.16.1、Ch.47--48、69、71--72と、第24章のSylow部分群、有限アーベル群不変量、有限表示群、行列加群、指標表・既約表現・類関数の計算仕様および計算機検算の境界",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "GAPコアを含む配布物の大部分がGPLv2であり、構成要素ごとに条件が異なることを確認した。公式マニュアルはRelease 4.16.0の仕様と停止しない可能性などの計算境界の照合だけに使用し、一般定理の証明代替とはしていない。第24章と独自PowerShell検算の文章、証明表現、例題、演習、図、表、解答、TeX、マニュアル記述、GAPコード、出力例は複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
     }
   ],
   "problemSetReview": {
@@ -1611,11 +1746,12 @@
       "book/21-整数論・組合せ論・グラフ理論.md",
       "book/22-微分幾何・代数的位相・代数幾何.md",
       "book/23-論理・集合論・圏論・計算理論.md",
+      "book/24-有限群と表現論.md",
       "book/90-大学数学への地図.md",
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答、第21章の独自96問と全96解答、第22章の独自96問と全96解答、第23章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答、第21章の独自96問と全96解答、第22章の独自96問と全96解答、第23章の独自96問と全96解答、第24章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -1702,6 +1838,13 @@
       "rightsClass": "original",
       "disposition": "original-formatting",
       "provenanceJa": "Church--Turing thesisの標準的な内容を定理ではない主張として独自に再記述したものであり、第三者文章の引用ではない。"
+    },
+    {
+      "path": "book/24-有限群と表現論.md",
+      "marker": "群作用で部分群を数え",
+      "rightsClass": "original",
+      "disposition": "original-formatting",
+      "provenanceJa": "第24章の学習軸を群作用、群表示、線形表現、指標分解へつなげて短く提示するために新規作成した独自の要旨であり、第三者文章の引用ではない。"
     }
   ],
   "assetReview": {
@@ -2125,6 +2268,24 @@
         "provenanceJa": "第23章の独自説明に合わせ、対象言語、意味論、証明体系、メタ理論の四層と、解釈・推論規則・意味論的帰結・形式的導出の関係を示す箱、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
         "sourceIds": [],
         "nextActionJa": "四層の区別、意味論的帰結、形式的導出、メタ理論の用語、数式、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni011-character-decomposition.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第24章の独自なS3指標計算に合わせ、三つの共役類上の既約指標、類の大きさで重み付けした内積、既約重複度、標準表現のテンソル平方と正則表現の分解を示す箱、指標表、矢印、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "共役類、指標値、内積、重複度、分解、数式、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni011-linearization.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第24章の独自説明に合わせ、集合上の群作用から置換表現、体上の線形化、群代数加群、既約成分への直和分解へ進み、標数が群位数を割る場合に分岐する流れを示す箱、矢印、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "群作用、置換表現、群代数加群、標数条件、数式、ラベル、title、descまたは配色を変更するときに本文と同期する。"
       }
     ],
     "embeddedDiagrams": [
@@ -2167,7 +2328,7 @@
     {"path":"COVERAGE.md","url":"https://msc2020.org/","purposeJa":"MSC2020公式出典","sourceIds":["SRC-MSC-2020"]},
     {"path":"SOURCES.md","url":"https://arxiv.org/archive/math","purposeJa":"arXiv Mathematics公式索引","sourceIds":["SRC-ARXIV-MATH"]},
     {"path":"SOURCES.md","url":"https://cir.nii.ac.jp/","purposeJa":"CiNii Research公式検索先","sourceIds":["SRC-CINII-RESEARCH"]},
-    {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-nc-sa/4.0/","purposeJa":"MSC2020、Lebl実・複素解析資料、MIT OpenCourseWare、Milne体論資料のライセンス条件","sourceIds":["SRC-MSC-2020","SRC-LEBL-2021-BASIC-ANALYSIS-I","SRC-MIT-OCW-2019-18-335J","SRC-MILNE-2022-FT510","SRC-LEBL-2026-BASIC-ANALYSIS-II","SRC-MIT-OCW-2010-18-02SC","SRC-LEBL-2026-COMPLEX-ANALYSIS","SRC-MIT-OCW-2018-18-04","SRC-MIT-OCW-2021-18-102","SRC-MIT-OCW-2016-18-650"]},
+    {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-nc-sa/4.0/","purposeJa":"MSC2020、Lebl実・複素解析資料、MIT OpenCourseWare、Milne体論・群論資料のライセンス条件","sourceIds":["SRC-MSC-2020","SRC-LEBL-2021-BASIC-ANALYSIS-I","SRC-MIT-OCW-2019-18-335J","SRC-MILNE-2022-FT510","SRC-LEBL-2026-BASIC-ANALYSIS-II","SRC-MIT-OCW-2010-18-02SC","SRC-LEBL-2026-COMPLEX-ANALYSIS","SRC-MIT-OCW-2018-18-04","SRC-MIT-OCW-2021-18-102","SRC-MIT-OCW-2016-18-650","SRC-MILNE-2025-GT401"]},
     {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-nc/4.0/","purposeJa":"Axler線形代数・測度積分資料のライセンス条件","sourceIds":["SRC-AXLER-2026-LADR4E","SRC-AXLER-2020-MIRA"]},
     {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-sa/4.0/","purposeJa":"Lebl実・複素解析資料の選択可能なライセンス条件","sourceIds":["SRC-LEBL-2021-BASIC-ANALYSIS-I","SRC-LEBL-2026-BASIC-ANALYSIS-II","SRC-LEBL-2026-COMPLEX-ANALYSIS"]},
     {"path":"SOURCES.md","url":"https://dlmf.nist.gov/","purposeJa":"NIST DLMF公式ページ","sourceIds":["SRC-NIST-DLMF"]},
@@ -2392,6 +2553,33 @@
     {"path":"SOURCES.md","url":"https://www.claymath.org/millennium/p-vs-np/","purposeJa":"Clay Mathematics InstituteのP対NP公式問題ページ","sourceIds":["SRC-CLAY-2026-P-VS-NP"]},
     {"path":"SOURCES.md","url":"https://www.claymath.org/millennium-problems/","purposeJa":"Clay Mathematics InstituteのMillennium Prize Problems未解決一覧","sourceIds":["SRC-CLAY-2026-P-VS-NP"]},
     {"path":"SOURCES.md","url":"https://www.claymath.org/wp-content/uploads/2022/02/MPPc.pdf","purposeJa":"Stephen CookによるP対NP公式問題記述","sourceIds":["SRC-CLAY-2026-P-VS-NP"]},
+    {"path":"ops/runs/2026-07-18-UNI-011.md","url":"https://github.com/kamoyouhei/mathematics/pull/11","purposeJa":"UNI-011積み重ね型ドラフトプルリクエストの基点","sourceIds":[]},
+    {"path":"SOURCES.md","url":"https://www.jmilne.org/math/CourseNotes/gt.html","purposeJa":"Milne『Group Theory』version 4.01著者公式案内","sourceIds":["SRC-MILNE-2025-GT401"]},
+    {"path":"SOURCES.md","url":"https://www.jmilne.org/math/CourseNotes/GT.pdf","purposeJa":"Milne『Group Theory』version 4.01著者公式PDF","sourceIds":["SRC-MILNE-2025-GT401"]},
+    {"path":"SOURCES.md","url":"https://www.jmilne.org/math/CourseNotes/errata.html","purposeJa":"Milne講義ノート著者公式訂正一覧","sourceIds":["SRC-MILNE-2025-GT401"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-1-4612-4176-8","purposeJa":"Rotman『An Introduction to the Theory of Groups』第4版DOI","sourceIds":["SRC-ROTMAN-1995-GROUPS4"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-1-4612-4176-8","purposeJa":"Rotman『An Introduction to the Theory of Groups』第4版出版社公式ページ","sourceIds":["SRC-ROTMAN-1995-GROUPS4"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1090/stml/059","purposeJa":"Etingofほか『Introduction to Representation Theory』AMS刊行版DOI","sourceIds":["SRC-ETINGOF-ETAL-2011-IRT"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.48550/arXiv.0901.0827","purposeJa":"Etingofほか『Introduction to Representation Theory』著者原稿のarXiv DOI","sourceIds":["SRC-ETINGOF-ETAL-2011-IRT"]},
+    {"path":"SOURCES.md","url":"https://bookstore.ams.org/stml-59/","purposeJa":"Etingofほか『Introduction to Representation Theory』AMS公式書誌","sourceIds":["SRC-ETINGOF-ETAL-2011-IRT"]},
+    {"path":"SOURCES.md","url":"https://math.mit.edu/~etingof/books.html","purposeJa":"Etingof著者公式書籍・訂正情報","sourceIds":["SRC-ETINGOF-ETAL-2011-IRT"]},
+    {"path":"SOURCES.md","url":"https://math.mit.edu/~etingof/reprbook.pdf","purposeJa":"Etingofほか『Introduction to Representation Theory』著者公式原稿PDF","sourceIds":["SRC-ETINGOF-ETAL-2011-IRT"]},
+    {"path":"SOURCES.md","url":"https://arxiv.org/abs/0901.0827","purposeJa":"Etingofほか『Introduction to Representation Theory』arXiv版履歴","sourceIds":["SRC-ETINGOF-ETAL-2011-IRT"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1017/CBO9781316677216","purposeJa":"Webb『A Course in Finite Group Representation Theory』DOI","sourceIds":["SRC-WEBB-2016-FGRT"]},
+    {"path":"SOURCES.md","url":"https://www.cambridge.org/core/books/a-course-in-finite-group-representation-theory/00BB9DDC14344C3BC3463D6CEB87986E","purposeJa":"Webb『A Course in Finite Group Representation Theory』出版社公式ページ","sourceIds":["SRC-WEBB-2016-FGRT"]},
+    {"path":"SOURCES.md","url":"https://www.cambridge.org/core/books/abs/course-in-finite-group-representation-theory/contents/B1104F8F2E3CB7287F4BE52421449A68","purposeJa":"Webb『A Course in Finite Group Representation Theory』出版社公式目次","sourceIds":["SRC-WEBB-2016-FGRT"]},
+    {"path":"SOURCES.md","url":"https://assets.cambridge.org/97811071/62396/frontmatter/9781107162396_frontmatter.pdf","purposeJa":"Webb『A Course in Finite Group Representation Theory』出版社公式前付・権利表示","sourceIds":["SRC-WEBB-2016-FGRT"]},
+    {"path":"SOURCES.md","url":"https://www-users.cse.umn.edu/~webb/RepBook/RepBookLatex.pdf","purposeJa":"Webb『A Course in Finite Group Representation Theory』著者公式原稿PDF","sourceIds":["SRC-WEBB-2016-FGRT"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-1-4684-9458-7","purposeJa":"Serre『Linear Representations of Finite Groups』DOI","sourceIds":["SRC-SERRE-1977-LRFG"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-1-4684-9458-7","purposeJa":"Serre『Linear Representations of Finite Groups』出版社公式ページ","sourceIds":["SRC-SERRE-1977-LRFG"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1090/chel/359","purposeJa":"Isaacs『Character Theory of Finite Groups』corrected reprint DOI","sourceIds":["SRC-ISAACS-1976-CTFG-CORR"]},
+    {"path":"SOURCES.md","url":"https://bookstore.ams.org/chel-359-h","purposeJa":"Isaacs『Character Theory of Finite Groups』AMS公式書誌","sourceIds":["SRC-ISAACS-1976-CTFG-CORR"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1090/surv/040.1","purposeJa":"Gorenstein--Lyons--Solomon『The Classification of the Finite Simple Groups』Number 1 DOI","sourceIds":["SRC-GLS-1994-CFSG1"]},
+    {"path":"SOURCES.md","url":"https://bookstore.ams.org/surv-40-1","purposeJa":"Gorenstein--Lyons--Solomon『The Classification of the Finite Simple Groups』Number 1 AMS公式書誌","sourceIds":["SRC-GLS-1994-CFSG1"]},
+    {"path":"SOURCES.md","url":"https://www.gap-system.org/","purposeJa":"GAP公式ホームページ","sourceIds":["SRC-GAP-REF-4.16.0"]},
+    {"path":"SOURCES.md","url":"https://docs.gap-system.org/doc/ref/manual.pdf","purposeJa":"GAP Reference Manual Release 4.16.0公式PDF","sourceIds":["SRC-GAP-REF-4.16.0"]},
+    {"path":"SOURCES.md","url":"https://github.com/gap-system/gap/releases/tag/v4.16.0","purposeJa":"GAP 4.16.0公式GitHubリリース","sourceIds":["SRC-GAP-REF-4.16.0"]},
+    {"path":"SOURCES.md","url":"https://github.com/gap-system/gap/blob/v4.16.0/LICENSE","purposeJa":"GAP 4.16.0公式ライセンスファイル","sourceIds":["SRC-GAP-REF-4.16.0"]},
     {"path":"scripts/validate_rights.ps1","url":"https://\\S+$","purposeJa":"https参照だけを認める検証正規表現のテキスト","sourceIds":[]}
   ],
   "contentVerificationExceptions": {
@@ -2403,7 +2591,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "9e4b53d3848b85e5f4a59c58d3d8f97a19910789",
+    "BACKLOG.md": "9a118b92930b7c4821763060a96e98d027f0ebb5",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -2435,10 +2623,11 @@
     "book/21-整数論・組合せ論・グラフ理論.md": "72f77f49b461458ea4e6c4556129ec192873074e",
     "book/22-微分幾何・代数的位相・代数幾何.md": "cf8e67b8c9ebee05125e43d2a388fa4cb0ac9298",
     "book/23-論理・集合論・圏論・計算理論.md": "f603423e9e62cdb9f52b730880d576ee00946606",
-    "book/90-大学数学への地図.md": "3becdd5a4f2a30feac855cbceba41e1e77813d15",
-    "book/91-現代数学の分野地図.md": "9d419648b2badde63fd70c0581da17ad81dc42e9",
+    "book/24-有限群と表現論.md": "0ce1598b66c8f0650424c47fff7cee0a8d4d6cfe",
+    "book/90-大学数学への地図.md": "4ae5988e7e90200fd8414f1fc47063e92f65a154",
+    "book/91-現代数学の分野地図.md": "7f073a13eb6aa6c1548b5cf2dd862f8dd891c539",
     "book/92-研究最前線の読み方.md": "3e7cebc85fb544f90e6b3754c8aa98ca8c086ee6",
-    "book/SUMMARY.md": "5913be048f946b3a06faf649233410742e03a61c",
+    "book/SUMMARY.md": "7b2a4cc15561b54fe09914e04bfa37b214b6140a",
     "book/assets/elem11-inverse-proportion.svg": "2bb433c02638b87e2aebbd601804a194e7daf9a4",
     "book/assets/elem11-temperature-line.svg": "5bd80e502a6a44333b6b8f730f1dca10b2b04385",
     "book/assets/sec002-function-families.svg": "74b4f44a770392839eed2046714831035a2b3275",
@@ -2485,19 +2674,22 @@
     "book/assets/uni009-chain-homology.svg": "99c438085f25705b66e61c7bb22068a9e5daf0bd",
     "book/assets/uni009-smooth-local-global.svg": "dcba17b10ba7b586fc5e8d148d9b60e7ef7cbf63",
     "book/assets/uni010-four-layers.svg": "21601fb83151a7052363fc6180be0f968d0fefb6",
-    "book/概念の地図.md": "39d4d60c8c5782a6cf5dc4501fb04716f9bd0bd9",
-    "book/記号と用語.md": "479c401cd5ab5068aec6487804344362d27109d1",
+    "book/assets/uni011-character-decomposition.svg": "d20da1e126338d72299f5151ae54296863911243",
+    "book/assets/uni011-linearization.svg": "edcfac273908915d350fb00bd542e4197c7a8b15",
+    "book/概念の地図.md": "fa996086afafc0fb69757aee8e0d4977b38e18ac",
+    "book/記号と用語.md": "4ce90d967fed993ffddb04796930f27518db239e",
     "CONTRIBUTING.md": "d6981efc9cc9afc63d7ffcca2c51dbcdaebd5a26",
-    "COVERAGE.md": "0cd2d11df49d761bad975663f1be3f0a2126b4e1",
+    "COVERAGE.md": "a82e062499c9e63e01a6cf9e1a3a8b5b7aeb0b97",
     "examples/uni006-bernoulli.ps1": "b1986868eeef6e2816998ce9f54f3b180c1677e6",
     "examples/uni007-ode-methods.ps1": "ca5b57024eeca9b5e883ef2d950b68b7a52a55b3",
     "examples/uni008-discrete-structures.ps1": "9aaaf4fbd18e1323248189ac404c50afe4961db7",
     "examples/uni009-geometry-topology.ps1": "0774191e1cbea0bb29ed4cc993d1bf7f4ea18458",
     "examples/uni010-foundations.ps1": "685c46d7b70fa2a4a79628992ab42db8c8e00c0a",
+    "examples/uni011-finite-groups.ps1": "91a8805455fd724be04ce468a4a92b3bc81ac094",
     "LICENSE.md": "e07a7a6f8641be30614b72f3bbfb3d662e337e32",
-    "metadata/coverage.json": "17dc57bd3de086e7452cbddbab26170286a6b110",
-    "metadata/dependencies.json": "760cc621e9d6717d35b32d54e0c121e41f7bf9c2",
-    "metadata/notation.json": "ce676ec95fd2a6da7db0ba892fb6a2d9f44d3168",
+    "metadata/coverage.json": "8c6026ea862af6ccde86131e957cda82bfd61254",
+    "metadata/dependencies.json": "fa17cf2f36a6ff61c886683792d6f8406eb13023",
+    "metadata/notation.json": "520cb66c579f6005cbe17971932f0497b5e4092a",
     "ops/DAILY_TASK.md": "a40a5e527def4d7b781c40c44a3c558dd8efa730",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
@@ -2523,15 +2715,16 @@
     "ops/runs/2026-07-18-UNI-008.md": "5792e41f429c2067b4e7c2c5ff48205a9b56a7a2",
     "ops/runs/2026-07-18-UNI-009.md": "ca4b55ccc8426c075a632101ec19f96731dc7f63",
     "ops/runs/2026-07-18-UNI-010.md": "fbb941a65de0df9169390e77c658a8773bdf8050",
+    "ops/runs/2026-07-18-UNI-011.md": "eaa70d8b1e5cc11351d39d2228c0ec8e26e27827",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
-    "README.md": "15d186656579d4bf8475765b1125b85903ee2d49",
-    "ROADMAP.md": "1a662ef8fed6ac10a39717e2dd924ffd528dd8d9",
+    "README.md": "116060f36f8fe2419b6767f0abe43887f789e80b",
+    "ROADMAP.md": "7f6697d8bd4b723c26129aef1c3a7f20119e3048",
     "scripts/validate.ps1": "225af356cc6fc137d16a07486d2332f68f1ff87d",
-    "scripts/validate_coverage.ps1": "8bc7200989fe3c57d3f262dee614907141d74687",
+    "scripts/validate_coverage.ps1": "5faa0fa05a959e505e0cb960fc402ae8bdb13999",
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
-    "scripts/validate_notation.ps1": "560d589a97b2261549d1503093742f54e05a02dd",
-    "scripts/validate_rights.ps1": "c897cce7e0d6794ede557cdbc8ae23aa0a3c1445",
-    "SOURCES.md": "2b2f1c224c2a325bb126d824f377a67831dacd52"
+    "scripts/validate_notation.ps1": "cab6b70f6cd2d6607c6644e3f3ebcd6e3f98b617",
+    "scripts/validate_rights.ps1": "36c727d6377ca6f84aa00fed33a94ff729f8f8b7",
+    "SOURCES.md": "1b5e3d5423adc2a720d43c3223c85f4f50d6de02"
   },
   "unresolvedCandidates": []
 }

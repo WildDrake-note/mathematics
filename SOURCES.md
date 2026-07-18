@@ -380,9 +380,9 @@ DOI・恒久識別子:
 - 確認日: 2026-07-18
 - 査読・訂正・撤回状態: 学術誌の査読論文ではない。著者公式ページで2025年版とPDF・HTMLへの導線を確認し、版日はPDF標題紙で確認した。
 - 利用条件: PDF p.iiはCopyright © 1997--2025 Thomas W. Judson, Robert A. Beezerとし、[GNU Free Documentation License 1.2](https://www.gnu.org/licenses/old-licenses/fdl-1.2.html)またはそれ以降、Invariant Sectionsなし、Front-Cover Textsなし、Back-Cover Textsなしと明記する。MIT Licenseだけで配布する本書には同資料の表現を組み込まず、数学的事実の参照・照合だけに使用する。
-- 使用箇所: `book/16-群・環・体・加群.md`、`ops/runs/2026-07-18-UNI-003.md`
-- 確認した主張・箇所: Ch.3 §§3.1--3.3（pp.39--50）の群、Ch.6 §§6.1--6.3（pp.110--114）の剰余類とLagrangeの定理、Ch.9 §§9.1--9.2（pp.166--173）の同型と直積、Ch.10 §10.1（pp.183--185）の正規部分群と剰余群、Ch.11 §§11.1--11.2（pp.196--201）の準同型と同型定理、Ch.14 §§14.1--14.3（pp.239--249）の群作用・類等式・Burnsideの補題、Ch.16 §§16.1--16.4（pp.276--286）の環・整域・体・環準同型・イデアル、Ch.17 §§17.1--17.3（pp.305--316）の多項式環、Ch.18 §§18.1--18.2（pp.327--337）の分数体と一意分解、Ch.21 §§21.1--21.3（pp.381--396）の体拡大・分解体、Ch.22 §22.1（pp.408--412）の有限体を確認した。必要に応じてCh.23 §§23.1--23.3（pp.427--441）のGalois理論も参照するが、加群論の主資料にはしない。
-- 確認者メモ: 定義、定理の仮定と結論、商構成のwell-defined性、反例の必要箇所だけを照合する。文章、証明表現、章構成、図、表、例題、演習、解答、TeXを複製、翻訳または改変利用せず、本文、証明、例、反例、問題は独立に構成する。
+- 使用箇所: `book/16-群・環・体・加群.md`、`book/24-有限群と表現論.md`、`ops/runs/2026-07-18-UNI-003.md`、`ops/runs/2026-07-18-UNI-011.md`
+- 確認した主張・箇所: Ch.3 §§3.1--3.3（pp.39--50）の群、Ch.6 §§6.1--6.3（pp.110--114）の剰余類とLagrangeの定理、Ch.9 §§9.1--9.2（pp.166--173）の同型と直積、Ch.10 §10.1（pp.183--185）の正規部分群と剰余群、Ch.11 §§11.1--11.2（pp.196--201）の準同型と同型定理、Ch.13 §13.1（pp.227--231）の有限アーベル群の構造、Ch.14 §§14.1--14.3（pp.239--249）の群作用・類等式・Burnsideの補題、Ch.15 §§15.1--15.2（pp.259--265）のSylowの定理と有限群への応用、Ch.16 §§16.1--16.4（pp.276--286）の環・整域・体・環準同型・イデアル、Ch.17 §§17.1--17.3（pp.305--316）の多項式環、Ch.18 §§18.1--18.2（pp.327--337）の分数体と一意分解、Ch.21 §§21.1--21.3（pp.381--396）の体拡大・分解体、Ch.22 §22.1（pp.408--412）の有限体を確認した。必要に応じてCh.23 §§23.1--23.3（pp.427--441）のGalois理論も参照するが、加群論の主資料にはしない。
+- 確認者メモ: 第24章では有限群の位数・剰余類・群作用・有限アーベル群・Sylowの定理の独立照合に用いる。自由群・群表示・語の問題は本資料の利用範囲に含めず、Milne、Rotman、GAPを参照する。文章、証明表現、章構成、例題、演習、図、表、解答、TeX、コードを複製、翻訳または改変利用せず、本文、証明、例、反例、問題は独立に構成する。
 
 #### SRC-SHARIFI-ND-ABSTRACT-ALGEBRA
 
@@ -436,6 +436,131 @@ DOI・恒久識別子:
 - 使用箇所: `book/16-群・環・体・加群.md`、`ops/runs/2026-07-18-UNI-003.md`
 - 確認した主張・箇所: Commutative Algebraのtag `00AO`、Basic notions §10.3のtag `00AR`で可換単位環、イデアル、加群等の規約を、Fieldsのtag `09FA`とFinite extensions §9.7のtag `09G2`で体拡大・有限拡大の定義と基本命題を確認した。PDFページは更新で変わり得るため、本文からは恒久タグを優先して参照する。
 - 確認者メモ: Stacks Projectでは「環」を可換単位環、「加群」を単位的加群とするため、非可換環・非単位環の主張の単独根拠にはしない。文章、証明、章構成、図、表、例、演習、TeXを複製、翻訳または改変利用せず、Judson、Sharifi、Milneとの独立照合に限る。
+
+### 大学有限群・表現論
+
+#### SRC-MILNE-2025-GT401
+
+- 種別: 大学講義ノート・著者公式公開版
+- 書誌情報: J. S. Milne, *Group Theory*, version 4.01, 139 pp., 2025
+- 版・更新日: version 4.01。PDF標題紙は2025-11-06、改訂履歴はCh.7完成を2025-11-07と記録するため、版番号4.01を固定し両日付を併記する。
+- DOI・恒久識別子: なし。版番号、版日、著者公式URLを固定して識別する。
+- 著者公式ページ: https://www.jmilne.org/math/CourseNotes/gt.html
+- 著者公式PDF: https://www.jmilne.org/math/CourseNotes/GT.pdf
+- 著者公式訂正一覧: https://www.jmilne.org/math/CourseNotes/errata.html
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。著者公式ページ、PDFの標題紙・改訂履歴、公式訂正一覧を確認した。確認時点の訂正一覧はGroup Theory v4.01について既知の訂正なしとする。
+- 利用条件: Copyright © 1996--2025 J. S. Milne。v4.00以降は[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) と公式PDFに明記される。非営利・表示・継承条件をMIT Licenseだけの本書へ持ち込まず、数学的事実と定理の仮定・結論の参照・照合だけに使用する。
+- 使用箇所: `book/24-有限群と表現論.md`、`ops/runs/2026-07-18-UNI-011.md`
+- 確認した主張・箇所: Ch.1（pp.7--29）の群と有限生成可換群、Ch.2（pp.31--41）の自由群・生成元と関係式・有限表示、Ch.4（pp.57--73）の群作用、Ch.5（pp.77--85）のSylowの定理、Ch.6（pp.87--99）の正規列・可解群・冪零群、Ch.7（pp.101--119）の有限群表現、Maschkeの定理、群代数、指標を確認した。
+- 確認者メモ: 第24章の自由群の普遍性、群表示、群作用、Sylowの定理、有限アーベル群、合成列、有限群表現の骨格を独立照合する。文章、証明表現、例題、演習、図、表、TeX、ソースコードを複製、翻訳または改変利用しない。
+
+#### SRC-ROTMAN-1995-GROUPS4
+
+- 種別: 大学院群論教科書・出版社刊行物
+- 書誌情報: Joseph J. Rotman, *An Introduction to the Theory of Groups*, 4th ed., Graduate Texts in Mathematics 148, Springer New York, xv + 517 pp.
+- 版・更新日: 第4版。Springer公式書誌のCopyright yearは1995、ハードカバー刊行日は1994-11-04。
+- DOI・恒久識別子: https://doi.org/10.1007/978-1-4612-4176-8 。Hardcover ISBN 978-0-387-94285-8、eBook ISBN 978-1-4612-4176-8。
+- 出版社公式ページ: https://link.springer.com/book/10.1007/978-1-4612-4176-8
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Springer公式ページで版、シリーズ、刊行年、ページ数、ISBN、DOI、章構成を確認した。撤回表示は確認されない。
+- 利用条件: Springerの権利留保資料であり、一般的なオープンライセンスは確認できない。参照・事実照合に限定し、転載・翻訳・改変利用を行わない。
+- 使用箇所: `book/24-有限群と表現論.md`、`ops/runs/2026-07-18-UNI-011.md`
+- 確認した主張・箇所: “Symmetric Groups and G-Sets”（pp.43--72）、“Sylow's Theorems”（pp.73--88）、“Normal Series”（pp.89--124）、“Finite Direct Products”（pp.125--153）、“Abelian Groups”（pp.307--342）、“Free Groups and Free Products”（pp.343--417）、“The Word Problem”（pp.418--470）を、群作用、Sylowの定理、有限アーベル群、自由群・群表示、語の問題の照合範囲とした。
+- 確認者メモ: 有限表示が有限群を意味しないことと、一般の有限表示群に対する語の問題の非決定可能性を含め、適用範囲を限定して照合する。文章、証明表現、例題、演習、図、表、TeX、コードを複製、翻訳または改変利用しない。
+
+#### SRC-ETINGOF-ETAL-2011-IRT
+
+- 種別: 大学・大学院表現論教科書・出版社刊行物・著者公式公開原稿
+- 書誌情報: Pavel Etingof, Oleg Golberg, Sebastian Hensel, Tiankai Liu, Alex Schwendner, Dmitry Vaintrob, Elena Yudovina, with historical interludes by Slava Gerovitch, *Introduction to Representation Theory*, Student Mathematical Library 59, American Mathematical Society, 2011, 228 pp.
+- 版・更新日: AMS刊行版2011年。対応するarXiv版はarXiv:0901.0827v5、2011-02-01。
+- DOI・恒久識別子: https://doi.org/10.1090/stml/059 。Print ISBN 978-0-8218-5351-1、eBook ISBN 978-1-4704-1222-7。著者原稿の恒久識別子はhttps://doi.org/10.48550/arXiv.0901.0827 。
+- 出版社公式ページ: https://bookstore.ams.org/stml-59/
+- 著者公式ページ・訂正情報: https://math.mit.edu/~etingof/books.html
+- 著者公式PDF: https://math.mit.edu/~etingof/reprbook.pdf
+- arXiv記録: https://arxiv.org/abs/0901.0827
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。AMS公式書誌、著者公式ページの書籍・訂正情報、著者公式PDF、arXiv版履歴を確認した。撤回表示は確認されない。
+- 利用条件: AMS刊行版は権利留保資料である。著者公式ページは公開PDFを非著者ウェブサイトへ再掲できない旨を記す。arXivでの閲覧可能性も本文のオープンライセンスを意味しないため、参照・照合だけに使用する。
+- 使用箇所: `book/24-有限群と表現論.md`、`ops/runs/2026-07-18-UNI-011.md`
+- 確認した主張・箇所: Ch.2（pp.5--41）の代数と表現、特に群表現と群代数加群の対応、Ch.3（pp.43--60）の半単純性・Jordan--Hölder・指標、Ch.4（pp.61--92）の有限群表現、Maschkeの定理と標数条件、指標の直交関係・指標表、§§5.8--5.10（pp.107--111）の誘導表現・Frobenius公式・Frobenius相互律を確認した。
+- 確認者メモ: 第24章では表現と群代数加群の対応、Maschkeの定理、複素指標、直交関係、誘導・制限の照合に限定する。文章、証明表現、例題、演習、図、表、TeX、コードを複製、翻訳または改変利用しない。
+
+#### SRC-WEBB-2016-FGRT
+
+- 種別: 大学院有限群表現論教科書・出版社刊行物・著者公式公開原稿
+- 書誌情報: Peter Webb, *A Course in Finite Group Representation Theory*, Cambridge Studies in Advanced Mathematics 161, Cambridge University Press, 2016, 336 pp.
+- 版・更新日: 初版。オンライン刊行2016-08-05、印刷版刊行2016-08-19。
+- DOI・恒久識別子: https://doi.org/10.1017/CBO9781316677216 。Digital ISBN 978-1-316-67721-6、Hardback ISBN 978-1-107-16239-6。
+- 出版社公式ページ: https://www.cambridge.org/core/books/a-course-in-finite-group-representation-theory/00BB9DDC14344C3BC3463D6CEB87986E
+- 出版社公式目次: https://www.cambridge.org/core/books/abs/course-in-finite-group-representation-theory/contents/B1104F8F2E3CB7287F4BE52421449A68
+- 出版社公式前付PDF: https://assets.cambridge.org/97811071/62396/frontmatter/9781107162396_frontmatter.pdf
+- 著者公式原稿PDF: https://www-users.cse.umn.edu/~webb/RepBook/RepBookLatex.pdf
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Cambridge公式書誌・目次・前付と著者公式原稿を照合した。撤回表示は確認されない。
+- 利用条件: Copyright © Peter Webb 2016。出版社公式前付はCambridge University Pressの許可なしの複製を制限する。著者原稿にも一般的なオープンライセンスを確認できないため、参照・事実照合だけに使用する。
+- 使用箇所: `book/24-有限群と表現論.md`、`ops/runs/2026-07-18-UNI-011.md`
+- 確認した主張・箇所: Ch.1（pp.1--14）のMaschkeの定理と半単純表現、Ch.2（pp.15--23）の半単純代数、Ch.3--4（pp.24--81）の通常指標、Ch.5（pp.82--94）の誘導・制限、Ch.6（pp.95--114）の標数pにおけるp群、Ch.7--12（pp.115--290）の射影加群・基礎環・Brauer指標・直既約加群・ブロック、およびAppendix B（pp.297--320）の指標表の範囲を確認した。
+- 確認者メモ: 第24章の半単純表現、通常指標、誘導・制限と、標数が群の位数を割るモジュラー表現論の境界を照合する。Appendix Bの指標表を含め、文章、証明表現、例題、演習、図、表、TeX、コードを複製、翻訳または改変利用しない。
+
+#### SRC-SERRE-1977-LRFG
+
+- 種別: 大学院有限群表現論教科書・出版社刊行物
+- 書誌情報: Jean-Pierre Serre, *Linear Representations of Finite Groups*, Graduate Texts in Mathematics 42, Springer New York, 1977, x + 172 pp.
+- 版・更新日: 第1版、Copyright 1977。
+- DOI・恒久識別子: https://doi.org/10.1007/978-1-4684-9458-7 。Hardcover ISBN 978-0-387-90190-9、eBook ISBN 978-1-4684-9458-7。
+- 出版社公式ページ: https://link.springer.com/book/10.1007/978-1-4684-9458-7
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Springer公式書誌で版、刊行年、ページ数、ISBN、DOI、章構成を確認した。撤回表示は確認されない。
+- 利用条件: Springerの権利留保資料であり、一般的なオープンライセンスは確認できない。参照・事実照合に限定し、転載・翻訳・改変利用を行わない。
+- 使用箇所: `book/24-有限群と表現論.md`、`ops/runs/2026-07-18-UNI-011.md`
+- 確認した主張・箇所: Part Iの一般論（pp.3--9）、指標論（pp.10--24）、部分群・積・誘導表現（pp.25--31）、Part IIの群代数（pp.47--53）、誘導・Mackey理論（pp.54--60）、Artin・Brauerの定理と有理性（pp.68--110）、Part IIIのBrauer理論（pp.115--137）を確認した。
+- 確認者メモ: 第24章の有限群の線形表現、群代数、複素指標、誘導とFrobenius相互律、Brauer理論への入口を照合する。文章、証明表現、例題、演習、図、表、TeX、コードを複製、翻訳または改変利用しない。
+
+#### SRC-ISAACS-1976-CTFG-CORR
+
+- 種別: 大学院有限群指標論専門書・訂正版再版
+- 書誌情報: I. Martin Isaacs, *Character Theory of Finite Groups*, AMS Chelsea Publishing 359, American Mathematical Society, 303 pp.
+- 版・更新日: 1976年原著のcorrected reprint。AMS公式書誌は刊行年を1976年と記載する。
+- DOI・恒久識別子: https://doi.org/10.1090/chel/359 。Hardcover ISBN 978-0-8218-4229-4、eBook ISBN 978-1-4704-3035-1。
+- 出版社公式ページ: https://bookstore.ams.org/chel-359-h
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。AMS公式ページで1976年原著のcorrected reprintであること、ページ数、ISBN、章構成を確認した。撤回表示は確認されない。
+- 利用条件: AMSの権利留保資料であり、公式ページは利用許諾申請窓口を設ける。一般的なオープンライセンスは確認できないため、参照・事実照合だけに使用する。
+- 使用箇所: `book/24-有限群と表現論.md`、`ops/runs/2026-07-18-UNI-011.md`
+- 確認した主張・箇所: Ch.1の代数・加群・表現、Ch.2の群表現と指標、Ch.3の指標と整性、Ch.5の誘導指標、Ch.6の正規部分群、Ch.8のBrauerの定理、Ch.9の係数体の変更、Ch.10のSchur指数、Ch.12の指標次数、Ch.15の標数変更を確認した。
+- 確認者メモ: 第24章の複素指標論、指標の整性・次数、誘導、係数体・標数への依存、および指標から有限群構造について読み取れる範囲の限界を照合する。付録の指標表を含め、文章、証明表現、例題、演習、図、表、TeX、コードを複製、翻訳または改変利用しない。
+
+#### SRC-GLS-1994-CFSG1
+
+- 種別: 有限単純群分類の専門モノグラフ・シリーズ第1巻
+- 書誌情報: Daniel Gorenstein, Richard Lyons, Ronald Solomon, *The Classification of the Finite Simple Groups*, Number 1, Mathematical Surveys and Monographs 40.1, American Mathematical Society, 1994, 165 pp.
+- 版・更新日: シリーズ第1巻、1994年。
+- DOI・恒久識別子: https://doi.org/10.1090/surv/040.1 。Softcover ISBN 978-0-8218-0960-0、eBook ISBN 978-1-4704-1267-8。
+- 出版社公式ページ: https://bookstore.ams.org/surv-40-1
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の単独査読論文ではなく、分類証明を整理・簡明化するモノグラフシリーズの導入巻である。AMS公式書誌、Part I Ch.1 “Overview”、Ch.2 “Outline of proof”、シリーズの目的と証明文献の状態を確認した。撤回表示は確認されない。
+- 利用条件: AMSの権利留保資料であり、公式ページは利用許諾申請窓口を設ける。一般的なオープンライセンスは確認できないため、参照・事実照合だけに使用する。
+- 使用箇所: `book/24-有限群と表現論.md`、`ops/runs/2026-07-18-UNI-011.md`
+- 確認した主張・箇所: Part I Ch.1--2の概観と証明計画を、有限単純群分類の主張、分類が有限群一般の構造論へ持つ位置、証明の規模・分岐・文献上の広がりの確認に使用した。分類定理の群族一覧と例外群の存在を述べる範囲にとどめ、この巻を分類証明そのものの単独根拠にはしない。
+- 確認者メモ: 有限単純群の分類は全有限群の同型分類ではなく、合成因子を与えても拡大問題が残ることを明記する。証明を再現せず、文章、証明表現、例題、演習、図、表、TeX、コードを複製、翻訳または改変利用しない。
+
+#### SRC-GAP-REF-4.16.0
+
+- 種別: 計算機代数システム公式リファレンスマニュアル・バージョン固定資料
+- 書誌情報: The GAP Group, *GAP — Reference Manual*, Release 4.16.0, 1522 pp.
+- 版・更新日: Release 4.16.0、2026-06-02。公式GitHub releaseは2026-06-01公開。
+- DOI・恒久識別子: DOIなし。Release 4.16.0、公開日、公式マニュアルURL、公式Gitタグを固定して識別する。
+- 公式ページ: https://www.gap-system.org/
+- 公式リファレンスマニュアルPDF: https://docs.gap-system.org/doc/ref/manual.pdf
+- 公式GitHub release: https://github.com/gap-system/gap/releases/tag/v4.16.0
+- 公式ライセンス: https://github.com/gap-system/gap/blob/v4.16.0/LICENSE
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。公式マニュアル標題紙でRelease 4.16.0、日付、ページ数を、公式リリースで対応タグを確認した。継続更新ソフトウェアのため、再検算時は版・パッケージ・入力を固定する。
+- 利用条件: Copyright © 1987--2026 The GAP Group。公式マニュアルはコアを含む配布物の大部分がGNU General Public License Version 2であるとし、構成要素ごとの権利は§1.4を参照するよう求める。パッケージ、マニュアル、計算出力の条件を一律に一般化せず、MIT License本文には表現・コードを組み込まない。
+- 使用箇所: `book/24-有限群と表現論.md`、`ops/runs/2026-07-18-UNI-011.md`
+- 確認した主張・箇所: §39.13のSylow部分群、§39.16.1の`AbelianInvariants`、Ch.47の有限表示群、Ch.48の表示とTietze変換、Ch.69のMeatAxeによる有限次元行列加群、Ch.71の指標表と`IrreducibleRepresentations`、Ch.72の類関数と`ScalarProduct`の仕様を確認した。`AbelianInvariants`は一般群ではアーベル化の不変量を返すため、有限アーベル群の構造確認に用いる場合は入力群がアーベル群であることを別途確認する。
+- 確認者メモ: 計算は証明や有限群分類の代替ではない。GAPで再検算する場合はRelease 4.16.0、使用パッケージ、入力、乱数種、期待値を記録し、独立に作成した検査コードだけを用いる。マニュアルの文章、証明表現、例題、演習、図、表、TeX、ソースコード、出力例を複製、翻訳または改変利用しない。
 
 ### 大学位相・多様体
 

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
+  <title id="title">群作用を線形化して既約成分へ分解する流れ</title>
+  <desc id="desc">集合上の群作用から置換表現を作り、体上で線形化して群環加群として読み、標数が群の位数を割らない場合には既約表現の直和へ分解する。標数が群の位数を割る場合には不変補空間が存在しないことがある。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#315a7d"/>
+    </marker>
+    <style>
+      .action { fill: #f7fbff; stroke: #315a7d; stroke-width: 2.7; }
+      .permutation { fill: #edf8ef; stroke: #337a46; stroke-width: 2.7; }
+      .module { fill: #f4f1fa; stroke: #6b4c8f; stroke-width: 2.7; }
+      .decomposition { fill: #fff6df; stroke: #a86700; stroke-width: 2.7; }
+      .warning { fill: #fffdf5; stroke: #a86700; stroke-width: 2.4; }
+      .heading { font-family: sans-serif; font-size: 23px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .label { font-family: sans-serif; font-size: 19px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .formula { font-family: sans-serif; font-size: 18px; fill: #16324a; text-anchor: middle; }
+      .small { font-family: sans-serif; font-size: 14px; fill: #31485a; text-anchor: middle; }
+      .edge { fill: none; stroke: #315a7d; stroke-width: 2.5; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <text x="500" y="34" class="heading">対称性を写像から線形代数へ運ぶ</text>
+
+  <rect x="24" y="105" width="210" height="235" rx="17" class="action"/>
+  <text x="129" y="148" class="label">1　群作用</text>
+  <text x="129" y="190" class="formula">G × X → X</text>
+  <text x="129" y="230" class="formula">g・(h・x)=(gh)・x</text>
+  <line x1="52" y1="255" x2="206" y2="255" stroke="#315a7d" stroke-width="1.4"/>
+  <text x="129" y="286" class="small">軌道・固定点・安定化群</text>
+  <text x="129" y="312" class="small">具体的な置換を調べる</text>
+
+  <rect x="275" y="105" width="210" height="235" rx="17" class="permutation"/>
+  <text x="380" y="148" class="label">2　置換表現</text>
+  <text x="380" y="190" class="formula">G → Sym(X)</text>
+  <text x="380" y="230" class="formula">g ↦ (x ↦ g・x)</text>
+  <line x1="303" y1="255" x2="457" y2="255" stroke="#337a46" stroke-width="1.4"/>
+  <text x="380" y="286" class="small">作用則が準同型になる</text>
+  <text x="380" y="312" class="small">核は全点を固定する元</text>
+
+  <rect x="526" y="105" width="210" height="235" rx="17" class="module"/>
+  <text x="631" y="148" class="label">3　線形化</text>
+  <text x="631" y="190" class="formula">k[X] = spanₖ{eₓ}</text>
+  <text x="631" y="230" class="formula">g・eₓ = e[g・x]</text>
+  <line x1="554" y1="255" x2="708" y2="255" stroke="#6b4c8f" stroke-width="1.4"/>
+  <text x="631" y="286" class="small">表現を kG 加群として読む</text>
+  <text x="631" y="312" class="small">基底を替えても作用は残る</text>
+
+  <rect x="777" y="105" width="199" height="235" rx="17" class="decomposition"/>
+  <text x="877" y="148" class="label">4　既約成分</text>
+  <text x="877" y="190" class="formula">V ≅ ⊕ᵢ mᵢVᵢ</text>
+  <text x="877" y="230" class="formula">mᵢ = ⟨χᵥ,χᵢ⟩</text>
+  <line x1="804" y1="255" x2="949" y2="255" stroke="#a86700" stroke-width="1.4"/>
+  <text x="877" y="286" class="small">指標で重複度を読む</text>
+  <text x="877" y="312" class="small">半単純性の仮定を確認</text>
+
+  <path d="M234 222 H270" class="edge"/>
+  <path d="M485 222 H521" class="edge"/>
+  <path d="M736 222 H772" class="edge"/>
+
+  <rect x="52" y="392" width="896" height="94" rx="15" class="warning"/>
+  <text x="500" y="424" class="label">Maschkeの境界：char(k) ∤ |G| なら有限次元表現は完全可約</text>
+  <text x="500" y="454" class="formula">char(k) ∣ |G| では、不変部分空間に G 不変な補空間が存在しないことがある</text>
+  <text x="500" y="478" class="small">作用を線形化することと、既約成分へ直和分解できることは別の段階</text>
+</svg>

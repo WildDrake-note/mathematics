@@ -437,7 +437,7 @@ if (Test-ObjectShape -Object $coverage.standards -Context 'standards' -Required 
 Stop-IfErrors
 
 $sourceIdSet = New-Object 'System.Collections.Generic.HashSet[string]' ([System.StringComparer]::Ordinal)
-foreach ($match in [regex]::Matches($sourcesText, '(?m)^#### (?<id>SRC-[A-Z0-9-]+)[ \t]*$')) {
+foreach ($match in [regex]::Matches($sourcesText, '(?m)^#### (?<id>SRC-[A-Z0-9]+(?:[.-][A-Z0-9]+)*)[ \t]*$')) {
     $sourceId = $match.Groups['id'].Value
     if (-not $sourceIdSet.Add($sourceId)) {
         Add-Error ('SOURCES.mdに出典IDが重複しています: {0}' -f $sourceId)

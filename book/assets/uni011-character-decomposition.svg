@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
+  <title id="title">共役類上の指標から表現の重複度を求める</title>
+  <desc id="desc">S3の三つの共役類上に既約指標の値を並べ、共役類の大きさで重み付けした内積を計算して既約成分の重複度を得る。標準表現のテンソル平方と正則表現の分解を同じ方法で確認する。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#315a7d"/>
+    </marker>
+    <style>
+      .tablebox { fill: #f7fbff; stroke: #315a7d; stroke-width: 2.7; }
+      .innerbox { fill: #f4f1fa; stroke: #6b4c8f; stroke-width: 2.7; }
+      .resultbox { fill: #edf8ef; stroke: #337a46; stroke-width: 2.7; }
+      .examplebox { fill: #fff6df; stroke: #a86700; stroke-width: 2.7; }
+      .grid { stroke: #6b7f8f; stroke-width: 1.3; }
+      .heading { font-family: sans-serif; font-size: 23px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .label { font-family: sans-serif; font-size: 19px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .formula { font-family: sans-serif; font-size: 17px; fill: #16324a; text-anchor: middle; }
+      .cell { font-family: sans-serif; font-size: 16px; fill: #16324a; text-anchor: middle; }
+      .small { font-family: sans-serif; font-size: 14px; fill: #31485a; text-anchor: middle; }
+      .edge { fill: none; stroke: #315a7d; stroke-width: 2.5; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <text x="500" y="34" class="heading">共役類 × 既約指標 → 重み付き内積 → 重複度</text>
+
+  <rect x="24" y="76" width="362" height="326" rx="17" class="tablebox"/>
+  <text x="205" y="111" class="label">S₃ の指標表</text>
+  <text x="205" y="136" class="small">列は共役類、括弧内は類の大きさ</text>
+
+  <line x1="48" y1="154" x2="362" y2="154" class="grid"/>
+  <line x1="48" y1="202" x2="362" y2="202" class="grid"/>
+  <line x1="48" y1="250" x2="362" y2="250" class="grid"/>
+  <line x1="48" y1="298" x2="362" y2="298" class="grid"/>
+  <line x1="48" y1="346" x2="362" y2="346" class="grid"/>
+  <line x1="128" y1="154" x2="128" y2="346" class="grid"/>
+  <line x1="206" y1="154" x2="206" y2="346" class="grid"/>
+  <line x1="284" y1="154" x2="284" y2="346" class="grid"/>
+
+  <text x="88" y="184" class="cell">指標</text>
+  <text x="167" y="184" class="cell">1 (1)</text>
+  <text x="245" y="184" class="cell">(12) (3)</text>
+  <text x="323" y="184" class="cell">(123) (2)</text>
+
+  <text x="88" y="232" class="cell">1</text>
+  <text x="167" y="232" class="cell">1</text>
+  <text x="245" y="232" class="cell">1</text>
+  <text x="323" y="232" class="cell">1</text>
+
+  <text x="88" y="280" class="cell">sgn</text>
+  <text x="167" y="280" class="cell">1</text>
+  <text x="245" y="280" class="cell">−1</text>
+  <text x="323" y="280" class="cell">1</text>
+
+  <text x="88" y="328" class="cell">std</text>
+  <text x="167" y="328" class="cell">2</text>
+  <text x="245" y="328" class="cell">0</text>
+  <text x="323" y="328" class="cell">−1</text>
+
+  <text x="205" y="375" class="small">次数平方和：1² + 1² + 2² = 6 = |S₃|</text>
+
+  <rect x="422" y="116" width="260" height="246" rx="17" class="innerbox"/>
+  <text x="552" y="154" class="label">重み付き内積</text>
+  <text x="552" y="198" class="formula">⟨χ,ψ⟩ = (1/|G|)</text>
+  <text x="552" y="232" class="formula">Σ |C| χ(C) ψ̄(C)</text>
+  <line x1="451" y1="256" x2="653" y2="256" stroke="#6b4c8f" stroke-width="1.4"/>
+  <text x="552" y="291" class="formula">⟨χᵢ,χⱼ⟩ = δᵢⱼ</text>
+  <text x="552" y="324" class="small">類の大きさ 1, 3, 2 を</text>
+  <text x="552" y="347" class="small">重みとして忘れずに足す</text>
+
+  <rect x="718" y="76" width="258" height="326" rx="17" class="resultbox"/>
+  <text x="847" y="116" class="label">重複度と分解</text>
+  <text x="847" y="164" class="formula">mᵢ = ⟨χᵥ,χᵢ⟩</text>
+  <text x="847" y="207" class="formula">V ≅ ⊕ᵢ mᵢVᵢ</text>
+  <line x1="747" y1="234" x2="947" y2="234" stroke="#337a46" stroke-width="1.4"/>
+  <text x="847" y="271" class="small">mᵢ は非負整数</text>
+  <text x="847" y="304" class="formula">χreg(1)=|G|</text>
+  <text x="847" y="337" class="formula">χreg(g)=0　(g ≠ 1)</text>
+  <text x="847" y="371" class="small">正則表現では mᵢ = dim Vᵢ</text>
+
+  <path d="M386 239 H417" class="edge"/>
+  <path d="M682 239 H713" class="edge"/>
+
+  <rect x="54" y="438" width="892" height="96" rx="16" class="examplebox"/>
+  <text x="500" y="470" class="label">S₃ で同じ内積計算を二つの表現へ適用する</text>
+  <text x="500" y="501" class="formula">std ⊗ std ≅ 1 ⊕ sgn ⊕ std　　正則表現 ≅ 1 ⊕ sgn ⊕ 2・std</text>
+  <text x="500" y="525" class="small">指標の点ごとの積からテンソル積を分解し、正則表現では既約表現がその次数だけ現れる</text>
+</svg>
