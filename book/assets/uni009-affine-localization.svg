@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
+  <title id="title">多項式の零点集合から局所環とスキームへ進む図</title>
+  <desc id="desc">多項式の零点集合と座標環を包含と写像の向きが反転する対応で結び、点に対応する素イデアルで局所化して局所環を作り、開集合上の正則関数と制限写像を構造層として貼り合わせ、アフィンスキームへ進む流れ。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#315a7d"/>
+    </marker>
+    <style>
+      .geometry { fill: #f7fbff; stroke: #315a7d; stroke-width: 2.6; }
+      .algebra { fill: #f4f1fa; stroke: #6b4c8f; stroke-width: 2.5; }
+      .local { fill: #fff6df; stroke: #a86700; stroke-width: 2.6; }
+      .scheme { fill: #edf8ef; stroke: #337a46; stroke-width: 2.8; }
+      .note { fill: #ffffff; stroke: #6b7f8f; stroke-width: 2; }
+      .label { font-family: sans-serif; font-size: 20px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .formula { font-family: sans-serif; font-size: 17px; fill: #16324a; text-anchor: middle; }
+      .small { font-family: sans-serif; font-size: 14px; fill: #31485a; text-anchor: middle; }
+      .edge { fill: none; stroke: #315a7d; stroke-width: 2.5; marker-end: url(#arrow); }
+      .axis { fill: none; stroke: #6b7f8f; stroke-width: 1.5; }
+    </style>
+  </defs>
+
+  <text x="500" y="31" class="label">方程式を関数環へ反転し、点の近くの情報を局所化して貼り合わせる</text>
+
+  <rect x="20" y="65" width="235" height="335" rx="17" class="geometry"/>
+  <text x="138" y="99" class="label">零点集合</text>
+  <text x="138" y="130" class="formula">X = V(I) ⊂ 𝔸ⁿₖ</text>
+  <line x1="59" y1="312" x2="220" y2="312" class="axis"/>
+  <line x1="138" y1="158" x2="138" y2="348" class="axis"/>
+  <path d="M68 295 C93 263 105 228 138 190 C171 228 183 263 208 295" fill="none" stroke="#315a7d" stroke-width="4"/>
+  <circle cx="172" cy="229" r="6" fill="#a86700"/>
+  <text x="188" y="225" class="small">点 p</text>
+  <text x="138" y="365" class="formula">例：y − x² = 0</text>
+  <text x="138" y="389" class="small">幾何側では点と零点を調べる</text>
+
+  <rect x="310" y="65" width="270" height="335" rx="17" class="algebra"/>
+  <text x="445" y="99" class="label">座標環</text>
+  <text x="445" y="135" class="formula">A = k[X]</text>
+  <text x="445" y="165" class="formula">= k[x₁,…,xₙ] / I(X)</text>
+  <line x1="335" y1="188" x2="555" y2="188" stroke="#6b4c8f" stroke-width="1.5"/>
+  <text x="445" y="219" class="small">同じ関数を表す多項式を同一視</text>
+  <text x="445" y="260" class="formula">φ: X → Y</text>
+  <text x="445" y="294" class="formula">φ*: k[Y] → k[X]</text>
+  <text x="445" y="323" class="small">正則関数を合成で引き戻す</text>
+  <text x="445" y="355" class="formula">(ψ ∘ φ)* = φ* ∘ ψ*</text>
+  <text x="445" y="382" class="small">幾何の写像と矢印が反転</text>
+
+  <path d="M255 154 C277 143 283 132 305 130" class="edge"/>
+  <text x="282" y="111" class="small">I(X)</text>
+  <path d="M305 222 C283 232 277 244 260 249" class="edge"/>
+  <text x="282" y="273" class="small">V(J)</text>
+
+  <rect x="640" y="65" width="335" height="146" rx="16" class="local"/>
+  <text x="808" y="98" class="label">点 p で局所化</text>
+  <text x="808" y="132" class="formula">p ↔ 𝔭、 𝒪ₓ,ₚ ≅ S⁻¹A</text>
+  <text x="808" y="164" class="formula">S = A ∖ 𝔭 の元を可逆化</text>
+  <text x="808" y="192" class="small">p の近くで消えない関数を分母に許す</text>
+
+  <path d="M580 171 H635" class="edge"/>
+
+  <rect x="640" y="254" width="335" height="146" rx="16" class="local"/>
+  <text x="808" y="287" class="label">構造層で貼り合わせる</text>
+  <text x="808" y="322" class="formula">V ⊂ U なら 𝒪ₓ(U) → 𝒪ₓ(V)</text>
+  <text x="808" y="354" class="formula">局所的に一致 ⇒ 一意に貼れる</text>
+  <text x="808" y="382" class="small">茎 𝒪ₓ,ₚ が一点近くの関数を記録</text>
+
+  <path d="M808 211 V249" class="edge"/>
+
+  <rect x="20" y="448" width="235" height="82" rx="14" class="note"/>
+  <text x="138" y="480" class="formula">基礎体・位相を固定</text>
+  <text x="138" y="508" class="small">実点、複素点、素イデアルを混同しない</text>
+
+  <rect x="310" y="424" width="665" height="124" rx="17" class="scheme"/>
+  <text x="643" y="466" class="label">アフィンスキーム</text>
+  <text x="643" y="495" class="formula">点集合 Spec A = {A の素イデアル}</text>
+  <text x="643" y="521" class="formula">Zariski位相 ＋ 構造層 𝒪_Spec A</text>
+  <text x="643" y="542" class="small">一般点・冪零元・算術情報を局所環付き空間として保持する</text>
+
+  <path d="M445 400 V419" class="edge"/>
+  <path d="M808 400 V419" class="edge"/>
+</svg>

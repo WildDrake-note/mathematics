@@ -521,6 +521,99 @@ DOI・恒久識別子:
 - 確認した主張・箇所: Ch.0（pp.1--20）のホモトピー、変形収縮、ホモトピー同値、Ch.1（pp.21--96）、特に§1.1（pp.25--39）の道、ホモトピー、基本群、円周の基本群、誘導準同型、§1.2（pp.40--55）のvan Kampen、§1.3（pp.56--82）の被覆空間と持ち上げを確認した。
 - 確認者メモ: Cambridgeの前付は初版刊行を2001年、著者公式ページは刊行を2002年と記載するため、双方の表示を残し、出典IDは著者公式ページと著作権表示の2002年に合わせる。第17章ではループ積のwell-defined性、基点依存性、連続写像の誘導準同型、ホモトピー不変性、円周の基本群と道の持ち上げを独立に照合する。原文、証明表現、図、例、演習、TeXを複製・翻訳・改変利用しない。
 
+### 大学幾何・位相・代数幾何
+
+#### SRC-LEE-2013-SMOOTH2
+
+- 種別: 大学院微分幾何・微分位相教科書、出版社刊行書、著者公式正誤表
+- 書誌情報: John M. Lee, *Introduction to Smooth Manifolds*, second edition, Graduate Texts in Mathematics 218, Springer New York
+- 版・更新日: 第2版。Springer書誌はCopyright © 2012、ハードカバー刊行日2012-08-26、電子版刊行日2012-08-27とし、著者公式ページは第2版を© 2013と表示する。著者正誤表は2026-01-03更新。
+- DOI: https://doi.org/10.1007/978-1-4419-9982-5
+- 恒久識別子: eBook ISBN 978-1-4419-9982-5、hardcover ISBN 978-1-4419-9981-8、GTM 218
+- 出版社公式ページ: https://link.springer.com/book/10.1007/978-1-4419-9982-5
+- 著者公式ページ: https://sites.math.washington.edu/~lee/Books/ISM/
+- 著者公式正誤表: https://sites.math.washington.edu/~lee/Books/ISM/errata.pdf
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではなく、Springer刊行の大学院教科書である。出版社の第2版書誌、著者公式ページ、2026-01-03版正誤表を照合した。境界付き多様体、埋め込み、向き等に実質的な訂正があるため、本文の主張は正誤表を併用して確認する。
+- 利用条件: Springer Science+Business Media New Yorkの著作権表示があり、一般的なオープンライセンスは表示されない。購読・購入または著者によるサンプル・正誤表の公開を、翻訳・改変・再配布の許諾とはみなさない。数学的定義、定理の仮定、記号規約の照合だけに使用する。
+- 使用箇所: `book/22-微分幾何・代数的位相・代数幾何.md`、`ops/runs/2026-07-18-UNI-009.md`
+- 確認した主張・箇所: Ch.1--6の滑らかな多様体、滑らかな写像、接ベクトル、沈め込み・はめ込み・埋め込み、部分多様体、Sardの定理を確認し、Hausdorff性、第二可算性、境界の有無、階数一定、正則値等の仮定を照合した。Ch.10--17のベクトル束、余接束、テンソル、微分形式、向き、積分、de Rhamコホモロジーを確認し、引き戻し、外微分、ウェッジ積の符号、Stokesの定理における向き・境界・コンパクト台の条件を照合した。
+- 確認者メモ: 第22章では滑らかな多様体、接・余接空間、微分形式、Stokes、de Rhamコホモロジーへの経路を定義から独立に構成する。本文、証明表現、章構成、図、表、例、演習、解答、TeXを複製・翻訳・改変利用せず、説明、証明、図、例、問題を独自に作成する。
+
+#### SRC-LEE-2018-RIEMANNIAN2
+
+- 種別: 大学院Riemann幾何教科書、出版社刊行書、著者公式正誤表
+- 書誌情報: John M. Lee, *Introduction to Riemannian Manifolds*, second edition, Graduate Texts in Mathematics 176, Springer Cham
+- 版・更新日: 第2版、Copyright © 2018 Springer Nature Switzerland AG。電子版刊行日2019-01-02、ハードカバー刊行日2019-01-14。著者公式ページは正誤表を2025-10-21更新と表示する一方、取得した正誤表PDFの表紙日は2025-06-02であるため、双方の状態を記録する。
+- DOI: https://doi.org/10.1007/978-3-319-91755-9
+- 恒久識別子: eBook ISBN 978-3-319-91755-9、hardcover ISBN 978-3-319-91754-2、GTM 176
+- 出版社公式ページ: https://link.springer.com/book/10.1007/978-3-319-91755-9
+- 著者公式ページ: https://sites.math.washington.edu/~lee/Books/RM/
+- 著者公式正誤表: https://sites.math.washington.edu/~lee/Books/RM/errata.pdf
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではなく、Springer刊行の大学院教科書である。出版社書誌、著者公式ページ、取得時の正誤表を照合した。著者ページとPDFで正誤表の日付表示が一致しないため、主張を採用するときは該当訂正の有無を個別に確認する。
+- 利用条件: Springer Nature Switzerland AGの著作権表示があり、一般的なオープンライセンスは表示されない。出版社・著者が公開する前付や正誤表を再利用許諾とはみなさず、定義、定理の仮定、曲率の符号規約の照合だけに使用する。
+- 使用箇所: `book/22-微分幾何・代数的位相・代数幾何.md`、`ops/runs/2026-07-18-UNI-009.md`
+- 確認した主張・箇所: Ch.2のRiemann計量、等長写像、長さ・距離、Ch.4--6の接続、Levi-Civita接続、測地線・指数写像、Ch.7の曲率テンソルとGauss曲率を確認した。計量の正定値性、Levi-Civita接続の計量整合性と捩率なし、連結成分、曲率テンソルの符号を本章で明示すべき条件として照合した。
+- 確認者メモ: 第22章ではRiemann計量、接続、測地線、Gauss曲率を位相的不変量との比較軸に置き、曲率の符号規約を本文で固定する。Hopf--Rinow、比較定理、Gauss--Bonnetは本章の範囲外とし、後続課題で扱うときに完備性、連結性、向き、コンパクト性、境界の仮定を明示する。文章、証明表現、図、表、例、演習、解答、TeXを複製・翻訳・改変利用しない。
+
+#### SRC-HATCHER-2002-AT
+
+- 種別: 大学院代数的位相幾何教科書、著者公式継続訂正版
+- 書誌情報: Allen Hatcher, *Algebraic Topology*, Cambridge University Press, 2002
+- 版・更新日: 2002年刊。電子版は継続訂正されるローリング版である。著者公式ページは、クリック可能な目次付きPDFには2021年初め以後の少数の訂正が未反映で、目次なしPDFを最新訂正版として維持すると説明する。累積訂正一覧の表示上の最終更新日は2022-10-14。
+- DOI・恒久識別子: DOIなし。ISBN 0-521-79540-0、著者公式URL、電子版種別、確認日を固定して識別する。
+- 著者公式ページ: https://pi.math.cornell.edu/~hatcher/AT/ATpage.html
+- 最新訂正版PDF: https://pi.math.cornell.edu/~hatcher/AT/ATplain.pdf
+- 章別公式ページ: https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html
+- 累積訂正一覧: https://pi.math.cornell.edu/~hatcher/AT/corrections.html
+- 現行著作権表示: https://pi.math.cornell.edu/~hatcher/AT/ATcopyright.html
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではなく、Cambridge University Press刊行の教科書と著者公式継続訂正版である。2015年以後の再版に取り込まれた改訂、ローリング電子版、累積訂正一覧を確認した。著者公式URL、電子版種別、累積訂正一覧の更新日、確認日を記録して版の状態を再確認できるようにする。
+- 利用条件: 現行noticeはCopyright © 2002 Cambridge University Pressとし、非商用の個人的利用のための紙または電子の単一コピーだけを無許可で認め、その他の権利を留保する。PDF内に残る旧い権利文言より、配布ページが参照させる現行noticeを優先し、転載、翻訳、改変、図・演習の再利用を行わない。
+- 使用箇所: `book/22-微分幾何・代数的位相・代数幾何.md`、`ops/runs/2026-07-18-UNI-009.md`
+- 確認した主張・箇所: Ch.0--1のホモトピー、CW複体、基本群、van Kampen、被覆空間、Ch.2の単体・特異・胞体ホモロジー、相対ホモロジー、長完全列、切除、Mayer--Vietoris、Ch.3のコホモロジー、カップ積、Poincaré双対性を確認した。基点、開被覆と連結性、係数、有限CW性、コンパクト性、向き、局所係数等の仮定と、簡約ホモロジー・次数付き符号の規約を照合した。
+- 確認者メモ: 第22章では鎖複体からホモロジーを定義し、写像が誘導する準同型、不変量、Euler標数、de Rham側との橋を独立に構成する。原文、証明表現、章構成、図、例、演習、解答、TeXを複製・翻訳・改変利用しない。
+
+#### SRC-STACKS-2026
+
+- 種別: 専門家が維持する代数幾何オンラインリファレンス、継続更新版
+- 書誌情報: The Stacks Project Authors, *The Stacks Project*
+- 版・更新日: rolling reference、version `ed88ff78`、compiled 2026-07-14。ウェブ本文は継続更新されるため、恒久タグ、版ハッシュ、確認日を併記する。
+- DOI・恒久識別子: 全体DOIなし。各定義・補題・定理の恒久タグを使用する。
+- 公式ページ: https://stacks.math.columbia.edu/
+- 公式説明: https://stacks.math.columbia.edu/about
+- 版確認用公式索引PDF: https://stacks.math.columbia.edu/download/index.pdf
+- 公式ソース: https://github.com/stacks/stacks-project
+- 公式ライセンス: https://github.com/stacks/stacks-project/blob/master/COPYING
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 査読論文ではなく、保守者と共同執筆者が継続更新する研究者向けリファレンスである。公式About、ソース、恒久タグ、索引PDFの版 `ed88ff78` とコンパイル日を確認した。入門書ではないため、第22章の学習順序の根拠ではなく、定義と仮定の最終照合に使用する。
+- 利用条件: 公式Introductionの権利表示はGNU Free Documentation License 1.2またはそれ以降、Invariant Sectionsなし、Front-Cover Textsなし、Back-Cover Textsなしである。翻訳も改変としてGFDL条件の対象になるため、MIT Licenseだけの本文へ表現を組み込まず、恒久タグを用いた数学的事実の独立照合だけに使用する。
+- 使用箇所: `book/22-微分幾何・代数的位相・代数幾何.md`、`ops/runs/2026-07-18-UNI-009.md`
+- 確認した主張・箇所: Schemeの定義tag `01IJ`、基礎スキーム・base changeの定義tag `01JX`、varietyの定義tag `020D`、相対接空間の定義tag `0B2C`、体上smoothならregularである補題tag `056S` を確認した。varietyを体上integral・separated・finite typeとする規約、接空間の基礎スキームと剰余体への依存、`smooth => regular` の向きと逆向きに必要な追加条件を照合した。
+- 恒久tag `01IJ`: https://stacks.math.columbia.edu/tag/01IJ
+- 恒久tag `01JX`: https://stacks.math.columbia.edu/tag/01JX
+- 恒久tag `020D`: https://stacks.math.columbia.edu/tag/020D
+- 恒久tag `0B2C`: https://stacks.math.columbia.edu/tag/0B2C
+- 恒久tag `056S`: https://stacks.math.columbia.edu/tag/056S
+- 確認者メモ: 第22章ではSpec、Zariski位相、構造層、局所化、茎、スキーム、接空間を一続きに独立構成する。スキームの射とbase changeは定義・適用範囲の照合に用い、詳説をUNI-024へ分ける。滑らかな多様体の接空間とスキームの相対接空間を無条件に同一視しない。文章、証明、章構成、図、表、例、演習、TeXを複製・翻訳・改変利用しない。
+
+#### SRC-VAKIL-2025-RISING-SEA
+
+- 種別: 大学院代数幾何教科書、出版社刊行書、著者公式最終刊行版・正誤情報
+- 書誌情報: Ravi Vakil, *The Rising Sea: Foundations of Algebraic Geometry*, Princeton University Press, 2025
+- 版・更新日: Copyright © 2025。出版社公式ページは米国刊行日2025-10-21、英国刊行日2025-12-16、632ページ、白黒図100点と記載する。著者は2025-10-21日付の最終刊行前PDFを刊行版と実質的に同内容とし、ページではなく章・節番号による参照を推奨する。
+- DOI・恒久識別子: 出版社公式ページにDOI表示なし。hardcover ISBN 978-0-691-26866-8、paperback ISBN 978-0-691-26867-5、eBook ISBN 978-0-691-26868-2
+- 出版社公式ページ: https://press.princeton.edu/books/paperback/9780691268675/the-rising-sea
+- 著者公式出版物一覧: https://math.stanford.edu/~vakil/preprints.html
+- 著者公式刊行・正誤情報: https://math216.wordpress.com/2025/10/26/october-2025-final-prepublication-pdf-and-appearance-of-the-book/
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではなく、Princeton University Press刊行の大学院教科書である。出版社書誌、著者公式出版物一覧、著者が維持する刊行版対応の正誤情報を確認した。著者公開の旧稿は明示的にout-of-dateとされるため、2025年刊行版と刊行後正誤情報を優先する。
+- 利用条件: Princeton University PressはCopyright © 2025およびAll Rights Reservedを表示し、一般的なオープンライセンスは示さない。旧Stanford講義ページのCC BY-NC-ND条件を現行刊行版へ拡張解釈せず、公開previewや旧稿も転載・翻訳・改変利用しない。
+- 使用箇所: `book/22-微分幾何・代数的位相・代数幾何.md`、`ops/runs/2026-07-18-UNI-009.md`
+- 確認した主張・箇所: 圏・関手、層、SpecとZariski位相、構造層・茎・局所化、スキームと射、fiber product・base change、準連接層、Proj・射影スキーム、次元、接空間、正則性・smoothnessへの導線を確認した。Nullstellensatzでの代数閉体、nonsingularとsmoothを比較する際の基礎体、有限型・分離性等の仮定を省略しない方針を照合した。
+- 確認者メモ: 第22章では具体的な多項式零点集合からSpecとスキームへ進み、局所環・接空間・特異点を微分幾何側と比較する。正誤情報を反映し、文章、証明表現、比喩、章構成、図、表、例、演習、解答、TeXを複製・翻訳・改変利用せず、説明、証明、図、例、問題を独自に作成する。
+
 ### 大学多変数・複素・関数解析
 
 #### SRC-LEBL-2026-BASIC-ANALYSIS-II

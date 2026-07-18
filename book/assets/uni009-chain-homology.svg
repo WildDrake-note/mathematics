@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-labelledby="title desc">
+  <title id="title">単体から鎖複体とホモロジーへ進む図</title>
+  <desc id="desc">有限単体複体の向き付けられた単体から鎖群を作り、境界準同型が境界の境界を零にすることからサイクルと境界を定義し、その商としてホモロジーを得る流れ。三角形の辺だけの場合と面を含む場合で一次ホモロジーが異なることも示す。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#315a7d"/>
+    </marker>
+    <style>
+      .input { fill: #f7fbff; stroke: #315a7d; stroke-width: 2.6; }
+      .chain { fill: #f4f1fa; stroke: #6b4c8f; stroke-width: 2.5; }
+      .cycle { fill: #fff6df; stroke: #a86700; stroke-width: 2.5; }
+      .result { fill: #edf8ef; stroke: #337a46; stroke-width: 2.8; }
+      .example { fill: #ffffff; stroke: #6b7f8f; stroke-width: 2; }
+      .label { font-family: sans-serif; font-size: 21px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .formula { font-family: sans-serif; font-size: 18px; fill: #16324a; text-anchor: middle; }
+      .small { font-family: sans-serif; font-size: 14px; fill: #31485a; text-anchor: middle; }
+      .edge { fill: none; stroke: #315a7d; stroke-width: 2.5; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <text x="500" y="31" class="label">単体を基底にし、境界作用素の核と像を比較する</text>
+
+  <rect x="20" y="64" width="225" height="320" rx="17" class="input"/>
+  <text x="133" y="98" class="label">有限単体複体 K</text>
+  <polygon points="61,276 133,139 205,276" fill="#ded3ef" stroke="#315a7d" stroke-width="3"/>
+  <circle cx="61" cy="276" r="5" fill="#16324a"/>
+  <circle cx="133" cy="139" r="5" fill="#16324a"/>
+  <circle cx="205" cy="276" r="5" fill="#16324a"/>
+  <text x="49" y="301" class="small">v₀</text>
+  <text x="133" y="129" class="small">v₁</text>
+  <text x="217" y="301" class="small">v₂</text>
+  <path d="M79 266 L132 166 L186 266" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="133" y="326" class="formula">頂点・辺・面</text>
+  <text x="133" y="354" class="small">向き付けた単体を基底にする</text>
+
+  <rect x="290" y="64" width="405" height="154" rx="16" class="chain"/>
+  <text x="493" y="98" class="label">鎖複体</text>
+  <text x="493" y="142" class="formula">C₂ ─∂₂→ C₁ ─∂₁→ C₀ → 0</text>
+  <text x="493" y="178" class="formula">∂₁ ○ ∂₂ = 0</text>
+  <text x="493" y="205" class="small">各余次元2の面が反対符号で二度現れる</text>
+
+  <path d="M245 176 H285" class="edge"/>
+
+  <rect x="290" y="268" width="185" height="116" rx="15" class="cycle"/>
+  <text x="383" y="302" class="label">サイクル</text>
+  <text x="383" y="339" class="formula">Z₁ = ker ∂₁</text>
+  <text x="383" y="368" class="small">境界を持たない1鎖</text>
+
+  <rect x="510" y="268" width="185" height="116" rx="15" class="cycle"/>
+  <text x="603" y="302" class="label">境界</text>
+  <text x="603" y="339" class="formula">B₁ = im ∂₂</text>
+  <text x="603" y="368" class="small">2鎖の境界として現れる</text>
+
+  <path d="M413 218 C413 239 383 241 383 263" class="edge"/>
+  <path d="M573 218 C573 239 603 241 603 263" class="edge"/>
+
+  <rect x="755" y="157" width="220" height="174" rx="17" class="result"/>
+  <text x="865" y="194" class="label">ホモロジー</text>
+  <text x="865" y="237" class="formula">H₁(K; R) = Z₁ / B₁</text>
+  <text x="865" y="271" class="small">閉じているが境界ではない鎖</text>
+  <text x="865" y="302" class="small">係数環 R も情報の一部</text>
+
+  <path d="M475 326 C615 326 625 241 750 241" class="edge"/>
+  <path d="M695 326 C728 326 724 282 750 273" class="edge"/>
+
+  <rect x="20" y="423" width="955" height="96" rx="15" class="example"/>
+  <polygon points="53,496 79,447 105,496" fill="none" stroke="#6b4c8f" stroke-width="3"/>
+  <text x="248" y="459" class="formula">三角形の辺だけ：Z₁ ≅ R、B₁ = 0</text>
+  <text x="248" y="491" class="label">H₁ ≅ R</text>
+  <line x1="487" y1="440" x2="487" y2="503" stroke="#6b7f8f" stroke-width="1.5"/>
+  <polygon points="535,496 561,447 587,496" fill="#ded3ef" stroke="#6b4c8f" stroke-width="3"/>
+  <text x="772" y="459" class="formula">面を含む三角形：Z₁ = B₁</text>
+  <text x="772" y="491" class="label">H₁ = 0</text>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
+  <title id="title">滑らかな局所座標から大域的不変量へ進む図</title>
+  <desc id="desc">多様体上の二つの局所座標を、重なり上の滑らかな座標変換とJacobianで整合させ、接束、微分形式、計量を座標に依存しない大域的対象として貼り合わせ、積分、de Rhamコホモロジー、測地線、曲率へ進む流れ。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#315a7d"/>
+    </marker>
+    <style>
+      .panel { fill: #f7fbff; stroke: #315a7d; stroke-width: 2.6; }
+      .chart { fill: #f4f1fa; stroke: #6b4c8f; stroke-width: 2.5; }
+      .overlap { fill: #fff6df; stroke: #a86700; stroke-width: 2.6; }
+      .global { fill: #edf8ef; stroke: #337a46; stroke-width: 2.8; }
+      .note { fill: #ffffff; stroke: #6b7f8f; stroke-width: 2; }
+      .label { font-family: sans-serif; font-size: 21px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .formula { font-family: sans-serif; font-size: 18px; fill: #16324a; text-anchor: middle; }
+      .small { font-family: sans-serif; font-size: 14px; fill: #31485a; text-anchor: middle; }
+      .edge { fill: none; stroke: #315a7d; stroke-width: 2.5; marker-end: url(#arrow); }
+      .thin { fill: none; stroke: #6b7f8f; stroke-width: 1.6; }
+    </style>
+  </defs>
+
+  <text x="500" y="31" class="label">局所座標で計算し、重なりで整合させ、大域量を得る</text>
+
+  <rect x="20" y="58" width="225" height="390" rx="17" class="panel"/>
+  <text x="133" y="89" class="label">多様体 M</text>
+  <ellipse cx="133" cy="251" rx="86" ry="119" fill="#ffffff" stroke="#315a7d" stroke-width="2.5"/>
+  <path d="M74 184 C101 150 142 145 178 170 C160 208 118 224 79 209 Z" fill="#ded3ef" stroke="#6b4c8f" stroke-width="2"/>
+  <path d="M91 263 C121 232 168 235 196 269 C178 307 131 324 94 298 Z" fill="#ffe7b8" stroke="#a86700" stroke-width="2"/>
+  <path d="M133 133 C96 175 95 322 133 370" class="thin"/>
+  <path d="M133 133 C170 175 171 322 133 370" class="thin"/>
+  <path d="M55 224 C98 244 168 244 211 224" class="thin"/>
+  <path d="M55 279 C98 259 168 259 211 279" class="thin"/>
+  <circle cx="137" cy="248" r="5" fill="#16324a"/>
+  <text x="150" y="244" class="small">p</text>
+  <text x="133" y="405" class="formula">局所片 U, V を選ぶ</text>
+  <text x="133" y="429" class="small">チャートは計算装置</text>
+
+  <rect x="285" y="65" width="220" height="132" rx="16" class="chart"/>
+  <text x="395" y="98" class="label">U の座標</text>
+  <text x="395" y="132" class="formula">φ: U → ℝⁿ</text>
+  <text x="395" y="164" class="formula">x = (x¹, …, xⁿ)</text>
+  <text x="395" y="187" class="small">成分で微分を計算</text>
+
+  <rect x="285" y="273" width="220" height="132" rx="16" class="chart"/>
+  <text x="395" y="306" class="label">V の座標</text>
+  <text x="395" y="340" class="formula">ψ: V → ℝⁿ</text>
+  <text x="395" y="372" class="formula">y = (y¹, …, yⁿ)</text>
+  <text x="395" y="395" class="small">別の表示で同じ点を見る</text>
+
+  <path d="M245 188 C263 174 266 145 280 137" class="edge"/>
+  <path d="M245 302 C263 315 266 331 280 337" class="edge"/>
+
+  <rect x="555" y="104" width="205" height="260" rx="16" class="overlap"/>
+  <text x="658" y="138" class="label">重なり U ∩ V</text>
+  <text x="658" y="174" class="formula">ψ ∘ φ⁻¹</text>
+  <text x="658" y="202" class="small">滑らかな座標変換</text>
+  <line x1="579" y1="221" x2="736" y2="221" stroke="#a86700" stroke-width="1.5"/>
+  <text x="658" y="251" class="formula">vᵧ = D(ψ ∘ φ⁻¹) vₓ</text>
+  <text x="658" y="284" class="formula">局所データを引戻す</text>
+  <text x="658" y="314" class="small">接ベクトル・形式・計量が整合</text>
+  <text x="658" y="341" class="small">表示は変わっても対象は同じ</text>
+
+  <path d="M505 131 C529 131 526 170 550 177" class="edge"/>
+  <path d="M505 339 C529 339 526 299 550 292" class="edge"/>
+
+  <rect x="805" y="76" width="170" height="346" rx="17" class="global"/>
+  <text x="890" y="110" class="label">大域的対象</text>
+  <text x="890" y="145" class="formula">接束 TM</text>
+  <text x="890" y="177" class="formula">形式 Ωᵏ(M)</text>
+  <text x="890" y="209" class="formula">計量 g・接続 ∇</text>
+  <line x1="825" y1="230" x2="955" y2="230" stroke="#337a46" stroke-width="1.5"/>
+  <text x="890" y="263" class="label">大域的不変量</text>
+  <text x="890" y="299" class="formula">∫ₘ ω・Stokes</text>
+  <text x="890" y="331" class="formula">Hᵏ_dR(M)</text>
+  <text x="890" y="363" class="formula">測地線・曲率</text>
+  <text x="890" y="396" class="small">座標を替えても意味が残る</text>
+
+  <path d="M760 234 H800" class="edge"/>
+
+  <rect x="285" y="461" width="690" height="78" rx="14" class="note"/>
+  <text x="630" y="492" class="formula">局所モデル → 貼り合わせ → 大域的対象 → 不変量</text>
+  <text x="630" y="520" class="small">座標成分そのものと、階数・積分・曲率の幾何学的意味を区別する</text>
+</svg>

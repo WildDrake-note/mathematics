@@ -74,6 +74,7 @@
         "ops/runs/2026-07-18-UNI-006.md",
         "ops/runs/2026-07-18-UNI-007.md",
         "ops/runs/2026-07-18-UNI-008.md",
+        "ops/runs/2026-07-18-UNI-009.md",
         "README.md",
         "ROADMAP.md",
         "SOURCES.md"
@@ -713,6 +714,47 @@
       "nextActionJa": "章内の合同条件、数え上げ、グラフ表現、算法、数式、ラベルまたは配色を変更するときに本文と同期する。"
     },
     {
+      "id": "BASE-BOOK-GEOMETRY-TOPOLOGY-ALGEBRAIC-GEOMETRY-UNI009",
+      "paths": [
+        "book/22-微分幾何・代数的位相・代数幾何.md"
+      ],
+      "materialTypes": ["book-text", "proofs", "examples", "problems", "answers", "tables", "algorithms", "diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [
+        "SRC-LEE-2013-SMOOTH2",
+        "SRC-LEE-2018-RIEMANNIAN2",
+        "SRC-HATCHER-2002-AT",
+        "SRC-STACKS-2026",
+        "SRC-VAKIL-2025-RISING-SEA"
+      ],
+      "provenanceJa": "微分幾何、代数的位相、代数幾何の定義、定理の仮定、反例、適用範囲を著者・出版社・プロジェクトの公式資料で独立照合し、対象・写像・同値・不変量と局所大域原理による説明順、証明、固定例、表、96問と全96解答を本書用に新規作成した。第三者資料の文章、証明表現、章構成、比喩、図、表、数値例、問題、解答、コード、TeXを複製・翻訳・書換えしていない。",
+      "nextActionJa": "定理の仮定、係数、基礎体、符号規約、問題、解答、数値例または参照版を変更するときに出典確認と独自性レビューを同期する。"
+    },
+    {
+      "id": "BASE-EXAMPLE-GEOMETRY-TOPOLOGY-UNI009",
+      "paths": [
+        "examples/uni009-geometry-topology.ps1"
+      ],
+      "materialTypes": ["examples", "algorithms"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "有限体上の境界行列の階数・Betti数・Euler標数、球面のJacobianと接空間次元、有限体上の射影二次曲線の点を固定入力で検算するPowerShellコードとして新規作成した。第三者コード、外部データ、乱数、ネットワーク、ファイル入力、外部パッケージを利用していない。",
+      "nextActionJa": "章内の複体、境界行列、有限体、固定入力、期待値または許容条件を変更するときにコード、実行結果、OIDを同期する。"
+    },
+    {
+      "id": "BASE-BOOK-UNI009-ASSETS",
+      "paths": [
+        "book/assets/uni009-affine-localization.svg",
+        "book/assets/uni009-chain-homology.svg",
+        "book/assets/uni009-smooth-local-global.svg"
+      ],
+      "materialTypes": ["svg-diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "第22章の独自説明に合わせ、滑らかな局所座標から大域不変量へ進む関係、鎖・サイクル・境界からホモロジーを作る関係、多項式零点集合から座標環・局所化・茎へ進む反変な関係を示す箱、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
+      "nextActionJa": "章内の定義、局所大域対応、鎖複体、局所化、数式、ラベルまたは配色を変更するときに本文と同期する。"
+    },
+    {
       "id": "BASE-BOOK-FIELD-MAP",
       "paths": [
         "book/91-現代数学の分野地図.md"
@@ -1350,6 +1392,56 @@
       "copiedOrTranslatedExpressionFound": false,
       "findingJa": "出版社刊行書とCopyrighted Material表示のある公式抜粋を権利留保資料として扱い、数学的事実、確率的手法の仮定、成立範囲だけを独立照合した。文章、証明、章構成、図、表、数値例、例題、演習、解答、TeXを複製・翻訳・書換えしていない。",
       "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-LEE-SMOOTH2-UNI009-BOOK-22",
+      "filePath": "book/22-微分幾何・代数的位相・代数幾何.md",
+      "sourceIds": ["SRC-LEE-2013-SMOOTH2"],
+      "comparedLocationJa": "Lee『Introduction to Smooth Manifolds』2nd ed. Ch.1--6、10--17と、第22章の滑らかな多様体、接空間、正則値、ベクトル場、微分形式、Stokes、de Rhamコホモロジー",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springer刊行書と著者公式正誤表を権利留保資料として扱い、数学的事実、定義、定理の仮定、符号規約、訂正情報だけを独立照合した。文章、証明、章構成、図、表、例題、演習、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-LEE-RIEMANNIAN2-UNI009-BOOK-22",
+      "filePath": "book/22-微分幾何・代数的位相・代数幾何.md",
+      "sourceIds": ["SRC-LEE-2018-RIEMANNIAN2"],
+      "comparedLocationJa": "Lee『Introduction to Riemannian Manifolds』2nd ed. Ch.2、4--9と、第22章のRiemann計量、長さ・距離、Levi--Civita接続、測地線、Gauss曲率の入口",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springer刊行書と著者公式正誤表を権利留保資料として扱い、数学的事実、定義、定理の仮定、曲率の符号規約、訂正情報だけを独立照合した。文章、証明、章構成、図、表、例題、演習、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-HATCHER-AT-UNI009-BOOK-22",
+      "filePath": "book/22-微分幾何・代数的位相・代数幾何.md",
+      "sourceIds": ["SRC-HATCHER-2002-AT"],
+      "comparedLocationJa": "Hatcher『Algebraic Topology』Ch.0--3と、第22章の単体複体、鎖複体、ホモロジー、関手性、完全列、コホモロジー、カップ積",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "非商用の個人的利用に限る現行著作権表示を持つ著者公式継続訂正版を権利留保資料として扱い、数学的事実、定義、定理の仮定、係数と符号規約だけを独立照合した。文章、証明、章構成、図、例、演習、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-STACKS-UNI009-BOOK-22",
+      "filePath": "book/22-微分幾何・代数的位相・代数幾何.md",
+      "sourceIds": ["SRC-STACKS-2026"],
+      "comparedLocationJa": "Stacks Project version ed88ff78のtags 01IJ、01JX、020D、0B2C、056Sと、第22章のスキーム、基礎スキーム、代数多様体、接空間、滑らかさ・正則性の区別",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "GNU FDL 1.2以降の公式資料であるが、GFDL表現をMIT本文へ混在させず、恒久タグにある数学的事実、定義、仮定だけを独立照合した。文章、証明、章構成、図、表、例、演習、TeXを複製・翻訳・書換えしていないため、第22章はoriginalとして扱う。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-VAKIL-RISING-SEA-UNI009-BOOK-22",
+      "filePath": "book/22-微分幾何・代数的位相・代数幾何.md",
+      "sourceIds": ["SRC-VAKIL-2025-RISING-SEA"],
+      "comparedLocationJa": "Vakil『The Rising Sea』2025年刊行版の圏・層、Spec、Zariski位相、構造層・茎・局所化、スキーム、射影スキーム、次元、接空間と、第22章の代数幾何経路",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Princeton University Press刊行のAll Rights Reserved資料と著者公式正誤情報を権利留保資料として扱い、数学的事実、定義、定理の仮定、用語の範囲だけを独立照合した。文章、証明、比喩、章構成、図、表、例題、演習、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
     }
   ],
   "problemSetReview": {
@@ -1383,11 +1475,12 @@
       "book/19-測度・確率・統計推測.md",
       "book/20-微分方程式・力学系・数値解析.md",
       "book/21-整数論・組合せ論・グラフ理論.md",
+      "book/22-微分幾何・代数的位相・代数幾何.md",
       "book/90-大学数学への地図.md",
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答、第21章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答、第21章の独自96問と全96解答、第22章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -1446,6 +1539,13 @@
       "rightsClass": "original",
       "disposition": "original-formatting",
       "provenanceJa": "固定合成データを使った再現報告を修正するために作成した独自の演習解答であり、第三者文章の引用ではない。"
+    },
+    {
+      "path": "book/22-微分幾何・代数的位相・代数幾何.md",
+      "marker": "次元が同じ二つの曲面は同じ形である",
+      "rightsClass": "original",
+      "disposition": "original-formatting",
+      "provenanceJa": "次元だけでは曲面を分類できないことを監査させるために作成した独自の誤主張であり、第三者文章の引用ではない。"
     }
   ],
   "assetReview": {
@@ -1833,6 +1933,33 @@
         "provenanceJa": "第21章の独自説明に合わせ、頂点・辺・隣接・容量によるグラフ表現から、次数和・木の辺数・カット容量などの不変量を取り出し、Prüfer符号化・探索・最大流算法の出力検算へ進む箱、頂点、辺、矢印、数式、ラベル、title、descを新規作成した。外部図版、頂点配置、配色、素材、第三者メタデータを利用・トレースしていない。",
         "sourceIds": [],
         "nextActionJa": "グラフ表現、不変量、算法、検算条件、数式、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni009-smooth-local-global.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第22章の独自説明に合わせ、チャート、接空間、微分形式、計量という局所データから、積分、曲率、de Rhamコホモロジーという大域情報へ進む関係を示す箱、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "局所データ、大域情報、数式、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni009-chain-homology.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第22章の独自説明に合わせ、単体から鎖群と境界写像を作り、サイクルを境界で割って一次ホモロジーを得る関係を示す箱、単体、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "鎖複体、境界写像、ホモロジー、数式、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni009-affine-localization.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第22章の独自説明に合わせ、多項式方程式の零点集合と座標環の反変対応から、点での局所化、茎、構造層、アフィンスキームへ進む局所大域関係を示す箱、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "零点集合、座標環、局所化、茎、数式、ラベルまたは配色を変更するときに本文と同期する。"
       }
     ],
     "embeddedDiagrams": [
@@ -1921,8 +2048,8 @@
     {"path":"SOURCES.md","url":"https://www.jirka.org/ra/realanal2.pdf","purposeJa":"Lebl『Basic Analysis II』v6.3公式PDF","sourceIds":["SRC-LEBL-2026-BASIC-ANALYSIS-II"]},
     {"path":"SOURCES.md","url":"https://www.jirka.org/ca/","purposeJa":"Lebl『Guide to Cultivating Complex Analysis』著者公式ページ","sourceIds":["SRC-LEBL-2026-COMPLEX-ANALYSIS"]},
     {"path":"SOURCES.md","url":"https://www.jirka.org/ca/ca.pdf","purposeJa":"Lebl『Guide to Cultivating Complex Analysis』v1.9公式PDF","sourceIds":["SRC-LEBL-2026-COMPLEX-ANALYSIS"]},
-    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/","purposeJa":"Stacks Project公式ページ","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS"]},
-    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/about","purposeJa":"Stacks Project公式説明","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/","purposeJa":"Stacks Project公式ページ","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS","SRC-STACKS-2026"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/about","purposeJa":"Stacks Project公式説明","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS","SRC-STACKS-2026"]},
     {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/download/algebra.pdf","purposeJa":"Stacks Project Commutative Algebra PDF","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS"]},
     {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/download/introduction.pdf","purposeJa":"Stacks Project版・権利表示を含むIntroduction PDF","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS"]},
     {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/00AO","purposeJa":"Stacks Project Commutative Algebra恒久タグ","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS"]},
@@ -1951,10 +2078,10 @@
     {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-3-031-81791-5","purposeJa":"Botelho--Pellegrino--Teixeira『Introduction to Functional Analysis』出版社公式ページ","sourceIds":["SRC-BOTELHO-PELLEGRINO-TEIXEIRA-2025-FA"]},
     {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-1-4419-7940-7","purposeJa":"Lee『Introduction to Topological Manifolds』DOI","sourceIds":["SRC-LEE-2011-ITM2"]},
     {"path":"SOURCES.md","url":"https://sites.math.washington.edu/~lee/Books/ITM/errata.pdf","purposeJa":"Lee『Introduction to Topological Manifolds』著者公式正誤表","sourceIds":["SRC-LEE-2011-ITM2"]},
-    {"path":"SOURCES.md","url":"https://pi.math.cornell.edu/~hatcher/AT/ATpage.html","purposeJa":"Hatcher『Algebraic Topology』著者公式ページ","sourceIds":["SRC-HATCHER-2002-ALGEBRAIC-TOPOLOGY"]},
-    {"path":"SOURCES.md","url":"https://pi.math.cornell.edu/~hatcher/AT/ATplain.pdf","purposeJa":"Hatcher『Algebraic Topology』最新訂正版PDF","sourceIds":["SRC-HATCHER-2002-ALGEBRAIC-TOPOLOGY"]},
-    {"path":"SOURCES.md","url":"https://pi.math.cornell.edu/~hatcher/AT/corrections.html","purposeJa":"Hatcher『Algebraic Topology』累積訂正一覧","sourceIds":["SRC-HATCHER-2002-ALGEBRAIC-TOPOLOGY"]},
-    {"path":"SOURCES.md","url":"https://pi.math.cornell.edu/~hatcher/AT/ATcopyright.html","purposeJa":"Hatcher『Algebraic Topology』著作権表示","sourceIds":["SRC-HATCHER-2002-ALGEBRAIC-TOPOLOGY"]},
+    {"path":"SOURCES.md","url":"https://pi.math.cornell.edu/~hatcher/AT/ATpage.html","purposeJa":"Hatcher『Algebraic Topology』著者公式ページ","sourceIds":["SRC-HATCHER-2002-ALGEBRAIC-TOPOLOGY","SRC-HATCHER-2002-AT"]},
+    {"path":"SOURCES.md","url":"https://pi.math.cornell.edu/~hatcher/AT/ATplain.pdf","purposeJa":"Hatcher『Algebraic Topology』最新訂正版PDF","sourceIds":["SRC-HATCHER-2002-ALGEBRAIC-TOPOLOGY","SRC-HATCHER-2002-AT"]},
+    {"path":"SOURCES.md","url":"https://pi.math.cornell.edu/~hatcher/AT/corrections.html","purposeJa":"Hatcher『Algebraic Topology』累積訂正一覧","sourceIds":["SRC-HATCHER-2002-ALGEBRAIC-TOPOLOGY","SRC-HATCHER-2002-AT"]},
+    {"path":"SOURCES.md","url":"https://pi.math.cornell.edu/~hatcher/AT/ATcopyright.html","purposeJa":"Hatcher『Algebraic Topology』著作権表示","sourceIds":["SRC-HATCHER-2002-ALGEBRAIC-TOPOLOGY","SRC-HATCHER-2002-AT"]},
     {"path":"SOURCES.md","url":"https://assets.cambridge.org/97805217/95401/frontmatter/9780521795401_frontmatter.pdf","purposeJa":"Hatcher『Algebraic Topology』出版社前付","sourceIds":["SRC-HATCHER-2002-ALGEBRAIC-TOPOLOGY"]},
     {"path":"SOURCES.md","url":"https://info.arxiv.org/help/license/index.html","purposeJa":"arXivライセンス説明","sourceIds":["SRC-ARXIV-MATH"]},
     {"path":"SOURCES.md","url":"https://mathscinet.ams.org/mathscinet/","purposeJa":"MathSciNet公式ページ","sourceIds":["SRC-MATHSCINET"]},
@@ -2050,6 +2177,26 @@
     {"path":"ops/runs/2026-07-18-UNI-007.md","url":"https://github.com/kamoyouhei/mathematics/pull/8","purposeJa":"UNI-007積み重ね型ドラフトプルリクエストの追跡先","sourceIds":[]},
     {"path":"ops/runs/2026-07-18-UNI-008.md","url":"https://github.com/kamoyouhei/mathematics/pull/8","purposeJa":"UNI-008積み重ね型ドラフトプルリクエストの基点","sourceIds":[]},
     {"path":"ops/runs/2026-07-18-UNI-008.md","url":"https://github.com/kamoyouhei/mathematics/pull/9","purposeJa":"UNI-008積み重ね型ドラフトプルリクエストの追跡先","sourceIds":[]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-1-4419-9982-5","purposeJa":"Lee『Introduction to Smooth Manifolds』第2版DOI","sourceIds":["SRC-LEE-2013-SMOOTH2"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-1-4419-9982-5","purposeJa":"Lee『Introduction to Smooth Manifolds』第2版出版社公式ページ","sourceIds":["SRC-LEE-2013-SMOOTH2"]},
+    {"path":"SOURCES.md","url":"https://sites.math.washington.edu/~lee/Books/ISM/","purposeJa":"Lee『Introduction to Smooth Manifolds』著者公式ページ","sourceIds":["SRC-LEE-2013-SMOOTH2"]},
+    {"path":"SOURCES.md","url":"https://sites.math.washington.edu/~lee/Books/ISM/errata.pdf","purposeJa":"Lee『Introduction to Smooth Manifolds』第2版著者公式正誤表","sourceIds":["SRC-LEE-2013-SMOOTH2"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-3-319-91755-9","purposeJa":"Lee『Introduction to Riemannian Manifolds』第2版DOI","sourceIds":["SRC-LEE-2018-RIEMANNIAN2"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-3-319-91755-9","purposeJa":"Lee『Introduction to Riemannian Manifolds』第2版出版社公式ページ","sourceIds":["SRC-LEE-2018-RIEMANNIAN2"]},
+    {"path":"SOURCES.md","url":"https://sites.math.washington.edu/~lee/Books/RM/","purposeJa":"Lee『Introduction to Riemannian Manifolds』著者公式ページ","sourceIds":["SRC-LEE-2018-RIEMANNIAN2"]},
+    {"path":"SOURCES.md","url":"https://sites.math.washington.edu/~lee/Books/RM/errata.pdf","purposeJa":"Lee『Introduction to Riemannian Manifolds』第2版著者公式正誤表","sourceIds":["SRC-LEE-2018-RIEMANNIAN2"]},
+    {"path":"SOURCES.md","url":"https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html","purposeJa":"Hatcher『Algebraic Topology』章別公式ページ","sourceIds":["SRC-HATCHER-2002-AT"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/download/index.pdf","purposeJa":"Stacks Project版確認用公式索引PDF","sourceIds":["SRC-STACKS-2026"]},
+    {"path":"SOURCES.md","url":"https://github.com/stacks/stacks-project","purposeJa":"Stacks Project公式ソースリポジトリ","sourceIds":["SRC-STACKS-2026"]},
+    {"path":"SOURCES.md","url":"https://github.com/stacks/stacks-project/blob/master/COPYING","purposeJa":"Stacks Project公式GNU FDL利用条件","sourceIds":["SRC-STACKS-2026"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/01IJ","purposeJa":"Stacks Project Scheme定義の恒久タグ","sourceIds":["SRC-STACKS-2026"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/01JX","purposeJa":"Stacks Project base change定義の恒久タグ","sourceIds":["SRC-STACKS-2026"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/020D","purposeJa":"Stacks Project variety定義の恒久タグ","sourceIds":["SRC-STACKS-2026"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/0B2C","purposeJa":"Stacks Project相対接空間定義の恒久タグ","sourceIds":["SRC-STACKS-2026"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/056S","purposeJa":"Stacks Project smoothならregularとなる補題の恒久タグ","sourceIds":["SRC-STACKS-2026"]},
+    {"path":"SOURCES.md","url":"https://press.princeton.edu/books/paperback/9780691268675/the-rising-sea","purposeJa":"Vakil『The Rising Sea』出版社公式ページ","sourceIds":["SRC-VAKIL-2025-RISING-SEA"]},
+    {"path":"SOURCES.md","url":"https://math.stanford.edu/~vakil/preprints.html","purposeJa":"Vakil著者公式出版物一覧","sourceIds":["SRC-VAKIL-2025-RISING-SEA"]},
+    {"path":"SOURCES.md","url":"https://math216.wordpress.com/2025/10/26/october-2025-final-prepublication-pdf-and-appearance-of-the-book/","purposeJa":"Vakil『The Rising Sea』刊行版・正誤情報","sourceIds":["SRC-VAKIL-2025-RISING-SEA"]},
     {"path":"scripts/validate_rights.ps1","url":"https://\\S+$","purposeJa":"https参照だけを認める検証正規表現のテキスト","sourceIds":[]}
   ],
   "contentVerificationExceptions": {
@@ -2061,7 +2208,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "c4290f501e7d27bdcfd673fd202d4ce9b22fe322",
+    "BACKLOG.md": "9515579a4c6815b01d4ebabe93eee0388a069cca",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -2091,10 +2238,11 @@
     "book/19-測度・確率・統計推測.md": "e47e9a391524acb0938251c8c1365618ae8f9577",
     "book/20-微分方程式・力学系・数値解析.md": "482438c3de3a5f4f377654dbfc18f463b2e5fafd",
     "book/21-整数論・組合せ論・グラフ理論.md": "72f77f49b461458ea4e6c4556129ec192873074e",
-    "book/90-大学数学への地図.md": "147e6727991146eb0219926b71eb266534fe3250",
-    "book/91-現代数学の分野地図.md": "cc9d783256e51a98b57b856e3a7788fb1a427fe6",
+    "book/22-微分幾何・代数的位相・代数幾何.md": "cf8e67b8c9ebee05125e43d2a388fa4cb0ac9298",
+    "book/90-大学数学への地図.md": "5d960d6263f846635b932f8c3d7d6acfc8fca7f2",
+    "book/91-現代数学の分野地図.md": "0a886fd8e724ae6987b11b6f43828b5ea1bf28b9",
     "book/92-研究最前線の読み方.md": "3e7cebc85fb544f90e6b3754c8aa98ca8c086ee6",
-    "book/SUMMARY.md": "abf762fff85493975426967c124198b551a01641",
+    "book/SUMMARY.md": "12b1f72eaff77e9ca721a20a3195879fa9f08e6c",
     "book/assets/elem11-inverse-proportion.svg": "2bb433c02638b87e2aebbd601804a194e7daf9a4",
     "book/assets/elem11-temperature-line.svg": "5bd80e502a6a44333b6b8f730f1dca10b2b04385",
     "book/assets/sec002-function-families.svg": "74b4f44a770392839eed2046714831035a2b3275",
@@ -2137,17 +2285,21 @@
     "book/assets/uni008-congruence-crt.svg": "addfc33ce776122517469bed686b271b69ca249f",
     "book/assets/uni008-generating-double-counting.svg": "47cc08543a9369e4703b28695244ad247376f0ae",
     "book/assets/uni008-graph-invariants-algorithms.svg": "bfcc81d122e6edbd13424933c2945909bd8b7a75",
-    "book/概念の地図.md": "8254ee4526d99d84687a77f02cc66d54c5c43e20",
-    "book/記号と用語.md": "dd744f42cd97291efb640bc9bb8d73345c075a4a",
+    "book/assets/uni009-affine-localization.svg": "18d2ca86161109cb93fa7750be8c471f38580814",
+    "book/assets/uni009-chain-homology.svg": "99c438085f25705b66e61c7bb22068a9e5daf0bd",
+    "book/assets/uni009-smooth-local-global.svg": "dcba17b10ba7b586fc5e8d148d9b60e7ef7cbf63",
+    "book/概念の地図.md": "ffe979b13caf776159536fa0c76fd9fbc6c22d61",
+    "book/記号と用語.md": "72ac62d6a55a62334d72fafbea0589a01f6693b8",
     "CONTRIBUTING.md": "d6981efc9cc9afc63d7ffcca2c51dbcdaebd5a26",
-    "COVERAGE.md": "8d0d60432e7acf7b1b32b47b25edc754a0080726",
+    "COVERAGE.md": "81c6db0f99e81d50c95b2ce50b995956be8ef860",
     "examples/uni006-bernoulli.ps1": "b1986868eeef6e2816998ce9f54f3b180c1677e6",
     "examples/uni007-ode-methods.ps1": "ca5b57024eeca9b5e883ef2d950b68b7a52a55b3",
     "examples/uni008-discrete-structures.ps1": "9aaaf4fbd18e1323248189ac404c50afe4961db7",
+    "examples/uni009-geometry-topology.ps1": "0774191e1cbea0bb29ed4cc993d1bf7f4ea18458",
     "LICENSE.md": "e07a7a6f8641be30614b72f3bbfb3d662e337e32",
-    "metadata/coverage.json": "d2dc2f2d0ce40c641927ce370a6145f0bdb5c4e3",
-    "metadata/dependencies.json": "d552d43bd0e64d7a585216683adacd94a3b9ab9c",
-    "metadata/notation.json": "7664191b4491eb0114e6e32eaa7e9139f8b2034a",
+    "metadata/coverage.json": "2514e9a9dd8fd3ea2babaf24ba424bd29fc4c2e6",
+    "metadata/dependencies.json": "0034f16d34fa48c8595c42e09ee077b61897cd0f",
+    "metadata/notation.json": "72a1ea986a34453718020361d9682df6919010da",
     "ops/DAILY_TASK.md": "a40a5e527def4d7b781c40c44a3c558dd8efa730",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
@@ -2171,15 +2323,16 @@
     "ops/runs/2026-07-18-UNI-006.md": "fceebaaca9be05e3e6321c66f2cb4f9f7184be5e",
     "ops/runs/2026-07-18-UNI-007.md": "84287f2a98b8b413dd69e2edcb93716b6eae2220",
     "ops/runs/2026-07-18-UNI-008.md": "5792e41f429c2067b4e7c2c5ff48205a9b56a7a2",
+    "ops/runs/2026-07-18-UNI-009.md": "cd8ad5885e68e8fd62f7d8339a374e69de80e8a7",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
     "README.md": "9ca7655d53f07fa6a805e8e0ee58d08eb99ae8ae",
-    "ROADMAP.md": "bff7fac2f95477f98b21e5bfd390f7039d6079cb",
+    "ROADMAP.md": "6da5716b8670a22433e7c65900247ee2f1e3db34",
     "scripts/validate.ps1": "225af356cc6fc137d16a07486d2332f68f1ff87d",
     "scripts/validate_coverage.ps1": "8bc7200989fe3c57d3f262dee614907141d74687",
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
     "scripts/validate_notation.ps1": "560d589a97b2261549d1503093742f54e05a02dd",
     "scripts/validate_rights.ps1": "c897cce7e0d6794ede557cdbc8ae23aa0a3c1445",
-    "SOURCES.md": "e0d8fcd4f4a7f69d530a8d41c5b29de000ea7c3f"
+    "SOURCES.md": "b72f522ad44888584ed8edb78fc532336957b891"
   },
   "unresolvedCandidates": []
 }
