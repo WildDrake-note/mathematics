@@ -72,6 +72,7 @@
         "ops/runs/2026-07-18-UNI-004.md",
         "ops/runs/2026-07-18-UNI-005.md",
         "ops/runs/2026-07-18-UNI-006.md",
+        "ops/runs/2026-07-18-UNI-007.md",
         "README.md",
         "ROADMAP.md",
         "SOURCES.md"
@@ -628,6 +629,46 @@
       "nextActionJa": "章内の定義、含意、反例、推論関係、数式、ラベルまたは配色を変更するときに本文と同期する。"
     },
     {
+      "id": "BASE-BOOK-ODE-DYNAMICS-NUMERICS-UNI007",
+      "paths": [
+        "book/20-微分方程式・力学系・数値解析.md"
+      ],
+      "materialTypes": ["book-text", "proofs", "examples", "problems", "answers", "tables", "algorithms", "diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [
+        "SRC-TESCHL-2012-ODEDS",
+        "SRC-TESCHL-2026-PDE",
+        "SRC-LEVEQUE-2007-FDM",
+        "SRC-HAIRER-LUBICH-WANNER-2006-GNI2"
+      ],
+      "provenanceJa": "常微分方程式、力学系、数値解析、古典的偏微分方程式の定義、定理の仮定、反例、適用範囲を著者・出版社・大学の公式資料で独立照合し、本文、証明表現、固定数値例、表、96問と全96解答を本書用に新規作成した。第三者資料の文章、証明、章構成、図、表、数値例、問題、解答、コード、TeXを複製・翻訳・書換えしていない。",
+      "nextActionJa": "定理の仮定、安定性条件、問題、解答、数値例または参照版を変更するときに出典確認と独自性レビューを同期する。"
+    },
+    {
+      "id": "BASE-EXAMPLE-ODE-METHODS-UNI007",
+      "paths": [
+        "examples/uni007-ode-methods.ps1"
+      ],
+      "materialTypes": ["examples", "algorithms"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "調和振動子、硬い減衰方程式、収束次数、数値微分、Poisson境界値問題、熱方程式、移流方程式を固定条件で検算するPowerShellコードとして新規作成した。第三者コード、外部データ、乱数、外部パッケージを利用していない。",
+      "nextActionJa": "章内の離散化式、固定条件、期待値または許容誤差を変更するときにコード、実行結果、OIDを同期する。"
+    },
+    {
+      "id": "BASE-BOOK-UNI007-ASSETS",
+      "paths": [
+        "book/assets/uni007-discretization-errors.svg",
+        "book/assets/uni007-phase-stability.svg",
+        "book/assets/uni007-well-posedness.svg"
+      ],
+      "materialTypes": ["svg-diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "第20章の独自説明に合わせ、微分方程式の定式化から検証までの流れ、平衡点の典型的な位相図、数値解の誤差を分ける層を示す図形、軌道、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
+      "nextActionJa": "章内の定義、安定性分類、誤差分類、数式、ラベルまたは配色を変更するときに本文と同期する。"
+    },
+    {
       "id": "BASE-BOOK-FIELD-MAP",
       "paths": [
         "book/91-現代数学の分野地図.md"
@@ -1155,6 +1196,46 @@
       "copiedOrTranslatedExpressionFound": false,
       "findingJa": "著者が教育・研究目的に公開するものの著作権を留保する資料として、因果概念、識別条件、適用範囲だけを照合した。文章、章構成、因果図、データ、例、問題、解答、コード、TeXを複製・翻訳・書換えしていない。",
       "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-TESCHL-ODEDS-UNI007-BOOK-20",
+      "filePath": "book/20-微分方程式・力学系・数値解析.md",
+      "sourceIds": ["SRC-TESCHL-2012-ODEDS"],
+      "comparedLocationJa": "Teschl『Ordinary Differential Equations and Dynamical Systems』Ch.1--3、5--10と、第20章の常微分方程式、存在・一意性、線形系、境界値問題、力学系、安定性、Hamilton系",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "個人利用に限定された著者公式電子版を権利留保資料として扱い、数学的事実、定義、定理の仮定、成立範囲だけを独立照合した。文章、証明、章構成、図、表、例題、演習、解答、コード、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-TESCHL-PDE-UNI007-BOOK-20",
+      "filePath": "book/20-微分方程式・力学系・数値解析.md",
+      "sourceIds": ["SRC-TESCHL-2026-PDE"],
+      "comparedLocationJa": "Teschl『Partial Differential Equations: From Classical to Modern』2026-07-01版 Ch.1、3、5--7と、第20章のPDE分類、輸送・熱・波動・Poisson方程式、最大値原理、エネルギー法",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "再配布を認めない著者公式刊行準備稿を権利留保資料として扱い、数学的事実、定義、古典解での仮定と成立範囲だけを独立照合した。文章、証明、章構成、図、表、例題、問題、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-LEVEQUE-FDM-UNI007-BOOK-20",
+      "filePath": "book/20-微分方程式・力学系・数値解析.md",
+      "sourceIds": ["SRC-LEVEQUE-2007-FDM"],
+      "comparedLocationJa": "LeVeque『Finite Difference Methods for Ordinary and Partial Differential Equations』Ch.1--10、Appendices D--Eと、第20章の打切り・丸め誤差、ODE数値解法、境界値問題、安定性、硬さ、拡散・移流差分",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "出版社が権利を留保する刊行書と著者公式補助ページとして、数学的事実、標準式、定理の仮定、適用範囲だけを独立照合した。文章、章構成、図、表、数値例、MATLABコード、演習、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-HAIRER-GNI2-UNI007-BOOK-20",
+      "filePath": "book/20-微分方程式・力学系・数値解析.md",
+      "sourceIds": ["SRC-HAIRER-LUBICH-WANNER-2006-GNI2"],
+      "comparedLocationJa": "Hairer--Lubich--Wanner『Geometric Numerical Integration』2nd ed. Ch.I--II、IV、VI、IXと、第20章のHamilton系、シンプレクティック法、保存量、修正方程式、後方誤差解析の入口",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "出版社・大学公式リポジトリが権利を留保する専門書として、数学的事実、定義、性質の成立範囲だけを独立照合した。文章、章構成、証明、図、表、数値実験、コード、例題、演習、解答を複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
     }
   ],
   "problemSetReview": {
@@ -1186,11 +1267,12 @@
       "book/17-距離・位相・多様体.md",
       "book/18-多変数・複素・関数解析.md",
       "book/19-測度・確率・統計推測.md",
+      "book/20-微分方程式・力学系・数値解析.md",
       "book/90-大学数学への地図.md",
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -1582,6 +1664,33 @@
         "provenanceJa": "第19章の独自説明に合わせ、観測モデルから頻度論的推測とBayes推論へ進む関係、設計・識別仮定を追加して因果推論へ進む関係を示す箱、矢印、数式、ラベル、title、descを新規作成した。外部図版、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
         "sourceIds": [],
         "nextActionJa": "推論関係、設計・識別仮定、矢印、数式、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni007-well-posedness.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第20章の独自説明に合わせ、現象と問いから領域、未知関数、方程式、データを定め、適切性を確認し、解析・数値近似から検証へ正方向に進む流れを示す箱、矢印、数式、ラベル、title、descを新規作成した。外部図版、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "定式化、適切性、解析・数値近似・検証の関係、数式、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni007-phase-stability.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第20章の独自説明に合わせ、負の実固有値を持つ安定節点、正負の固有値を持つ鞍点、中心の典型的な位相図を示す座標、軌道、矢印、固有値、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "平衡点の分類、軌道、固有値、線形化の注意、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni007-discretization-errors.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第20章の独自説明に合わせ、モデル誤差、入力感度、離散化誤差、丸め・反復・実装誤差とアルゴリズム安定性を分けて総合誤差へ結ぶ関係を示す箱、矢印、数式、ラベル、title、descを新規作成した。外部図版、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "誤差分類、入力感度、安定性、数式、ラベルまたは配色を変更するときに本文と同期する。"
       }
     ],
     "embeddedDiagrams": [
@@ -1725,6 +1834,17 @@
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/pages/week-3/","purposeJa":"MIT OCW 18.335J Week 3","sourceIds":["SRC-MIT-OCW-2019-18-335J"]},
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/pages/week-4/","purposeJa":"MIT OCW 18.335J Week 4","sourceIds":["SRC-MIT-OCW-2019-18-335J"]},
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/pages/privacy-and-terms-of-use/","purposeJa":"MIT OpenCourseWare利用条件","sourceIds":["SRC-MIT-OCW-2019-18-335J","SRC-MIT-OCW-2010-18-02SC","SRC-MIT-OCW-2018-18-04","SRC-MIT-OCW-2021-18-102","SRC-MIT-OCW-2016-18-650"]},
+    {"path":"SOURCES.md","url":"https://www.mat.univie.ac.at/~gerald/ftp/book-ode/ode","purposeJa":"Teschl『Ordinary Differential Equations and Dynamical Systems』著者公式ページ","sourceIds":["SRC-TESCHL-2012-ODEDS"]},
+    {"path":"SOURCES.md","url":"https://www.mat.univie.ac.at/~gerald/ftp/book-ode/ode.pdf","purposeJa":"Teschl『Ordinary Differential Equations and Dynamical Systems』著者公式電子版","sourceIds":["SRC-TESCHL-2012-ODEDS"]},
+    {"path":"SOURCES.md","url":"https://bookstore.ams.org/gsm-140","purposeJa":"Teschl『Ordinary Differential Equations and Dynamical Systems』AMS公式書誌","sourceIds":["SRC-TESCHL-2012-ODEDS"]},
+    {"path":"SOURCES.md","url":"https://www.mat.univie.ac.at/~gerald/ftp/book-pde/","purposeJa":"Teschl『Partial Differential Equations: From Classical to Modern』著者公式入口","sourceIds":["SRC-TESCHL-2026-PDE"]},
+    {"path":"SOURCES.md","url":"https://www.mat.univie.ac.at/~gerald/ftp/book-pde/pde.pdf","purposeJa":"Teschl『Partial Differential Equations: From Classical to Modern』2026-07-01版PDF","sourceIds":["SRC-TESCHL-2026-PDE"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1137/1.9780898717839","purposeJa":"LeVeque『Finite Difference Methods for Ordinary and Partial Differential Equations』DOI","sourceIds":["SRC-LEVEQUE-2007-FDM"]},
+    {"path":"SOURCES.md","url":"https://epubs.siam.org/doi/book/10.1137/1.9780898717839","purposeJa":"LeVeque『Finite Difference Methods for Ordinary and Partial Differential Equations』SIAM公式書誌","sourceIds":["SRC-LEVEQUE-2007-FDM"]},
+    {"path":"SOURCES.md","url":"https://faculty.washington.edu/rjl/fdmbook/","purposeJa":"LeVeque『Finite Difference Methods for Ordinary and Partial Differential Equations』著者公式補助ページ","sourceIds":["SRC-LEVEQUE-2007-FDM"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/3-540-30666-8","purposeJa":"Hairer--Lubich--Wanner『Geometric Numerical Integration』第2版DOI","sourceIds":["SRC-HAIRER-LUBICH-WANNER-2006-GNI2"]},
+    {"path":"SOURCES.md","url":"https://archive-ouverte.unige.ch/unige:12343","purposeJa":"Hairer--Lubich--Wanner『Geometric Numerical Integration』大学公式リポジトリ書誌","sourceIds":["SRC-HAIRER-LUBICH-WANNER-2006-GNI2"]},
+    {"path":"SOURCES.md","url":"https://www.unige.ch/~hairer/books.html","purposeJa":"Hairer公式書籍・正誤表案内","sourceIds":["SRC-HAIRER-LUBICH-WANNER-2006-GNI2"]},
     {"path":"SOURCES.md","url":"https://www.mathunion.org/icm/proceedings","purposeJa":"ICM Proceedings公式索引","sourceIds":["SRC-IMU-ICM-PROCEEDINGS"]},
     {"path":"SOURCES.md","url":"https://www.mext.go.jp/a_menu/shotou/new-cs/1384661.htm","purposeJa":"文部科学省学習指導要領一覧","sourceIds":["SRC-MEXT-2017-2019-CURRICULUM","SRC-MEXT-2017-JUNIOR-CURRICULUM","SRC-MEXT-2018-HIGH-CURRICULUM","SRC-MEXT-2018-HIGH-MATH"]},
     {"path":"SOURCES.md","url":"https://www.mext.go.jp/a_menu/shotou/new-cs/1387014.htm","purposeJa":"文部科学省学習指導要領解説一覧","sourceIds":["SRC-MEXT-2017-ELEMENTARY-MATH"]},
@@ -1749,6 +1869,7 @@
     {"path":"ops/runs/2026-07-18-UNI-005.md","url":"https://github.com/kamoyouhei/mathematics/pull/6","purposeJa":"UNI-005積み重ね型ドラフトプルリクエストの追跡先","sourceIds":[]},
     {"path":"ops/runs/2026-07-18-UNI-006.md","url":"https://github.com/kamoyouhei/mathematics/pull/6","purposeJa":"UNI-006積み重ね型ドラフトプルリクエストの基点","sourceIds":[]},
     {"path":"ops/runs/2026-07-18-UNI-006.md","url":"https://github.com/kamoyouhei/mathematics/pull/7","purposeJa":"UNI-006積み重ね型ドラフトプルリクエストの追跡先","sourceIds":[]},
+    {"path":"ops/runs/2026-07-18-UNI-007.md","url":"https://github.com/kamoyouhei/mathematics/pull/7","purposeJa":"UNI-007積み重ね型ドラフトプルリクエストの基点","sourceIds":[]},
     {"path":"scripts/validate_rights.ps1","url":"https://\\S+$","purposeJa":"https参照だけを認める検証正規表現のテキスト","sourceIds":[]}
   ],
   "contentVerificationExceptions": {
@@ -1760,7 +1881,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "a5ba57437a2a4d438dd18df58effc2cfb2da532f",
+    "BACKLOG.md": "377a1974d6c882a9226d13e98625f9bad80ae793",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -1778,20 +1899,21 @@
     "book/10B-多項式・複素数・数列.md": "2f68b040e322dc5da5dfae3cf7586ec359ca9e4b",
     "book/10A-作図とユークリッド幾何.md": "9b1787d08e5056c4bd58d16b466b2b70053f1363",
     "book/10C-三角・指数・対数関数.md": "2bfdebb8b1b28d84db1f75b366cca74ea3470dd2",
-    "book/10D-ベクトル・行列・離散構造.md": "e321d424788d582b083616bdf5f82d636148a65d",
+    "book/10D-ベクトル・行列・離散構造.md": "719e1c8d78ec007d96720ba26de984f12a61efcd",
     "book/11-確率とデータ.md": "1fd6792bea826dbb9361849b3e4ab5d0a4eb0c03",
-    "book/12-極限と微積分.md": "2f56915169e7a12d33804259f39c680e9aed7827",
+    "book/12-極限と微積分.md": "577dea4ce6278a35efc33a12d7a3b4923f949322",
     "book/13-構造と空間.md": "6596cacd87d1e6c5ff011a636dbc3f6726c7b8d9",
-    "book/14-実数と一変数解析.md": "41ee40eef76e5f0a5ec44bc3edd824a12483555e",
-    "book/15-線形写像と線形代数.md": "17a55ecf3464d6de85d751e60cff58a20bd7f3b3",
+    "book/14-実数と一変数解析.md": "2694a6ee06bd865afb5e2d80e77a76a0187b4b3b",
+    "book/15-線形写像と線形代数.md": "53eeed4504ffc771b450e6a52be286b00cd50c12",
     "book/16-群・環・体・加群.md": "0dee0d08366f5542a1b94175819bd3826c1a5bff",
     "book/17-距離・位相・多様体.md": "57c7b74f5ad0b6a6ab13daa06f0fd2404d503186",
-    "book/18-多変数・複素・関数解析.md": "dbde88934e445be056158220d38569ea25c65e93",
+    "book/18-多変数・複素・関数解析.md": "a72e73fe34af9d892ab5cdf6c7868f34d6310bb8",
     "book/19-測度・確率・統計推測.md": "e47e9a391524acb0938251c8c1365618ae8f9577",
-    "book/90-大学数学への地図.md": "b3a69172fc32c7b04917c4951f40c17aab7604c9",
-    "book/91-現代数学の分野地図.md": "9f2b61e6c24b6e25d0256d45033154bc53612614",
+    "book/20-微分方程式・力学系・数値解析.md": "482438c3de3a5f4f377654dbfc18f463b2e5fafd",
+    "book/90-大学数学への地図.md": "6a916637b6b96e3e81a3d3ba9ab9ac7c6e411727",
+    "book/91-現代数学の分野地図.md": "6cc58d241e0eaa6afed512eb44b2ff08bf189da2",
     "book/92-研究最前線の読み方.md": "3e7cebc85fb544f90e6b3754c8aa98ca8c086ee6",
-    "book/SUMMARY.md": "853a03246ef5e331dd95b494ce0b030e12874fc9",
+    "book/SUMMARY.md": "57387b85943bb2ceb1b81488add4993205a71999",
     "book/assets/elem11-inverse-proportion.svg": "2bb433c02638b87e2aebbd601804a194e7daf9a4",
     "book/assets/elem11-temperature-line.svg": "5bd80e502a6a44333b6b8f730f1dca10b2b04385",
     "book/assets/sec002-function-families.svg": "74b4f44a770392839eed2046714831035a2b3275",
@@ -1828,15 +1950,19 @@
     "book/assets/uni006-convergence.svg": "0c4ccab98e5c901573268b31d8e0e6d567a7f680",
     "book/assets/uni006-inference.svg": "0030b364df66846122d2f3ac8aec2d5d8dd65a9d",
     "book/assets/uni006-measure-integration.svg": "d8c6ae27ec7d8f633e2e9001b8203fad63cf484c",
-    "book/概念の地図.md": "57bcf9020ce4e165cd1f4751c6e400bc1df43efd",
-    "book/記号と用語.md": "e4547c13dac27d30b1cb69909cff4547d9e8415d",
+    "book/assets/uni007-discretization-errors.svg": "b9fbaa270a110f8ab19a8fcd4d2499e79eb2a4de",
+    "book/assets/uni007-phase-stability.svg": "4829b707feed73311b83fe72a0dd4459cd483184",
+    "book/assets/uni007-well-posedness.svg": "baaa842c78c1f5f1352e9e6ac80421e8819293a6",
+    "book/概念の地図.md": "8265ff6653cec236c88c29053fca49cc58a17627",
+    "book/記号と用語.md": "11f1c773b9ff4901d9439c7c70802c8acd362849",
     "CONTRIBUTING.md": "d6981efc9cc9afc63d7ffcca2c51dbcdaebd5a26",
-    "COVERAGE.md": "8ffedb6ae20a6b51a5ce8b263e0d3a88fc937367",
+    "COVERAGE.md": "3504b5a4be1673ab0c9bdd4bdfe21622e35c3050",
     "examples/uni006-bernoulli.ps1": "b1986868eeef6e2816998ce9f54f3b180c1677e6",
+    "examples/uni007-ode-methods.ps1": "ca5b57024eeca9b5e883ef2d950b68b7a52a55b3",
     "LICENSE.md": "e07a7a6f8641be30614b72f3bbfb3d662e337e32",
-    "metadata/coverage.json": "2a4d34c0e48e244754246a4d817023e5e95ca164",
-    "metadata/dependencies.json": "7138c02cefdf6e4958f6ff6fe134b13a06ce0c3c",
-    "metadata/notation.json": "3a2cee92270371eb1293eddfcefe5981dc94c3a8",
+    "metadata/coverage.json": "cf6e3b18551c7079a987a0a1f6f322608e4fa079",
+    "metadata/dependencies.json": "3250e02b3ca3c87d2880e3daa261484b777dbbf9",
+    "metadata/notation.json": "ab30307164a3e78b77f3c2910dcfcecf70cb9f2a",
     "ops/DAILY_TASK.md": "a40a5e527def4d7b781c40c44a3c558dd8efa730",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
@@ -1858,15 +1984,16 @@
     "ops/runs/2026-07-18-UNI-004.md": "57e90baffd9f10e3203b664e77a957c2c3a25538",
     "ops/runs/2026-07-18-UNI-005.md": "338e82ff135ba66033da5f9bceb28036664fafa3",
     "ops/runs/2026-07-18-UNI-006.md": "fceebaaca9be05e3e6321c66f2cb4f9f7184be5e",
+    "ops/runs/2026-07-18-UNI-007.md": "44fdd78eec10bb007d33e3b6b8d0ba7ec6ac4871",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
     "README.md": "9ca7655d53f07fa6a805e8e0ee58d08eb99ae8ae",
-    "ROADMAP.md": "2dfbcf7a62a21f482f362bd1a00dfe2f18ed0ca6",
+    "ROADMAP.md": "fb29e465a47bcba295b11c797d4faef5f466cda8",
     "scripts/validate.ps1": "225af356cc6fc137d16a07486d2332f68f1ff87d",
     "scripts/validate_coverage.ps1": "8bc7200989fe3c57d3f262dee614907141d74687",
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
     "scripts/validate_notation.ps1": "560d589a97b2261549d1503093742f54e05a02dd",
     "scripts/validate_rights.ps1": "c897cce7e0d6794ede557cdbc8ae23aa0a3c1445",
-    "SOURCES.md": "db41ff2f464cdeaa24b1896dac21b9dcc78fca47"
+    "SOURCES.md": "ab30cf91e62c5f4e4a3578dc2472ca747859ab36"
   },
   "unresolvedCandidates": []
 }

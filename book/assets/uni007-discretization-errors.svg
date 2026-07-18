@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="title desc">
+  <title id="title">数値解の誤差を四層に分ける</title>
+  <desc id="desc">モデル誤差、入力データへの問題の感度、離散化誤差、丸め・反復・実装誤差とアルゴリズム安定性を分離し、最後に総合誤差として観測する関係図。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#315a7d"/>
+    </marker>
+    <style>
+      .box { fill: #f7fbff; stroke: #315a7d; stroke-width: 2.5; rx: 15; }
+      .warn { fill: #fff6df; stroke: #a86700; stroke-width: 2.5; rx: 15; }
+      .out { fill: #edf8ef; stroke: #337a46; stroke-width: 2.5; rx: 15; }
+      .label { font-family: sans-serif; font-size: 20px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .small { font-family: sans-serif; font-size: 14px; fill: #31485a; text-anchor: middle; }
+      .edge { fill: none; stroke: #315a7d; stroke-width: 2.5; marker-end: url(#arrow); }
+      .brace { fill: none; stroke: #8197a8; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect x="25" y="62" width="175" height="106" class="box"/>
+  <text x="112" y="99" class="label">現実の対象</text>
+  <text x="112" y="127" class="small">測定・理想化の差</text>
+  <text x="112" y="148" class="small">モデル誤差</text>
+
+  <rect x="230" y="62" width="175" height="106" class="warn"/>
+  <text x="317" y="99" class="label">連続問題</text>
+  <text x="317" y="127" class="small">入力摂動の増幅</text>
+  <text x="317" y="148" class="small">条件の良し悪し</text>
+
+  <rect x="435" y="62" width="175" height="106" class="box"/>
+  <text x="522" y="99" class="label">離散問題</text>
+  <text x="522" y="127" class="small">刻み幅・次数</text>
+  <text x="522" y="148" class="small">離散化誤差</text>
+
+  <rect x="640" y="62" width="175" height="106" class="warn"/>
+  <text x="727" y="99" class="label">有限精度計算</text>
+  <text x="727" y="127" class="small">丸め・反復・実装</text>
+  <text x="727" y="148" class="small">算法安定性・停止条件</text>
+
+  <rect x="845" y="62" width="130" height="106" class="out"/>
+  <text x="910" y="99" class="label">出力</text>
+  <text x="910" y="127" class="small">近似値</text>
+  <text x="910" y="148" class="small">総合誤差</text>
+
+  <path d="M200 115 H225" class="edge"/>
+  <path d="M405 115 H430" class="edge"/>
+  <path d="M610 115 H635" class="edge"/>
+  <path d="M815 115 H840" class="edge"/>
+
+  <path d="M230 213 C230 242 245 252 270 252 H775 C800 252 815 242 815 213" class="brace"/>
+  <text x="522" y="288" class="label">「誤差が大きい」の原因は一つとは限らない</text>
+
+  <rect x="125" y="326" width="750" height="70" class="out"/>
+  <text x="500" y="354" class="label">検証の組合せ</text>
+  <text x="500" y="381" class="small">厳密解・製造解 ｜ 刻み幅半減 ｜ 残差 ｜ 保存量 ｜ 別実装 ｜ 単位と桁</text>
+</svg>

@@ -729,6 +729,69 @@ DOI・恒久識別子:
 - 確認した主張・箇所: Part I Ch.1--3の因果効果、無作為化実験、観察研究、Ch.6--10の因果図、交絡、選択・測定バイアス、標本変動、Part II Ch.12--16の標準化、重み付け、結果回帰、操作変数について、因果推定対象と識別仮定を確認した。
 - 確認者メモ: 因果推定対象、識別仮定、統計的推定を分け、整合性、交換可能性、正値性を明示した。文章、図、表、データ、コード、例、問題を転載・翻訳していない。
 
+### 大学微分方程式・力学系・数値解析
+
+#### SRC-TESCHL-2012-ODEDS
+
+- 種別: 大学常微分方程式・力学系教科書、出版社刊行書、著者公式電子版
+- 書誌情報: Gerald Teschl, *Ordinary Differential Equations and Dynamical Systems*, Graduate Studies in Mathematics 140, American Mathematical Society, 2012
+- 版・更新日: 2012年刊、356ページ。著者公式ページ最終更新2012-06-26。著者公式正誤表への導線を確認した。
+- DOI・恒久識別子: DOIなし。ISBN 978-0-8218-8328-0、AMS GSM 140。
+- 著者公式ページ: https://www.mat.univie.ac.at/~gerald/ftp/book-ode/ode
+- 著者公式電子版: https://www.mat.univie.ac.at/~gerald/ftp/book-ode/ode.pdf
+- 出版社公式ページ: https://bookstore.ams.org/gsm-140
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。著者公式ページでAMSの巻、刊行年、ISBN、目次、正誤表への導線を照合した。
+- 利用条件: Copyright © 2001--2012 Gerald Teschl。著者公式ページはAMSの許可による電子版について、個人利用のため一部を取得・保存することだけを認める。オープンライセンスではなく、再掲・翻訳・改変利用を行わない。
+- 使用箇所: `book/20-微分方程式・力学系・数値解析.md`、`ops/runs/2026-07-18-UNI-007.md`
+- 確認した主張・箇所: Ch.1の分類・明示解・相線、Ch.2 §§2.1--2.7の固定点、存在・一意性、初期値依存、延長、Euler法・Peanoの定理、Ch.3の行列指数と線形系、Ch.5の境界値問題、Ch.6--10の流れ、軌道、Lyapunov安定性、平面系、Hamilton系、線形化、離散力学系を確認した。
+- 確認者メモ: 定理の仮定と反例を独立に照合した。原文、証明表現、節順、図、表、Mathematicaコード、例題、演習、解答、TeXを利用していない。
+
+#### SRC-TESCHL-2026-PDE
+
+- 種別: 大学偏微分方程式教科書、著者公式継続更新版、刊行準備稿
+- 書誌情報: Gerald Teschl, *Partial Differential Equations: From Classical to Modern*, Graduate Studies in Mathematics, American Mathematical Society, to appear
+- 版・更新日: 2026-07-01版、396ページ。継続更新資料なので版日を固定する。
+- DOI・恒久識別子: 刊行準備稿のため確認時点でDOI・巻番号なし。
+- 著者公式入口: https://www.mat.univie.ac.at/~gerald/ftp/book-pde/
+- 著者公式電子版: https://www.mat.univie.ac.at/~gerald/ftp/book-pde/pde.pdf
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではなく、AMS刊行準備中の大学講義ノートである。電子版の表紙、版日、目次、著者が示す最新版入口を確認した。
+- 利用条件: Copyright © 2020--2025 Gerald Teschl。電子版は複製を再配布せず公式入口へリンクするよう明記する。オープンライセンスとはみなさず、参照・事実照合だけに使用する。
+- 使用箇所: `book/20-微分方程式・力学系・数値解析.md`、`ops/runs/2026-07-18-UNI-007.md`
+- 確認した主張・箇所: Ch.1 §§1.1--1.6の特性曲線と二階方程式の分類、Ch.3 §§3.1--3.5の熱・波動・Laplace方程式、Ch.5 §§5.1--5.8の調和関数・Poisson方程式・最大値原理、Ch.6 §§6.1--6.5の熱方程式・最大値原理・エネルギー法、Ch.7 §§7.1--7.3の波動方程式とエネルギー法を確認した。
+- 確認者メモ: 古典解で述べる範囲と、弱解・Sobolev空間を要する後続範囲を区別した。文章、証明、図、表、例題、問題、解答、TeXを利用していない。
+
+#### SRC-LEVEQUE-2007-FDM
+
+- 種別: 数値微分方程式教科書、出版社刊行書、著者公式補助ページ
+- 書誌情報: Randall J. LeVeque, *Finite Difference Methods for Ordinary and Partial Differential Equations: Steady-State and Time-Dependent Problems*, Society for Industrial and Applied Mathematics, 2007
+- 版・更新日: 2007年刊、xv+328ページ。著者公式ページは2007年7月刊、xiv+339ページと表示するため、本文ページ数はSIAM公式書誌を正本とする。
+- DOI・恒久識別子: https://doi.org/10.1137/1.9780898717839
+- 出版社公式ページ: https://epubs.siam.org/doi/book/10.1137/1.9780898717839
+- 著者公式ページ: https://faculty.washington.edu/rjl/fdmbook/
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。SIAM公式書誌、章別目次、著者公式ページ、著者正誤表への導線を確認した。
+- 利用条件: SIAMの出版社刊行書であり、一般的なオープンライセンス表示を確認できないため権利留保資料として扱う。著者ページが公開する演習TeX・MATLABファイルを、本書への再利用許諾とはみなさない。
+- 使用箇所: `book/20-微分方程式・力学系・数値解析.md`、`ops/runs/2026-07-18-UNI-007.md`
+- 確認した主張・箇所: Ch.1の差分近似と打切り・丸め誤差、Ch.2--4の境界値・楕円問題と疎線形系、Ch.5--8のODE初期値問題、収束・零安定性・絶対安定性・硬さ、Ch.9--10の拡散・移流方程式、App. D--Eの行列指数とPDE分類を確認した。
+- 確認者メモ: 有限差分法の標準式、定理の適用範囲、CFL条件を独立に照合した。文章、図、表、数値例、MATLABコード、演習、解答、TeXを利用せず、PowerShell例と96問を独立作成した。
+
+#### SRC-HAIRER-LUBICH-WANNER-2006-GNI2
+
+- 種別: 幾何学的数値積分専門書、出版社刊行書、大学公式機関リポジトリ書誌
+- 書誌情報: Ernst Hairer, Christian Lubich, Gerhard Wanner, *Geometric Numerical Integration: Structure-Preserving Algorithms for Ordinary Differential Equations*, second edition, Springer Series in Computational Mathematics 31, Springer, 2006
+- 版・更新日: 第2版、2006年、644ページ。著者公式ページは第2版の2010年刷りと訂正一覧への導線を示す。
+- DOI・恒久識別子: https://doi.org/10.1007/3-540-30666-8
+- 大学公式リポジトリ書誌: https://archive-ouverte.unige.ch/unige:12343
+- 著者公式書籍ページ: https://www.unige.ch/~hairer/books.html
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。University of Geneva公式リポジトリで著者、版、刊行年、ページ数、DOIを確認し、著者ページで訂正一覧への導線を確認した。
+- 利用条件: University of Geneva公式リポジトリはAll rights reservedと表示する。Springer刊行書をオープンライセンスとはみなさず、参照・事実照合だけに使用する。
+- 使用箇所: `book/20-微分方程式・力学系・数値解析.md`、`ops/runs/2026-07-18-UNI-007.md`
+- 確認した主張・箇所: Ch.I--IIのHamilton系と数値積分法、Ch.IVの第一積分、Ch.VIのシンプレクティック積分、Ch.IXの修正方程式・後方誤差解析について、元のエネルギーの厳密保存とシンプレクティック性、長時間の近保存を区別して確認した。
+- 確認者メモ: 文章、章構成、図、表、数値実験、コード、例題、演習、解答を利用していない。調和振動子の更新式、修正エネルギー、図、計算値は本書用に独立に導出・作成した。
+
 ### 分野分類と文献探索
 
 #### SRC-MSC-2020

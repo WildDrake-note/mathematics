@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-labelledby="title desc">
+  <title id="title">平衡点の三つの典型的な位相図</title>
+  <desc id="desc">安定節点では軌道が原点へ近づき、鞍点では一方向だけ近づいて別方向へ離れ、中心では軌道が閉曲線上を回る。線形化の固有値だけで判定できる範囲に注意する。</desc>
+  <defs>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#315a7d"/>
+    </marker>
+    <style>
+      .panel { fill: #fbfdff; stroke: #aec4d5; stroke-width: 2; rx: 14; }
+      .axis { stroke: #8197a8; stroke-width: 1.5; }
+      .orbit { fill: none; stroke: #315a7d; stroke-width: 2.3; marker-end: url(#arrowBlue); }
+      .orbit2 { fill: none; stroke: #a86700; stroke-width: 2.3; marker-end: url(#arrowBlue); }
+      .origin { fill: #9d2f2f; }
+      .label { font-family: sans-serif; font-size: 22px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .small { font-family: sans-serif; font-size: 15px; fill: #31485a; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <rect x="20" y="24" width="300" height="360" class="panel"/>
+  <text x="170" y="59" class="label">安定節点</text>
+  <text x="170" y="82" class="small">負の実固有値（典型例）</text>
+  <line x1="55" y1="225" x2="285" y2="225" class="axis"/>
+  <line x1="170" y1="105" x2="170" y2="345" class="axis"/>
+  <path d="M65 128 C105 155 135 187 164 219" class="orbit"/>
+  <path d="M280 135 C235 160 205 191 176 219" class="orbit"/>
+  <path d="M70 322 C110 294 140 259 165 231" class="orbit"/>
+  <path d="M270 315 C231 291 202 259 176 231" class="orbit"/>
+  <circle cx="170" cy="225" r="5" class="origin"/>
+  <text x="170" y="368" class="small">近くの軌道は平衡点へ収束</text>
+
+  <rect x="350" y="24" width="300" height="360" class="panel"/>
+  <text x="500" y="59" class="label">鞍点</text>
+  <text x="500" y="82" class="small">正と負の固有値</text>
+  <line x1="385" y1="225" x2="615" y2="225" class="axis"/>
+  <line x1="500" y1="105" x2="500" y2="345" class="axis"/>
+  <path d="M500 112 V216" class="orbit"/>
+  <path d="M500 338 V234" class="orbit"/>
+  <path d="M490 225 H390" class="orbit2"/>
+  <path d="M510 225 H610" class="orbit2"/>
+  <path d="M405 132 C450 143 476 173 490 215" class="orbit2"/>
+  <path d="M595 318 C551 307 524 278 510 235" class="orbit2"/>
+  <circle cx="500" cy="225" r="5" class="origin"/>
+  <text x="500" y="368" class="small">近づく方向と離れる方向が共存</text>
+
+  <rect x="680" y="24" width="300" height="360" class="panel"/>
+  <text x="830" y="59" class="label">中心</text>
+  <text x="830" y="82" class="small">調和振動子の保存軌道</text>
+  <line x1="715" y1="225" x2="945" y2="225" class="axis"/>
+  <line x1="830" y1="105" x2="830" y2="345" class="axis"/>
+  <path d="M920 225 A90 62 0 0 1 830 287" class="orbit"/>
+  <path d="M830 287 A90 62 0 0 1 740 225" class="orbit"/>
+  <path d="M740 225 A90 62 0 0 1 830 163" class="orbit"/>
+  <path d="M830 163 A90 62 0 0 1 920 225" class="orbit"/>
+  <path d="M882 225 A52 35 0 0 1 830 260" class="orbit2"/>
+  <path d="M830 260 A52 35 0 0 1 778 225" class="orbit2"/>
+  <circle cx="830" cy="225" r="5" class="origin"/>
+  <text x="830" y="368" class="small">安定だが一般に漸近安定ではない</text>
+</svg>
