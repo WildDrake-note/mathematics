@@ -78,6 +78,7 @@
         "ops/runs/2026-07-18-UNI-010.md",
         "ops/runs/2026-07-18-UNI-011.md",
         "ops/runs/2026-07-18-UNI-012.md",
+        "ops/runs/2026-07-18-UNI-013.md",
         "README.md",
         "ROADMAP.md",
         "SOURCES.md"
@@ -884,6 +885,44 @@
       "sourceIds": [],
       "provenanceJa": "第25章の独自説明に合わせ、素イデアルでの局所化による性質の局所大域判定と、Hom・テンソル積の完全性の破れをExt・Torで測る流れを示す箱、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
       "nextActionJa": "局所化、台、局所大域判定、完全列、Ext・Tor、数式、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+    },
+    {
+      "id": "BASE-BOOK-FIELD-GALOIS-THEORY-UNI013",
+      "paths": [
+        "book/26-体とGalois理論.md"
+      ],
+      "materialTypes": ["book-text", "proofs", "examples", "problems", "answers", "tables", "algorithms", "diagrams", "code-fragments"],
+      "rightsClass": "original",
+      "sourceIds": [
+        "SRC-JUDSON-BEEZER-2025-AATA",
+        "SRC-MILNE-2022-FT510",
+        "SRC-STACKS-ED88FF78-2026-FIELDS-UNI013"
+      ],
+      "provenanceJa": "埋め込み、分解体、分離性・正規性、有限Galois対応、有限体、Frobenius、トレース・ノルム、超越基底、根号可解性、三次・四次方程式、Abel--Ruffiniの定理について、公式または著者公開資料から数学的事実、定義、定理の仮定、版、訂正状態だけを独立照合した。一つの根から分解体、根の置換、固定体、根号可解性へ進む説明順、本文、証明、固定例、表、コード断片、独自96問と全96解答を本書用に新規作成した。第三者資料の文章、証明表現、章構成、比喩、図、表、コード、数値例、例題、演習、解答、TeXを複製・翻訳・書換えしていない。",
+      "nextActionJa": "標数・有限性・分離性・正規性・根の1の包含などの仮定、問題、解答、表、コード断片または参照版を変更するときに出典確認と独自性レビューを同期する。"
+    },
+    {
+      "id": "BASE-EXAMPLE-FIELD-GALOIS-UNI013",
+      "paths": [
+        "examples/uni013-field-galois.ps1"
+      ],
+      "materialTypes": ["examples", "algorithms", "verification-code"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "8元体の体公理・逆元・原始元、Frobenius・固定体・トレース・ノルム、三次分解体の根の置換、双二次拡大の固定体を、固定入力と明示した期待値で検算するPowerShellコードとして新規作成した。第三者コード、外部データ、乱数、ネットワーク、ファイル入力、外部パッケージを利用していない。",
+      "nextActionJa": "章内の有限体、自己同型、固定体、固定入力、期待値、CHECKまたはSUMMARY条件を変更するときにコード、実行結果、OIDを同期する。"
+    },
+    {
+      "id": "BASE-BOOK-UNI013-ASSETS",
+      "paths": [
+        "book/assets/uni013-galois-correspondence.svg",
+        "book/assets/uni013-separability-normality.svg"
+      ],
+      "materialTypes": ["svg-diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "第26章の独自説明に合わせ、xの3乗から2を引いた多項式について一つの実根の添加から三根を含む分解体とS3の自己同型群へ進む流れ、および双二次拡大の中間体格子と部分群格子の包含反転対応を示す箱、矢印、体・群・数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+      "nextActionJa": "分離性・正規性、体・部分群対応、数式、ラベル、title、descまたは配色を変更するときに本文と同期する。"
     },
     {
       "id": "BASE-BOOK-FIELD-MAP",
@@ -1813,6 +1852,36 @@
       "copiedOrTranslatedExpressionFound": false,
       "findingJa": "GNU Free Documentation License 1.2またはそれ以降の公式資料として、版ハッシュ、恒久タグ、数学的事実、定義、仮定、規約だけを独立照合した。GFDL表現をMIT本文へ混在させず、文章、証明表現、章構成、例、演習、解答、図、表、TeX、ソースコードを複製・翻訳・書換えしていない。",
       "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-JUDSON-UNI013-BOOK-26",
+      "filePath": "book/26-体とGalois理論.md",
+      "sourceIds": ["SRC-JUDSON-BEEZER-2025-AATA"],
+      "comparedLocationJa": "Judson--Beezer『Abstract Algebra: Theory and Applications』Annual Edition 2025のSections 21--23、Fields and Galois Theory、Algebraic Extensions、Finite Fieldsと、第26章の分解体、Galois対応、有限体、根号可解性への入口",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "GNU Free Documentation Licenseで公開された資料から、数学的事実、定義、定理の仮定、標準例の事実関係だけを独立照合した。第26章の説明順、文章、証明表現、数値例、反例、表、図、コード、独自96問、全96解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-MILNE-FT510-UNI013-BOOK-26",
+      "filePath": "book/26-体とGalois理論.md",
+      "sourceIds": ["SRC-MILNE-2022-FT510"],
+      "comparedLocationJa": "Milne『Fields and Galois Theory』v5.10 Ch.1--5、9と公式訂正一覧、および第26章の体拡大・分解体・分離性・正規性・有限Galois対応・有限体・超越拡大・根号可解性・一般五次方程式",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "CC BY-NC-SA 4.0で公開された資料から、数学的事実、定義、定理の仮定、成立範囲、訂正状態だけを独立照合した。非営利・継承条件をMIT本文へ持ち込まず、文章、証明表現、章構成、例題、演習、解答、図、表、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-STACKS-ED88FF78-FIELDS-UNI013-BOOK-26",
+      "filePath": "book/26-体とGalois理論.md",
+      "sourceIds": ["SRC-STACKS-ED88FF78-2026-FIELDS-UNI013"],
+      "comparedLocationJa": "Stacks Project version ed88ff78 Fields章の恒久タグ09FA、09FT、09G2、09GB、09GZ、09HD、05DU、09HL、09HT、09HY、09DU、09I6、030D、0BIMと、第26章の体拡大、分離性・正規性、分解体、有限体、Galois対応、Kummer拡大、超越基底、判別式",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "GNU Free Documentation License 1.2またはそれ以降の公式資料として、版ハッシュ、恒久タグ、数学的事実、定義、仮定、規約、Kummer節の訂正履歴だけを独立照合した。GFDL表現をMIT本文へ混在させず、文章、証明表現、章構成、例、演習、解答、図、表、TeX、ソースコードを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
     }
   ],
   "problemSetReview": {
@@ -1850,11 +1919,12 @@
       "book/23-論理・集合論・圏論・計算理論.md",
       "book/24-有限群と表現論.md",
       "book/25-可換代数とホモロジー代数.md",
+      "book/26-体とGalois理論.md",
       "book/90-大学数学への地図.md",
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答、第21章の独自96問と全96解答、第22章の独自96問と全96解答、第23章の独自96問と全96解答、第24章の独自96問と全96解答、第25章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答、第21章の独自96問と全96解答、第22章の独自96問と全96解答、第23章の独自96問と全96解答、第24章の独自96問と全96解答、第25章の独自96問と全96解答、第26章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -1955,6 +2025,20 @@
       "rightsClass": "original",
       "disposition": "original-formatting",
       "provenanceJa": "第25章の学習軸を局所化、有限性、局所大域判定、Tor・Extへつなげて短く提示するために新規作成した独自の要旨であり、第三者文章の引用ではない。"
+    },
+    {
+      "path": "book/26-体とGalois理論.md",
+      "marker": "多項式の根を含む最小の体を構成し",
+      "rightsClass": "original",
+      "disposition": "original-formatting",
+      "provenanceJa": "第26章の学習軸を分解体、根の置換、中間体、根号解法へつなげて短く提示するために新規作成した独自の要旨であり、第三者文章の引用ではない。"
+    },
+    {
+      "path": "book/26-体とGalois理論.md",
+      "marker": "が有限分離拡大なら",
+      "rightsClass": "original",
+      "disposition": "original-formatting",
+      "provenanceJa": "原始元定理の仮定と結論を演習解答内で独自に短く再記述した数学的主張であり、第三者文章の引用ではない。"
     }
   ],
   "assetReview": {
@@ -2414,6 +2498,24 @@
         "provenanceJa": "第25章の独自説明に合わせ、加群を素イデアルごとに局所化し、零性・完全性・有限生成加群の同型などの性質を局所的に判定する流れを示す箱、矢印、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
         "sourceIds": [],
         "nextActionJa": "素イデアル、局所化、台、局所大域判定、数式、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni013-separability-normality.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第26章の独自説明に合わせ、有理数体上のxの3乗から2を引いた多項式について、実三乗根だけを加えた非正規な三次拡大から、1の原始3乗根を加えた六次の分解体、三根、二つの自己同型、S3の関係式へ進む流れを示す箱、矢印、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "分離性・正規性の例、仮定、数式、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni013-galois-correspondence.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第26章の独自説明に合わせ、双二次拡大Q(√2,√3)の三つの二次中間体と、Galois群C2×C2の三つの位数2部分群が包含を逆向きにして対応することを示す箱、線、数式、ラベル、title、descで新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "中間体・部分群の対応、包含関係、数式、ラベル、title、descまたは配色を変更するときに本文と同期する。"
       }
     ],
     "embeddedDiagrams": [
@@ -2506,15 +2608,29 @@
     {"path":"SOURCES.md","url":"https://www.jirka.org/ra/realanal2.pdf","purposeJa":"Lebl『Basic Analysis II』v6.3公式PDF","sourceIds":["SRC-LEBL-2026-BASIC-ANALYSIS-II"]},
     {"path":"SOURCES.md","url":"https://www.jirka.org/ca/","purposeJa":"Lebl『Guide to Cultivating Complex Analysis』著者公式ページ","sourceIds":["SRC-LEBL-2026-COMPLEX-ANALYSIS"]},
     {"path":"SOURCES.md","url":"https://www.jirka.org/ca/ca.pdf","purposeJa":"Lebl『Guide to Cultivating Complex Analysis』v1.9公式PDF","sourceIds":["SRC-LEBL-2026-COMPLEX-ANALYSIS"]},
-    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/","purposeJa":"Stacks Project公式ページ","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS","SRC-STACKS-2026","SRC-STACKS-ED88FF78-2026"]},
-    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/about","purposeJa":"Stacks Project公式説明","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS","SRC-STACKS-2026","SRC-STACKS-ED88FF78-2026"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/","purposeJa":"Stacks Project公式ページ","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS","SRC-STACKS-2026","SRC-STACKS-ED88FF78-2026","SRC-STACKS-ED88FF78-2026-FIELDS-UNI013"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/about","purposeJa":"Stacks Project公式説明","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS","SRC-STACKS-2026","SRC-STACKS-ED88FF78-2026","SRC-STACKS-ED88FF78-2026-FIELDS-UNI013"]},
     {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/download/algebra.pdf","purposeJa":"Stacks Project Commutative Algebra PDF","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS"]},
-    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/download/introduction.pdf","purposeJa":"Stacks Project版・権利表示を含むIntroduction PDF","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/download/introduction.pdf","purposeJa":"Stacks Project版・権利表示を含むIntroduction PDF","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS","SRC-STACKS-ED88FF78-2026-FIELDS-UNI013"]},
     {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/00AO","purposeJa":"Stacks Project Commutative Algebra恒久タグ","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS"]},
     {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/00AR","purposeJa":"Stacks Project Basic notions恒久タグ","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS"]},
-    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/09FA","purposeJa":"Stacks Project Fields恒久タグ","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS"]},
-    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/09G2","purposeJa":"Stacks Project Finite extensions恒久タグ","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS"]},
-    {"path":"SOURCES.md","url":"https://www.gnu.org/licenses/old-licenses/fdl-1.2.html","purposeJa":"Judson--BeezerおよびStacks ProjectのGNU FDL 1.2条件","sourceIds":["SRC-JUDSON-BEEZER-2025-AATA","SRC-STACKS-2026-ALGEBRA-FIELDS"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/09FA","purposeJa":"Stacks Project Fields恒久タグ","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS","SRC-STACKS-ED88FF78-2026-FIELDS-UNI013"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/09G2","purposeJa":"Stacks Project Finite extensions恒久タグ","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS","SRC-STACKS-ED88FF78-2026-FIELDS-UNI013"]},
+    {"path":"SOURCES.md","url":"https://www.gnu.org/licenses/old-licenses/fdl-1.2.html","purposeJa":"Judson--BeezerおよびStacks ProjectのGNU FDL 1.2条件","sourceIds":["SRC-JUDSON-BEEZER-2025-AATA","SRC-STACKS-2026-ALGEBRA-FIELDS","SRC-STACKS-ED88FF78-2026-FIELDS-UNI013"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/download/fields.pdf","purposeJa":"Stacks Project version ed88ff78 Fields章の版確認用公式PDF","sourceIds":["SRC-STACKS-ED88FF78-2026-FIELDS-UNI013"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tags","purposeJa":"Stacks Project恒久タグの公式説明","sourceIds":["SRC-STACKS-ED88FF78-2026-FIELDS-UNI013"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/09FT","purposeJa":"Stacks Project Field extensions恒久タグ","sourceIds":["SRC-STACKS-ED88FF78-2026-FIELDS-UNI013"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/09GB","purposeJa":"Stacks Project Algebraic extensions恒久タグ","sourceIds":["SRC-STACKS-ED88FF78-2026-FIELDS-UNI013"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/09GZ","purposeJa":"Stacks Project Separable algebraic extensions恒久タグ","sourceIds":["SRC-STACKS-ED88FF78-2026-FIELDS-UNI013"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/09HD","purposeJa":"Stacks Project Purely inseparable extensions恒久タグ","sourceIds":["SRC-STACKS-ED88FF78-2026-FIELDS-UNI013"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/05DU","purposeJa":"Stacks Project Perfect fields恒久タグ","sourceIds":["SRC-STACKS-ED88FF78-2026-FIELDS-UNI013"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/09HL","purposeJa":"Stacks Project Normal extensions恒久タグ","sourceIds":["SRC-STACKS-ED88FF78-2026-FIELDS-UNI013"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/09HT","purposeJa":"Stacks Project Splitting fields恒久タグ","sourceIds":["SRC-STACKS-ED88FF78-2026-FIELDS-UNI013"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/09HY","purposeJa":"Stacks Project Finite fields恒久タグ","sourceIds":["SRC-STACKS-ED88FF78-2026-FIELDS-UNI013"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/09DU","purposeJa":"Stacks Project Galois theory恒久タグ","sourceIds":["SRC-STACKS-ED88FF78-2026-FIELDS-UNI013"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/09I6","purposeJa":"Stacks Project Kummer extensions恒久タグ","sourceIds":["SRC-STACKS-ED88FF78-2026-FIELDS-UNI013"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/030D","purposeJa":"Stacks Project Transcendence恒久タグ","sourceIds":["SRC-STACKS-ED88FF78-2026-FIELDS-UNI013"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/0BIM","purposeJa":"Stacks Project Discriminant of a finite extension恒久タグ","sourceIds":["SRC-STACKS-ED88FF78-2026-FIELDS-UNI013"]},
     {"path":"SOURCES.md","url":"https://www.jmilne.org/math/CourseNotes/ft.html","purposeJa":"Milne Fields and Galois Theory v5.10公式案内","sourceIds":["SRC-MILNE-2022-FT510"]},
     {"path":"SOURCES.md","url":"https://jmilne.org/math/CourseNotes/FT.pdf","purposeJa":"Milne Fields and Galois Theory v5.10講義ノートPDF","sourceIds":["SRC-MILNE-2022-FT510"]},
     {"path":"SOURCES.md","url":"https://www.jmilne.org/math/Books/FT0.pdf","purposeJa":"Milne Fields and Galois Theory 2022年書籍PDF","sourceIds":["SRC-MILNE-2022-FT510"]},
@@ -2648,7 +2764,7 @@
     {"path":"SOURCES.md","url":"https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html","purposeJa":"Hatcher『Algebraic Topology』章別公式ページ","sourceIds":["SRC-HATCHER-2002-AT"]},
     {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/download/index.pdf","purposeJa":"Stacks Project版確認用公式索引PDF","sourceIds":["SRC-STACKS-2026"]},
     {"path":"SOURCES.md","url":"https://github.com/stacks/stacks-project","purposeJa":"Stacks Project公式ソースリポジトリ","sourceIds":["SRC-STACKS-2026"]},
-    {"path":"SOURCES.md","url":"https://github.com/stacks/stacks-project/blob/master/COPYING","purposeJa":"Stacks Project公式GNU FDL利用条件","sourceIds":["SRC-STACKS-2026","SRC-STACKS-ED88FF78-2026"]},
+    {"path":"SOURCES.md","url":"https://github.com/stacks/stacks-project/blob/master/COPYING","purposeJa":"Stacks Project公式GNU FDL利用条件","sourceIds":["SRC-STACKS-2026","SRC-STACKS-ED88FF78-2026","SRC-STACKS-ED88FF78-2026-FIELDS-UNI013"]},
     {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/01IJ","purposeJa":"Stacks Project Scheme定義の恒久タグ","sourceIds":["SRC-STACKS-2026"]},
     {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/01JX","purposeJa":"Stacks Project base change定義の恒久タグ","sourceIds":["SRC-STACKS-2026"]},
     {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/020D","purposeJa":"Stacks Project variety定義の恒久タグ","sourceIds":["SRC-STACKS-2026"]},
@@ -2687,7 +2803,7 @@
     {"path":"ops/runs/2026-07-18-UNI-011.md","url":"https://github.com/kamoyouhei/mathematics/pull/12","purposeJa":"UNI-011積み重ね型ドラフトプルリクエストの追跡先","sourceIds":[]},
     {"path":"SOURCES.md","url":"https://www.jmilne.org/math/CourseNotes/gt.html","purposeJa":"Milne『Group Theory』version 4.01著者公式案内","sourceIds":["SRC-MILNE-2025-GT401"]},
     {"path":"SOURCES.md","url":"https://www.jmilne.org/math/CourseNotes/GT.pdf","purposeJa":"Milne『Group Theory』version 4.01著者公式PDF","sourceIds":["SRC-MILNE-2025-GT401"]},
-    {"path":"SOURCES.md","url":"https://www.jmilne.org/math/CourseNotes/errata.html","purposeJa":"Milne講義ノート著者公式訂正一覧","sourceIds":["SRC-MILNE-2025-GT401"]},
+    {"path":"SOURCES.md","url":"https://www.jmilne.org/math/CourseNotes/errata.html","purposeJa":"Milne講義ノート著者公式訂正一覧","sourceIds":["SRC-MILNE-2022-FT510","SRC-MILNE-2025-GT401"]},
     {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-1-4612-4176-8","purposeJa":"Rotman『An Introduction to the Theory of Groups』第4版DOI","sourceIds":["SRC-ROTMAN-1995-GROUPS4"]},
     {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-1-4612-4176-8","purposeJa":"Rotman『An Introduction to the Theory of Groups』第4版出版社公式ページ","sourceIds":["SRC-ROTMAN-1995-GROUPS4"]},
     {"path":"SOURCES.md","url":"https://doi.org/10.1090/stml/059","purposeJa":"Etingofほか『Introduction to Representation Theory』AMS刊行版DOI","sourceIds":["SRC-ETINGOF-ETAL-2011-IRT"]},
@@ -2713,6 +2829,7 @@
     {"path":"SOURCES.md","url":"https://github.com/gap-system/gap/blob/v4.16.0/LICENSE","purposeJa":"GAP 4.16.0公式ライセンスファイル","sourceIds":["SRC-GAP-REF-4.16.0"]},
     {"path":"ops/runs/2026-07-18-UNI-012.md","url":"https://github.com/kamoyouhei/mathematics/pull/12","purposeJa":"UNI-012積み重ね型ドラフトプルリクエストの基点","sourceIds":[]},
     {"path":"ops/runs/2026-07-18-UNI-012.md","url":"https://github.com/kamoyouhei/mathematics/pull/13","purposeJa":"UNI-012積み重ね型ドラフトプルリクエストの追跡先","sourceIds":[]},
+    {"path":"ops/runs/2026-07-18-UNI-013.md","url":"https://github.com/kamoyouhei/mathematics/pull/13","purposeJa":"UNI-013積み重ね型ドラフトプルリクエストの基点","sourceIds":[]},
     {"path":"SOURCES.md","url":"https://doi.org/10.1201/9780429493638","purposeJa":"Atiyah--Macdonald『Introduction to Commutative Algebra』再刊版DOI","sourceIds":["SRC-ATIYAH-MACDONALD-1969-ICA"]},
     {"path":"SOURCES.md","url":"https://www.routledge.com/Introduction-To-Commutative-Algebra/Atiyah-MacDonald/p/book/9780367091286","purposeJa":"Atiyah--Macdonald『Introduction to Commutative Algebra』出版社公式ページ","sourceIds":["SRC-ATIYAH-MACDONALD-1969-ICA"]},
     {"path":"SOURCES.md","url":"https://doi.org/10.1017/CBO9781139171762","purposeJa":"Matsumura『Commutative Ring Theory』DOI","sourceIds":["SRC-MATSUMURA-1987-CRT"]},
@@ -2737,7 +2854,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "136fbbbe382e67d6601f3e088de25140c684acea",
+    "BACKLOG.md": "fef2699a22438316e4223fc07a26311c1dce478b",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -2761,20 +2878,21 @@
     "book/13-構造と空間.md": "6596cacd87d1e6c5ff011a636dbc3f6726c7b8d9",
     "book/14-実数と一変数解析.md": "2694a6ee06bd865afb5e2d80e77a76a0187b4b3b",
     "book/15-線形写像と線形代数.md": "53eeed4504ffc771b450e6a52be286b00cd50c12",
-    "book/16-群・環・体・加群.md": "0dee0d08366f5542a1b94175819bd3826c1a5bff",
+    "book/16-群・環・体・加群.md": "6fd76e3b75e7416f45968c8fa92b496ad8e217f3",
     "book/17-距離・位相・多様体.md": "57c7b74f5ad0b6a6ab13daa06f0fd2404d503186",
     "book/18-多変数・複素・関数解析.md": "a72e73fe34af9d892ab5cdf6c7868f34d6310bb8",
     "book/19-測度・確率・統計推測.md": "e47e9a391524acb0938251c8c1365618ae8f9577",
     "book/20-微分方程式・力学系・数値解析.md": "482438c3de3a5f4f377654dbfc18f463b2e5fafd",
-    "book/21-整数論・組合せ論・グラフ理論.md": "77ea62ec74e8d2ef94c927c2d852e710aac99a9f",
-    "book/22-微分幾何・代数的位相・代数幾何.md": "ed0182a359dff6ff338d75697cba66a697be1f1e",
+    "book/21-整数論・組合せ論・グラフ理論.md": "f8c5d42db98c8071207fa70cfc70adcedd38df9a",
+    "book/22-微分幾何・代数的位相・代数幾何.md": "1879491f4f7118f35bb593552c836903432b23d1",
     "book/23-論理・集合論・圏論・計算理論.md": "56d9cdcb605ec0d136e32eb2fbea764da3ac2dae",
-    "book/24-有限群と表現論.md": "7a7c5d9e1d3a6f5679d123494ceef0b9d360ddd5",
-    "book/25-可換代数とホモロジー代数.md": "f7f34b310cf6912b3ad14649a98b68fc5755c937",
-    "book/90-大学数学への地図.md": "b29d6424998a74e815c92ab838418ee89d1a300b",
-    "book/91-現代数学の分野地図.md": "fcfd58f3cb516d0e8d27b91594e86dc9edb3a0f3",
+    "book/24-有限群と表現論.md": "9f08d2056409f9b417e18971065ed8c8ea65f44c",
+    "book/25-可換代数とホモロジー代数.md": "cbfe6fe9d30efec65bb25e8279b7009b70181d97",
+    "book/26-体とGalois理論.md": "6baa37940845e5320b694231c71a96f05237362d",
+    "book/90-大学数学への地図.md": "2fa31d68f466dcae0ee325944e32b18cd67eb663",
+    "book/91-現代数学の分野地図.md": "dc6c3500709217352974fc56ac378a303d61dc53",
     "book/92-研究最前線の読み方.md": "3e7cebc85fb544f90e6b3754c8aa98ca8c086ee6",
-    "book/SUMMARY.md": "936d57226ae957b8328ce9985778faac06dacd25",
+    "book/SUMMARY.md": "afea9d36f469d8d2673389170ee8727c260b292b",
     "book/assets/elem11-inverse-proportion.svg": "2bb433c02638b87e2aebbd601804a194e7daf9a4",
     "book/assets/elem11-temperature-line.svg": "5bd80e502a6a44333b6b8f730f1dca10b2b04385",
     "book/assets/sec002-function-families.svg": "74b4f44a770392839eed2046714831035a2b3275",
@@ -2825,10 +2943,12 @@
     "book/assets/uni011-linearization.svg": "edcfac273908915d350fb00bd542e4197c7a8b15",
     "book/assets/uni012-derived-defect.svg": "6a5c7893483d9b7dddc32067618ba6df53f7ab06",
     "book/assets/uni012-local-global.svg": "edeca6ccb386942385209513effab88c7b2c8a70",
-    "book/概念の地図.md": "8d7021c6d8650d72cfa6d94d3f6df905bf44ef25",
-    "book/記号と用語.md": "e578104fd5a8fd3b42eb174bc712118be800bd07",
+    "book/assets/uni013-galois-correspondence.svg": "ed81ef9ee4171f8318d8c7e295be175c39cdae77",
+    "book/assets/uni013-separability-normality.svg": "6957f32536a44232b33e0da4d17d1fd4fddd6a1e",
+    "book/概念の地図.md": "eb4716c05bb0e780de38ec0107ffceacdc26d404",
+    "book/記号と用語.md": "f1f2db0ccb6c64c960c28cfd78227257bf2df406",
     "CONTRIBUTING.md": "d6981efc9cc9afc63d7ffcca2c51dbcdaebd5a26",
-    "COVERAGE.md": "7a7b416318b5c73365a823325d2fc4c3fa3c7f67",
+    "COVERAGE.md": "abc7531747742e82032a3f8c8ed8374e098e097b",
     "examples/uni006-bernoulli.ps1": "b1986868eeef6e2816998ce9f54f3b180c1677e6",
     "examples/uni007-ode-methods.ps1": "ca5b57024eeca9b5e883ef2d950b68b7a52a55b3",
     "examples/uni008-discrete-structures.ps1": "9aaaf4fbd18e1323248189ac404c50afe4961db7",
@@ -2836,10 +2956,11 @@
     "examples/uni010-foundations.ps1": "685c46d7b70fa2a4a79628992ab42db8c8e00c0a",
     "examples/uni011-finite-groups.ps1": "91a8805455fd724be04ce468a4a92b3bc81ac094",
     "examples/uni012-commutative-homological.ps1": "36fcd9559d9ac87900a41969d4b6334291e32ddf",
+    "examples/uni013-field-galois.ps1": "99893d4d0aaf833510924e1c2e975ac6f4820d59",
     "LICENSE.md": "e07a7a6f8641be30614b72f3bbfb3d662e337e32",
-    "metadata/coverage.json": "2d6a735379a8927c8ba80aed3eaf8caf11b20a75",
-    "metadata/dependencies.json": "3ebf2b5b4ecac9eef45a1e2cd48415ee16cb0766",
-    "metadata/notation.json": "0b98f5e1f093483ecfb9136be38dbddf236d37ba",
+    "metadata/coverage.json": "588853cf5e60ce49171d9f36587e8128881a220e",
+    "metadata/dependencies.json": "ae49825209f89f9f1d018a7194bb8bdb773e3d9d",
+    "metadata/notation.json": "6e025355cc8363c70b788720316d30357bc38b17",
     "ops/DAILY_TASK.md": "a40a5e527def4d7b781c40c44a3c558dd8efa730",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
@@ -2867,15 +2988,16 @@
     "ops/runs/2026-07-18-UNI-010.md": "fbb941a65de0df9169390e77c658a8773bdf8050",
     "ops/runs/2026-07-18-UNI-011.md": "fde34ea480d4ddf66b48daead7d4acf859792375",
     "ops/runs/2026-07-18-UNI-012.md": "26e204a1488e00c51dadde19165e29182f6d0a7d",
+    "ops/runs/2026-07-18-UNI-013.md": "b1876b8326d3a0ac17eb450a1c4b9c6334a81f0e",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
-    "README.md": "1709031c0dc67121706287ad0bb3eb6816ee1162",
-    "ROADMAP.md": "29c31ec2d330aa6c1c34efea1048f93a3a2c2f0d",
+    "README.md": "523469fb2535ec3f3746854c37536e9957c28dc9",
+    "ROADMAP.md": "1b6a5a3f0ebe0bad720ba9c300e6acdf5aae1a8b",
     "scripts/validate.ps1": "225af356cc6fc137d16a07486d2332f68f1ff87d",
     "scripts/validate_coverage.ps1": "5faa0fa05a959e505e0cb960fc402ae8bdb13999",
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
     "scripts/validate_notation.ps1": "cab6b70f6cd2d6607c6644e3f3ebcd6e3f98b617",
     "scripts/validate_rights.ps1": "36c727d6377ca6f84aa00fed33a94ff729f8f8b7",
-    "SOURCES.md": "c6df781a2ee983b1817844d74425a363a4026e02"
+    "SOURCES.md": "36f5f24fe18c84a6dcc65b8364dfb23a0568fba3"
   },
   "unresolvedCandidates": []
 }

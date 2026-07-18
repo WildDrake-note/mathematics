@@ -380,9 +380,9 @@ DOI・恒久識別子:
 - 確認日: 2026-07-18
 - 査読・訂正・撤回状態: 学術誌の査読論文ではない。著者公式ページで2025年版とPDF・HTMLへの導線を確認し、版日はPDF標題紙で確認した。
 - 利用条件: PDF p.iiはCopyright © 1997--2025 Thomas W. Judson, Robert A. Beezerとし、[GNU Free Documentation License 1.2](https://www.gnu.org/licenses/old-licenses/fdl-1.2.html)またはそれ以降、Invariant Sectionsなし、Front-Cover Textsなし、Back-Cover Textsなしと明記する。MIT Licenseだけで配布する本書には同資料の表現を組み込まず、数学的事実の参照・照合だけに使用する。
-- 使用箇所: `book/16-群・環・体・加群.md`、`book/24-有限群と表現論.md`、`ops/runs/2026-07-18-UNI-003.md`、`ops/runs/2026-07-18-UNI-011.md`
-- 確認した主張・箇所: Ch.3 §§3.1--3.3（pp.39--50）の群、Ch.6 §§6.1--6.3（pp.110--114）の剰余類とLagrangeの定理、Ch.9 §§9.1--9.2（pp.166--173）の同型と直積、Ch.10 §10.1（pp.183--185）の正規部分群と剰余群、Ch.11 §§11.1--11.2（pp.196--201）の準同型と同型定理、Ch.13 §13.1（pp.227--231）の有限アーベル群の構造、Ch.14 §§14.1--14.3（pp.239--249）の群作用・類等式・Burnsideの補題、Ch.15 §§15.1--15.2（pp.259--265）のSylowの定理と有限群への応用、Ch.16 §§16.1--16.4（pp.276--286）の環・整域・体・環準同型・イデアル、Ch.17 §§17.1--17.3（pp.305--316）の多項式環、Ch.18 §§18.1--18.2（pp.327--337）の分数体と一意分解、Ch.21 §§21.1--21.3（pp.381--396）の体拡大・分解体、Ch.22 §22.1（pp.408--412）の有限体を確認した。必要に応じてCh.23 §§23.1--23.3（pp.427--441）のGalois理論も参照するが、加群論の主資料にはしない。
-- 確認者メモ: 第24章では有限群の位数・剰余類・群作用・有限アーベル群・Sylowの定理の独立照合に用いる。自由群・群表示・語の問題は本資料の利用範囲に含めず、Milne、Rotman、GAPを参照する。文章、証明表現、章構成、例題、演習、図、表、解答、TeX、コードを複製、翻訳または改変利用せず、本文、証明、例、反例、問題は独立に構成する。
+- 使用箇所: `book/16-群・環・体・加群.md`、`book/24-有限群と表現論.md`、`book/26-体とGalois理論.md`、`ops/runs/2026-07-18-UNI-003.md`、`ops/runs/2026-07-18-UNI-011.md`、`ops/runs/2026-07-18-UNI-013.md`
+- 確認した主張・箇所: Ch.3 §§3.1--3.3（pp.39--50）の群、Ch.6 §§6.1--6.3（pp.110--114）の剰余類とLagrangeの定理、Ch.9 §§9.1--9.2（pp.166--173）の同型と直積、Ch.10 §10.1（pp.183--185）の正規部分群と剰余群、Ch.11 §§11.1--11.2（pp.196--201）の準同型と同型定理、Ch.13 §13.1（pp.227--231）の有限アーベル群の構造、Ch.14 §§14.1--14.3（pp.239--249）の群作用・類等式・Burnsideの補題、Ch.15 §§15.1--15.2（pp.259--265）のSylowの定理と有限群への応用、Ch.16 §§16.1--16.4（pp.276--286）の環・整域・体・環準同型・イデアル、Ch.17 §§17.1--17.3（pp.305--316）の多項式環、Ch.18 §§18.1--18.2（pp.327--337）の分数体と一意分解を確認した。体論についてはCh.21 §§21.1--21.3（pp.381--396）の体拡大・代数閉包・分解体、Ch.22 §22.1（pp.408--412）の有限体の構造と位数 $p^n$ の有限体の存在および同型を除く一意性、Ch.23 §§23.1--23.3（pp.427--441）の体自己同型・分離性・有限Galois対応・根号による可解性と具体的な非可解五次式を確認した。
+- 確認者メモ: 第24章では有限群の位数・剰余類・群作用・有限アーベル群・Sylowの定理の独立照合に用いる。第26章では学部水準の独立照合に限る。Ch.23 Theorem 23.3.4がこの版で証明するのは「根号で可解ならGalois群は可解群」という向きであり、逆向きは別文献へ委ねられているため、同値の単独根拠にはしない。また、同章は具体的な非可解五次式を扱うが、一般次数 $n$ の多項式のGalois群や一般五次方程式の主資料にはしない。純非分離拡大、完全体、超越基底、Kummer理論はMilneとStacks Projectで照合する。自由群・群表示・語の問題は本資料の利用範囲に含めず、Milne、Rotman、GAPを参照する。文章、証明表現、章構成、例題、演習、図、表、解答、TeX、コードを複製、翻訳または改変利用せず、本文、証明、例、反例、問題は独立に構成する。
 
 #### SRC-SHARIFI-ND-ABSTRACT-ALGEBRA
 
@@ -409,12 +409,13 @@ DOI・恒久識別子:
 - 公式ページ: https://www.jmilne.org/math/CourseNotes/ft.html
 - 公式講義ノートPDF: https://jmilne.org/math/CourseNotes/FT.pdf
 - 公式書籍PDF: https://www.jmilne.org/math/Books/FT0.pdf
+- 著者公式訂正一覧: https://www.jmilne.org/math/CourseNotes/errata.html
 - 確認日: 2026-07-18
-- 査読・訂正・撤回状態: 学術誌の査読論文ではない。著者公式ページで版、刊行情報、PDFへの導線を確認した。
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。著者公式ページで版、刊行情報、PDFへの導線を確認し、著者公式訂正一覧を照合した。確認時点では、§1.9末尾の対応を「零でない素イデアル」とする訂正と、Ch.3「Galois group of a polynomial」で $\deg(f)!$ が階乗を表し $f$ を分離多項式と仮定する旨の訂正が掲載されている。撤回表示は確認されない。
 - 利用条件: 講義ノートv5.10はCopyright © 1996--2022 J. S. Milne、2022年書籍PDFはCopyright © 2022 J. S. Milne。[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) と公式ページおよびPDFに明記される。非営利・表示・継承条件をMIT Licenseだけの本書へ持ち込まないため、数学的事実の参照・照合だけに使用する。
-- 使用箇所: `book/16-群・環・体・加群.md`、`ops/runs/2026-07-18-UNI-003.md`
-- 確認した主張・箇所: ページ付けが安定した公式書籍PDF（FT0.pdf）で、Ch.1（pp.1--26）の環・体（pp.1--3）、体拡大（p.10以降）、生成部分環・生成部分体（pp.12--13）、拡大体の構成（p.13）、代数的元・超越的元（pp.16--19）、代数閉包（p.24）を確認した。Ch.2（pp.29--38）の単拡大からの準同型、分解体、埋め込み、多重根、分離性、完全体、および必要に応じてCh.3（pp.41--56）の自己同型群、分離・正規・Galois拡大、基本定理（p.47以降）を照合した。
-- 確認者メモ: UNI-003では主にCh.1 pp.10--25とCh.2 pp.29--38で体拡大の定義と仮定を検証する。文章、証明表現、図、表、例題、演習、解答、TeXを複製、翻訳または改変利用せず、説明、証明、例、問題を独立に作成する。
+- 使用箇所: `book/16-群・環・体・加群.md`、`book/26-体とGalois理論.md`、`ops/runs/2026-07-18-UNI-003.md`、`ops/runs/2026-07-18-UNI-013.md`
+- 確認した主張・箇所: ページ付けが安定した公式書籍PDF（FT0.pdf）で、Ch.1（pp.1--26）、特に体拡大、生成部分体、代数的・超越的元、代数閉包（pp.10--25）を確認した。Ch.2（pp.29--38）の単拡大からの準同型、埋め込み、分解体、多重根、分離性、完全体、Ch.3（pp.41--56）の自己同型群、分離・正規・Galois拡大と有限Galois理論の基本定理、Ch.4（pp.57--74）の多項式の判別式、置換群としてのGalois群の計算、有限体とFrobenius、終結式、Ch.5（pp.77--110）の原始元、円分拡大・巡回拡大、Kummer理論（pp.94--98）、根号による可解性（p.98以降）、一般次数 $n$ の多項式（p.103以降）、ノルム・トレース・判別式（p.105以降）、Ch.9（pp.147--159）の代数的独立性と超越基底を確認した。
+- 確認者メモ: UNI-003では主にCh.1 pp.10--25とCh.2 pp.29--38で体拡大の定義と仮定を検証する。UNI-013ではCh.2--5とCh.9を主に用い、有限体の存在・一意性とFrobenius、根号による可解性の同値、一般五次方程式、二種類の判別式を他資料と独立照合する。MilneはCh.3で「Galois拡大」を有限・正規・分離な拡大として定義し、Ch.7で無限次の代数的Galois拡大へ進むため、有限版の基本定理では本文も「有限Galois拡大」と明記する。Kummer理論では標数が $n$ を割らず基礎体が1の原始 $n$ 乗根を含む等の仮定を落とさない。文章、証明表現、図、表、例題、演習、解答、TeXを複製、翻訳または改変利用せず、説明、証明、例、問題を独立に作成する。
 
 #### SRC-STACKS-2026-ALGEBRA-FIELDS
 
@@ -436,6 +437,26 @@ DOI・恒久識別子:
 - 使用箇所: `book/16-群・環・体・加群.md`、`ops/runs/2026-07-18-UNI-003.md`
 - 確認した主張・箇所: Commutative Algebraのtag `00AO`、Basic notions §10.3のtag `00AR`で可換単位環、イデアル、加群等の規約を、Fieldsのtag `09FA`とFinite extensions §9.7のtag `09G2`で体拡大・有限拡大の定義と基本命題を確認した。PDFページは更新で変わり得るため、本文からは恒久タグを優先して参照する。
 - 確認者メモ: Stacks Projectでは「環」を可換単位環、「加群」を単位的加群とするため、非可換環・非単位環の主張の単独根拠にはしない。文章、証明、章構成、図、表、例、演習、TeXを複製、翻訳または改変利用せず、Judson、Sharifi、Milneとの独立照合に限る。
+
+#### SRC-STACKS-ED88FF78-2026-FIELDS-UNI013
+
+- 種別: 専門家が維持するオンライン数学リファレンス・Fields章の章別公式ソース
+- 書誌情報: The Stacks Project Authors, *The Stacks Project*, Chapter “Fields”
+- 版・更新日: version `ed88ff78`、compiled 2026-07-14。ウェブ本文は継続更新されるため、版ハッシュ、コンパイル日、恒久タグを固定する。
+- DOI・恒久識別子: DOIではなく節ごとの恒久タグを使用する。Fields章tag `09FA`、Field extensions tag `09FT`、Finite extensions tag `09G2`、Algebraic extensions tag `09GB`、Separable algebraic extensions tag `09GZ`、Purely inseparable extensions tag `09HD`、Perfect fields tag `05DU`、Normal extensions tag `09HL`、Splitting fields tag `09HT`、Finite fields tag `09HY`、Galois theory tag `09DU`、Kummer extensions tag `09I6`、Transcendence tag `030D`、Discriminant of a finite extension tag `0BIM`。
+- 公式ページ: https://stacks.math.columbia.edu/
+- 公式About: https://stacks.math.columbia.edu/about
+- 版確認用Fields公式PDF: https://stacks.math.columbia.edu/download/fields.pdf
+- 恒久タグの説明: https://stacks.math.columbia.edu/tags
+- 確認した恒久タグ: https://stacks.math.columbia.edu/tag/09FA 、https://stacks.math.columbia.edu/tag/09FT 、https://stacks.math.columbia.edu/tag/09G2 、https://stacks.math.columbia.edu/tag/09GB 、https://stacks.math.columbia.edu/tag/09GZ 、https://stacks.math.columbia.edu/tag/09HD 、https://stacks.math.columbia.edu/tag/05DU 、https://stacks.math.columbia.edu/tag/09HL 、https://stacks.math.columbia.edu/tag/09HT 、https://stacks.math.columbia.edu/tag/09HY 、https://stacks.math.columbia.edu/tag/09DU 、https://stacks.math.columbia.edu/tag/09I6 、https://stacks.math.columbia.edu/tag/030D 、https://stacks.math.columbia.edu/tag/0BIM
+- 権利表示を含む公式Introduction PDF: https://stacks.math.columbia.edu/download/introduction.pdf
+- 公式ソースと利用条件: https://github.com/stacks/stacks-project/blob/master/COPYING
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 査読論文ではなく、保守者と共同執筆者が継続更新する研究者向けリファレンスである。公式ページ、About、Fields PDF、恒久タグ、版 `ed88ff78` とコンパイル日を確認した。恒久タグは内容の移動後も識別子として残り、誤った項目を削除する場合も理由が記録される。Kummer extensionsのtag `09I6` では2025-12-17に誤った補題が報告され、2026-01-27に修正されており、この2026-07-14 snapshotは修正後である。確認対象タグに撤回表示はない。
+- 利用条件: Copyright © 2005--2025 Johan de Jong。[GNU Free Documentation License 1.2](https://www.gnu.org/licenses/old-licenses/fdl-1.2.html)またはそれ以降、Invariant Sectionsなし、Front-Cover Textsなし、Back-Cover Textsなしと公式Introduction PDFおよび公式ソースに明記される。MIT Licenseだけの本書へ互換性を未確認の表現を組み込まず、恒久タグを用いた数学的事実・定義・仮定の独立照合だけに使用する。文章、証明表現、章構成、例、演習、解答、図、表、TeX、ソースコードを複製、翻訳または改変利用しない。
+- 使用箇所: `book/26-体とGalois理論.md`、`ops/runs/2026-07-18-UNI-013.md`
+- 確認した主張・箇所: tag `09FT`、`09G2`、`09GB`で体拡大・有限拡大・代数拡大、tag `09GZ`で分離性と埋め込み数、tag `09HD`で純非分離拡大、tag `05DU`で完全体、tag `09HL`と`09HT`で正規拡大と分解体、tag `09HY`で有限体、tag `09DU`でGalois拡大と有限Galois対応、tag `09I6`でKummer拡大、tag `030D`で代数的独立性と超越基底、tag `0BIM`でトレース対による有限拡大の判別式を確認した。
+- 確認者メモ: Stacks Projectのtag `09DU`はGalois拡大を代数的・分離・正規な拡大と定義して有限性を定義に含めず、基本定理の有限版では有限性を明示するため、Milneとの規約差を本文で区別する。tag `09HY`は有限体の乗法群などの照合に用いるが、位数 $p^n$ の有限体の存在・一意性とFrobeniusの主資料はMilneとJudsonとする。tag `09I6`を用いる際は標数が $n$ を割らず、基礎体が1の原始 $n$ 乗根を含む等の仮定を明示する。tag `0BIM`はトレース対による体拡大の判別式を扱うため、多項式の判別式とは定義を分け、両者の関係を仮定付きで述べる。根号による可解性や一般五次方程式はこの資料の確認範囲外とし、Milneで照合する。同じsnapshotを扱う既存のStacks資料IDとは、UNI-013で確認した恒久タグ集合と使用箇所を独立監査できるよう別レコードにする。
 
 ### 大学可換代数・ホモロジー代数
 

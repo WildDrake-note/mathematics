@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" lang="ja" xml:lang="ja" aria-labelledby="uni013-separability-normality-title uni013-separability-normality-desc">
+  <title id="uni013-separability-normality-title">三次多項式の一つの根から分解体とGalois群へ</title>
+  <desc id="uni013-separability-normality-desc">有理数体上のx三乗マイナス2について、実三乗根アルファだけを加えた三次拡大は三つの根を含まず正規でない。1の原始3乗根ゼータをさらに加えると六次の分解体になり、三つの根アルファ、ゼータアルファ、ゼータ二乗アルファをすべて含む。アルファを巡回させる自己同型rと複素共役sは三次対称群を生成する。</desc>
+  <defs>
+    <marker id="uni013-separability-normality-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#315a7d"/>
+    </marker>
+    <style>
+      .base { fill: #f7fbff; stroke: #315a7d; stroke-width: 2.8; }
+      .partial { fill: #fff6df; stroke: #a86700; stroke-width: 2.8; }
+      .split { fill: #edf8ef; stroke: #337a46; stroke-width: 2.8; }
+      .group { fill: #f4f1fa; stroke: #6b4c8f; stroke-width: 2.8; }
+      .heading { font-family: sans-serif; font-size: 25px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .label { font-family: sans-serif; font-size: 20px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .formula { font-family: sans-serif; font-size: 19px; fill: #16324a; text-anchor: middle; }
+      .small { font-family: sans-serif; font-size: 15px; fill: #31485a; text-anchor: middle; }
+      .warning { font-family: sans-serif; font-size: 15px; font-weight: 700; fill: #874d00; text-anchor: middle; }
+      .edge { fill: none; stroke: #315a7d; stroke-width: 2.6; marker-end: url(#uni013-separability-normality-arrow); }
+      .dashed { fill: none; stroke: #6b4c8f; stroke-width: 2.2; stroke-dasharray: 8 6; marker-end: url(#uni013-separability-normality-arrow); }
+    </style>
+  </defs>
+
+  <text x="600" y="38" class="heading">一つの根を加えるだけでは、根の対称性が全部見えるとは限らない</text>
+
+  <rect x="48" y="82" width="278" height="172" rx="18" class="base"/>
+  <text x="187" y="120" class="label">出発点</text>
+  <text x="187" y="158" class="formula">K = ℚ</text>
+  <text x="187" y="194" class="formula">f(x) = x³ − 2</text>
+  <text x="187" y="226" class="small">既約、標数0なので分離的</text>
+
+  <rect x="461" y="82" width="278" height="172" rx="18" class="partial"/>
+  <text x="600" y="120" class="label">一つの根を加える</text>
+  <text x="600" y="158" class="formula">α = ∛2</text>
+  <text x="600" y="194" class="formula">ℚ(α) / ℚ　次数3</text>
+  <text x="600" y="226" class="warning">ζα と ζ²α を含まず、正規でない</text>
+
+  <rect x="874" y="82" width="278" height="172" rx="18" class="split"/>
+  <text x="1013" y="120" class="label">すべての根を加える</text>
+  <text x="1013" y="158" class="formula">L = ℚ(α, ζ)</text>
+  <text x="1013" y="194" class="formula">[L : ℚ] = 6</text>
+  <text x="1013" y="226" class="small">分離的な分解体なのでGalois</text>
+
+  <path d="M326 168 H456" class="edge"/>
+  <text x="391" y="151" class="small">α を添加</text>
+  <path d="M739 168 H869" class="edge"/>
+  <text x="804" y="151" class="small">ζ を添加</text>
+
+  <rect x="82" y="310" width="1036" height="146" rx="19" class="split"/>
+  <text x="600" y="350" class="label">L にある三つの根</text>
+  <text x="600" y="396" class="formula">α　　　　ζα　　　　ζ²α　　　　ただし ζ³ = 1, ζ ≠ 1</text>
+  <text x="600" y="430" class="small">L を固定したまま根だけを任意に置換できるわけではなく、加法と乗法を保つ置換だけが体自己同型になる</text>
+
+  <rect x="82" y="506" width="494" height="162" rx="19" class="group"/>
+  <text x="329" y="545" class="label">二つの自己同型</text>
+  <text x="329" y="585" class="formula">r : α ↦ ζα,　ζ ↦ ζ</text>
+  <text x="329" y="620" class="formula">s : α ↦ α,　ζ ↦ ζ²</text>
+  <text x="329" y="649" class="small">s は複素共役</text>
+
+  <rect x="624" y="506" width="494" height="162" rx="19" class="group"/>
+  <text x="871" y="545" class="label">関係式が群を決める</text>
+  <text x="871" y="585" class="formula">r³ = s² = 1,　srs = r⁻¹</text>
+  <text x="871" y="620" class="formula">Gal(L / ℚ) ≅ S₃</text>
+  <text x="871" y="649" class="small">拡大次数6と自己同型の個数6が一致する</text>
+
+  <path d="M576 587 H619" class="dashed"/>
+</svg>
