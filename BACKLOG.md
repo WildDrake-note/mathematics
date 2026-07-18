@@ -400,6 +400,7 @@
   - 実行記録: [2026-07-18 UNI-014](ops/runs/2026-07-18-UNI-014.md)
   - 完了日: 2026-07-18
   - 完了記録: 積の順序・括弧・単位元を分け、非可換環の左右構造、半単純加群、Artin--Wedderburn理論、Jacobson根基、Loewy列、Morita同値から、Lie代数・普遍包絡代数・PBW、Jordan・交代代数、シグネチャ・合同・自由代数・HSP定理までを第27章に統合した。独自演習96問と全96解答、自作SVG図3点、外部依存のないPowerShell検算例を収録し、高度な非可換環論をUNI-039、半単純Lie代数をUNI-040、Jordan・交代代数をUNI-041、高度な普遍代数をUNI-042へ分離した。
+  - 追跡先: https://github.com/kamoyouhei/mathematics/pull/15
 
 - [ ] [P2][R395][UNI-015] 一般位相をネット・積・距離化まで発展させる
   - 状態: ready
