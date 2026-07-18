@@ -80,6 +80,7 @@
         "ops/runs/2026-07-18-UNI-012.md",
         "ops/runs/2026-07-18-UNI-013.md",
         "ops/runs/2026-07-18-UNI-014.md",
+        "ops/runs/2026-07-18-UNI-015.md",
         "README.md",
         "ROADMAP.md",
         "SOURCES.md"
@@ -966,6 +967,48 @@
       "sourceIds": [],
       "provenanceJa": "第27章の独自説明に合わせ、結合積から交換子・対称積へ公理を変える比較、半単純環を単純加群と行列環へ分解する関係、およびシグネチャ・項・合同・自由代数からHSP定理へ進む流れを示す箱、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
       "nextActionJa": "公理の比較、環・加群の分解、HSPの関係、数式、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+    },
+    {
+      "id": "BASE-BOOK-GENERAL-TOPOLOGY-NETS-METRIZATION-UNI015",
+      "paths": [
+        "book/28-一般位相・ネット・距離化.md"
+      ],
+      "materialTypes": ["book-text", "proofs", "examples", "problems", "answers", "tables", "algorithms", "diagrams", "code-fragments"],
+      "rightsClass": "original",
+      "sourceIds": [
+        "SRC-MUNKRES-1999-TOPOLOGY2",
+        "SRC-KELLEY-2017-GT",
+        "SRC-BOURBAKI-1995-GT1-4",
+        "SRC-HERRLICH-2006-AC",
+        "SRC-MORRIS-2024-TOPOLOGY-WITHOUT-TEARS",
+        "SRC-MIT-OCW-2004-18-901"
+      ],
+      "provenanceJa": "有向集合、ネット、部分ネット、フィルター、超フィルター、任意積、Tychonoffの定理、商、局所コンパクト性、一点・Stone--Čechコンパクト化、完全正則性、Urysohn・Tietzeの定理、距離化定理について、大学・著者・出版社の公式資料から数学的事実、定義、定理の仮定、版、用語規約、選択原理の強さだけを独立照合した。数列の限界からネット・フィルター・積・コンパクト化・距離化へ進む説明順、本文、証明、固定例、表、コード断片、独自96問と全96解答を本書用に新規作成した。第三者資料の文章、証明表現、章構成、比喩、図、表、コード、数値例、例題、演習、解答、TeXを複製・翻訳・書換えしていない。",
+      "nextActionJa": "部分ネットの規約、compact・局所compact・分離公理の用語、選択原理、定理の仮定、問題、解答、表、コード断片または参照版を変更するときに出典確認と独自性レビューを同期する。"
+    },
+    {
+      "id": "BASE-EXAMPLE-GENERAL-TOPOLOGY-UNI015",
+      "paths": [
+        "examples/uni015-general-topology.ps1"
+      ],
+      "materialTypes": ["examples", "algorithms", "verification-code"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "三点集合上の位相と分離公理、三点集合上の固有フィルター7個・超フィルター3個、Sierpiński空間のネット・フィルター収束、二因子積の開集合、商の普遍性、有限一点拡大のcompact性を、固定入力と明示した期待値で検算するPowerShellコードとして新規作成した。第三者コード、外部データ、乱数、ネットワーク、ファイル入力、外部パッケージを利用していない。",
+      "nextActionJa": "章内の有限空間、位相、ネット・フィルター、商、固定入力、期待値、CHECKまたはSUMMARY条件を変更するときにコード、実行結果、OIDを同期する。"
+    },
+    {
+      "id": "BASE-BOOK-UNI015-ASSETS",
+      "paths": [
+        "book/assets/uni015-net-filter-convergence.svg",
+        "book/assets/uni015-product-tychonoff.svg",
+        "book/assets/uni015-metrization-compactification.svg"
+      ],
+      "materialTypes": ["svg-diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "第28章の独自説明に合わせ、数列からネット・フィルターへ進む収束の関係、有限座標型の積位相・箱位相・Tychonoffの定理の関係、分離公理・可算性から距離化へ進み局所コンパクト性・完全正則性からコンパクト化へ進む関係を示す箱、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+      "nextActionJa": "収束、積、距離化・コンパクト化の関係、仮定、数式、ラベル、title、descまたは配色を変更するときに本文と同期する。"
     },
     {
       "id": "BASE-BOOK-FIELD-MAP",
@@ -1985,6 +2028,66 @@
       "copiedOrTranslatedExpressionFound": false,
       "findingJa": "Cambridge Philosophical Societyの権利留保された歴史的研究論文として、歴史的出典、当時の用語、定理の射程だけを照合した。現代的な説明、記号、証明、例、表、図、独自96問、全96解答、TeXは本書用に新規作成し、原論文の文章、証明表現、記号配置、章構成を複製・翻訳・書換えしていない。",
       "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-MUNKRES-TOPOLOGY2-UNI015-BOOK-28",
+      "filePath": "book/28-一般位相・ネット・距離化.md",
+      "sourceIds": ["SRC-MUNKRES-1999-TOPOLOGY2"],
+      "comparedLocationJa": "Munkres『Topology』第2版 §§18--19、27--35、37--42と、第28章の任意積、局所コンパクト性、一点コンパクト化、可算・分離公理、Urysohn・Tietze・距離化定理、Tychonoffの定理、Stone--Čechコンパクト化",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Pearsonの権利留保された市販教科書として、数学的事実、定義、定理の仮定、用語規約、MIT公開の正誤情報だけを独立照合した。第28章の説明順、文章、証明表現、固定例、反例、表、図、PowerShellコード、独自96問、全96解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-KELLEY-GT-UNI015-BOOK-28",
+      "filePath": "book/28-一般位相・ネット・距離化.md",
+      "sourceIds": ["SRC-KELLEY-2017-GT"],
+      "comparedLocationJa": "Kelley『General Topology』Ch.2--5（pp.62--173）と、第28章の有向集合、ネット、部分ネット、集積、積・商、埋め込み、距離化、Tychonoffの定理、局所コンパクト性、コンパクト化",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Doverの権利留保された市販教科書として、数学的事実、定義、定理の仮定、歴史的用語法、部分ネット規約だけを独立照合した。文章、定義文、証明表現、章構成、例、反例、問題、演習、解答、図、表、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-BOURBAKI-GT1-4-UNI015-BOOK-28",
+      "filePath": "book/28-一般位相・ネット・距離化.md",
+      "sourceIds": ["SRC-BOURBAKI-1995-GT1-4"],
+      "comparedLocationJa": "Bourbaki『General Topology: Chapters 1--4』Ch. I §§4、6--9と、第28章の積、フィルター・超フィルター、収束・集積、分離公理、compact性、局所compact性、compact空間への埋め込み",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springerの権利留保された市販専門書として、数学的事実、定義、定理の仮定、compactとquasi-compactの規約差だけを独立照合した。第28章の文章、定義文、証明表現、章構成、例、反例、問題、演習、解答、図、表、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-HERRLICH-AC-UNI015-BOOK-28",
+      "filePath": "book/28-一般位相・ネット・距離化.md",
+      "sourceIds": ["SRC-HERRLICH-2006-AC"],
+      "comparedLocationJa": "Herrlich『Axiom of Choice』Ch.2、Ch.4、Theorem 4.70周辺と、第28章のAC、超フィルター補題／Boolean prime ideal theorem、compact Hausdorff空間版と一般compact空間版のTychonoff型命題",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springerの権利留保された市販専門書として、選択原理間の含意・同値関係と定理の仮定だけを独立照合した。関係図、文章、証明表現、章構成、例、反例、問題、演習、解答、表、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-MORRIS-UNI015-BOOK-28",
+      "filePath": "book/28-一般位相・ネット・距離化.md",
+      "sourceIds": ["SRC-MORRIS-2024-TOPOLOGY-WITHOUT-TEARS"],
+      "comparedLocationJa": "Morris『Topology Without Tears』version 2024-08-06 Ch.4、6--7、§§10.2--10.4、Appendix 6と、第28章の分離公理、ネット・フィルター、compact性、Tychonoff・Urysohn・Tietzeの定理、Stone--Čechコンパクト化",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "著者公式公開だが権利留保された資料として、数学的事実、定義、定理の仮定、分離公理の規約だけを独立照合した。第28章の文章、定義文、証明表現、章構成、例、反例、問題、演習、解答、図、表、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-MIT-OCW-TOPOLOGY-UNI015-BOOK-28",
+      "filePath": "book/28-一般位相・ネット・距離化.md",
+      "sourceIds": ["SRC-MIT-OCW-2004-18-901"],
+      "comparedLocationJa": "MIT OpenCourseWare 18.901 Fall 2004の読書対応表Weeks 5--13、Notes F、Notes Hと、第28章の積・商・compact性・局所compact性・可算・分離公理・距離化・Tietze・Tychonoff・Stone--Čechコンパクト化",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "MIT OpenCourseWareのCC BY-NC-SA 4.0公開資料として、講義範囲、数学的事実、定理の仮定、選択公理の使用箇所だけを独立照合した。非営利・継承条件を本書のMIT License対象部分へ持ち込まず、補助ノートの文章、証明表現、反例の表現、図、例、問題、演習、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
     }
   ],
   "problemSetReview": {
@@ -2024,11 +2127,12 @@
       "book/25-可換代数とホモロジー代数.md",
       "book/26-体とGalois理論.md",
       "book/27-結合・非結合・普遍代数.md",
+      "book/28-一般位相・ネット・距離化.md",
       "book/90-大学数学への地図.md",
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答、第21章の独自96問と全96解答、第22章の独自96問と全96解答、第23章の独自96問と全96解答、第24章の独自96問と全96解答、第25章の独自96問と全96解答、第26章の独自96問と全96解答、第27章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答、第21章の独自96問と全96解答、第22章の独自96問と全96解答、第23章の独自96問と全96解答、第24章の独自96問と全96解答、第25章の独自96問と全96解答、第26章の独自96問と全96解答、第27章の独自96問と全96解答、第28章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -2150,6 +2254,13 @@
       "rightsClass": "original",
       "disposition": "original-formatting",
       "provenanceJa": "第27章の学習軸を結合環、非結合代数、普遍代数へつなげて短く提示するために新規作成した独自の要旨であり、第三者文章の引用ではない。"
+    },
+    {
+      "path": "book/28-一般位相・ネット・距離化.md",
+      "marker": "近づき方を有向集合へ",
+      "rightsClass": "original",
+      "disposition": "original-formatting",
+      "provenanceJa": "第28章の学習軸を数列からネット・フィルター、任意積、距離化・コンパクト化へつなげて短く提示するために新規作成した独自の要旨であり、第三者文章の引用ではない。"
     }
   ],
   "assetReview": {
@@ -2654,6 +2765,33 @@
         "provenanceJa": "第27章の独自説明に合わせ、シグネチャと生成元から項代数・恒等式による商・自由代数を作り、準同型像H・部分代数S・直積Pによる変種の閉性へ進む流れを示す箱、矢印、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
         "sourceIds": [],
         "nextActionJa": "シグネチャ、項、商、自由性、HSPの関係、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni015-net-filter-convergence.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第28章の独自説明に合わせ、数列の添字を有向集合へ広げてネットを作り、尾部フィルター・近傍フィルターと収束・集積を往復する関係を示す箱、矢印、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "ネット・フィルターの対応、収束・集積、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni015-product-tychonoff.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第28章の独自説明に合わせ、有限座標だけを制限する積位相と全座標を制限できる箱位相を比較し、座標収束とTychonoffの定理へ進む関係を示す箱、矢印、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "積位相・箱位相、座標収束、選択原理、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni015-metrization-compactification.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第28章の独自説明に合わせ、分離公理・可算性・局所有限性から距離化へ進む経路と、局所コンパクト性・完全正則性から一点・Stone--Čechコンパクト化へ進む経路を比較する箱、矢印、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "分離・可算性、距離化・コンパクト化の仮定、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
       }
     ],
     "embeddedDiagrams": [
@@ -2700,7 +2838,7 @@
     {"path":"COVERAGE.md","url":"https://msc2020.org/","purposeJa":"MSC2020公式出典","sourceIds":["SRC-MSC-2020"]},
     {"path":"SOURCES.md","url":"https://arxiv.org/archive/math","purposeJa":"arXiv Mathematics公式索引","sourceIds":["SRC-ARXIV-MATH"]},
     {"path":"SOURCES.md","url":"https://cir.nii.ac.jp/","purposeJa":"CiNii Research公式検索先","sourceIds":["SRC-CINII-RESEARCH"]},
-    {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-nc-sa/4.0/","purposeJa":"MSC2020、Lebl実・複素解析資料、MIT OpenCourseWare（18.706・18.745を含む）、Milne体論・群論資料のライセンス条件","sourceIds":["SRC-MSC-2020","SRC-LEBL-2021-BASIC-ANALYSIS-I","SRC-MIT-OCW-2019-18-335J","SRC-MILNE-2022-FT510","SRC-LEBL-2026-BASIC-ANALYSIS-II","SRC-MIT-OCW-2010-18-02SC","SRC-LEBL-2026-COMPLEX-ANALYSIS","SRC-MIT-OCW-2018-18-04","SRC-MIT-OCW-2021-18-102","SRC-MIT-OCW-2016-18-650","SRC-MILNE-2025-GT401","SRC-MIT-OCW-2023-18-706","SRC-MIT-OCW-2020-18-745"]},
+    {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-nc-sa/4.0/","purposeJa":"MSC2020、Lebl実・複素解析資料、MIT OpenCourseWare各資料、Milne体論・群論資料のライセンス条件","sourceIds":["SRC-MSC-2020","SRC-LEBL-2021-BASIC-ANALYSIS-I","SRC-MIT-OCW-2019-18-335J","SRC-MILNE-2022-FT510","SRC-LEBL-2026-BASIC-ANALYSIS-II","SRC-MIT-OCW-2010-18-02SC","SRC-LEBL-2026-COMPLEX-ANALYSIS","SRC-MIT-OCW-2018-18-04","SRC-MIT-OCW-2021-18-102","SRC-MIT-OCW-2016-18-650","SRC-MILNE-2025-GT401","SRC-MIT-OCW-2023-18-706","SRC-MIT-OCW-2020-18-745","SRC-MIT-OCW-2004-18-901"]},
     {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-nc/4.0/","purposeJa":"Axler線形代数・測度積分資料のライセンス条件","sourceIds":["SRC-AXLER-2026-LADR4E","SRC-AXLER-2020-MIRA"]},
     {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-sa/4.0/","purposeJa":"Lebl実・複素解析資料の選択可能なライセンス条件","sourceIds":["SRC-LEBL-2021-BASIC-ANALYSIS-I","SRC-LEBL-2026-BASIC-ANALYSIS-II","SRC-LEBL-2026-COMPLEX-ANALYSIS"]},
     {"path":"SOURCES.md","url":"https://dlmf.nist.gov/","purposeJa":"NIST DLMF公式ページ","sourceIds":["SRC-NIST-DLMF"]},
@@ -2778,7 +2916,7 @@
     {"path":"SOURCES.md","url":"https://pi.math.cornell.edu/~hatcher/Top/TopNotes.pdf","purposeJa":"Hatcher点集合位相ノート公式PDF","sourceIds":["SRC-HATCHER-2005-POINT-SET-TOPOLOGY"]},
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/","purposeJa":"MIT OCW 18.901位相入門公式コース","sourceIds":["SRC-MIT-OCW-2004-18-901"]},
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/pages/lecture-notes/","purposeJa":"MIT OCW 18.901公式講義資料一覧","sourceIds":["SRC-MIT-OCW-2004-18-901"]},
-    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/pages/readings/","purposeJa":"MIT OCW 18.901公式読書対応表","sourceIds":["SRC-MIT-OCW-2004-18-901"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/pages/readings/","purposeJa":"MIT OCW 18.901公式読書対応表","sourceIds":["SRC-MIT-OCW-2004-18-901","SRC-MUNKRES-1999-TOPOLOGY2"]},
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/0f117279ece6ee58d3b2d59435a84bd7_notes_f.pdf","purposeJa":"MIT OCW 18.901分離公理Notes F","sourceIds":["SRC-MIT-OCW-2004-18-901"]},
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/","purposeJa":"MIT OCW 18.02SC多変数微積分公式コース","sourceIds":["SRC-MIT-OCW-2010-18-02SC"]},
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/","purposeJa":"MIT OCW 18.04複素解析公式コース","sourceIds":["SRC-MIT-OCW-2018-18-04"]},
@@ -2818,7 +2956,7 @@
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/pages/week-2/","purposeJa":"MIT OCW 18.335J Week 2","sourceIds":["SRC-MIT-OCW-2019-18-335J"]},
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/pages/week-3/","purposeJa":"MIT OCW 18.335J Week 3","sourceIds":["SRC-MIT-OCW-2019-18-335J"]},
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/pages/week-4/","purposeJa":"MIT OCW 18.335J Week 4","sourceIds":["SRC-MIT-OCW-2019-18-335J"]},
-    {"path":"SOURCES.md","url":"https://ocw.mit.edu/pages/privacy-and-terms-of-use/","purposeJa":"MIT OpenCourseWare利用条件","sourceIds":["SRC-MIT-OCW-2019-18-335J","SRC-MIT-OCW-2010-18-02SC","SRC-MIT-OCW-2018-18-04","SRC-MIT-OCW-2021-18-102","SRC-MIT-OCW-2016-18-650","SRC-MIT-OCW-2023-18-706","SRC-MIT-OCW-2020-18-745"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/pages/privacy-and-terms-of-use/","purposeJa":"MIT OpenCourseWare利用条件","sourceIds":["SRC-MIT-OCW-2019-18-335J","SRC-MIT-OCW-2010-18-02SC","SRC-MIT-OCW-2018-18-04","SRC-MIT-OCW-2021-18-102","SRC-MIT-OCW-2016-18-650","SRC-MIT-OCW-2023-18-706","SRC-MIT-OCW-2020-18-745","SRC-MIT-OCW-2004-18-901"]},
     {"path":"SOURCES.md","url":"https://www.mat.univie.ac.at/~gerald/ftp/book-ode/ode","purposeJa":"Teschl『Ordinary Differential Equations and Dynamical Systems』著者公式ページ","sourceIds":["SRC-TESCHL-2012-ODEDS"]},
     {"path":"SOURCES.md","url":"https://www.mat.univie.ac.at/~gerald/ftp/book-ode/ode.pdf","purposeJa":"Teschl『Ordinary Differential Equations and Dynamical Systems』著者公式電子版","sourceIds":["SRC-TESCHL-2012-ODEDS"]},
     {"path":"SOURCES.md","url":"https://bookstore.ams.org/gsm-140","purposeJa":"Teschl『Ordinary Differential Equations and Dynamical Systems』AMS公式書誌","sourceIds":["SRC-TESCHL-2012-ODEDS"]},
@@ -3003,6 +3141,19 @@
     {"path":"SOURCES.md","url":"https://www.math.uwaterloo.ca/~snburris/htdocs/UALG/errata.html","purposeJa":"Burris--Sankappanavar『A Course in Universal Algebra』公式訂正一覧","sourceIds":["SRC-BURRIS-SANKAPPANAVAR-2012-CUA"]},
     {"path":"SOURCES.md","url":"https://doi.org/10.1017/S0305004100013463","purposeJa":"Birkhoff “On the Structure of Abstract Algebras” DOI","sourceIds":["SRC-BIRKHOFF-1935-ABSTRACT-ALGEBRAS"]},
     {"path":"SOURCES.md","url":"https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/abs/on-the-structure-of-abstract-algebras/D142B3886A3B7A218D8DF8E6DDA2B5B1","purposeJa":"Birkhoff “On the Structure of Abstract Algebras” Cambridge公式レコード","sourceIds":["SRC-BIRKHOFF-1935-ABSTRACT-ALGEBRAS"]},
+    {"path":"ops/runs/2026-07-18-UNI-015.md","url":"https://github.com/kamoyouhei/mathematics/pull/15","purposeJa":"UNI-015積み重ね型ドラフトプルリクエストの基点","sourceIds":[]},
+    {"path":"SOURCES.md","url":"https://www.pearson.com/en-us/subject-catalog/p/topology-classic-version-/P200000006299","purposeJa":"Munkres『Topology』Classic Version出版社公式ページ","sourceIds":["SRC-MUNKRES-1999-TOPOLOGY2"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/resources/erratafortop-1/","purposeJa":"Munkres『Topology』第2版のMIT OCW掲載正誤表案内","sourceIds":["SRC-MUNKRES-1999-TOPOLOGY2","SRC-MIT-OCW-2004-18-901"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/6b5c389115eec3ad2aeaa75408240c78_erratafortop.pdf","purposeJa":"Munkres『Topology』第2版のMIT OCW掲載正誤表PDF","sourceIds":["SRC-MUNKRES-1999-TOPOLOGY2"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/6c00ffbad53d2ffa38d008116b7307aa_notes_h.pdf","purposeJa":"MIT OCW 18.901選択公理Notes H","sourceIds":["SRC-MIT-OCW-2004-18-901"]},
+    {"path":"SOURCES.md","url":"https://store.doverpublications.com/products/9780486815442","purposeJa":"Kelley『General Topology』Dover版出版社公式ページ","sourceIds":["SRC-KELLEY-2017-GT"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-3-642-61701-0","purposeJa":"Bourbaki『General Topology: Chapters 1--4』DOI","sourceIds":["SRC-BOURBAKI-1995-GT1-4"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-3-642-61701-0","purposeJa":"Bourbaki『General Topology: Chapters 1--4』出版社公式ページ","sourceIds":["SRC-BOURBAKI-1995-GT1-4"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/chapter/10.1007/978-3-642-61701-0_3","purposeJa":"Bourbaki『General Topology: Chapters 1--4』Chapter I公式ページ","sourceIds":["SRC-BOURBAKI-1995-GT1-4"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-3-642-61701-0_3","purposeJa":"Bourbaki『General Topology: Chapters 1--4』Chapter I DOI","sourceIds":["SRC-BOURBAKI-1995-GT1-4"]},
+    {"path":"SOURCES.md","url":"https://bourbaki.fr/Ouvrages.html","purposeJa":"Bourbaki公式書誌","sourceIds":["SRC-BOURBAKI-1995-GT1-4"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/11601562","purposeJa":"Herrlich『Axiom of Choice』DOI","sourceIds":["SRC-HERRLICH-2006-AC"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/11601562","purposeJa":"Herrlich『Axiom of Choice』出版社公式ページ","sourceIds":["SRC-HERRLICH-2006-AC"]},
     {"path":"scripts/validate_rights.ps1","url":"https://\\S+$","purposeJa":"https参照だけを認める検証正規表現のテキスト","sourceIds":[]}
   ],
   "contentVerificationExceptions": {
@@ -3014,7 +3165,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "1a6c1abb1a95348a3ec0803e3bb561e02971dab2",
+    "BACKLOG.md": "655a1e16f1f8d703cb200c0ee374825085f391a3",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -3039,21 +3190,22 @@
     "book/14-実数と一変数解析.md": "2694a6ee06bd865afb5e2d80e77a76a0187b4b3b",
     "book/15-線形写像と線形代数.md": "53eeed4504ffc771b450e6a52be286b00cd50c12",
     "book/16-群・環・体・加群.md": "b7fef67a21a139a68dc3b3337d3a9d69c45c7cda",
-    "book/17-距離・位相・多様体.md": "57c7b74f5ad0b6a6ab13daa06f0fd2404d503186",
-    "book/18-多変数・複素・関数解析.md": "a72e73fe34af9d892ab5cdf6c7868f34d6310bb8",
+    "book/17-距離・位相・多様体.md": "d435d5e5fbb7909d1e2cd499f4f80fe62fbcc392",
+    "book/18-多変数・複素・関数解析.md": "d8378aae7899be40245d06a04127c216ce14b154",
     "book/19-測度・確率・統計推測.md": "e47e9a391524acb0938251c8c1365618ae8f9577",
     "book/20-微分方程式・力学系・数値解析.md": "482438c3de3a5f4f377654dbfc18f463b2e5fafd",
     "book/21-整数論・組合せ論・グラフ理論.md": "f8c5d42db98c8071207fa70cfc70adcedd38df9a",
-    "book/22-微分幾何・代数的位相・代数幾何.md": "f0464a145a360994ad5139d21573ea863b1daa8e",
-    "book/23-論理・集合論・圏論・計算理論.md": "3ad31fc54b1ab009ebbe96b2bca3d52a098ba457",
+    "book/22-微分幾何・代数的位相・代数幾何.md": "00defbf27981ad2df05cae1ddad409205191f166",
+    "book/23-論理・集合論・圏論・計算理論.md": "dc165b22abdeecb3a578ec6f9409f16994a0d03f",
     "book/24-有限群と表現論.md": "4a068829d190d0e773a98c938818c49b455b3b3c",
     "book/25-可換代数とホモロジー代数.md": "09daa824dc7e27f660fd585d4359e69c3a866ce1",
-    "book/26-体とGalois理論.md": "6baa37940845e5320b694231c71a96f05237362d",
+    "book/26-体とGalois理論.md": "7b7098e98bfa38a34d90b670cf72e2831a5cc086",
     "book/27-結合・非結合・普遍代数.md": "c3c818af7eca33262c40f48c2667b17c0a601bd6",
-    "book/90-大学数学への地図.md": "95bef4691b7ad107ff7d03f202f2db5945a58abe",
-    "book/91-現代数学の分野地図.md": "477378424f886ee9756900a1091ebb985bf426e4",
+    "book/28-一般位相・ネット・距離化.md": "9a995f1983b8f18097d9aaa325a996030dd8dace",
+    "book/90-大学数学への地図.md": "18ac4bdd4cf3990b09eaaf5ac7be125a75c482b6",
+    "book/91-現代数学の分野地図.md": "f2dd0b31b2bbead183abb17668672ea32eed9d39",
     "book/92-研究最前線の読み方.md": "3e7cebc85fb544f90e6b3754c8aa98ca8c086ee6",
-    "book/SUMMARY.md": "ef772cf36f3fd066516c20e686a6478b519860c6",
+    "book/SUMMARY.md": "7a44ef7d0f8ca33f951c14e84e5670dc787f83df",
     "book/assets/elem11-inverse-proportion.svg": "2bb433c02638b87e2aebbd601804a194e7daf9a4",
     "book/assets/elem11-temperature-line.svg": "5bd80e502a6a44333b6b8f730f1dca10b2b04385",
     "book/assets/sec002-function-families.svg": "74b4f44a770392839eed2046714831035a2b3275",
@@ -3109,10 +3261,13 @@
     "book/assets/uni014-algebra-axioms.svg": "911afcf8865a2492ee8472d134ad6cc064b3e5b6",
     "book/assets/uni014-artin-wedderburn.svg": "11b61b3b1a7467fea4df7cb6027c53d3ae7b6613",
     "book/assets/uni014-universal-hsp.svg": "a91bb8ae3d0e2165cc53948d48c4e6517f17bd72",
-    "book/概念の地図.md": "208b77db5e5fc933df1eb20afc53881d3f08ab6e",
-    "book/記号と用語.md": "182e6c2088f50211fa4c3b43dcc98bd33ae5de43",
+    "book/assets/uni015-metrization-compactification.svg": "02e8583e80c44a1cf61431c92b33d1d289a750da",
+    "book/assets/uni015-net-filter-convergence.svg": "08bc06c6ec3c4b7d984b3aa33c8db4d514438f0c",
+    "book/assets/uni015-product-tychonoff.svg": "d5638d3912373bc06826e5ad8156ae77b46b846b",
+    "book/概念の地図.md": "3c867443346543802938279d0853b611d4941a56",
+    "book/記号と用語.md": "55f4adf30ce19415f315457eb3623ccefe9c72f9",
     "CONTRIBUTING.md": "d6981efc9cc9afc63d7ffcca2c51dbcdaebd5a26",
-    "COVERAGE.md": "29e551f9f112d23c22de1abaeac3dfcbe03857d8",
+    "COVERAGE.md": "a25294eaf1f618dc5012df8763ca078ad2cd8998",
     "examples/uni006-bernoulli.ps1": "b1986868eeef6e2816998ce9f54f3b180c1677e6",
     "examples/uni007-ode-methods.ps1": "ca5b57024eeca9b5e883ef2d950b68b7a52a55b3",
     "examples/uni008-discrete-structures.ps1": "9aaaf4fbd18e1323248189ac404c50afe4961db7",
@@ -3122,10 +3277,11 @@
     "examples/uni012-commutative-homological.ps1": "36fcd9559d9ac87900a41969d4b6334291e32ddf",
     "examples/uni013-field-galois.ps1": "99893d4d0aaf833510924e1c2e975ac6f4820d59",
     "examples/uni014-algebra-systems.ps1": "0a027f538084816fe85ce546671a9914b7e086c9",
+    "examples/uni015-general-topology.ps1": "111068608d5b7ef5ac84db70194509a04e97e7e3",
     "LICENSE.md": "e07a7a6f8641be30614b72f3bbfb3d662e337e32",
-    "metadata/coverage.json": "77ff3ad0719c4f6d49c92bfa628bc75909a3178c",
-    "metadata/dependencies.json": "6380a78736f5b0eca72660c048e0b0128b83b2b6",
-    "metadata/notation.json": "b18879ae12645adecc6a4ef01eb4690733963d42",
+    "metadata/coverage.json": "3910d7bb99d0a4a1e168c0a14a6a3a05cdf99713",
+    "metadata/dependencies.json": "5293db18125590b2a1cfea895795fc79d148a46a",
+    "metadata/notation.json": "29ed1f443f8339c655c4f32aa33be0a6432fa4b1",
     "ops/DAILY_TASK.md": "a40a5e527def4d7b781c40c44a3c558dd8efa730",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
@@ -3155,15 +3311,16 @@
     "ops/runs/2026-07-18-UNI-012.md": "26e204a1488e00c51dadde19165e29182f6d0a7d",
     "ops/runs/2026-07-18-UNI-013.md": "a4fd48cad428c50b3fa355c59f8b6e0a004e0178",
     "ops/runs/2026-07-18-UNI-014.md": "c3a67e468aa9d8cad072654b101f3070f73ba6a3",
+    "ops/runs/2026-07-18-UNI-015.md": "ed0f6ad51d6fd304617b77f3f29c558c6b1fb2b7",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
-    "README.md": "3b3f7a2df39edcf5e98c39666bcaafe665d57303",
-    "ROADMAP.md": "6b25a1d98ff00161307e915b86770b0f135d954e",
+    "README.md": "c7b6ee30b82cc210049c61842f4c3de44c3e1d16",
+    "ROADMAP.md": "21ead08cb922a22cb45d1a8d6ee6f945134e41ca",
     "scripts/validate.ps1": "225af356cc6fc137d16a07486d2332f68f1ff87d",
     "scripts/validate_coverage.ps1": "5faa0fa05a959e505e0cb960fc402ae8bdb13999",
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
     "scripts/validate_notation.ps1": "cab6b70f6cd2d6607c6644e3f3ebcd6e3f98b617",
     "scripts/validate_rights.ps1": "36c727d6377ca6f84aa00fed33a94ff729f8f8b7",
-    "SOURCES.md": "41daa46dd762bf7c0f83e8a041e55deb6eaaf8b4"
+    "SOURCES.md": "7f3549f38862564fad6f1dfcad1641bdaf3ca90c"
   },
   "unresolvedCandidates": []
 }

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" lang="ja" xml:lang="ja" aria-labelledby="uni015-net-filter-convergence-title uni015-net-filter-convergence-desc">
+  <title id="uni015-net-filter-convergence-title">ネットとフィルターによる位相的収束</title>
+  <desc id="uni015-net-filter-convergence-desc">自然数で添字付ける数列を有向集合で添字付けるネットへ広げる。ネットの尾部集合はフィルターを生成し、ネットまたはフィルターが点xへ収束することは、xの全ての近傍へ最終的に入ることとして表される。閉包はネットで特徴付けられるが、一般の位相空間では数列だけでは不十分である。Hausdorff空間では極限が高々一つになる。</desc>
+  <defs>
+    <marker id="uni015-net-filter-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#345d7e"/>
+    </marker>
+    <marker id="uni015-net-filter-green-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#337a46"/>
+    </marker>
+    <style>
+      .heading { font-family: sans-serif; font-size: 27px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .subheading { font-family: sans-serif; font-size: 19px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .label { font-family: sans-serif; font-size: 17px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .formula { font-family: sans-serif; font-size: 17px; fill: #16324a; text-anchor: middle; }
+      .small { font-family: sans-serif; font-size: 14px; fill: #31485a; text-anchor: middle; }
+      .tiny { font-family: sans-serif; font-size: 12px; fill: #31485a; text-anchor: middle; }
+      .sequence-box { fill: #eef6fb; stroke: #345d7e; stroke-width: 2.5; }
+      .directed-box { fill: #f4f1fa; stroke: #6b4c8f; stroke-width: 2.5; }
+      .tail-box { fill: #fff6df; stroke: #a86700; stroke-width: 2.5; }
+      .filter-box { fill: #edf8ef; stroke: #337a46; stroke-width: 2.5; }
+      .limit-box { fill: #f7f9fb; stroke: #4c6273; stroke-width: 2.5; }
+      .warning-box { fill: #fff0ef; stroke: #a8483e; stroke-width: 2.4; }
+      .edge { fill: none; stroke: #345d7e; stroke-width: 2.5; marker-end: url(#uni015-net-filter-arrow); }
+      .green-edge { fill: none; stroke: #337a46; stroke-width: 2.7; marker-end: url(#uni015-net-filter-green-arrow); }
+      .thin-edge { fill: none; stroke: #6b4c8f; stroke-width: 2; marker-end: url(#uni015-net-filter-arrow); }
+      .node { fill: #ffffff; stroke: #6b4c8f; stroke-width: 2.2; }
+      .point { fill: #345d7e; }
+      .tail-one { fill: #f8d98d; stroke: #a86700; stroke-width: 1.8; }
+      .tail-two { fill: #ffe9b8; stroke: #a86700; stroke-width: 1.8; }
+      .tail-three { fill: #fff5dc; stroke: #a86700; stroke-width: 1.8; }
+    </style>
+  </defs>
+
+  <text x="600" y="40" class="heading">数列をネットへ広げ、尾部をフィルターで読む</text>
+
+  <rect x="48" y="84" width="280" height="150" rx="17" class="sequence-box"/>
+  <text x="188" y="119" class="subheading">数列は特殊なネット</text>
+  <line x1="82" y1="165" x2="292" y2="165" class="edge"/>
+  <circle cx="96" cy="165" r="7" class="point"/>
+  <circle cx="148" cy="165" r="7" class="point"/>
+  <circle cx="200" cy="165" r="7" class="point"/>
+  <circle cx="252" cy="165" r="7" class="point"/>
+  <text x="96" y="194" class="small">0</text>
+  <text x="148" y="194" class="small">1</text>
+  <text x="200" y="194" class="small">2</text>
+  <text x="252" y="194" class="small">…</text>
+  <text x="188" y="219" class="formula">xₙ : ℕ → X</text>
+
+  <rect x="370" y="84" width="350" height="230" rx="17" class="directed-box"/>
+  <text x="545" y="119" class="subheading">有向集合 D で添字付ける</text>
+  <circle cx="432" cy="218" r="19" class="node"/>
+  <circle cx="520" cy="164" r="19" class="node"/>
+  <circle cx="520" cy="270" r="19" class="node"/>
+  <circle cx="628" cy="218" r="19" class="node"/>
+  <text x="432" y="224" class="label">α</text>
+  <text x="520" y="170" class="label">β</text>
+  <text x="520" y="276" class="label">γ</text>
+  <text x="628" y="224" class="label">δ</text>
+  <path d="M452 208 L499 177" class="thin-edge"/>
+  <path d="M452 228 L499 257" class="thin-edge"/>
+  <path d="M540 164 C583 164 600 183 613 202" class="thin-edge"/>
+  <path d="M540 270 C583 270 600 251 613 234" class="thin-edge"/>
+  <text x="545" y="297" class="small">任意の二添字に共通の上界 δ がある</text>
+
+  <rect x="762" y="84" width="390" height="230" rx="17" class="sequence-box"/>
+  <text x="957" y="119" class="subheading">ネットは写像</text>
+  <text x="957" y="157" class="formula">x : D → X　　α ↦ xα</text>
+  <ellipse cx="957" cy="229" rx="145" ry="56" fill="#ffffff" stroke="#345d7e" stroke-width="2"/>
+  <circle cx="875" cy="238" r="7" class="point"/>
+  <circle cx="930" cy="206" r="7" class="point"/>
+  <circle cx="995" cy="251" r="7" class="point"/>
+  <circle cx="1054" cy="217" r="7" class="point"/>
+  <text x="957" y="292" class="small">添字の形は直線でなくてもよい</text>
+
+  <path d="M334 160 L364 160" class="edge"/>
+  <text x="349" y="140" class="tiny">一般化</text>
+  <path d="M726 198 L756 198" class="edge"/>
+
+  <rect x="48" y="372" width="330" height="232" rx="17" class="tail-box"/>
+  <text x="213" y="407" class="subheading">ネットの尾部</text>
+  <rect x="90" y="450" width="246" height="105" rx="52" class="tail-three"/>
+  <rect x="132" y="466" width="190" height="76" rx="38" class="tail-two"/>
+  <rect x="185" y="480" width="120" height="48" rx="24" class="tail-one"/>
+  <text x="213" y="470" class="tiny">Tα = {xβ : β ≽ α}</text>
+  <text x="228" y="498" class="tiny">Tβ</text>
+  <text x="245" y="518" class="tiny">Tγ</text>
+  <text x="213" y="580" class="small">後へ進むほど尾部は細くなる</text>
+
+  <rect x="430" y="372" width="330" height="232" rx="17" class="filter-box"/>
+  <text x="595" y="407" class="subheading">尾部が生成するフィルター</text>
+  <text x="595" y="451" class="formula">𝓕ₓ = {A ⊆ X : Tα ⊆ A</text>
+  <text x="595" y="478" class="formula">となる α がある}</text>
+  <text x="595" y="521" class="small">∅ を含まない</text>
+  <text x="595" y="546" class="small">有限交叉と上方への拡大で閉じる</text>
+  <text x="595" y="580" class="small">順序の細部を「最終的に」に圧縮する</text>
+
+  <rect x="812" y="352" width="340" height="272" rx="17" class="limit-box"/>
+  <text x="982" y="389" class="subheading">近傍による収束</text>
+  <text x="982" y="431" class="formula">xα → x</text>
+  <text x="982" y="461" class="small">x の任意の近傍 U に対し</text>
+  <text x="982" y="487" class="formula">最終的に xα ∈ U</text>
+  <line x1="850" y1="509" x2="1114" y2="509" stroke="#9aaab6" stroke-width="1.5"/>
+  <text x="982" y="543" class="formula">𝓕 → x ⇔ 𝓝(x) ⊆ 𝓕</text>
+  <text x="982" y="574" class="small">近傍フィルターを全て含む</text>
+  <text x="982" y="604" class="small">尾部フィルターなら二つの定義は一致</text>
+
+  <path d="M384 487 L424 487" class="green-edge"/>
+  <text x="404" y="466" class="tiny">生成</text>
+  <path d="M766 487 L806 487" class="green-edge"/>
+  <text x="786" y="466" class="tiny">判定</text>
+
+  <rect x="48" y="656" width="1104" height="72" rx="16" class="warning-box"/>
+  <text x="600" y="684" class="label">一般の位相空間では数列だけで閉包を捉えられない</text>
+  <text x="600" y="711" class="small">x ∈ cl A ⇔ A 内のあるネットが x へ収束　　／　　Hausdorffならネットの極限は高々一つ</text>
+</svg>

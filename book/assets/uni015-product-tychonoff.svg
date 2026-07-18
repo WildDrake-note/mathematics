@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" lang="ja" xml:lang="ja" aria-labelledby="uni015-product-tychonoff-title uni015-product-tychonoff-desc">
+  <title id="uni015-product-tychonoff-title">任意積の積位相、箱位相、Tychonoffの定理</title>
+  <desc id="uni015-product-tychonoff-desc">空間族Xiの直積に対し、積位相の基本近傍は有限個の座標だけを開集合Uiへ制限し、残りの座標をXi全体のままにする。箱位相は全座標を同時に制限するため、無限積では一般に積位相より細かい。Tychonoffの定理は積位相を入れたコンパクト空間の任意積がコンパクトであることを述べる。有限積の証明と任意積で用いる選択原理を区別する。</desc>
+  <defs>
+    <marker id="uni015-product-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#345d7e"/>
+    </marker>
+    <marker id="uni015-product-green-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#337a46"/>
+    </marker>
+    <style>
+      .heading { font-family: sans-serif; font-size: 27px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .subheading { font-family: sans-serif; font-size: 19px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .label { font-family: sans-serif; font-size: 17px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .formula { font-family: sans-serif; font-size: 17px; fill: #16324a; text-anchor: middle; }
+      .small { font-family: sans-serif; font-size: 14px; fill: #31485a; text-anchor: middle; }
+      .tiny { font-family: sans-serif; font-size: 12px; fill: #31485a; text-anchor: middle; }
+      .factor { fill: #eef6fb; stroke: #345d7e; stroke-width: 2.4; }
+      .product { fill: #edf8ef; stroke: #337a46; stroke-width: 2.6; }
+      .box { fill: #f4f1fa; stroke: #6b4c8f; stroke-width: 2.6; }
+      .theorem { fill: #fff6df; stroke: #a86700; stroke-width: 2.7; }
+      .boundary { fill: #fff0ef; stroke: #a8483e; stroke-width: 2.4; }
+      .edge { fill: none; stroke: #345d7e; stroke-width: 2.5; marker-end: url(#uni015-product-arrow); }
+      .green-edge { fill: none; stroke: #337a46; stroke-width: 2.7; marker-end: url(#uni015-product-green-arrow); }
+      .coordinate { fill: #ffffff; stroke: #8ba0af; stroke-width: 1.5; }
+      .restricted { fill: #cfe9d5; stroke: #337a46; stroke-width: 1.8; }
+      .box-restricted { fill: #ded2ee; stroke: #6b4c8f; stroke-width: 1.8; }
+    </style>
+  </defs>
+
+  <text x="600" y="40" class="heading">任意積では「有限個の座標だけを見る」が積位相</text>
+
+  <text x="147" y="91" class="subheading">空間族</text>
+  <rect x="48" y="114" width="198" height="66" rx="14" class="factor"/>
+  <text x="147" y="154" class="formula">X₁</text>
+  <rect x="48" y="196" width="198" height="66" rx="14" class="factor"/>
+  <text x="147" y="236" class="formula">X₂</text>
+  <rect x="48" y="278" width="198" height="66" rx="14" class="factor"/>
+  <text x="147" y="318" class="formula">X₃</text>
+  <text x="147" y="376" class="label">⋮</text>
+  <rect x="48" y="397" width="198" height="66" rx="14" class="factor"/>
+  <text x="147" y="437" class="formula">Xᵢ　(i ∈ I)</text>
+
+  <path d="M254 288 C300 288 302 262 342 262" class="edge"/>
+
+  <rect x="350" y="86" width="800" height="150" rx="18" class="product"/>
+  <text x="750" y="121" class="subheading">直積集合と座標射影</text>
+  <text x="750" y="158" class="formula">X = ∏ᵢ∈I Xᵢ　　πᵢ : X → Xᵢ</text>
+  <text x="750" y="190" class="small">積位相は、全ての πᵢ を連続にする最も粗い位相</text>
+  <text x="750" y="217" class="small">点は一つずつの座標を選んだ族 x = (xᵢ)ᵢ∈I</text>
+
+  <rect x="350" y="274" width="382" height="284" rx="18" class="product"/>
+  <text x="541" y="309" class="subheading">積位相の基本開集合</text>
+  <text x="541" y="341" class="formula">∏ᵢ∈I Uᵢ</text>
+  <g aria-hidden="true">
+    <rect x="397" y="369" width="48" height="76" rx="8" class="coordinate"/>
+    <rect x="456" y="369" width="48" height="76" rx="8" class="restricted"/>
+    <rect x="515" y="369" width="48" height="76" rx="8" class="coordinate"/>
+    <rect x="574" y="369" width="48" height="76" rx="8" class="restricted"/>
+    <rect x="633" y="369" width="48" height="76" rx="8" class="coordinate"/>
+    <text x="421" y="413" class="tiny">X₁</text>
+    <text x="480" y="413" class="tiny">U₂</text>
+    <text x="539" y="413" class="tiny">X₃</text>
+    <text x="598" y="413" class="tiny">U₄</text>
+    <text x="657" y="413" class="tiny">…</text>
+  </g>
+  <text x="541" y="482" class="label">Uᵢ ≠ Xᵢ は有限個だけ</text>
+  <text x="541" y="514" class="small">有限座標の情報をもつ円柱集合</text>
+  <text x="541" y="541" class="small">無限の座標を一度には固定しない</text>
+
+  <rect x="768" y="274" width="382" height="284" rx="18" class="box"/>
+  <text x="959" y="309" class="subheading">箱位相の基本開集合</text>
+  <text x="959" y="341" class="formula">∏ᵢ∈I Uᵢ</text>
+  <g aria-hidden="true">
+    <rect x="815" y="369" width="48" height="76" rx="8" class="box-restricted"/>
+    <rect x="874" y="369" width="48" height="76" rx="8" class="box-restricted"/>
+    <rect x="933" y="369" width="48" height="76" rx="8" class="box-restricted"/>
+    <rect x="992" y="369" width="48" height="76" rx="8" class="box-restricted"/>
+    <rect x="1051" y="369" width="48" height="76" rx="8" class="box-restricted"/>
+    <text x="839" y="413" class="tiny">U₁</text>
+    <text x="898" y="413" class="tiny">U₂</text>
+    <text x="957" y="413" class="tiny">U₃</text>
+    <text x="1016" y="413" class="tiny">U₄</text>
+    <text x="1075" y="413" class="tiny">…</text>
+  </g>
+  <text x="959" y="482" class="label">全座標を同時に制限してよい</text>
+  <text x="959" y="514" class="small">有限積では積位相と一致</text>
+  <text x="959" y="541" class="small">無限積では一般に真に細かい</text>
+
+  <rect x="48" y="596" width="714" height="122" rx="18" class="theorem"/>
+  <text x="405" y="630" class="subheading">Tychonoffの定理</text>
+  <text x="405" y="664" class="formula">各 Xᵢ がコンパクト ⇒ ∏ᵢ∈I Xᵢ もコンパクト</text>
+  <text x="405" y="696" class="small">結論は積位相について述べる。箱位相へ無条件に移してはいけない</text>
+
+  <path d="M541 564 L541 590" class="green-edge"/>
+
+  <rect x="796" y="596" width="356" height="122" rx="18" class="boundary"/>
+  <text x="974" y="629" class="subheading">有限積と任意積を分ける</text>
+  <text x="974" y="661" class="small">有限積：チューブ補題で証明できる</text>
+  <text x="974" y="687" class="small">任意積：使う選択原理と基礎体系を明記</text>
+  <text x="974" y="710" class="tiny">部分基底定理・超フィルターは証明経路であり仮定監査が必要</text>
+</svg>

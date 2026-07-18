@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" lang="ja" xml:lang="ja" aria-labelledby="uni015-metrization-compactification-title uni015-metrization-compactification-desc">
+  <title id="uni015-metrization-compactification-title">距離化定理と二つのコンパクト化の仮定</title>
+  <desc id="uni015-metrization-compactification-desc">左列ではT1かつ正則で第二可算な空間からUrysohn距離化定理により同じ位相を誘導する距離を得る。中央列では局所コンパクトHausdorffで非コンパクトな空間へ無限遠点を一つ加え、元の空間を開かつ稠密に含む一点コンパクト化を得る。右列ではTychonoff空間をStone-Cechコンパクト化へ稠密に埋め込み、コンパクトHausdorff空間への連続写像を一意に延長する。各列の仮定は結論の一部であり、省略できない。</desc>
+  <defs>
+    <marker id="uni015-metrization-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#345d7e"/>
+    </marker>
+    <style>
+      .heading { font-family: sans-serif; font-size: 27px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .subheading { font-family: sans-serif; font-size: 19px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .label { font-family: sans-serif; font-size: 17px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .formula { font-family: sans-serif; font-size: 17px; fill: #16324a; text-anchor: middle; }
+      .small { font-family: sans-serif; font-size: 14px; fill: #31485a; text-anchor: middle; }
+      .tiny { font-family: sans-serif; font-size: 12px; fill: #31485a; text-anchor: middle; }
+      .hypothesis { fill: #eef6fb; stroke: #345d7e; stroke-width: 2.5; }
+      .construction { fill: #f4f1fa; stroke: #6b4c8f; stroke-width: 2.5; }
+      .conclusion { fill: #edf8ef; stroke: #337a46; stroke-width: 2.5; }
+      .boundary { fill: #fff0ef; stroke: #a8483e; stroke-width: 2.5; }
+      .edge { fill: none; stroke: #345d7e; stroke-width: 2.6; marker-end: url(#uni015-metrization-arrow); }
+      .dashed { fill: none; stroke: #6b4c8f; stroke-width: 2.1; stroke-dasharray: 7 5; marker-end: url(#uni015-metrization-arrow); }
+      .space { fill: #d7ecdc; stroke: #337a46; stroke-width: 2; }
+      .infinity { fill: #fff6df; stroke: #a86700; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <text x="600" y="40" class="heading">何を仮定すれば、位相を距離やコンパクト空間へ移せるか</text>
+
+  <text x="215" y="86" class="subheading">距離化</text>
+  <text x="600" y="86" class="subheading">一点コンパクト化</text>
+  <text x="985" y="86" class="subheading">Stone–Čechコンパクト化</text>
+
+  <rect x="42" y="108" width="346" height="142" rx="17" class="hypothesis"/>
+  <text x="215" y="143" class="label">仮定</text>
+  <text x="215" y="177" class="formula">T₁ ＋ 正則</text>
+  <text x="215" y="208" class="formula">＋ 第二可算</text>
+  <text x="215" y="235" class="small">本書の規約では T₃ ＋ 第二可算</text>
+
+  <rect x="427" y="108" width="346" height="142" rx="17" class="hypothesis"/>
+  <text x="600" y="143" class="label">仮定</text>
+  <text x="600" y="177" class="formula">局所コンパクト ＋ Hausdorff</text>
+  <text x="600" y="208" class="formula">＋ 非コンパクト</text>
+  <text x="600" y="235" class="small">非コンパクト性は稠密性に必要</text>
+
+  <rect x="812" y="108" width="346" height="142" rx="17" class="hypothesis"/>
+  <text x="985" y="143" class="label">仮定</text>
+  <text x="985" y="177" class="formula">Tychonoff空間 X</text>
+  <text x="985" y="208" class="small">完全正則 ＋ T₁</text>
+  <text x="985" y="235" class="small">分離公理の流儀を先に固定する</text>
+
+  <path d="M215 256 L215 300" class="edge"/>
+  <path d="M600 256 L600 300" class="edge"/>
+  <path d="M985 256 L985 300" class="edge"/>
+
+  <rect x="42" y="306" width="346" height="156" rx="17" class="construction"/>
+  <text x="215" y="341" class="label">Urysohn距離化定理</text>
+  <text x="215" y="379" class="formula">ある距離 d が存在</text>
+  <text x="215" y="410" class="formula">τd = τ</text>
+  <text x="215" y="443" class="small">位相を保つ距離であり、元からある</text>
+  <text x="215" y="462" class="small">長さや完備性を自動的には保たない</text>
+
+  <rect x="427" y="306" width="346" height="156" rx="17" class="construction"/>
+  <text x="600" y="341" class="label">無限遠点を一つ加える</text>
+  <ellipse cx="575" cy="401" rx="100" ry="43" class="space"/>
+  <circle cx="704" cy="380" r="17" class="infinity"/>
+  <text x="575" y="407" class="formula">X</text>
+  <text x="704" y="386" class="label">∞</text>
+  <text x="600" y="454" class="formula">αX = X ∪ {∞}</text>
+
+  <rect x="812" y="306" width="346" height="156" rx="17" class="construction"/>
+  <text x="985" y="341" class="label">評価写像で稠密に埋め込む</text>
+  <text x="985" y="378" class="formula">e : X → ∏[0,1]</text>
+  <text x="985" y="409" class="small">連続関数が点を分離する</text>
+  <text x="985" y="440" class="formula">βX = cl(e(X))</text>
+
+  <path d="M215 468 L215 512" class="edge"/>
+  <path d="M600 468 L600 512" class="edge"/>
+  <path d="M985 468 L985 512" class="edge"/>
+
+  <rect x="42" y="518" width="346" height="132" rx="17" class="conclusion"/>
+  <text x="215" y="553" class="label">結論：距離化可能</text>
+  <text x="215" y="587" class="formula">開集合系が距離から生じる</text>
+  <text x="215" y="620" class="small">第二可算 ⇒ Lindelöf・可分も得る</text>
+
+  <rect x="427" y="518" width="346" height="132" rx="17" class="conclusion"/>
+  <text x="600" y="553" class="label">結論：コンパクトHausdorff</text>
+  <text x="600" y="587" class="formula">X は αX の開稠密部分空間</text>
+  <text x="600" y="620" class="small">∞ の近傍の補集合は X 内でコンパクト</text>
+
+  <rect x="812" y="518" width="346" height="132" rx="17" class="conclusion"/>
+  <text x="985" y="553" class="label">結論：普遍的コンパクト化</text>
+  <text x="985" y="585" class="small">任意のコンパクトHausdorff K と連続写像</text>
+  <text x="985" y="611" class="formula">f : X → K</text>
+  <text x="985" y="638" class="small">は βX から K への写像へ一意に延長</text>
+
+  <rect x="42" y="684" width="1116" height="52" rx="15" class="boundary"/>
+  <text x="600" y="707" class="label">仮定を落とすと結論も変わる</text>
+  <text x="600" y="728" class="tiny">Sierpiński空間は T₀ だが距離化不能　／　既にコンパクトな X へ孤立点を足すと X は稠密でない　／　βX の普遍性は終域をコンパクトHausdorffに固定</text>
+</svg>

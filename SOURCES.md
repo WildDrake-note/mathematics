@@ -797,13 +797,32 @@ DOI・恒久識別子:
 - 公式講義資料一覧: https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/pages/lecture-notes/
 - 公式読書対応表: https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/pages/readings/
 - 分離公理Notes F: https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/0f117279ece6ee58d3b2d59435a84bd7_notes_f.pdf
+- 選択公理Notes H: https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/6c00ffbad53d2ffa38d008116b7307aa_notes_h.pdf
+- MIT OCW掲載の指定教科書正誤表案内: https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/resources/erratafortop-1/
 - 利用条件URL: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
 - 確認日: 2026-07-18
 - 査読・訂正・撤回状態: 学術誌の査読論文ではない。MIT OpenCourseWareの公式ページで担当者、開講期、講義範囲、読書対応表、補助ノートへの導線を確認した。
 - 利用条件: MIT OpenCourseWareは [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) を表示する。個別に別条件が示された第三者素材はその条件が優先するため、講義構成と補助ノートの事実確認に限定する。
-- 使用箇所: `book/17-距離・位相・多様体.md`
-- 確認した主張・箇所: 読書対応表のWeek 5（距離位相、§§20--21）、Week 6（商位相、§22）、Weeks 7--8（連結性・コンパクト性、§§23--29）、Weeks 10--11（可算・分離公理、Urysohnの補題、距離化、§§30--34）と、Notes F（pp.F.1--F.5）の分離公理間の反例を確認した。
-- 確認者メモ: 対応表が指定するMunkresの市販教科書本文をOCW資料とみなさない。補助ノートの文章、証明、反例の表現、図、問題を転載・翻訳せず、第17章の定義・例・反例は独立に構成する。
+- 使用箇所: `book/17-距離・位相・多様体.md`、`book/28-一般位相・ネット・距離化.md`、`ops/runs/2026-07-18-UNI-015.md`
+- 確認した主張・箇所: 読書対応表のWeek 5（距離位相、§§20--21）、Week 6（商位相、§22）、Weeks 7--8（連結性・コンパクト性、§§23--29）、Weeks 10--11（可算・分離公理、Urysohnの補題、距離化、§§30--34）、Week 12（Tietzeの拡張定理、§35）、Week 13（Tychonoffの定理とStone--Čechコンパクト化、§§37--38）、Notes F（pp.F.1--F.5）の分離公理間の反例、Notes H（pp.H.1--H.3）の整列定理を用いるTychonoffの定理の証明経路を確認した。
+- 確認者メモ: 対応表が指定するMunkresの市販教科書本文をOCW資料とみなさない。第17章・第28章の定義、定理の仮定、例、反例は独立に構成し、補助ノートの文章、証明、反例の表現、図、例、問題、演習、解答、TeXを転載・複製・翻訳・改変利用しない。
+
+#### SRC-MUNKRES-1999-TOPOLOGY2
+
+- 種別: 大学一般位相教科書・出版社刊行書・大学公式読書対応表／正誤表
+- 書誌情報: James R. Munkres, *Topology*, second edition, Prentice Hall/Pearson
+- 版・更新日: 第2版。標準的な書誌年は2000年で、MIT OpenCourseWareの公式読書対応表は刊行日を1999-12-28、ISBNを0-13-181629-2と表示する。Pearsonの現行「Classic Version」は2023-06-01刊、© 2024であり、旧版の数学的改訂版とはみなさず流通形態を区別する。
+- DOI・恒久識別子: DOIなし。第2版ISBN 0-13-181629-2で固定して識別する。Pearson現行eText ISBN 978-0-13-784866-9、2017年更新ペーパーバックISBN 978-0-13-468951-7。
+- 出版社公式ページ: https://www.pearson.com/en-us/subject-catalog/p/topology-classic-version-/P200000006299
+- MIT公式読書対応表: https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/pages/readings/
+- MIT OCW掲載正誤表案内: https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/resources/erratafortop-1/
+- MIT OCW掲載正誤表PDF: https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/6b5c389115eec3ad2aeaa75408240c78_erratafortop.pdf
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Pearsonの現行書誌、MIT OpenCourseWareの第2版読書対応表、MIT OCWが掲載する正誤表を照合した。版・ISBNの異なる流通形態を混同しない。
+- 利用条件: Pearsonの市販教科書であり、一般的なオープンライセンスは表示されないため権利留保資料として扱う。MIT OpenCourseWare上のメタデータや正誤表、およびMIT OCWサイトに表示されるCC条件を、市販教科書本文の利用許諾へ拡張しない。定義・定理の仮定・書誌事項・訂正内容の事実確認だけに使用する。
+- 使用箇所: `book/28-一般位相・ネット・距離化.md`、`ops/runs/2026-07-18-UNI-015.md`
+- 確認した主張・箇所: §§18--19の連続写像と任意積、§§27--29のコンパクト性・局所コンパクト性・一点コンパクト化、§§30--35の可算公理・分離公理・Urysohnの補題・距離化・Tietzeの拡張定理、§§37--38のTychonoffの定理・Stone--Čechコンパクト化、Ch.6 §§39--42の局所有限性・Nagata--Smirnov距離化定理・パラコンパクト性・Smirnov距離化定理を確認した。
+- 確認者メモ: 正則・正規へT1またはHausdorff条件を含めるかという流儀、積位相と箱位相、Stone--Čechの普遍性と埋め込みとしての記述を区別した。第28章の文章、定義文、証明、図、例、反例、問題、演習、解答、章構成、TeXを本文から複製・転載・翻訳・改変利用しない。
 
 #### SRC-MORRIS-2024-TOPOLOGY-WITHOUT-TEARS
 
@@ -816,9 +835,54 @@ DOI・恒久識別子:
 - 確認日: 2026-07-18
 - 査読・訂正・撤回状態: 学術誌の査読論文ではない。著者公式サイトとPDF標題紙の版日を確認した。
 - 利用条件: PDFはCopyright © 1985--2024と、著者の事前の書面による許可なく全部または一部を複製できない旨を表示する。明示的なオープンライセンスはないため、権利留保資料として参照・事実照合だけに使用する。
-- 使用箇所: `book/17-距離・位相・多様体.md`
-- 確認した主張・箇所: Ch.1（pp.24--49）の位相空間、T1（p.43）、T0とSierpiński空間（p.44）、§3.3（pp.85--88）の連結性、Ch.4のHausdorff/T2（p.94）と正則/T3（p.95）、Ch.6（pp.125--175）の距離空間と多様体の規約差（p.141）、Ch.7（pp.176--193）のコンパクト性、§10.3の正規/T4（p.278）と正則/T3（p.281）を確認した。
-- 確認者メモ: 分離公理名に含める条件が資料間で異なるため、第17章ではT0、T1、Hausdorff、正則、正規を別々に定義してからT3・T4を定める。原文、章構成、図、例、演習、解答を複製・翻訳・改変利用しない。
+- 使用箇所: `book/17-距離・位相・多様体.md`、`book/28-一般位相・ネット・距離化.md`、`ops/runs/2026-07-18-UNI-015.md`
+- 確認した主張・箇所: Ch.1（pp.24--49）の位相空間、T1（p.43）、T0とSierpiński空間（p.44）、§3.3（pp.85--88）の連結性、Ch.4のHausdorff/T2（p.94）と正則/T3（p.95）、Ch.6（pp.125--175）の距離空間と多様体の規約差（p.141）、Ch.7（pp.176--193）のコンパクト性、Appendix 6（pp.619--671）のフィルターとネット、§10.2（pp.266--271）のZornの補題、§10.3（pp.272--326）のTychonoffの定理・Urysohn距離化定理（p.285）・Tietzeの拡張定理（p.295）・正規/T4（p.278）・正則/T3（p.281）、§10.4（pp.327--336）のStone--Čechコンパクト化を確認した。
+- 確認者メモ: 分離公理名に含める条件が資料間で異なるため、第17章・第28章ではT0、T1、Hausdorff、正則、正規を別々に定義してからT3・T4を定める。第28章の定義、定理の仮定、反例は独立に構成し、原文、証明、章構成、図、例、反例、演習、解答、TeXを複製・転載・翻訳・改変利用しない。
+
+#### SRC-KELLEY-2017-GT
+
+- 種別: 一般位相専門教科書・出版社刊行書
+- 書誌情報: John L. Kelley, *General Topology*, Dover Books on Mathematics, Dover Publications, 2017
+- 版・更新日: 1955年にD. Van Nostrand Companyから刊行された版の非省略再刊。Dover版は2017-03-17刊、320ページ。
+- DOI・恒久識別子: DOIなし。ISBN 978-0-486-81544-2で固定して識別する。
+- 出版社公式ページ: https://store.doverpublications.com/products/9780486815442
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Dover公式ページで著者、書名、再刊の性格、刊行日、ページ数、ISBNを確認した。
+- 利用条件: Doverの市販教科書であり、一般的なオープンライセンスは表示されないため権利留保資料として扱う。定義・定理の仮定・歴史的な用語法の事実確認だけに使用する。
+- 使用箇所: `book/28-一般位相・ネット・距離化.md`、`ops/runs/2026-07-18-UNI-015.md`
+- 確認した主張・箇所: Ch.2 *Moore-Smith Convergence*（pp.62--83）の有向集合、ネット、サブネット、集積点、収束による位相の特徴づけ、Ch.3（pp.84--110）の積・商、Ch.4（pp.111--134）の埋め込み・Urysohnの補題・距離化・局所有限被覆、Ch.5（pp.135--173）のTychonoff積定理・局所コンパクト性・Alexandroff一点コンパクト化・Stone--Čechコンパクト化を確認した。
+- 確認者メモ: Kelleyのサブネットの定義と現在用いられる複数の定義を同一視せず、ネットとフィルターも文字どおり同一または単純な一対一対応とは記さない。文章、定義文、証明、図、例、反例、問題、演習、解答、章構成、TeXを複製・転載・翻訳・改変利用しない。
+
+#### SRC-BOURBAKI-1995-GT1-4
+
+- 種別: 一般位相専門書・出版社刊行書・公式書誌
+- 書誌情報: Nicolas Bourbaki, *General Topology: Chapters 1--4*, Elements of Mathematics 18, English translation, Springer-Verlag Berlin Heidelberg
+- 版・更新日: © 1995。1971年フランス語版の英訳で、Springer公式ページはsoftcoverを1998-08-03、eBookを2013-12-01と表示する。流通形態の日付を数学的改訂年とはみなさない。
+- DOI・恒久識別子: https://doi.org/10.1007/978-3-642-61701-0
+- 出版社公式ページ: https://link.springer.com/book/10.1007/978-3-642-61701-0
+- Ch. I公式ページ: https://link.springer.com/chapter/10.1007/978-3-642-61701-0_3
+- Ch. I DOI: https://doi.org/10.1007/978-3-642-61701-0_3
+- Bourbaki公式書誌: https://bourbaki.fr/Ouvrages.html
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Springerの書籍・章別公式ページとBourbaki公式書誌を照合し、巻、章、翻訳、著作権年、DOIを確認した。
+- 利用条件: Springer-Verlag Berlin Heidelberg © 1995。一般的なオープンライセンスは表示されないため権利留保資料として扱い、定義・定理の仮定・用語法の事実確認だけに使用する。
+- 使用箇所: `book/28-一般位相・ネット・距離化.md`、`ops/runs/2026-07-18-UNI-015.md`
+- 確認した主張・箇所: Ch. I §4の積、§6のフィルター・フィルター基・超フィルター、§7のフィルターの極限・集積値・積、§8のHausdorff性・正則性、§9の準コンパクト性・コンパクト性・積・局所コンパクト性・コンパクト空間への埋め込みを確認した。
+- 確認者メモ: 同書は有限部分被覆性を「準コンパクト」、準コンパクトかつHausdorffを「コンパクト」と呼ぶため、本書の規約と混同しない。局所コンパクト性の規約差も仮定を展開して示す。文章、定義文、証明、図、表、例、反例、問題、演習、解答、章構成、TeXを複製・転載・翻訳・改変利用しない。
+
+#### SRC-HERRLICH-2006-AC
+
+- 種別: 選択公理専門書・出版社刊行書
+- 書誌情報: Horst Herrlich, *Axiom of Choice*, Lecture Notes in Mathematics 1876, Springer-Verlag Berlin Heidelberg, 2006
+- 版・更新日: 第1版。softcoverは2006-05-11、eBookは2006-07-21刊。XIV+198ページ。
+- DOI・恒久識別子: https://doi.org/10.1007/11601562
+- 出版社公式ページ: https://link.springer.com/book/10.1007/11601562
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Springer公式ページで著者、シリーズ、巻番号、版、刊行日、ページ数、DOIを確認した。
+- 利用条件: Springer-Verlag Berlin Heidelberg © 2006。一般的なオープンライセンスは表示されないため権利留保資料として扱い、選択原理間の含意・同値関係と定理の仮定の事実確認だけに使用する。
+- 使用箇所: `book/28-一般位相・ネット・距離化.md`、`ops/runs/2026-07-18-UNI-015.md`
+- 確認した主張・箇所: Ch.2 *Choice Principles*（pp.9--20）、Ch.4 *Elementary Observations*（pp.21--42）、特にTheorem 4.70周辺と付録の選択原理間の関係図を照合し、選択公理、超フィルター補題／Boolean prime ideal theorem、コンパクト空間の積に関するTychonoff型命題の論理的強さを確認した。
+- 確認者メモ: 「Tychonoffの定理」と選択原理の関係は、全コンパクト空間版かコンパクトHausdorff空間版か、コンパクトの定義、ZFかZFCか、各空間の非空性と空積の扱いで変わるため、これらを明示してから「同値」「より弱い」と記す。文章、定義文、証明、関係図、表、例、反例、問題、演習、解答、章構成、TeXを複製・転載・翻訳・改変利用しない。
 
 #### SRC-LEE-2011-ITM2
 
