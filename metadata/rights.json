@@ -3154,6 +3154,8 @@
     {"path":"SOURCES.md","url":"https://bourbaki.fr/Ouvrages.html","purposeJa":"Bourbaki公式書誌","sourceIds":["SRC-BOURBAKI-1995-GT1-4"]},
     {"path":"SOURCES.md","url":"https://doi.org/10.1007/11601562","purposeJa":"Herrlich『Axiom of Choice』DOI","sourceIds":["SRC-HERRLICH-2006-AC"]},
     {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/11601562","purposeJa":"Herrlich『Axiom of Choice』出版社公式ページ","sourceIds":["SRC-HERRLICH-2006-AC"]},
+    {"path":"BACKLOG.md","url":"https://github.com/kamoyouhei/mathematics/pull/16","purposeJa":"UNI-015ドラフトプルリクエスト追跡先","sourceIds":[]},
+    {"path":"ops/runs/2026-07-18-UNI-015.md","url":"https://github.com/kamoyouhei/mathematics/pull/16","purposeJa":"UNI-015ドラフトプルリクエスト","sourceIds":[]},
     {"path":"scripts/validate_rights.ps1","url":"https://\\S+$","purposeJa":"https参照だけを認める検証正規表現のテキスト","sourceIds":[]}
   ],
   "contentVerificationExceptions": {
@@ -3165,7 +3167,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "655a1e16f1f8d703cb200c0ee374825085f391a3",
+    "BACKLOG.md": "2014e9ee06c5f4b60ddb0ba8ba338f61725d79b7",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -3311,7 +3313,7 @@
     "ops/runs/2026-07-18-UNI-012.md": "26e204a1488e00c51dadde19165e29182f6d0a7d",
     "ops/runs/2026-07-18-UNI-013.md": "a4fd48cad428c50b3fa355c59f8b6e0a004e0178",
     "ops/runs/2026-07-18-UNI-014.md": "c3a67e468aa9d8cad072654b101f3070f73ba6a3",
-    "ops/runs/2026-07-18-UNI-015.md": "ed0f6ad51d6fd304617b77f3f29c558c6b1fb2b7",
+    "ops/runs/2026-07-18-UNI-015.md": "18d961c543b127580db74bdfb8d183fdf16aa516",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
     "README.md": "c7b6ee30b82cc210049c61842f4c3de44c3e1d16",
     "ROADMAP.md": "21ead08cb922a22cb45d1a8d6ee6f945134e41ca",
