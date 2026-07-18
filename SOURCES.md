@@ -674,6 +674,102 @@ DOI・恒久識別子:
 - 確認した主張・箇所: §39.13のSylow部分群、§39.16.1の`AbelianInvariants`、Ch.47の有限表示群、Ch.48の表示とTietze変換、Ch.69のMeatAxeによる有限次元行列加群、Ch.71の指標表と`IrreducibleRepresentations`、Ch.72の類関数と`ScalarProduct`の仕様を確認した。`AbelianInvariants`は一般群ではアーベル化の不変量を返すため、有限アーベル群の構造確認に用いる場合は入力群がアーベル群であることを別途確認する。
 - 確認者メモ: 計算は証明や有限群分類の代替ではない。GAPで再検算する場合はRelease 4.16.0、使用パッケージ、入力、乱数種、期待値を記録し、独立に作成した検査コードだけを用いる。マニュアルの文章、証明表現、例題、演習、図、表、TeX、ソースコード、出力例を複製、翻訳または改変利用しない。
 
+### 大学非可換・非結合・普遍代数
+
+#### SRC-MIT-OCW-2023-18-706
+
+- 種別: 大学院非可換代数公開講義・大学公式講義ノート
+- 書誌情報: Roman Bezrukavnikov, MIT OpenCourseWare 18.706, *Noncommutative Algebra*, Spring 2023。公式講義ノート一覧はSerina HuとVasily Krylovをノート作成者として謝辞に掲げる。
+- 版・更新日: Spring 2023。統合PDF “18.706 (S23), Full Lecture Notes”。資料単位の版番号・更新履歴は表示されない。
+- DOI・恒久識別子: なし。コース番号、開講期、MIT OpenCourseWare公式URLを固定する。
+- 公式コース: https://ocw.mit.edu/courses/18-706-noncommutative-algebra-spring-2023/
+- 公式シラバス: https://ocw.mit.edu/courses/18-706-noncommutative-algebra-spring-2023/pages/syllabus/
+- 公式講義ノート一覧: https://ocw.mit.edu/courses/18-706-noncommutative-algebra-spring-2023/lists/lecture-notes/
+- 公式統合ノート資料ページ: https://ocw.mit.edu/courses/18-706-noncommutative-algebra-spring-2023/resources/mit18_706_s23_full_lec_pdf/
+- 公式統合PDF: https://ocw.mit.edu/courses/18-706-noncommutative-algebra-spring-2023/mit18_706_s23_full_lec.pdf
+- 利用条件URL: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。MIT OpenCourseWare公式ページで担当者、開講期、講義範囲、ノート作成者、統合PDFへの導線を確認した。独立した版番号または正誤表は確認できない。
+- 利用条件: MIT OpenCourseWareは [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) を表示する。個別に別条件が示された第三者素材はその条件が優先する。本書では数学的事実、定義、定理の仮定、左右規約の独立照合だけに使用する。
+- 使用箇所: `book/27-結合・非結合・普遍代数.md`、`ops/runs/2026-07-18-UNI-014.md`
+- 確認した主張・箇所: Lecture 1--8（本文pp.3--25）の環・加群・イデアル、単純・半単純加群、半単純環、Artin--Wedderburn理論、Noether・Artin条件、組成列、Jacobson根基、射影被覆、Morita同値を確認した。
+- 確認者メモ: 単位元付き環と単位的左加群の規約、左Artin条件から同じ側のNoether性を導く向き、一般環での半原始性と半単純Artin環の区別を本文と照合する。文章、証明表現、例、問題、解答、図、表、TeXを複製、翻訳または改変利用しない。
+
+#### SRC-LAM-2001-FCNR2
+
+- 種別: 大学院非可換環論教科書・出版社刊行物
+- 書誌情報: T. Y. Lam, *A First Course in Noncommutative Rings*, 2nd ed., Graduate Texts in Mathematics 131, Springer New York, XIX + 388 pp.
+- 版・更新日: 第2版、Copyright © 2001。Springer公式書誌ではhardcoverとsoftcoverを2001-06-21、eBookを2013-01-06刊行としており、版・著作権年と媒体別刊行日を区別する。
+- DOI・恒久識別子: https://doi.org/10.1007/978-1-4419-8616-0
+- 出版社公式ページ: https://link.springer.com/book/10.1007/978-1-4419-8616-0
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Springer公式書誌で第2版、著作権年、シリーズ、ページ数、DOI、章構成を確認した。撤回表示は確認されない。
+- 利用条件: Springerの権利留保資料であり、一般的なオープンライセンスは確認できない。参照・数学的事実の独立照合に限定し、文章、証明表現、章構成、例題、演習、解答、図、表、TeXを転載、翻訳または改変利用しない。
+- 使用箇所: `book/27-結合・非結合・普遍代数.md`、`ops/runs/2026-07-18-UNI-014.md`
+- 確認した主張・箇所: “Wedderburn-Artin Theory”（pp.1--47）、“Jacobson Radical Theory”（pp.48--100）、“Local Rings, Semilocal Rings, and Idempotents”（pp.279--334）について、非可換環の左右規約、単純・半単純加群、半単純環、Artin--Wedderburn理論、Jacobson根基、Artin環、局所環、冪等元を確認した。
+- 確認者メモ: 左・右加群、左・右イデアル、左・右Artin条件を無断で交換しない。一般環での `J(R)=0` を半単純性と同一視せず、Artin性など必要な有限性を明記する。
+
+#### SRC-MIT-OCW-2020-18-745
+
+- 種別: 大学院Lie理論公開講義・大学公式公開教科書
+- 書誌情報: Pavel Etingof, MIT OpenCourseWare 18.745, *Lie Groups and Lie Algebras I*, Fall 2020
+- 版・更新日: Fall 2020。公式PDFのSections 1--26が第一学期に対応する。資料単位の版番号は表示されない。
+- DOI・恒久識別子: なし。コース番号、開講期、MIT OpenCourseWare公式URLを固定する。
+- 公式コース: https://ocw.mit.edu/courses/18-745-lie-groups-and-lie-algebras-i-fall-2020/
+- 公式統合ノート資料ページ: https://ocw.mit.edu/courses/18-745-lie-groups-and-lie-algebras-i-fall-2020/resources/mit18_745_f20_lec_full_pdf/
+- 公式統合PDF: https://ocw.mit.edu/courses/18-745-lie-groups-and-lie-algebras-i-fall-2020/mit18_745_f20_lec_full.pdf
+- 利用条件URL: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。MIT OpenCourseWare公式ページと統合PDFで担当者、開講期、講義範囲を確認した。資料単位の版番号または独立した正誤表は確認できない。
+- 利用条件: MIT OpenCourseWareは [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) を表示する。本書では数学的事実、定義、定理の仮定の独立照合だけに使用する。
+- 使用箇所: `book/27-結合・非結合・普遍代数.md`、`ops/runs/2026-07-18-UNI-014.md`
+- 確認した主張・箇所: §8（pp.49--52）のLie代数、部分代数とイデアル、§11（pp.62--68）の表現、§12（pp.69--73）の普遍包絡代数、§13（pp.74--77）のPBW定理、§15（pp.81--86）の可解・冪零Lie代数を確認した。
+- 確認者メモ: 第27章ではLie群との局所大域対応や半単純Lie代数の分類へ踏み込まず、Lie代数、普遍包絡代数、PBW、可解性・冪零性の代数的入口に限定する。文章、証明、例、演習、図、TeXを複製、翻訳または改変利用しない。
+
+#### SRC-MCCRIMMON-2004-TJA
+
+- 種別: 大学院Jordan代数・非結合代数教科書・出版社刊行物
+- 書誌情報: Kevin McCrimmon, *A Taste of Jordan Algebras*, Universitext, Springer New York, 1st ed., XXV + 563 pp.
+- 版・更新日: 第1版、Copyright © 2004。Springer公式書誌ではhardcoverを2003-11-14、eBookを2006-05-29、softcoverを2010-11-19刊行としており、著作権年と媒体別刊行日を区別する。
+- DOI・恒久識別子: https://doi.org/10.1007/b97489
+- 出版社公式ページ: https://link.springer.com/book/10.1007/b97489
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Springer公式書誌で版、著作権年、シリーズ、ページ数、ISBN、DOI、章構成を確認した。撤回表示は確認されない。
+- 利用条件: Springerの権利留保資料であり、一般的なオープンライセンスは確認できない。参照・数学的事実の独立照合に限定し、文章、証明表現、章構成、比喩、例題、演習、解答、図、表、TeXを転載、翻訳または改変利用しない。
+- 使用箇所: `book/27-結合・非結合・普遍代数.md`、`ops/runs/2026-07-18-UNI-014.md`
+- 確認した主張・箇所: “The Category of Jordan Algebras”（pp.132--152）、“The Category of Alternative Algebras”（pp.153--167）、“Three Special Examples”（pp.168--185）、“Jordan Algebras of Cubic Forms”（pp.186--198）について、Jordan恒等式、alternative代数、結合代数からの対称積、特殊Jordan代数、標数2と小標数での注意を確認した。
+- 確認者メモ: `x\circ y=(xy+yx)/2` を使う線形Jordan代数では標数2を除外する。任意の基礎環上の二次Jordan代数とは別の定式化であることを明記し、本文、証明、例、図、問題、解答は独立に作成する。
+
+#### SRC-BURRIS-SANKAPPANAVAR-2012-CUA
+
+- 種別: 大学院普遍代数教科書・著者公式公開改訂版
+- 書誌情報: Stanley N. Burris and H. P. Sankappanavar, *A Course in Universal Algebra*, Millennium Edition。原著はGraduate Texts in Mathematics 78, Springer-Verlag, 1981。
+- 版・更新日: 原著1981年。オンライン公開2000年。2012年版は再組版し、既知の誤りを修正した版である。
+- DOI・恒久識別子: DOIなし。ISBN 978-0-9880552-0-9、版名、著者公式URLを固定して識別する。
+- 著者公式ページ: https://www.math.uwaterloo.ca/~snburris/htdocs/ualg.html
+- 著者公式PDF: https://www.math.uwaterloo.ca/~snburris/htdocs/UALG/univ-algebra2012.pdf
+- 著者公式訂正一覧: https://www.math.uwaterloo.ca/~snburris/htdocs/UALG/errata.html
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。著者公式案内とPDFの“2012 Update”で版、ISBN、再組版、既知の訂正の反映を確認した。公式訂正一覧は2009-10-13最終更新で、さらに小さな誤りを未収録と明記する。
+- 利用条件: PDFは“All Rights Reserved”と記した上で、非営利教育目的の複製、配布、印刷を許可する。翻案・翻訳の一般的許諾は明示されないため、その許可を拡張解釈せず、数学的事実、定義、定理の仮定、訂正状態の参照だけに使用する。
+- 使用箇所: `book/27-結合・非結合・普遍代数.md`、`ops/runs/2026-07-18-UNI-014.md`
+- 確認した主張・箇所: Ch.II §§1--2、5--12、14（pp.22--98）のシグネチャ、部分代数、合同、商、準同型、直積、自由代数、恒等式、HSP定理、Mal'cev条件、等式論理を確認した。
+- 確認者メモ: 固定された有限項演算のシグネチャを前提とし、関係記号、部分演算、位相・測度などの付加構造を同じHSP定理で無条件に扱わない。文章、証明、例、演習、図、TeXを複製、翻訳または改変利用しない。
+
+#### SRC-BIRKHOFF-1935-ABSTRACT-ALGEBRAS
+
+- 種別: 普遍代数の歴史的一次資料・研究論文
+- 書誌情報: Garrett Birkhoff, “On the Structure of Abstract Algebras”, *Proceedings of the Cambridge Philosophical Society* 31(4), October 1935, pp.433--454
+- 版・更新日: 1935年10月刊行。Cambridge Coreでのオンライン公開日は2008-10-24。版番号なし。
+- DOI・恒久識別子: https://doi.org/10.1017/S0305004100013463
+- 出版社公式ページ: https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/abs/on-the-structure-of-abstract-algebras/D142B3886A3B7A218D8DF8E6DDA2B5B1
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: Cambridge CoreはResearch Articleとして著者、巻号、刊行月、ページ範囲、DOI、著作権者を記録する。1935年当時の審査過程を現在の査読制度と同一視せず、現代的な査読済みという表現を遡及して断定しない。公式レコードに訂正・撤回表示は確認されない。
+- 利用条件: Copyright © Cambridge Philosophical Society 1935。一般的なオープンライセンスは表示されない。歴史的事実と定理の出典確認だけに使用し、文章、証明、記号、章構成、例、図、表を転載、翻訳または改変利用しない。
+- 使用箇所: `book/27-結合・非結合・普遍代数.md`、`ops/runs/2026-07-18-UNI-014.md`
+- 確認した主張・箇所: 論文pp.433--454を、抽象代数、部分代数、準同型像、直積、自由代数、恒等式、および現代にHSP定理と呼ばれる特徴付けの歴史的な一次資料として確認した。
+- 確認者メモ: 当時の用語と現代のシグネチャ・変種を同一視せず、現代的定式化はBurris--Sankappanavar Ch.II §§9--11で独立照合する。
+
 ### 大学位相・多様体
 
 #### SRC-HATCHER-2005-POINT-SET-TOPOLOGY

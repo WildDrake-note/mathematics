@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" lang="ja" xml:lang="ja" aria-labelledby="uni014-artin-wedderburn-title uni014-artin-wedderburn-desc">
+  <title id="uni014-artin-wedderburn-title">Jacobson根基とArtin--Wedderburn分解</title>
+  <desc id="uni014-artin-wedderburn-desc">左Artin環Rから冪零なJacobson根基Jを取り除くと半単純商R割るJを得て、それが斜体上の行列環の有限直積へ分解される。単純加群は根基で消され、商の各行列因子に対応する。根基の冪によるLoewy列が失われた拡大情報を層として記録する。</desc>
+  <defs>
+    <marker id="uni014-aw-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#345d7e"/>
+    </marker>
+    <style>
+      .heading { font-family: sans-serif; font-size: 27px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .ring { fill: #eef6fb; stroke: #345d7e; stroke-width: 2.7; }
+      .radical { fill: #fff0ef; stroke: #ad3c3c; stroke-width: 2.7; }
+      .semi { fill: #edf8ef; stroke: #337a46; stroke-width: 2.7; }
+      .matrix { fill: #f4f1fa; stroke: #6b4c8f; stroke-width: 2.7; }
+      .layer { fill: #fff6df; stroke: #a86700; stroke-width: 2.2; }
+      .label { font-family: sans-serif; font-size: 19px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .formula { font-family: sans-serif; font-size: 18px; fill: #16324a; text-anchor: middle; }
+      .small { font-family: sans-serif; font-size: 14px; fill: #31485a; text-anchor: middle; }
+      .edge { fill: none; stroke: #345d7e; stroke-width: 2.7; marker-end: url(#uni014-aw-arrow); }
+      .dashed { fill: none; stroke: #a86700; stroke-width: 2.3; stroke-dasharray: 8 6; marker-end: url(#uni014-aw-arrow); }
+    </style>
+  </defs>
+
+  <text x="600" y="40" class="heading">根基を除くと半単純な骨格が見え、根基層が拡大を記録する</text>
+
+  <rect x="45" y="112" width="250" height="118" rx="17" class="ring"/>
+  <text x="170" y="151" class="label">左Artin環 R</text>
+  <text x="170" y="181" class="small">降鎖条件 ⇒ 有限長</text>
+  <text x="170" y="206" class="small">左Noether性も従う</text>
+
+  <rect x="355" y="112" width="250" height="118" rx="17" class="semi"/>
+  <text x="480" y="151" class="label">半単純商 R / J(R)</text>
+  <text x="480" y="181" class="small">J(R) = 単純加群の共通零化域</text>
+  <text x="480" y="206" class="small">Artin条件の下で半単純</text>
+
+  <rect x="682" y="92" width="470" height="158" rx="17" class="matrix"/>
+  <text x="917" y="132" class="label">Artin--Wedderburn分解</text>
+  <text x="917" y="174" class="formula">R / J(R) ≅ ∏ Mₙᵢ(Dᵢ)</text>
+  <text x="917" y="209" class="small">Dᵢ は斜体、因子は順序を除いて一意</text>
+
+  <path d="M299 171 L349 171" class="edge"/>
+  <text x="324" y="145" class="small">商</text>
+  <path d="M609 171 L676 171" class="edge"/>
+  <text x="642" y="145" class="small">分解</text>
+
+  <rect x="46" y="292" width="250" height="104" rx="16" class="radical"/>
+  <text x="171" y="331" class="label">Jacobson根基 J(R)</text>
+  <text x="171" y="362" class="formula">J(R)ᴺ = 0</text>
+  <path d="M171 286 L171 236" class="edge"/>
+  <text x="221" y="264" class="small">R の両側イデアル</text>
+
+  <rect x="355" y="292" width="250" height="104" rx="16" class="semi"/>
+  <text x="480" y="331" class="label">単純加群 S</text>
+  <text x="480" y="362" class="formula">J(R)S = 0</text>
+  <path d="M352 344 L302 344" class="edge"/>
+  <text x="327" y="322" class="small">消す</text>
+  <path d="M480 286 L480 236" class="edge"/>
+  <text x="535" y="266" class="small">商上の加群</text>
+
+  <rect x="682" y="292" width="470" height="104" rx="16" class="matrix"/>
+  <text x="917" y="331" class="label">各因子に一種類の単純加群</text>
+  <text x="917" y="362" class="formula">Dᵢⁿⁱ　（列ベクトル）</text>
+  <path d="M611 344 L676 344" class="edge"/>
+
+  <text x="54" y="468" class="label" text-anchor="start">Loewy列：商だけでは見えない非半単純情報</text>
+  <rect x="55" y="492" width="1090" height="50" rx="11" class="layer"/>
+  <text x="600" y="524" class="formula">R ⊇ J(R) ⊇ J(R)² ⊇ ⋯ ⊇ J(R)ᴺ = 0</text>
+  <rect x="55" y="566" width="250" height="76" rx="12" class="layer"/>
+  <text x="180" y="597" class="formula">R / J(R)</text>
+  <text x="180" y="623" class="small">半単純な頭部</text>
+  <rect x="365" y="566" width="250" height="76" rx="12" class="layer"/>
+  <text x="490" y="597" class="formula">J(R) / J(R)²</text>
+  <text x="490" y="623" class="small">一次の拡大情報</text>
+  <rect x="675" y="566" width="250" height="76" rx="12" class="layer"/>
+  <text x="800" y="597" class="formula">J(R)² / J(R)³</text>
+  <text x="800" y="623" class="small">二次の拡大情報</text>
+  <rect x="985" y="566" width="160" height="76" rx="12" class="layer"/>
+  <text x="1065" y="597" class="formula">⋯</text>
+  <text x="1065" y="623" class="small">有限段で停止</text>
+  <path d="M600 548 L600 558" class="dashed"/>
+</svg>

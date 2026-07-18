@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" lang="ja" xml:lang="ja" aria-labelledby="uni014-algebra-axioms-title uni014-algebra-axioms-desc">
+  <title id="uni014-algebra-axioms-title">演算に課す公理と代数構造の関係</title>
+  <desc id="uni014-algebra-axioms-desc">上段は集合上の一つの二項演算へ結合律、単位元、逆元を順に加えてマグマ、半群、モノイド、群を得る流れを示す。下段は双線形積を持つ非結合代数へ結合律を加えて結合代数を得て、交換子によりLie代数、二分の一が存在する場合の対称積によりJordan代数を得る流れを示す。可換性と結合性は独立であることも示す。</desc>
+  <defs>
+    <marker id="uni014-axioms-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#345d7e"/>
+    </marker>
+    <style>
+      .heading { font-family: sans-serif; font-size: 27px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .section { font-family: sans-serif; font-size: 20px; font-weight: 700; fill: #16324a; }
+      .box { fill: #eef6fb; stroke: #345d7e; stroke-width: 2.5; }
+      .linear { fill: #edf8ef; stroke: #337a46; stroke-width: 2.5; }
+      .lie { fill: #f4f1fa; stroke: #6b4c8f; stroke-width: 2.5; }
+      .jordan { fill: #fff6df; stroke: #a86700; stroke-width: 2.5; }
+      .note { fill: #fffaf0; stroke: #a86700; stroke-width: 2; stroke-dasharray: 7 5; }
+      .label { font-family: sans-serif; font-size: 18px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .small { font-family: sans-serif; font-size: 14px; fill: #31485a; text-anchor: middle; }
+      .edge { fill: none; stroke: #345d7e; stroke-width: 2.5; marker-end: url(#uni014-axioms-arrow); }
+      .derived { fill: none; stroke: #6b4c8f; stroke-width: 2.5; marker-end: url(#uni014-axioms-arrow); }
+      .derived2 { fill: none; stroke: #a86700; stroke-width: 2.5; marker-end: url(#uni014-axioms-arrow); }
+    </style>
+  </defs>
+
+  <text x="600" y="40" class="heading">「どの演算に、どの公理を課したか」を分けて読む</text>
+
+  <text x="55" y="90" class="section">集合上の二項演算</text>
+  <rect x="54" y="112" width="205" height="92" rx="15" class="box"/>
+  <text x="156" y="148" class="label">マグマ</text>
+  <text x="156" y="177" class="small">閉じた二項演算</text>
+
+  <rect x="339" y="112" width="205" height="92" rx="15" class="box"/>
+  <text x="441" y="148" class="label">半群</text>
+  <text x="441" y="177" class="small">結合律</text>
+
+  <rect x="624" y="112" width="205" height="92" rx="15" class="box"/>
+  <text x="726" y="148" class="label">モノイド</text>
+  <text x="726" y="177" class="small">結合律 ＋ 単位元</text>
+
+  <rect x="909" y="112" width="205" height="92" rx="15" class="box"/>
+  <text x="1011" y="148" class="label">群</text>
+  <text x="1011" y="177" class="small">全元に逆元</text>
+
+  <path d="M263 158 L333 158" class="edge"/>
+  <text x="298" y="141" class="small">結合律</text>
+  <path d="M548 158 L618 158" class="edge"/>
+  <text x="583" y="141" class="small">単位元</text>
+  <path d="M833 158 L903 158" class="edge"/>
+  <text x="868" y="141" class="small">逆元</text>
+
+  <text x="55" y="286" class="section">体 k 上の双線形積</text>
+  <rect x="54" y="310" width="255" height="104" rx="15" class="linear"/>
+  <text x="181" y="350" class="label">非結合 k-代数</text>
+  <text x="181" y="380" class="small">結合子は零とは限らない</text>
+
+  <rect x="417" y="310" width="255" height="104" rx="15" class="linear"/>
+  <text x="544" y="350" class="label">結合 k-代数 A</text>
+  <text x="544" y="380" class="small">(xy)z = x(yz)</text>
+
+  <path d="M313 362 L411 362" class="edge"/>
+  <text x="362" y="342" class="small">結合律</text>
+
+  <rect x="825" y="270" width="310" height="112" rx="15" class="lie"/>
+  <text x="980" y="310" class="label">交換子 Lie代数 A⁻</text>
+  <text x="980" y="340" class="small">[x,y] = xy − yx</text>
+  <text x="980" y="363" class="small">交代性 ＋ Jacobi恒等式</text>
+
+  <rect x="825" y="424" width="310" height="112" rx="15" class="jordan"/>
+  <text x="980" y="464" class="label">対称化 Jordan代数 A⁺</text>
+  <text x="980" y="494" class="small">x ∘ y = (xy + yx) / 2</text>
+  <text x="980" y="517" class="small">可換性 ＋ Jordan恒等式</text>
+
+  <path d="M676 342 C742 315 765 315 819 324" class="derived"/>
+  <text x="747" y="294" class="small">積の反対称部分</text>
+  <path d="M676 383 C748 424 765 463 819 478" class="derived2"/>
+  <text x="744" y="447" class="small">積の対称部分（2 が可逆）</text>
+
+  <rect x="87" y="504" width="620" height="142" rx="16" class="note"/>
+  <text x="397" y="542" class="label">可換性と結合性は別の座標</text>
+  <text x="397" y="578" class="small">行列代数：結合的だが一般に非可換</text>
+  <text x="397" y="606" class="small">Jordan代数：可換だが一般に非結合</text>
+  <text x="397" y="630" class="small">八元数代数：非可換かつ非結合だが交代的</text>
+
+  <text x="980" y="590" class="small">二つの積を両方知れば</text>
+  <text x="980" y="618" class="small">xy = x ∘ y + [x,y] / 2</text>
+  <text x="980" y="646" class="small">として元の積を復元できる</text>
+</svg>
