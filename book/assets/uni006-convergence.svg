@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" aria-labelledby="title desc">
+  <title id="title">確率変数列の収束概念の関係</title>
+  <desc id="desc">概収束とL p収束は確率収束を含意し、確率収束は分布収束を含意する。逆向きには反例がある。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#28666e"/>
+    </marker>
+    <style>
+      .node { fill: #eef9f7; stroke: #28666e; stroke-width: 2.5; rx: 18; }
+      .limit { fill: #fff4dc; stroke: #a46600; stroke-width: 2.5; rx: 18; }
+      .label { font-family: sans-serif; font-size: 23px; font-weight: 700; fill: #173b40; text-anchor: middle; }
+      .small { font-family: sans-serif; font-size: 15px; fill: #36575b; text-anchor: middle; }
+      .edge { fill: none; stroke: #28666e; stroke-width: 3; marker-end: url(#arrow); }
+      .no { fill: none; stroke: #b34a3c; stroke-width: 2.5; stroke-dasharray: 8 6; }
+      .note { font-family: sans-serif; font-size: 16px; fill: #8b3429; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect x="60" y="65" width="240" height="95" class="node"/>
+  <text x="180" y="105" class="label">概収束</text>
+  <text x="180" y="134" class="small">ほとんど全ての ω で収束</text>
+  <rect x="60" y="270" width="240" height="95" class="node"/>
+  <text x="180" y="310" class="label">Lᵖ 収束</text>
+  <text x="180" y="339" class="small">E|Xₙ−X|ᵖ → 0</text>
+  <rect x="390" y="167" width="240" height="95" class="limit"/>
+  <text x="510" y="207" class="label">確率収束</text>
+  <text x="510" y="236" class="small">ずれる確率が 0 へ</text>
+  <rect x="720" y="167" width="190" height="95" class="node"/>
+  <text x="815" y="207" class="label">分布収束</text>
+  <text x="815" y="236" class="small">法則の弱収束</text>
+  <path d="M300 112 C350 112 355 180 385 205" class="edge"/>
+  <path d="M300 317 C350 317 355 250 385 225" class="edge"/>
+  <path d="M630 214 H715" class="edge"/>
+
+  <path d="M190 165 V263" class="no"/>
+  <line x1="171" y1="203" x2="209" y2="225" class="no"/>
+  <line x1="209" y1="203" x2="171" y2="225" class="no"/>
+  <text x="180" y="405" class="note">逆向きは一般に成り立たない。反例と追加条件を確認する。</text>
+  <path d="M803 158 C800 91 625 66 525 145" class="no"/>
+  <line x1="653" y1="72" x2="677" y2="104" class="no"/>
+  <line x1="677" y1="72" x2="653" y2="104" class="no"/>
+</svg>

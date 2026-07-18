@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-labelledby="title desc">
+  <title id="title">確率モデル、統計推測、因果推論の関係</title>
+  <desc id="desc">確率モデルとデータから頻度論推論とBayes推論へ進む。因果効果を求める枝には研究設計と識別仮定が追加で必要。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#465b8a"/>
+    </marker>
+    <style>
+      .box { fill: #f4f6ff; stroke: #465b8a; stroke-width: 2.5; rx: 16; }
+      .data { fill: #e9f8ee; stroke: #34734b; stroke-width: 2.5; rx: 16; }
+      .causal { fill: #fff2df; stroke: #ad6500; stroke-width: 2.5; rx: 16; }
+      .label { font-family: sans-serif; font-size: 21px; font-weight: 700; fill: #243553; text-anchor: middle; }
+      .small { font-family: sans-serif; font-size: 15px; fill: #44516c; text-anchor: middle; }
+      .edge { fill: none; stroke: #465b8a; stroke-width: 2.7; marker-end: url(#arrow); }
+      .extra { fill: none; stroke: #ad6500; stroke-width: 2.7; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="40" y="55" width="190" height="90" class="box"/>
+  <text x="135" y="92" class="label">確率モデル</text>
+  <text x="135" y="120" class="small">{Pθ : θ ∈ Θ}</text>
+  <rect x="40" y="285" width="190" height="90" class="data"/>
+  <text x="135" y="322" class="label">観測データ</text>
+  <text x="135" y="350" class="small">抽出・測定・欠測</text>
+  <rect x="330" y="55" width="220" height="90" class="box"/>
+  <text x="440" y="92" class="label">頻度論推論</text>
+  <text x="440" y="120" class="small">推定・区間・検定</text>
+  <rect x="330" y="175" width="220" height="90" class="box"/>
+  <text x="440" y="212" class="label">Bayes推論</text>
+  <text x="440" y="240" class="small">事前・事後・予測</text>
+  <rect x="330" y="315" width="220" height="90" class="causal"/>
+  <text x="440" y="352" class="label">因果推論</text>
+  <text x="440" y="380" class="small">介入分布・因果効果</text>
+  <rect x="650" y="315" width="260" height="90" class="causal"/>
+  <text x="780" y="348" class="label">追加の根拠</text>
+  <text x="780" y="376" class="small">無作為化・交換可能性</text>
+  <text x="780" y="397" class="small">整合性・正値性・干渉なし</text>
+
+  <path d="M230 92 H325" class="edge"/>
+  <path d="M218 130 C267 151 282 204 325 218" class="edge"/>
+  <path d="M135 285 V150" class="edge"/>
+  <path d="M230 330 H325" class="edge"/>
+  <path d="M650 360 H555" class="extra"/>
+  <text x="700" y="295" class="small">確率計算だけでは補えない追加条件</text>
+</svg>

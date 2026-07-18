@@ -71,6 +71,7 @@
         "ops/runs/2026-07-18-UNI-003.md",
         "ops/runs/2026-07-18-UNI-004.md",
         "ops/runs/2026-07-18-UNI-005.md",
+        "ops/runs/2026-07-18-UNI-006.md",
         "README.md",
         "ROADMAP.md",
         "SOURCES.md"
@@ -584,6 +585,49 @@
       "nextActionJa": "章内の定義、反例、数式、対応関係、描画範囲、ラベルまたは配色を変更するときに本文と同期する。"
     },
     {
+      "id": "BASE-BOOK-MEASURE-PROBABILITY-STATISTICS-UNI006",
+      "paths": [
+        "book/19-測度・確率・統計推測.md"
+      ],
+      "materialTypes": ["book-text", "proofs", "examples", "problems", "answers", "tables", "diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [
+        "SRC-AXLER-2020-MIRA",
+        "SRC-DURRETT-2019-PTE5",
+        "SRC-MIT-OCW-2016-18-650",
+        "SRC-WASSERMAN-2004-ALL-STATISTICS",
+        "SRC-ASA-2016-PVALUES",
+        "SRC-GELMAN-ETAL-2013-BDA3",
+        "SRC-HERNAN-ROBINS-2024-WHATIF"
+      ],
+      "provenanceJa": "定義、定理の仮定、反例、適用範囲を公式公開元で独立照合し、本文、証明表現、固定データ、表、96問と全解答を本書用に新規作成した。第三者の文章、図、例、問題、解答、コード、TeXを複製・翻訳・書換えしていない。",
+      "nextActionJa": "定理の仮定、推測の解釈、問題、解答または参照版を変更するときに出典確認と独自性レビューを同期する。"
+    },
+    {
+      "id": "BASE-EXAMPLE-BERNOULLI-UNI006",
+      "paths": [
+        "examples/uni006-bernoulli.ps1"
+      ],
+      "materialTypes": ["examples", "algorithms"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "固定した合成Bernoulliデータ、二項確率、Wilson区間、Beta事後分布と数値検算を再現するPowerShellコードとして新規作成した。第三者コード、外部データ、乱数、外部パッケージを利用していない。",
+      "nextActionJa": "章内の定義、固定データ、期待値または許容誤差を変更するときにコード、実行結果、OIDを同期する。"
+    },
+    {
+      "id": "BASE-BOOK-UNI006-ASSETS",
+      "paths": [
+        "book/assets/uni006-convergence.svg",
+        "book/assets/uni006-inference.svg",
+        "book/assets/uni006-measure-integration.svg"
+      ],
+      "materialTypes": ["svg-diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "第19章の独自説明に合わせ、測度から積分・確率へ進む関係、四つの確率収束、頻度論・Bayes・因果推論の関係を示す図形、矢印、数式、ラベル、title、descを新規作成した。外部図版、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
+      "nextActionJa": "章内の定義、含意、反例、推論関係、数式、ラベルまたは配色を変更するときに本文と同期する。"
+    },
+    {
       "id": "BASE-BOOK-FIELD-MAP",
       "paths": [
         "book/91-現代数学の分野地図.md"
@@ -1041,6 +1085,76 @@
       "copiedOrTranslatedExpressionFound": false,
       "findingJa": "出版社の権利留保資料として、書誌、章範囲、定義、定理の仮定だけを照合した。文章、証明、図、表、例、問題、解答、TeXを複製・翻訳・書換えしていない。",
       "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-AXLER-MIRA-UNI006-BOOK-19",
+      "filePath": "book/19-測度・確率・統計推測.md",
+      "sourceIds": ["SRC-AXLER-2020-MIRA"],
+      "comparedLocationJa": "Axler『Measure, Integration & Real Analysis』Ch.2、3、5、7、9B、12と、第19章の測度、積分、収束定理、積測度、Radon--Nikodym、Lp空間",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "CC BY-NC 4.0の非商用条件がある著者公開資料として、数学的事実と定理の仮定だけを照合した。文章、証明、図、例、問題、解答、コード、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-DURRETT-PTE5-UNI006-BOOK-19",
+      "filePath": "book/19-測度・確率・統計推測.md",
+      "sourceIds": ["SRC-DURRETT-2019-PTE5"],
+      "comparedLocationJa": "Durrett『Probability: Theory and Examples』Ch.1、Ch.2 §§2.1--2.4、Ch.3 §§3.1--3.4、Ch.4 §§4.1--4.8と、第19章の確率空間、独立、収束、大数・中心極限定理、マルチンゲール",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "著者が個人利用向けに公開する権利留保資料として、数学的事実と定理の仮定だけを照合した。文章、証明、図、例、問題、解答、コード、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-MIT-OCW-STATISTICS-UNI006-BOOK-19",
+      "filePath": "book/19-測度・確率・統計推測.md",
+      "sourceIds": ["SRC-MIT-OCW-2016-18-650"],
+      "comparedLocationJa": "MIT OpenCourseWare 18.650 Sessions 1--18と、第19章の統計モデル、推定、信頼区間、検定、回帰、Bayes推論",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "CC BY-NC-SA 4.0の非商用・継承条件がある講義資料として、数学的事実、定義、定理の仮定だけを照合した。文章、スライド構成、証明、図、例、問題、解答、コード、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-WASSERMAN-ALL-STATISTICS-UNI006-BOOK-19",
+      "filePath": "book/19-測度・確率・統計推測.md",
+      "sourceIds": ["SRC-WASSERMAN-2004-ALL-STATISTICS"],
+      "comparedLocationJa": "Wasserman『All of Statistics』Ch.6--13、16と、第19章の確率収束、統計モデル、推定、尤度、信頼集合、検定、線形回帰",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "出版社が権利を留保する刊行書と著者公開正誤表として、数学的事実、定義、定理の仮定だけを照合した。文章、証明、図、例、問題、解答、コード、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-ASA-PVALUES-UNI006-BOOK-19",
+      "filePath": "book/19-測度・確率・統計推測.md",
+      "sourceIds": ["SRC-ASA-2016-PVALUES"],
+      "comparedLocationJa": "ASAのp値声明にあるp値の定義・誤解防止原則と、第19章のp値、複合帰無仮説、効果量・区間推定との区別",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "ASAと掲載誌が権利を留保する声明として、p値の定義と解釈原則だけを照合した。声明文、列挙順、説明、例、図、表を複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-GELMAN-BDA3-UNI006-BOOK-19",
+      "filePath": "book/19-測度・確率・統計推測.md",
+      "sourceIds": ["SRC-GELMAN-ETAL-2013-BDA3"],
+      "comparedLocationJa": "Gelmanほか『Bayesian Data Analysis』3rd ed. Ch.1--3、5--8、10--12と、第19章の事前分布、尤度、事後分布、事後予測、階層モデルの入口",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "著者が非商用の個人利用に限定して公開する権利留保資料として、Bayes推論の定義、条件、適用範囲だけを照合した。文章、章構成、図、表、データ、例、問題、解答、コード、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-HERNAN-ROBINS-WHATIF-UNI006-BOOK-19",
+      "filePath": "book/19-測度・確率・統計推測.md",
+      "sourceIds": ["SRC-HERNAN-ROBINS-2024-WHATIF"],
+      "comparedLocationJa": "Hernán--Robins『Causal Inference: What If』Part I Ch.1--3、6--10、Part II Ch.12--16と、第19章の潜在結果、交換可能性、正値性、整合性、標準化",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "著者が教育・研究目的に公開するものの著作権を留保する資料として、因果概念、識別条件、適用範囲だけを照合した。文章、章構成、因果図、データ、例、問題、解答、コード、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
     }
   ],
   "problemSetReview": {
@@ -1071,11 +1185,12 @@
       "book/16-群・環・体・加群.md",
       "book/17-距離・位相・多様体.md",
       "book/18-多変数・複素・関数解析.md",
+      "book/19-測度・確率・統計推測.md",
       "book/90-大学数学への地図.md",
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -1113,6 +1228,27 @@
       "rightsClass": "original",
       "disposition": "original-callout",
       "provenanceJa": "研究動向の限定を示す自作の注記である。"
+    },
+    {
+      "path": "book/19-測度・確率・統計推測.md",
+      "marker": "不連続点集合のLebesgue測度が0",
+      "rightsClass": "original",
+      "disposition": "original-formatting",
+      "provenanceJa": "Riemann可積分性の判定を独自に要約した定理表示であり、第三者文章の引用ではない。"
+    },
+    {
+      "path": "book/19-測度・確率・統計推測.md",
+      "marker": "データで成功率65%だった",
+      "rightsClass": "original",
+      "disposition": "original-formatting",
+      "provenanceJa": "p値の誤った報告を監査・修正させるために作成した独自の演習文であり、第三者文章の引用ではない。"
+    },
+    {
+      "path": "book/19-測度・確率・統計推測.md",
+      "marker": "固定した20回の合成Bernoulliデータ",
+      "rightsClass": "original",
+      "disposition": "original-formatting",
+      "provenanceJa": "固定合成データを使った再現報告を修正するために作成した独自の演習解答であり、第三者文章の引用ではない。"
     }
   ],
   "assetReview": {
@@ -1419,6 +1555,33 @@
         "provenanceJa": "第18章の独自説明に合わせ、有限次元で自動な性質、無限次元の反例、Banach・Baire・Hilbert・コンパクト作用素による回復を示す箱、矢印、数式、ラベル、title、descを新規作成した。外部図版、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
         "sourceIds": [],
         "nextActionJa": "有限次元と無限次元の比較、回復条件、反例、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni006-measure-integration.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第19章の独自説明に合わせ、可測空間から測度、Lebesgue積分、確率測度へ進む関係を示す箱、矢印、数式、ラベル、title、descを新規作成した。外部図版、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "測度・積分・確率の関係、数式、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni006-convergence.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第19章の独自説明に合わせ、概収束、確率収束、L^p収束、分布収束の含意と反例を示す箱、矢印、数式、ラベル、title、descを新規作成した。外部図版、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "収束概念の含意、反例、数式、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni006-inference.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第19章の独自説明に合わせ、観測モデルから頻度論的推測とBayes推論へ進む関係、設計・識別仮定を追加して因果推論へ進む関係を示す箱、矢印、数式、ラベル、title、descを新規作成した。外部図版、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "推論関係、設計・識別仮定、矢印、数式、ラベルまたは配色を変更するときに本文と同期する。"
       }
     ],
     "embeddedDiagrams": [
@@ -1456,13 +1619,39 @@
     {"path":"COVERAGE.md","url":"https://msc2020.org/","purposeJa":"MSC2020公式出典","sourceIds":["SRC-MSC-2020"]},
     {"path":"SOURCES.md","url":"https://arxiv.org/archive/math","purposeJa":"arXiv Mathematics公式索引","sourceIds":["SRC-ARXIV-MATH"]},
     {"path":"SOURCES.md","url":"https://cir.nii.ac.jp/","purposeJa":"CiNii Research公式検索先","sourceIds":["SRC-CINII-RESEARCH"]},
-    {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-nc-sa/4.0/","purposeJa":"MSC2020、Lebl実・複素解析資料、MIT OpenCourseWare、Milne体論資料のライセンス条件","sourceIds":["SRC-MSC-2020","SRC-LEBL-2021-BASIC-ANALYSIS-I","SRC-MIT-OCW-2019-18-335J","SRC-MILNE-2022-FT510","SRC-LEBL-2026-BASIC-ANALYSIS-II","SRC-MIT-OCW-2010-18-02SC","SRC-LEBL-2026-COMPLEX-ANALYSIS","SRC-MIT-OCW-2018-18-04","SRC-MIT-OCW-2021-18-102"]},
-    {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-nc/4.0/","purposeJa":"Axler線形代数資料のライセンス条件","sourceIds":["SRC-AXLER-2026-LADR4E"]},
+    {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-nc-sa/4.0/","purposeJa":"MSC2020、Lebl実・複素解析資料、MIT OpenCourseWare、Milne体論資料のライセンス条件","sourceIds":["SRC-MSC-2020","SRC-LEBL-2021-BASIC-ANALYSIS-I","SRC-MIT-OCW-2019-18-335J","SRC-MILNE-2022-FT510","SRC-LEBL-2026-BASIC-ANALYSIS-II","SRC-MIT-OCW-2010-18-02SC","SRC-LEBL-2026-COMPLEX-ANALYSIS","SRC-MIT-OCW-2018-18-04","SRC-MIT-OCW-2021-18-102","SRC-MIT-OCW-2016-18-650"]},
+    {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-nc/4.0/","purposeJa":"Axler線形代数・測度積分資料のライセンス条件","sourceIds":["SRC-AXLER-2026-LADR4E","SRC-AXLER-2020-MIRA"]},
     {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-sa/4.0/","purposeJa":"Lebl実・複素解析資料の選択可能なライセンス条件","sourceIds":["SRC-LEBL-2021-BASIC-ANALYSIS-I","SRC-LEBL-2026-BASIC-ANALYSIS-II","SRC-LEBL-2026-COMPLEX-ANALYSIS"]},
     {"path":"SOURCES.md","url":"https://dlmf.nist.gov/","purposeJa":"NIST DLMF公式ページ","sourceIds":["SRC-NIST-DLMF"]},
     {"path":"SOURCES.md","url":"https://dlmf.nist.gov/about/notices","purposeJa":"NIST DLMF権利表示","sourceIds":["SRC-NIST-DLMF"]},
     {"path":"SOURCES.md","url":"https://docs.github.com/ja/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions","purposeJa":"GitHub数式Markdown仕様","sourceIds":["SRC-GITHUB-2026-MATH-MARKDOWN"]},
     {"path":"SOURCES.md","url":"https://doi.org/","purposeJa":"DOI公式解決先","sourceIds":["SRC-DOI-RESOLVER"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-3-030-33143-6","purposeJa":"Axler『Measure, Integration & Real Analysis』DOI","sourceIds":["SRC-AXLER-2020-MIRA"]},
+    {"path":"SOURCES.md","url":"https://measure.axler.net/","purposeJa":"Axler『Measure, Integration & Real Analysis』著者公式ページ","sourceIds":["SRC-AXLER-2020-MIRA"]},
+    {"path":"SOURCES.md","url":"https://measure.axler.net/MIRA.pdf","purposeJa":"Axler『Measure, Integration & Real Analysis』著者公開PDF","sourceIds":["SRC-AXLER-2020-MIRA"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-3-030-33143-6","purposeJa":"Axler『Measure, Integration & Real Analysis』出版社公式ページ","sourceIds":["SRC-AXLER-2020-MIRA"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1017/9781108591034","purposeJa":"Durrett『Probability: Theory and Examples』DOI","sourceIds":["SRC-DURRETT-2019-PTE5"]},
+    {"path":"SOURCES.md","url":"https://sites.math.duke.edu/~rtd/PTE/pte.html","purposeJa":"Durrett『Probability: Theory and Examples』著者公式ページ","sourceIds":["SRC-DURRETT-2019-PTE5"]},
+    {"path":"SOURCES.md","url":"https://math.duke.edu/~rtd/PTE/PTE5_011119.pdf","purposeJa":"Durrett『Probability: Theory and Examples』第五版PDF","sourceIds":["SRC-DURRETT-2019-PTE5"]},
+    {"path":"SOURCES.md","url":"https://www.cambridge.org/core/books/probability/DD9A1907F810BB14CCFF022CDFC5677A","purposeJa":"Durrett『Probability: Theory and Examples』出版社公式ページ","sourceIds":["SRC-DURRETT-2019-PTE5"]},
+    {"path":"SOURCES.md","url":"https://assets.cambridge.org/97811084/73682/frontmatter/9781108473682_frontmatter.pdf","purposeJa":"Durrett『Probability: Theory and Examples』出版社前付PDF","sourceIds":["SRC-DURRETT-2019-PTE5"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/","purposeJa":"MIT OCW 18.650公式コースページ","sourceIds":["SRC-MIT-OCW-2016-18-650"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/pages/lecture-slides/","purposeJa":"MIT OCW 18.650講義資料一覧","sourceIds":["SRC-MIT-OCW-2016-18-650"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-0-387-21736-9","purposeJa":"Wasserman『All of Statistics』DOI","sourceIds":["SRC-WASSERMAN-2004-ALL-STATISTICS"]},
+    {"path":"SOURCES.md","url":"https://www.stat.cmu.edu/~larry/all-of-statistics/index.html","purposeJa":"Wasserman『All of Statistics』著者公式ページ","sourceIds":["SRC-WASSERMAN-2004-ALL-STATISTICS"]},
+    {"path":"SOURCES.md","url":"https://www.stat.cmu.edu/~larry/all-of-statistics/errata.pdf","purposeJa":"Wasserman『All of Statistics』著者公開正誤表","sourceIds":["SRC-WASSERMAN-2004-ALL-STATISTICS"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-0-387-21736-9","purposeJa":"Wasserman『All of Statistics』出版社公式ページ","sourceIds":["SRC-WASSERMAN-2004-ALL-STATISTICS"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1080/00031305.2016.1154108","purposeJa":"ASAのp値声明DOI","sourceIds":["SRC-ASA-2016-PVALUES"]},
+    {"path":"SOURCES.md","url":"https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf","purposeJa":"ASAのp値声明公式PDF","sourceIds":["SRC-ASA-2016-PVALUES"]},
+    {"path":"SOURCES.md","url":"https://www.amstat.org/policy-and-advocacy/asa-board-statements","purposeJa":"ASA理事会声明公式一覧","sourceIds":["SRC-ASA-2016-PVALUES"]},
+    {"path":"SOURCES.md","url":"https://amstat.tandfonline.com/doi/full/10.1080/00031305.2016.1154108","purposeJa":"ASAのp値声明掲載ページ","sourceIds":["SRC-ASA-2016-PVALUES"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1201/b16018","purposeJa":"Gelmanほか『Bayesian Data Analysis』第三版DOI","sourceIds":["SRC-GELMAN-ETAL-2013-BDA3"]},
+    {"path":"SOURCES.md","url":"https://sites.stat.columbia.edu/gelman/book/","purposeJa":"Gelmanほか『Bayesian Data Analysis』著者公式ページ","sourceIds":["SRC-GELMAN-ETAL-2013-BDA3"]},
+    {"path":"SOURCES.md","url":"https://sites.stat.columbia.edu/gelman/book/BDA3.pdf","purposeJa":"Gelmanほか『Bayesian Data Analysis』第三版著者公開PDF","sourceIds":["SRC-GELMAN-ETAL-2013-BDA3"]},
+    {"path":"SOURCES.md","url":"https://www.routledge.com/Bayesian-Data-Analysis-Third-Edition/Gelman-Carlin-Stern-Dunson-Vehtari-Rubin/9781439840955","purposeJa":"Gelmanほか『Bayesian Data Analysis』出版社公式ページ","sourceIds":["SRC-GELMAN-ETAL-2013-BDA3"]},
+    {"path":"SOURCES.md","url":"https://miguelhernan.org/whatifbook","purposeJa":"Hernán--Robins『Causal Inference: What If』著者公式ページ","sourceIds":["SRC-HERNAN-ROBINS-2024-WHATIF"]},
+    {"path":"SOURCES.md","url":"https://www.hsph.harvard.edu/miguel-hernan/wp-content/uploads/sites/1268/2024/04/hernanrobins_WhatIf_26apr24.pdf","purposeJa":"Hernán--Robins『Causal Inference: What If』著者公開PDF","sourceIds":["SRC-HERNAN-ROBINS-2024-WHATIF"]},
+    {"path":"SOURCES.md","url":"https://www.routledge.com/Causal-Inference-What-If/Hernan-Robins/p/book/9781420076165","purposeJa":"Hernán--Robins『Causal Inference: What If』出版社公式ページ","sourceIds":["SRC-HERNAN-ROBINS-2024-WHATIF"]},
     {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-3-031-81791-5","purposeJa":"Botelho--Pellegrino--Teixeira『Introduction to Functional Analysis』DOI","sourceIds":["SRC-BOTELHO-PELLEGRINO-TEIXEIRA-2025-FA"]},
     {"path":"SOURCES.md","url":"https://doi.org/10.59161/AUEZ1291","purposeJa":"SI BrochureのDOI","sourceIds":["SRC-BIPM-2026-SI-9-401"]},
     {"path":"SOURCES.md","url":"https://doi.org/10.59161/JCGM200-2012","purposeJa":"VIM3のDOI","sourceIds":["SRC-JCGM-2012-VIM3"]},
@@ -1534,7 +1723,7 @@
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/pages/week-2/","purposeJa":"MIT OCW 18.335J Week 2","sourceIds":["SRC-MIT-OCW-2019-18-335J"]},
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/pages/week-3/","purposeJa":"MIT OCW 18.335J Week 3","sourceIds":["SRC-MIT-OCW-2019-18-335J"]},
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/pages/week-4/","purposeJa":"MIT OCW 18.335J Week 4","sourceIds":["SRC-MIT-OCW-2019-18-335J"]},
-    {"path":"SOURCES.md","url":"https://ocw.mit.edu/pages/privacy-and-terms-of-use/","purposeJa":"MIT OpenCourseWare利用条件","sourceIds":["SRC-MIT-OCW-2019-18-335J","SRC-MIT-OCW-2010-18-02SC","SRC-MIT-OCW-2018-18-04","SRC-MIT-OCW-2021-18-102"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/pages/privacy-and-terms-of-use/","purposeJa":"MIT OpenCourseWare利用条件","sourceIds":["SRC-MIT-OCW-2019-18-335J","SRC-MIT-OCW-2010-18-02SC","SRC-MIT-OCW-2018-18-04","SRC-MIT-OCW-2021-18-102","SRC-MIT-OCW-2016-18-650"]},
     {"path":"SOURCES.md","url":"https://www.mathunion.org/icm/proceedings","purposeJa":"ICM Proceedings公式索引","sourceIds":["SRC-IMU-ICM-PROCEEDINGS"]},
     {"path":"SOURCES.md","url":"https://www.mext.go.jp/a_menu/shotou/new-cs/1384661.htm","purposeJa":"文部科学省学習指導要領一覧","sourceIds":["SRC-MEXT-2017-2019-CURRICULUM","SRC-MEXT-2017-JUNIOR-CURRICULUM","SRC-MEXT-2018-HIGH-CURRICULUM","SRC-MEXT-2018-HIGH-MATH"]},
     {"path":"SOURCES.md","url":"https://www.mext.go.jp/a_menu/shotou/new-cs/1387014.htm","purposeJa":"文部科学省学習指導要領解説一覧","sourceIds":["SRC-MEXT-2017-ELEMENTARY-MATH"]},
@@ -1557,6 +1746,7 @@
     {"path":"ops/runs/2026-07-18-UNI-004.md","url":"https://github.com/kamoyouhei/mathematics/pull/5","purposeJa":"UNI-004積み重ね型ドラフトプルリクエストの追跡先","sourceIds":[]},
     {"path":"ops/runs/2026-07-18-UNI-005.md","url":"https://github.com/kamoyouhei/mathematics/pull/5","purposeJa":"UNI-005積み重ね型ドラフトプルリクエストの基点","sourceIds":[]},
     {"path":"ops/runs/2026-07-18-UNI-005.md","url":"https://github.com/kamoyouhei/mathematics/pull/6","purposeJa":"UNI-005積み重ね型ドラフトプルリクエストの追跡先","sourceIds":[]},
+    {"path":"ops/runs/2026-07-18-UNI-006.md","url":"https://github.com/kamoyouhei/mathematics/pull/6","purposeJa":"UNI-006積み重ね型ドラフトプルリクエストの基点","sourceIds":[]},
     {"path":"scripts/validate_rights.ps1","url":"https://\\S+$","purposeJa":"https参照だけを認める検証正規表現のテキスト","sourceIds":[]}
   ],
   "contentVerificationExceptions": {
@@ -1568,7 +1758,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "b4d78eb85fba16d5da2c0a6ed4bd7a66f341fc52",
+    "BACKLOG.md": "2371321cdf6ae20759affdbb9ca8baff23ff3875",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -1595,10 +1785,11 @@
     "book/16-群・環・体・加群.md": "0dee0d08366f5542a1b94175819bd3826c1a5bff",
     "book/17-距離・位相・多様体.md": "57c7b74f5ad0b6a6ab13daa06f0fd2404d503186",
     "book/18-多変数・複素・関数解析.md": "dbde88934e445be056158220d38569ea25c65e93",
-    "book/90-大学数学への地図.md": "0a2bbc7221df1e3d30ec6cd832e891d0bd1b77e5",
-    "book/91-現代数学の分野地図.md": "90206d25bbf94ad4c553a5a9d55ca1d8e7eaf27d",
+    "book/19-測度・確率・統計推測.md": "e47e9a391524acb0938251c8c1365618ae8f9577",
+    "book/90-大学数学への地図.md": "b3a69172fc32c7b04917c4951f40c17aab7604c9",
+    "book/91-現代数学の分野地図.md": "9f2b61e6c24b6e25d0256d45033154bc53612614",
     "book/92-研究最前線の読み方.md": "3e7cebc85fb544f90e6b3754c8aa98ca8c086ee6",
-    "book/SUMMARY.md": "71381dd185e8e6e3010b3106d0e6011664ee9f84",
+    "book/SUMMARY.md": "853a03246ef5e331dd95b494ce0b030e12874fc9",
     "book/assets/elem11-inverse-proportion.svg": "2bb433c02638b87e2aebbd601804a194e7daf9a4",
     "book/assets/elem11-temperature-line.svg": "5bd80e502a6a44333b6b8f730f1dca10b2b04385",
     "book/assets/sec002-function-families.svg": "74b4f44a770392839eed2046714831035a2b3275",
@@ -1632,14 +1823,18 @@
     "book/assets/uni005-complex-rigidity.svg": "002d94c62e2be6cf612fdb371cabf72f3e25feef",
     "book/assets/uni005-finite-infinite.svg": "8e910c56a42e9d800c3e089b2aaaf91b7e5781c9",
     "book/assets/uni005-linearization.svg": "b73b967d875d217fae0d56080e34063ffd10bce2",
-    "book/概念の地図.md": "075516b594c622f346068e41443641ad50d1963d",
-    "book/記号と用語.md": "56a7356180e837f9641a15f2847ee21e6e36488c",
+    "book/assets/uni006-convergence.svg": "0c4ccab98e5c901573268b31d8e0e6d567a7f680",
+    "book/assets/uni006-inference.svg": "0030b364df66846122d2f3ac8aec2d5d8dd65a9d",
+    "book/assets/uni006-measure-integration.svg": "d8c6ae27ec7d8f633e2e9001b8203fad63cf484c",
+    "book/概念の地図.md": "57bcf9020ce4e165cd1f4751c6e400bc1df43efd",
+    "book/記号と用語.md": "e4547c13dac27d30b1cb69909cff4547d9e8415d",
     "CONTRIBUTING.md": "d6981efc9cc9afc63d7ffcca2c51dbcdaebd5a26",
-    "COVERAGE.md": "bda4d430f317e3dbe3cfbc51e23c509a048bac62",
+    "COVERAGE.md": "8ffedb6ae20a6b51a5ce8b263e0d3a88fc937367",
+    "examples/uni006-bernoulli.ps1": "b1986868eeef6e2816998ce9f54f3b180c1677e6",
     "LICENSE.md": "e07a7a6f8641be30614b72f3bbfb3d662e337e32",
-    "metadata/coverage.json": "90b7f3ec842373b36320dd85db1de164656fe621",
-    "metadata/dependencies.json": "557cdcfe892cdab84688aa35e5bbce81e953e4a5",
-    "metadata/notation.json": "40166e7a21125053988245c4f341ef7a7ac2016a",
+    "metadata/coverage.json": "2a4d34c0e48e244754246a4d817023e5e95ca164",
+    "metadata/dependencies.json": "7138c02cefdf6e4958f6ff6fe134b13a06ce0c3c",
+    "metadata/notation.json": "3a2cee92270371eb1293eddfcefe5981dc94c3a8",
     "ops/DAILY_TASK.md": "a40a5e527def4d7b781c40c44a3c558dd8efa730",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
@@ -1660,15 +1855,16 @@
     "ops/runs/2026-07-18-UNI-003.md": "9c4b86378c2a05955ab121d460f3bac1645bee5e",
     "ops/runs/2026-07-18-UNI-004.md": "57e90baffd9f10e3203b664e77a957c2c3a25538",
     "ops/runs/2026-07-18-UNI-005.md": "338e82ff135ba66033da5f9bceb28036664fafa3",
+    "ops/runs/2026-07-18-UNI-006.md": "b86054b5573e50227ace5c98416b5381b36f25b7",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
     "README.md": "9ca7655d53f07fa6a805e8e0ee58d08eb99ae8ae",
-    "ROADMAP.md": "47ef0ed770c7e4035a7a3832f3ef13f5f00dd13b",
+    "ROADMAP.md": "2dfbcf7a62a21f482f362bd1a00dfe2f18ed0ca6",
     "scripts/validate.ps1": "225af356cc6fc137d16a07486d2332f68f1ff87d",
     "scripts/validate_coverage.ps1": "8bc7200989fe3c57d3f262dee614907141d74687",
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
     "scripts/validate_notation.ps1": "560d589a97b2261549d1503093742f54e05a02dd",
     "scripts/validate_rights.ps1": "c897cce7e0d6794ede557cdbc8ae23aa0a3c1445",
-    "SOURCES.md": "9883b2e07b677bbf95380b1ddaae97f19757cd90"
+    "SOURCES.md": "db41ff2f464cdeaa24b1896dac21b9dcc78fca47"
   },
   "unresolvedCandidates": []
 }

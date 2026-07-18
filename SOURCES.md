@@ -614,6 +614,121 @@ DOI・恒久識別子:
 - 確認した主張・箇所: Ch.1--7（pp.1--178）のノルム空間、有界作用素、Hahn--Banach、Baireカテゴリー、一様有界性、開写像・閉グラフ、Hilbert空間について、章範囲と定理の仮定を確認した。
 - 確認者メモ: 書籍本文の文章、証明表現、図、表、例、問題、解答、TeXを複製・翻訳・改変利用せず、MIT License本文の説明は独立に構成する。
 
+### 大学測度・確率・統計推測
+
+#### SRC-AXLER-2020-MIRA
+
+- 種別: 大学教科書・著者公式継続更新Open Access版
+- 書誌情報: Sheldon Axler, *Measure, Integration & Real Analysis*, Graduate Texts in Mathematics 282, Springer, 2020
+- 版・更新日: 2020年刊。著者公式PDF確認版は2026-06-12。
+- DOI・恒久識別子: https://doi.org/10.1007/978-3-030-33143-6
+- 著者公式ページ: https://measure.axler.net/
+- 著者公式PDF: https://measure.axler.net/MIRA.pdf
+- 出版社公式ページ: https://link.springer.com/book/10.1007/978-3-030-33143-6
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Springer公式書誌と、版日・利用条件を明記した著者公式継続更新PDF、著者公式正誤表を確認した。
+- 利用条件: Copyright © 2020 Sheldon Axler。PDFは [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) を明記する。第三者素材には個別条件があり得る。MIT Licenseだけで公開する本書へ非営利条件付きの表現を混在させず、数学的事実の参照・独立照合だけに使用する。
+- 使用箇所: `book/19-測度・確率・統計推測.md`、`ops/runs/2026-07-18-UNI-006.md`
+- 確認した主張・箇所: Ch.2（pp.13--72）の $\sigma$-代数、測度、Lebesgue測度、可測関数、Ch.3（pp.73--100）のLebesgue積分と収束定理、Ch.5（pp.116--145）の積測度、Tonelli・Fubini、Ch.7（pp.193--210）の $L^p$ 空間、Ch.9B（pp.267--278）のLebesgue分解・Radon--Nikodym、Ch.12（pp.380--399）の確率空間と独立を確認した。
+- 確認者メモ: 定義、定理の仮定、零集合上の同一視、積分交換条件だけを照合した。文章、証明表現、図、例、演習、解答、TeXを複製・翻訳・改変利用せず、第19章は独立に構成する。
+
+#### SRC-DURRETT-2019-PTE5
+
+- 種別: 大学院確率論教科書・著者公式公開版
+- 書誌情報: Rick Durrett, *Probability: Theory and Examples*, fifth edition, Cambridge Series in Statistical and Probabilistic Mathematics 49, Cambridge University Press, 2019
+- 版・更新日: 第5版。著者公式PDFは2019-01版、出版社刊行日は2019-04-05。
+- DOI・恒久識別子: https://doi.org/10.1017/9781108591034
+- 著者公式ページ: https://sites.math.duke.edu/~rtd/PTE/pte.html
+- 著者公式PDF: https://math.duke.edu/~rtd/PTE/PTE5_011119.pdf
+- 出版社公式ページ: https://www.cambridge.org/core/books/probability/DD9A1907F810BB14CCFF022CDFC5677A
+- 出版社公式前付: https://assets.cambridge.org/97811084/73682/frontmatter/9781108473682_frontmatter.pdf
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。著者公式ページ、著者PDF、Cambridge公式書誌と前付を照合した。著者PDF前書きが明示する既知訂正も確認し、当該箇所を無修正の根拠にしていない。
+- 利用条件: Copyright © 2019 Rick Durrett。Cambridge公式前付は権利留保を明記する。著者によるPDF公開をオープンライセンスとはみなさず、参照・事実照合だけに使用する。
+- 使用箇所: `book/19-測度・確率・統計推測.md`、`ops/runs/2026-07-18-UNI-006.md`
+- 確認した主張・箇所: Ch.1（pp.1--42）の確率空間、分布、期待値、積測度、Ch.2 §§2.1--2.4（pp.43--80）の独立、大数の法則、Borel--Cantelli、Ch.3 §§3.1--3.4（pp.113--160）の分布収束、特性関数、中心極限定理、Ch.4 §§4.1--4.8（pp.205--261）の条件付き期待値、マルチンゲール、各収束概念を確認した。
+- 確認者メモ: 概収束、確率収束、$L^p$ 収束、分布収束を区別し、含意に必要な仮定と反例を独立に確認した。原文、証明、例、演習、解答を利用していない。
+
+#### SRC-MIT-OCW-2016-18-650
+
+- 種別: 大学公式公開講義資料
+- 書誌情報: Philippe Rigollet, MIT OpenCourseWare 18.650, *Statistics for Applications*, Fall 2016
+- 版・更新日: Fall 2016。ページ単位の版番号なし。
+- DOI・恒久識別子: なし
+- 公式コース: https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/
+- 公式講義資料一覧: https://ocw.mit.edu/courses/18-650-statistics-for-applications-fall-2016/pages/lecture-slides/
+- 利用条件URL: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。MIT公式ページで担当者、開講期、講義範囲、資料への導線を確認した。
+- 利用条件: MIT OpenCourseWareは [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) を表示する。第三者素材は別条件になり得る。MIT License本文には講義資料の表現を組み込まず、講義範囲と定理・手法の独立照合だけに使用する。
+- 使用箇所: `book/19-測度・確率・統計推測.md`、`ops/runs/2026-07-18-UNI-006.md`
+- 確認した主張・箇所: Sessions 1--3の統計モデルとパラメトリック推測、4--6の最尤法・モーメント法、7--12の仮説検定、13--16の回帰、17--18のBayes統計を確認した。
+- 確認者メモ: スライド、動画、図、問題、解答、コード、データを転載・翻訳・改変利用していない。再現例は本書用の合成データから独自作成した。
+
+#### SRC-WASSERMAN-2004-ALL-STATISTICS
+
+- 種別: 大学数理統計教科書・出版社刊行書
+- 書誌情報: Larry Wasserman, *All of Statistics: A Concise Course in Statistical Inference*, Springer Texts in Statistics, Springer, 2004
+- 版・更新日: 2004年刊。著者公式正誤表は2013-04-03更新。
+- DOI・恒久識別子: https://doi.org/10.1007/978-0-387-21736-9
+- 著者公式ページ: https://www.stat.cmu.edu/~larry/all-of-statistics/index.html
+- 著者公式正誤表: https://www.stat.cmu.edu/~larry/all-of-statistics/errata.pdf
+- 出版社公式ページ: https://link.springer.com/book/10.1007/978-0-387-21736-9
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Springer公式書誌、著者公式ページ、第一・第二刷用正誤表を確認した。
+- 利用条件: Copyright © 2004 Springer Science+Business Media。一般的なオープンライセンス表示はないため権利留保資料として扱う。著者ページのデータやコードを再配布許諾とはみなさない。
+- 使用箇所: `book/19-測度・確率・統計推測.md`、`ops/runs/2026-07-18-UNI-006.md`
+- 確認した主張・箇所: Ch.6--10のモデル、推定、最尤法、信頼集合、検定と $p$ 値、Ch.11--13のBayes推論、決定、回帰、Ch.16の因果推論について、有限標本と漸近保証の範囲を確認した。
+- 確認者メモ: 推定対象と推定量、信頼区間と信用区間、正確な有限標本主張と漸近主張を区別して照合した。文章、証明、図、データ、コード、問題、解答を利用していない。
+
+#### SRC-ASA-2016-PVALUES
+
+- 種別: 学会公式声明・学術誌掲載文書
+- 書誌情報: Ronald L. Wasserstein and Nicole A. Lazar, “The ASA’s Statement on p-Values: Context, Process, and Purpose,” *The American Statistician*, 70(2), pp.129--133, 2016
+- 版・更新日: 2016年声明
+- DOI・恒久識別子: https://doi.org/10.1080/00031305.2016.1154108
+- ASA公式声明PDF: https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf
+- ASA公式声明一覧: https://www.amstat.org/policy-and-advocacy/asa-board-statements
+- 学術誌公式ページ: https://amstat.tandfonline.com/doi/full/10.1080/00031305.2016.1154108
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 研究定理の原論文ではなく、ASA Boardによる公式声明と、その策定過程を説明する学術誌掲載文書である。公式声明一覧とDOIを照合した。
+- 利用条件: 公式PDFと学術誌ページに、本書へ組み込める一般的なオープンライセンスを確認できないため、権利留保資料として扱う。
+- 使用箇所: `book/19-測度・確率・統計推測.md`、`ops/runs/2026-07-18-UNI-006.md`
+- 確認した主張・箇所: $p$ 値は仮説が真である確率、効果量、実質的重要性ではないこと、単一の閾値だけで結論を決めないこと、完全な報告と透明性が必要であることを確認した。
+- 確認者メモ: 声明文を引用せず、$p$ 値の数学的定義は数理統計資料から確認し、誤解防止の要点だけを独自の日本語で説明した。
+
+#### SRC-GELMAN-ETAL-2013-BDA3
+
+- 種別: Bayes統計教科書・出版社刊行書・著者公式電子版
+- 書誌情報: Andrew Gelman, John B. Carlin, Hal S. Stern, David B. Dunson, Aki Vehtari, Donald B. Rubin, *Bayesian Data Analysis*, third edition, Chapman & Hall/CRC, 2013
+- 版・更新日: 第3版、2013年。著者公式ページで第3版正誤表と電子版への導線を確認した。
+- DOI・恒久識別子: https://doi.org/10.1201/b16018
+- 著者公式ページ: https://sites.stat.columbia.edu/gelman/book/
+- 著者公式電子版: https://sites.stat.columbia.edu/gelman/book/BDA3.pdf
+- 出版社公式ページ: https://www.routledge.com/Bayesian-Data-Analysis-Third-Edition/Gelman-Carlin-Stern-Dunson-Vehtari-Rubin/9781439840955
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。著者公式ページ、出版社公式書誌、正誤表への導線を確認した。
+- 利用条件: 電子版は非商用目的に限定すると明記され、一般的なオープンライセンスではない。公開PDFを転載・翻訳・改変・再配布せず、参照・事実照合だけに使用する。
+- 使用箇所: `book/19-測度・確率・統計推測.md`、`ops/runs/2026-07-18-UNI-006.md`
+- 確認した主張・箇所: Ch.1--3の事前分布、尤度、事後分布、事後予測、Ch.5--8の階層モデル、モデル確認・評価、データ収集過程、Ch.10--12の事後計算を確認した。
+- 確認者メモ: Bayesの定理だけでモデル仮定が正当化されるとは扱わず、事前分布、尤度、識別可能性、計算誤差、モデル確認を分離した。書籍のデータ、数値例、コード、図、演習を利用していない。
+
+#### SRC-HERNAN-ROBINS-2024-WHATIF
+
+- 種別: 因果推論教科書・著者公式継続更新版・出版社刊行書
+- 書誌情報: Miguel A. Hernán and James M. Robins, *Causal Inference: What If*, Chapman & Hall/CRC。著者指定引用年は2020、出版社ページはfirst edition・Copyright 2023。
+- 版・更新日: 著者公式確認版は2024-04-26。継続更新版、引用年、印刷版の年を区別する。
+- DOI・恒久識別子: DOIなし。ISBN 978-1-4200-7616-5、版日、著者公式URLを固定して識別する。
+- 著者公式ページ: https://miguelhernan.org/whatifbook
+- 著者公式PDF: https://www.hsph.harvard.edu/miguel-hernan/wp-content/uploads/sites/1268/2024/04/hernanrobins_WhatIf_26apr24.pdf
+- 出版社公式ページ: https://www.routledge.com/Causal-Inference-What-If/Hernan-Robins/p/book/9781420076165
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Harvard上の著者公式PDF、著者公式ページ、出版社公式目次を確認した。継続更新資料のため版日を固定した。
+- 利用条件: PDFはCopyright © 2020, 2023 Miguel Hernán and James Robins、All rights reservedと明記する。無料閲覧をオープンライセンスとはみなさず、参照・事実照合だけに使用する。
+- 使用箇所: `book/19-測度・確率・統計推測.md`、`ops/runs/2026-07-18-UNI-006.md`
+- 確認した主張・箇所: Part I Ch.1--3の因果効果、無作為化実験、観察研究、Ch.6--10の因果図、交絡、選択・測定バイアス、標本変動、Part II Ch.12--16の標準化、重み付け、結果回帰、操作変数について、因果推定対象と識別仮定を確認した。
+- 確認者メモ: 因果推定対象、識別仮定、統計的推定を分け、整合性、交換可能性、正値性を明示した。文章、図、表、データ、コード、例、問題を転載・翻訳していない。
+
 ### 分野分類と文献探索
 
 #### SRC-MSC-2020

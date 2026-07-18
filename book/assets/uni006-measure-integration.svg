@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+  <title id="title">集合から測度、積分、確率分布へ</title>
+  <desc id="desc">可測集合に測度を割り当て、単関数近似から積分を作り、確率変数の分布と期待値へ進む関係図。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#315a7d"/>
+    </marker>
+    <style>
+      .box { fill: #f7fbff; stroke: #315a7d; stroke-width: 2.5; rx: 16; }
+      .accent { fill: #fff6df; stroke: #b77700; stroke-width: 2.5; rx: 16; }
+      .label { font-family: sans-serif; font-size: 21px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .small { font-family: sans-serif; font-size: 15px; fill: #31485a; text-anchor: middle; }
+      .edge { fill: none; stroke: #315a7d; stroke-width: 2.5; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect x="20" y="54" width="160" height="92" class="box"/>
+  <text x="100" y="91" class="label">集合</text>
+  <text x="100" y="119" class="small">部分集合 A</text>
+  <rect x="215" y="54" width="160" height="92" class="box"/>
+  <text x="295" y="91" class="label">可測集合</text>
+  <text x="295" y="119" class="small">A ∈ 𝒮</text>
+  <rect x="410" y="54" width="160" height="92" class="accent"/>
+  <text x="490" y="91" class="label">測度</text>
+  <text x="490" y="119" class="small">μ(A)</text>
+  <rect x="605" y="54" width="160" height="92" class="box"/>
+  <text x="685" y="91" class="label">可測関数</text>
+  <text x="685" y="119" class="small">f : S → ℝ</text>
+  <rect x="800" y="54" width="140" height="92" class="accent"/>
+  <text x="870" y="91" class="label">積分</text>
+  <text x="870" y="119" class="small">∫ f dμ</text>
+  <path d="M180 100 H210" class="edge"/>
+  <path d="M375 100 H405" class="edge"/>
+  <path d="M570 100 H600" class="edge"/>
+  <path d="M765 100 H795" class="edge"/>
+
+  <rect x="172" y="220" width="210" height="92" class="box"/>
+  <text x="277" y="257" class="label">確率空間</text>
+  <text x="277" y="285" class="small">μ(S)=1 を課す</text>
+  <rect x="450" y="220" width="210" height="92" class="box"/>
+  <text x="555" y="257" class="label">確率変数</text>
+  <text x="555" y="285" class="small">可測写像 X</text>
+  <rect x="728" y="220" width="210" height="92" class="accent"/>
+  <text x="833" y="257" class="label">分布・期待値</text>
+  <text x="833" y="285" class="small">ℒ(X), E[X]</text>
+  <path d="M490 151 C490 188 360 184 300 215" class="edge"/>
+  <path d="M382 266 H445" class="edge"/>
+  <path d="M660 266 H723" class="edge"/>
+  <path d="M685 151 V215" class="edge"/>
+</svg>
