@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="570" viewBox="0 0 1000 570" role="img" aria-labelledby="title desc">
+  <title id="title">対象言語、意味論、証明体系、メタ理論の四層</title>
+  <desc id="desc">対象言語の式を、意味論では構造と割当によって解釈し、証明体系では推論規則によって導出する。メタ理論は外側から意味論的帰結と形式的導出の関係を調べ、健全性、完全性、無矛盾性、決定可能性を区別する。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#315a7d"/>
+    </marker>
+    <style>
+      .language { fill: #f7fbff; stroke: #315a7d; stroke-width: 2.7; }
+      .semantics { fill: #edf8ef; stroke: #337a46; stroke-width: 2.7; }
+      .proof { fill: #f4f1fa; stroke: #6b4c8f; stroke-width: 2.7; }
+      .meta { fill: #fff6df; stroke: #a86700; stroke-width: 2.9; }
+      .note { fill: #ffffff; stroke: #6b7f8f; stroke-width: 2; }
+      .heading { font-family: sans-serif; font-size: 22px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .label { font-family: sans-serif; font-size: 18px; fill: #16324a; text-anchor: middle; }
+      .small { font-family: sans-serif; font-size: 14px; fill: #31485a; text-anchor: middle; }
+      .edge { fill: none; stroke: #315a7d; stroke-width: 2.5; marker-end: url(#arrow); }
+      .compare { fill: none; stroke: #a86700; stroke-width: 2.4; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <text x="500" y="34" class="heading">式・解釈・導出・それらを調べる理論を分ける</text>
+
+  <rect x="28" y="92" width="250" height="306" rx="18" class="language"/>
+  <text x="153" y="131" class="heading">1　対象言語</text>
+  <text x="153" y="176" class="label">記号・項・論理式</text>
+  <text x="153" y="215" class="label">自由変数・束縛変数</text>
+  <line x1="57" y1="239" x2="249" y2="239" stroke="#315a7d" stroke-width="1.5"/>
+  <text x="153" y="276" class="label">例：P → Q</text>
+  <text x="153" y="311" class="label">例：∀x R(x)</text>
+  <text x="153" y="353" class="small">この段階では真偽も証明も</text>
+  <text x="153" y="376" class="small">まだ指定していない</text>
+
+  <rect x="374" y="70" width="270" height="176" rx="18" class="semantics"/>
+  <text x="509" y="108" class="heading">2　意味論</text>
+  <text x="509" y="149" class="label">構造 M・割当 s・解釈</text>
+  <text x="509" y="186" class="label">M, s ⊨ φ</text>
+  <text x="509" y="218" class="small">モデル内で式が満たされるか</text>
+
+  <rect x="374" y="292" width="270" height="176" rx="18" class="proof"/>
+  <text x="509" y="330" class="heading">3　証明体系</text>
+  <text x="509" y="371" class="label">公理・推論規則・導出</text>
+  <text x="509" y="408" class="label">Γ ⊢ φ</text>
+  <text x="509" y="440" class="small">有限な規則列として検査する</text>
+
+  <path d="M278 187 C322 187 326 160 369 160" class="edge"/>
+  <text x="323" y="139" class="small">解釈</text>
+  <path d="M278 310 C322 310 326 378 369 378" class="edge"/>
+  <text x="325" y="352" class="small">規則</text>
+
+  <rect x="726" y="92" width="246" height="306" rx="18" class="meta"/>
+  <text x="849" y="131" class="heading">4　メタ理論</text>
+  <text x="849" y="172" class="label">Γ ⊨ φ と Γ ⊢ φ を比較</text>
+  <line x1="753" y1="197" x2="945" y2="197" stroke="#a86700" stroke-width="1.5"/>
+  <text x="849" y="235" class="label">健全性</text>
+  <text x="849" y="270" class="label">完全性</text>
+  <text x="849" y="305" class="label">無矛盾性</text>
+  <text x="849" y="340" class="label">決定可能性</text>
+  <text x="849" y="375" class="small">どの言語・体系・理論かを明記</text>
+
+  <path d="M644 158 C686 158 681 192 721 192" class="compare"/>
+  <path d="M644 380 C686 380 681 304 721 304" class="compare"/>
+
+  <rect x="28" y="493" width="944" height="58" rx="14" class="note"/>
+  <text x="500" y="520" class="label">「モデルで真」「体系で導出可能」「外側から証明した定理」は別の主張</text>
+  <text x="500" y="542" class="small">層を固定してから、健全性・完全性・不完全性・独立性を述べる</text>
+</svg>

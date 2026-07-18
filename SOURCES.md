@@ -614,6 +614,149 @@ DOI・恒久識別子:
 - 確認した主張・箇所: 圏・関手、層、SpecとZariski位相、構造層・茎・局所化、スキームと射、fiber product・base change、準連接層、Proj・射影スキーム、次元、接空間、正則性・smoothnessへの導線を確認した。Nullstellensatzでの代数閉体、nonsingularとsmoothを比較する際の基礎体、有限型・分離性等の仮定を省略しない方針を照合した。
 - 確認者メモ: 第22章では具体的な多項式零点集合からSpecとスキームへ進み、局所環・接空間・特異点を微分幾何側と比較する。正誤情報を反映し、文章、証明表現、比喩、章構成、図、表、例、演習、解答、TeXを複製・翻訳・改変利用せず、説明、証明、図、例、問題を独自に作成する。
 
+### 数理論理・集合論・計算理論・圏論
+
+#### SRC-OPENLOGIC-2026-SLC
+
+- 種別: 数理論理・集合論・計算可能性の共同執筆オープン教科書、公式継続更新版
+- 書誌情報: Richard Zach, *Sets, Logic, Computation: An Open Introduction to Metalogic*
+- 版・更新日: book revision `6178f32`、2026-07-11。基盤となるOpen Logic Text revision `9620cc7`、2026-07-12。
+- DOI・恒久識別子: DOIなし。書名、book revision、OLT revision、公式URL、確認日を固定して識別する。
+- 公式案内: https://builds.openlogicproject.org/courses/phil379/
+- 公式PDF: https://slc.openlogicproject.org/slc-screen.pdf
+- Open Logic Project公式ライセンス: https://openlogicproject.org/olp-license/
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではなく、Open Logic ProjectがGitで共同保守する教科書である。PDF標題紙のbook revision、OLT revision、コンパイル日、公式buildsページを照合した。ローリング版なので利用時にrevisionを固定する。
+- 利用条件: 本文はCreative Commons Attribution 4.0 International、表紙画像はCreative Commons Attribution-NonCommercial 4.0 Internationalと表示される。本書のMIT License本文には表現を混在させず、数学的事実と定理の仮定の独立照合だけに使用する。本文、証明表現、章構成、比喩、図、表、コード、例、演習、解答、TeXを複製・翻訳・改変利用しない。
+- 使用箇所: `book/23-論理・集合論・圏論・計算理論.md`、`ops/runs/2026-07-18-UNI-010.md`
+- 確認した主張・箇所: Part I--IIIの一階言語の構文・意味論・自然演繹・シークエント計算、健全性、完全性、コンパクト性、Löwenheim--Skolem、Part IVの計算可能性、Turing機械、停止問題を確認した。対象言語とメタ言語、自由・束縛変数、代入時の変数捕獲、意味論的帰結と構文論的導出を区別するために使用した。
+- 確認者メモ: 第23章の学習順序、例、演習、解答は独自に構成する。古典一階論理の完全性を、任意の理論が標準構造の全真理を決定するという主張へ拡張しない。
+
+#### SRC-OPENLOGIC-2026-IC
+
+- 種別: 不完全性・計算可能性の共同執筆オープン教科書、公式継続更新版
+- 書誌情報: Richard Zach, *Incompleteness and Computability: An Open Introduction to Gödel's Theorems*
+- 版・更新日: book revision `6b09d98`、2026-07-11。Open Logic Text revision `9620cc7`、2026-07-12。
+- DOI・恒久識別子: DOIなし。書名、book revision、OLT revision、公式URL、確認日を固定して識別する。
+- 公式一覧: https://builds.openlogicproject.org/
+- 公式PDF: https://ic.openlogicproject.org/ic-screen.pdf
+- Open Logic Project公式ライセンス: https://openlogicproject.org/olp-license/
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではなく、Open Logic Projectの継続更新教材である。PDF標題紙のrevisionと公式buildsページを照合した。
+- 利用条件: 本文はCreative Commons Attribution 4.0 International、表紙画像はCreative Commons Attribution-NonCommercial 4.0 Internationalと表示される。本書では参照・独立照合だけに使用し、文章、証明表現、章構成、比喩、図、表、コード、例、演習、解答、TeXを複製・翻訳・改変利用しない。
+- 使用箇所: `book/23-論理・集合論・圏論・計算理論.md`、`ops/runs/2026-07-18-UNI-010.md`
+- 確認した主張・箇所: 再帰関数、表現可能性、算術化、対角補題、Gödelの第一・第二不完全性定理、Rosserの改善、非標準算術モデルへの入口を確認した。不完全性の版ごとに無矛盾性条件が異なること、自己の無矛盾性文には標準的な証明述語が必要なことを照合した。
+- 確認者メモ: 第23章では不完全性定理の完全証明を再現せず、実効的公理化、十分な算術表現力、無矛盾性条件という適用境界と、真・証明可能・決定可能の区別を独自に説明する。
+
+#### SRC-OPENLOGIC-2026-SET-THEORY
+
+- 種別: 公理的集合論の共同執筆オープン教科書、公式継続更新版
+- 書誌情報: Tim Button, *Set Theory: An Open Introduction*
+- 版・更新日: book revision `2138a50`、2026-07-11。Open Logic Text revision `9620cc7`、2026-07-12。
+- DOI・恒久識別子: DOIなし。書名、book revision、OLT revision、公式URL、確認日を固定して識別する。
+- 公式案内: https://builds.openlogicproject.org/courses/set-theory/
+- 公式PDF: https://st.openlogicproject.org/settheory-screen.pdf
+- Open Logic Project公式ライセンス: https://openlogicproject.org/olp-license/
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではなく、Open Logic Projectの継続更新教材である。PDF標題紙のrevisionと公式buildsページを照合した。
+- 利用条件: 本文はCreative Commons Attribution 4.0 International、表紙画像はCreative Commons Attribution-NonCommercial 4.0 Internationalと表示される。本書では参照・独立照合だけに使用し、文章、証明表現、章構成、比喩、図、表、例、演習、解答、TeXを複製・翻訳・改変利用しない。
+- 使用箇所: `book/23-論理・集合論・圏論・計算理論.md`、`ops/runs/2026-07-18-UNI-010.md`
+- 確認した主張・箇所: Russellの逆理、ZF・ZFCの公理、累積階層、順序数、基数、Cantorの定理、選択公理、連続体仮説への入口を確認した。分出・置換が公理図式であること、集合と真のクラスを区別することを照合した。
+- 確認者メモ: 第23章ではforcingと独立性証明の技術を扱わず、CHをZFCの無矛盾性に相対的な結果として述べる。図、例、演習はすべて独自に作る。
+
+#### SRC-LEINSTER-2014-BCT-V2
+
+- 種別: 圏論教科書、出版社刊行版・著者公式公開改訂版
+- 書誌情報: Tom Leinster, *Basic Category Theory*, Cambridge Studies in Advanced Mathematics 143, Cambridge University Press, 2014
+- 版・更新日: 出版社刊行版2014年。arXiv v1は2016-12-30、v2は2025-08-26。
+- DOI: https://doi.org/10.1017/CBO9781107360068
+- arXiv: https://arxiv.org/abs/1612.09375
+- 著者公式ページ: https://webhomes.maths.ed.ac.uk/~tl/bct/
+- arXiv概要: https://arxiv.org/abs/1612.09375
+- arXiv v2 PDF: https://arxiv.org/pdf/1612.09375
+- 出版社公式ページ: https://www.cambridge.org/core/books/basic-category-theory/A72533879BBC7BD956CC415777B7DA99
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではなく、Cambridge University Press刊行の教科書である。著者ページ、出版社書誌、arXiv版履歴を照合した。v2は刊行後の訂正を含む改訂版として扱い、版番号を固定する。
+- 利用条件: arXiv v2はCreative Commons Attribution-NonCommercial-ShareAlike 4.0 Internationalを表示する。MIT License本文へ表現を混在させず、定義・定理の事実照合だけに使用する。文章、証明表現、章構成、比喩、図、表、例、演習、解答、TeXを複製・翻訳・改変利用しない。出版社版の権利は別途留保される。
+- 使用箇所: `book/23-論理・集合論・圏論・計算理論.md`、`ops/runs/2026-07-18-UNI-010.md`
+- 確認した主張・箇所: Ch.1--2の圏・関手・自然変換・随伴、Ch.4の表現可能関手とYoneda、Ch.5の極限と余極限を確認した。小圏・局所小圏、分散、積・余積、普遍対象の一意性、Hom集合の自然な全単射を照合した。
+- 確認者メモ: 第23章では集合・群・加群・位相空間・半順序の既習例から独自に導入する。普遍性を「何でもできる」という日常語へ広げず、指定した圏・図式・比較射に相対的な性質として書く。
+
+#### SRC-MARKER-2024-INVITATION-LOGIC
+
+- 種別: 数理論理教科書、出版社刊行書
+- 書誌情報: David Marker, *An Invitation to Mathematical Logic*, Springer, 2024
+- 版・更新日: 第1版。eBook刊行日2024-05-06。
+- DOI・恒久識別子: https://doi.org/10.1007/978-3-031-55368-4
+- 出版社公式ページ: https://link.springer.com/book/10.1007/978-3-031-55368-4
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではなく、Springer刊行の教科書である。出版社の版、刊行日、章構成を確認した。
+- 利用条件: Springer Nature Switzerland AGの権利留保資料であり、一般的なオープンライセンスは表示されない。本文、証明、図、表、例、演習を利用せず、定義、定理の仮定、分野間の接続の独立照合だけに使用する。
+- 使用箇所: `book/23-論理・集合論・圏論・計算理論.md`、`ops/runs/2026-07-18-UNI-010.md`
+- 確認した主張・箇所: 命題・一階論理、モデル理論、計算可能性、Gödel不完全性、Peano算術と順序数への導線を確認した。Open Logic Project資料とは独立な出版社資料として、完全性・コンパクト性・不完全性の仮定を照合した。
+- 確認者メモ: 書籍の学習順序、説明、問題を流用せず、第23章の四層構成と有限例は独自に作成する。
+
+#### SRC-JECH-2003-SET-THEORY3
+
+- 種別: 公理的集合論の大学院教科書、出版社刊行書
+- 書誌情報: Thomas Jech, *Set Theory: The Third Millennium Edition, revised and expanded*, third edition, Springer Monographs in Mathematics
+- 版・更新日: 第3版、Copyright © 2003。出版社書誌のhardcover刊行日2002-10-18、eBook刊行日2007-05-23。
+- DOI・恒久識別子: https://doi.org/10.1007/3-540-44761-X
+- 出版社公式ページ: https://link.springer.com/book/10.1007/3-540-44761-X
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではなく、Springer刊行の大学院教科書である。出版社の第3版、ISBN、ページ数、刊行日を確認した。
+- 利用条件: Springer-Verlag Berlin Heidelbergの権利留保資料であり、一般的なオープンライセンスは表示されない。本文、証明、図、表、例、演習を利用せず、定理の仮定と高度な範囲の独立照合だけに使用する。
+- 使用箇所: `book/23-論理・集合論・圏論・計算理論.md`、`ops/runs/2026-07-18-UNI-010.md`
+- 確認した主張・箇所: ZFC、順序数・基数、選択公理、構成可能集合、forcing、CHの独立性、巨大基数の配置を確認した。第23章で扱うCHの独立性が相対的一貫性の主張であることと、forcing・巨大基数が共通入口の範囲外であることを照合した。
+- 確認者メモ: 高度な独立性証明を要約転載せず、適用範囲の境界だけを独自に説明する。
+
+#### SRC-LEAN-2026-REFERENCE-4-32-0
+
+- 種別: 定理証明支援系の公式言語リファレンス・安定版リリース記録
+- 書誌情報: Lean Project, *The Lean Language Reference*, Lean 4.32.0
+- 版・更新日: 安定版4.32.0、2026-07-13。4.33.0-rc1は2026-07-15公開のリリース候補であり、本章の版基準に含めない。
+- DOI・恒久識別子: DOIなし。リリース番号、リリースページ、公式リポジトリcommit履歴で識別する。
+- 安定版リリース: https://lean-lang.org/doc/reference/latest/releases/v4.32.0/
+- 公式Reference: https://lean-lang.org/doc/reference/latest/
+- 公式ソース: https://github.com/leanprover/reference-manual
+- Lean 4公式リポジトリ: https://github.com/leanprover/lean4
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読資料ではなく、Lean Projectがソースと版履歴を維持する公式リファレンスである。安定版とリリース候補を分け、4.32.0の公式リリースノートを版固定に使用した。 `latest` は移動するため、主張の基準版には使わない。
+- 利用条件: ReferenceソースとLean 4リポジトリはApache License 2.0を表示する。第23章のLean断片は一般的なmodus ponensを独自作成し、公式文書のコード、文章、図を複製しない。将来コードを複製する場合はApache 2.0の表示・NOTICE等の条件を個別に記録する。
+- 使用箇所: `book/23-論理・集合論・圏論・計算理論.md`、`ops/runs/2026-07-18-UNI-010.md`
+- 確認した主張・箇所: 項・型・命題、宣言、axiom、theorem、 `sorry`、カーネルによる検査、環境とimportの依存、リリース版管理を確認した。
+- 確認者メモ: 本リポジトリへLeanをインストールせず、概念例だけを示す。機械検査の主張は、形式文、採用公理、import、カーネル、版に相対的であり、自然言語の意図との一致を自動保証しない。
+
+#### SRC-CHEN-2023-COMPUTABILITY-COMPLEXITY
+
+- 種別: 計算可能性・計算量理論の大学教科書、出版社刊行書
+- 書誌情報: Hubie Chen, *Computability and Complexity*, The MIT Press, 2023
+- 版・更新日: 第1版、刊行日2023-08-29。
+- DOI・恒久識別子: 出版社ページにDOI表示なし。ISBN 978-0-262-04862-0。
+- 出版社公式ページ: https://mitpress.mit.edu/9780262048620/computability-and-complexity/
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではなく、MIT Press刊行の教科書である。出版社の書誌、刊行日、ISBN、章別の対象範囲を確認した。
+- 利用条件: MIT Pressの権利留保資料であり、出版社ページに書籍本文の一般的なオープンライセンスは表示されない。文章、証明、図、表、コード、例、演習を利用せず、定義・定理の適用範囲の独立照合だけに使用する。
+- 使用箇所: `book/23-論理・集合論・圏論・計算理論.md`、`ops/runs/2026-07-18-UNI-010.md`
+- 確認した主張・箇所: 有限オートマトン、計算可能性、決定不能性、時間・空間計算量、P・NP・coNP、NP完全性、パラメータ化計算量への導線を確認した。決定不能性と計算量的困難、入力値と入力長、NP困難とNP完全を区別するために使用した。
+- 確認者メモ: 第23章では標準的な定義と境界だけを独自に構成し、Cook--Levinの完全証明、階層定理、パラメータ化計算量を後続課題へ分ける。
+
+#### SRC-CLAY-2026-P-VS-NP
+
+- 種別: 未解決問題の公式管理機関ページ
+- 書誌情報: Clay Mathematics Institute, *P vs NP*
+- 版・更新日: ローリングウェブページ。2026-07-18時点の未解決問題一覧とP対NP公式ページを確認。
+- DOI・恒久識別子: DOIなし。公式問題名、公式URL、確認日で識別する。
+- 公式問題ページ: https://www.claymath.org/millennium/p-vs-np/
+- Millennium Prize Problems未解決一覧: https://www.claymath.org/millennium-problems/
+- Stephen Cookによる公式問題記述: https://www.claymath.org/wp-content/uploads/2022/02/MPPc.pdf
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Clay Mathematics InstituteがMillennium Prize Problemとして維持する公式ページと公式問題記述である。未解決性は変化し得るため、本文の断定に確認日を付ける。
+- 利用条件: 公式ページとPDFは権利留保資料として扱う。文章、図、写真、例、問題記述を複製・翻訳・改変利用せず、P対NPが公式未解決一覧にあることと問題の形式的範囲の確認だけに使用する。
+- 使用箇所: `book/23-論理・集合論・圏論・計算理論.md`、`ops/runs/2026-07-18-UNI-010.md`
+- 確認した主張・箇所: P対NPが2026-07-18時点で未解決のMillennium Prize Problemとして掲載されていること、標準的な問題が非決定性多項式時間で受理される言語と決定性多項式時間で受理される言語の一致を問うことを確認した。
+- 確認者メモ: 第23章の定義、例、演習は独自に作成する。「未解決」には確認日を付け、将来の解決・訂正時に再確認する。
+
 ### 大学多変数・複素・関数解析
 
 #### SRC-LEBL-2026-BASIC-ANALYSIS-II

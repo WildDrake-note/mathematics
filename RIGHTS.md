@@ -21,17 +21,17 @@
 
 | 項目 | 件数 |
 |---|---:|
-| 監査対象ファイル | 131 |
-| 自作を既定とするファイル | 131 |
+| 監査対象ファイル | 135 |
+| 自作を既定とするファイル | 135 |
 | 利用許諾済みの埋込区画 | 8 |
 | 適法な引用区画 | 0 |
 | 要確認候補 | 0 |
-| 問題・練習を含むファイル | 32 |
-| Markdown引用枠の確認 | 9 |
-| 追跡バイナリ素材 | 45 |
+| 問題・練習を含むファイル | 33 |
+| Markdown引用枠の確認 | 12 |
+| 追跡バイナリ素材 | 46 |
 | 自作Mermaid図 | 1 |
-| Markdown画像参照 | 45 |
-| 外部URL参照の個別確認 | 228 |
+| Markdown画像参照 | 46 |
+| 外部URL参照の個別確認 | 253 |
 
 ## 来歴と制限資料の確認
 
@@ -44,6 +44,8 @@
 - RESTRICTED-AXLER-UNI002-BOOK-15: 定義、定理の仮定、標準形の成立範囲だけを照合した。文章、証明表現、図、表、例題、問題、解答、TeXを転記・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-BOTELHO-FA-UNI005-BOOK-18: 出版社の権利留保資料として、書誌、章範囲、定義、定理の仮定だけを照合した。文章、証明、図、表、例、問題、解答、TeXを複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-BOYD-VMLS-UNI002-BOOK-15: 応用的な見方と計算法の所在だけを照合した。文章、図、数値、表、アルゴリズム記述、例題、問題、解答を利用していない。 / 判定: 第三者表現の複製・翻訳なし。
+- RESTRICTED-CHEN-COMPUTABILITY-COMPLEXITY-UNI010-BOOK-23: MIT Press刊行の権利留保資料として、数学的事実、定義、適用範囲だけを独立照合した。決定不能性と計算量的困難、入力値と入力長、NP困難とNP完全を区別し、文章、証明表現、章構成、図、表、コード、例、演習、解答、TeXを複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
+- RESTRICTED-CLAY-P-VS-NP-UNI010-BOOK-23: Clay Mathematics Instituteの公式ページとPDFを権利留保資料として扱い、P対NPが確認日時点の未解決一覧にあることと問題の形式的範囲だけを独立照合した。文章、公式問題記述、図、写真、例、TeXを複製・翻訳・書換えせず、第23章の定義、説明、例、演習、解答を独自に作成した。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-DIESTEL-GT6-UNI008-BOOK-21: オンライン閲覧用previewを含む出版社・著者公式の権利留保資料として、数学的事実、定義、定理の仮定、対象範囲だけを独立照合した。文章、証明、章構成、図、頂点配置、表、数値例、例題、演習、ヒント、解答、TeXを複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-DURRETT-PTE5-UNI006-BOOK-19: 著者が個人利用向けに公開する権利留保資料として、数学的事実と定理の仮定だけを照合した。文章、証明、図、例、問題、解答、コード、TeXを複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-ERICKSON-ALGORITHMS-UNI008-BOOK-21: 書籍本体がCC BY 4.0で利用可能であることを確認したが、本リポジトリではライセンス上利用可能な表現も実際には再利用・翻案していない。数学的事実、標準算法、正当性条件、計算量だけを独立照合し、文章、疑似コード、章構成、図、表、数値例、例題、演習、解答、コード、TeXを複製・翻訳・書換えしていないため、第21章はoriginalとして扱う。 / 判定: 第三者表現の複製・翻訳なし。
@@ -55,13 +57,17 @@
 - RESTRICTED-HERNAN-ROBINS-WHATIF-UNI006-BOOK-19: 著者が教育・研究目的に公開するものの著作権を留保する資料として、因果概念、識別条件、適用範囲だけを照合した。文章、章構成、因果図、データ、例、問題、解答、コード、TeXを複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-HUNTER-UNI001-BOOK-14: 定義と定理の所在、仮定、反例の妥当性だけを照合した。一文も転記・翻訳・書換えせず、章構成、証明表現、歴史記述、図、表、例、96問、全96解答は資料から利用していない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-JCGM-VIM3-BOOK-04: 項目番号・用語名・概念の所在だけを確認し、定義文の逐語訳・書換え・図の複製はない。本文は測定例から独立に説明している。 / 判定: 第三者表現の複製・翻訳なし。
+- RESTRICTED-JECH-SET-THEORY3-UNI010-BOOK-23: Springer-Verlag Berlin Heidelbergの権利留保資料として、数学的事実、定理の仮定、高度な独立性結果の位置付けだけを独立照合した。文章、証明表現、章構成、図、表、例、演習、解答、TeXを複製・翻訳・書換えせず、forcingや巨大基数の証明も要約転載していない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-JUDSON-UNI003-BOOK-16: 定義、定理の仮定と結論、扱う範囲だけを照合した。文章、証明表現、章構成、図、表、例題、問題、解答、TeXを転記・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
+- RESTRICTED-LEAN-REFERENCE-4-32-0-UNI010-BOOK-23: ReferenceソースとLean 4公式リポジトリのApache License 2.0を確認した。第23章の4行のmodus ponens断片は一般的な命題と証明項を示すため独自作成し、公式文書やリポジトリのコード、文章、図を複製・翻訳・書換えしていない。公式資料は機能、検査境界、安定版番号の事実照合だけに使用したため、第23章の断片をoriginalとして扱う。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-LEBL-BASIC-ANALYSIS-II-UNI005-BOOK-18: CC BY-SAまたはCC BY-NC-SA資料として、定義、仮定、成立範囲だけを独立照合した。文章、証明、章構成、図、例、問題、解答、TeXを複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-LEBL-COMPLEX-UNI005-BOOK-18: CC BY-SAまたはCC BY-NC-SA資料として、定義、定理の仮定、成立範囲だけを独立照合した。文章、証明、章構成、図、例、問題、解答、TeXを複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-LEE-RIEMANNIAN2-UNI009-BOOK-22: Springer刊行書と著者公式正誤表を権利留保資料として扱い、数学的事実、定義、定理の仮定、曲率の符号規約、訂正情報だけを独立照合した。文章、証明、章構成、図、表、例題、演習、解答、TeXを複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-LEE-SMOOTH2-UNI009-BOOK-22: Springer刊行書と著者公式正誤表を権利留保資料として扱い、数学的事実、定義、定理の仮定、符号規約、訂正情報だけを独立照合した。文章、証明、章構成、図、表、例題、演習、解答、TeXを複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-LEE-UNI004-BOOK-17: 出版社の権利留保資料と著者正誤表で、正式な定義、仮定、ページ範囲だけを照合した。文章、証明表現、図、例、問題、解答、TeXを転記・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
+- RESTRICTED-LEINSTER-BCT-V2-UNI010-BOOK-23: arXiv v2のCC BY-NC-SA 4.0と出版社刊行版の別個の権利を確認し、MIT本文へ同ライセンス表現を混在させず、定義、定理の仮定、分散、普遍性の適用範囲だけを独立照合した。文章、証明表現、章構成、比喩、図、表、例、演習、解答、TeXを複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-LEVEQUE-FDM-UNI007-BOOK-20: 出版社が権利を留保する刊行書と著者公式補助ページとして、数学的事実、標準式、定理の仮定、適用範囲だけを独立照合した。文章、章構成、図、表、数値例、MATLABコード、演習、解答、TeXを複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
+- RESTRICTED-MARKER-LOGIC-UNI010-BOOK-23: Springer Nature Switzerland AGの権利留保資料をOpen Logic Projectとは独立した照合資料として扱い、数学的事実、定義、定理の仮定、分野間の接続だけを確認した。文章、証明表現、章構成、図、表、例、演習、解答、TeXを複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-MILNE-UNI003-BOOK-16: 定義、定理の仮定、成立範囲だけを照合した。文章、証明表現、図、表、例題、問題、解答、TeXを転記・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-MIT-OCW-COMPLEX-UNI005-BOOK-18: CC BY-NC-SA講義資料として、定義、定理の仮定、講義範囲だけを独立照合した。文章、証明、図、例題、問題、解答、TeXを複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-MIT-OCW-FUNCTIONAL-UNI005-BOOK-18: CC BY-NC-SA講義資料として、定義、仮定、成立範囲だけを独立照合した。文章、証明、章構成、例、問題、解答、TeXを複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
@@ -70,6 +76,9 @@
 - RESTRICTED-MIT-OCW-TOPOLOGY-UNI004-BOOK-17: CC BY-NC-SAの講義資料は内容選択と仮定・反例の独立照合だけに用いた。文章、証明、反例の表現、図、問題を複製・翻訳・改変利用せず、市販教科書本文をOCW素材として扱っていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-MIT-OCW-UNI002-BOOK-15: 数値計算上の注意と用語の使い分けだけを照合した。講義文章、配布PDF、ノートブック、図、問題、解答を転載・翻訳・改変利用していない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-MORRIS-UNI004-BOOK-17: 複製禁止を表示する権利留保資料として、規約差と数学的事実の確認だけに用いた。原文、章構成、証明、図、例、演習、解答を転記・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
+- RESTRICTED-OPENLOGIC-IC-UNI010-BOOK-23: 本文CC BY 4.0、表紙画像CC BY-NC 4.0の公式継続更新資料であることを確認したが、参照と独立照合だけに使用した。版ごとに異なる無矛盾性条件、実効的公理化、算術表現力、標準的証明述語の条件を照合し、文章、証明表現、章構成、比喩、図、表、コード、例、演習、解答、TeXを複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
+- RESTRICTED-OPENLOGIC-SET-THEORY-UNI010-BOOK-23: 本文CC BY 4.0、表紙画像CC BY-NC 4.0の公式継続更新資料であることを確認したが、参照と独立照合だけに使用した。集合と真のクラス、公理と公理図式、独立性と偽の区別を照合し、文章、証明表現、章構成、比喩、図、表、例、演習、解答、TeXを複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
+- RESTRICTED-OPENLOGIC-SLC-UNI010-BOOK-23: 本文CC BY 4.0、表紙画像CC BY-NC 4.0の公式継続更新資料であることを確認したが、本リポジトリでは許諾された表現も再利用・翻案していない。数学的事実、定義、定理の仮定、適用範囲だけを独立照合し、文章、証明表現、章構成、比喩、図、表、コード、例、演習、解答、TeXを複製・翻訳・書換えしていないため、第23章はoriginalとして扱う。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-SHARIFI-UNI003-BOOK-16: 版・ライセンスが明示されない権利留保資料として、定義と定理の独立照合に限った。一文も引用・翻訳せず、文章、証明、例、図、表、問題、解答を利用していない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-STACKS-UNI003-BOOK-16: 恒久タグで事実と規約を独立照合し、非可換環の単独根拠には使わなかった。文章、証明、章構成、図、表、例、問題、TeXを転記・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-STACKS-UNI009-BOOK-22: GNU FDL 1.2以降の公式資料であるが、GFDL表現をMIT本文へ混在させず、恒久タグにある数学的事実、定義、仮定だけを独立照合した。文章、証明、章構成、図、表、例、演習、TeXを複製・翻訳・書換えしていないため、第22章はoriginalとして扱う。 / 判定: 第三者表現の複製・翻訳なし。
@@ -130,6 +139,7 @@
 | [book/20-微分方程式・力学系・数値解析.md](book/20-微分方程式・力学系・数値解析.md) | book-text、proofs、examples、problems、answers、tables、algorithms、diagrams | 自作 | SRC-TESCHL-2012-ODEDS<br>SRC-TESCHL-2026-PDE<br>SRC-LEVEQUE-2007-FDM<br>SRC-HAIRER-LUBICH-WANNER-2006-GNI2 |  | Git blob OID確認済み |
 | [book/21-整数論・組合せ論・グラフ理論.md](book/21-整数論・組合せ論・グラフ理論.md) | book-text、proofs、examples、problems、answers、tables、algorithms、diagrams | 自作 | SRC-STEIN-2017-ENT<br>SRC-WILF-1994-GF2<br>SRC-STANLEY-2012-EC1-2E<br>SRC-STANLEY-2023-EC2-2E<br>SRC-DIESTEL-2025-GT6<br>SRC-ERICKSON-2019-ALGORITHMS<br>SRC-ALON-SPENCER-2016-PM4 |  | Git blob OID確認済み |
 | [book/22-微分幾何・代数的位相・代数幾何.md](book/22-微分幾何・代数的位相・代数幾何.md) | book-text、proofs、examples、problems、answers、tables、algorithms、diagrams | 自作 | SRC-LEE-2013-SMOOTH2<br>SRC-LEE-2018-RIEMANNIAN2<br>SRC-HATCHER-2002-AT<br>SRC-STACKS-2026<br>SRC-VAKIL-2025-RISING-SEA |  | Git blob OID確認済み |
+| [book/23-論理・集合論・圏論・計算理論.md](book/23-論理・集合論・圏論・計算理論.md) | book-text、proofs、examples、problems、answers、tables、algorithms、diagrams、code-fragments | 自作 | SRC-OPENLOGIC-2026-SLC<br>SRC-OPENLOGIC-2026-IC<br>SRC-OPENLOGIC-2026-SET-THEORY<br>SRC-LEINSTER-2014-BCT-V2<br>SRC-MARKER-2024-INVITATION-LOGIC<br>SRC-JECH-2003-SET-THEORY3<br>SRC-LEAN-2026-REFERENCE-4-32-0<br>SRC-CHEN-2023-COMPUTABILITY-COMPLEXITY<br>SRC-CLAY-2026-P-VS-NP |  | Git blob OID確認済み |
 | [book/90-大学数学への地図.md](book/90-大学数学への地図.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
 | [book/91-現代数学の分野地図.md](book/91-現代数学の分野地図.md) | book-text、tables、problems、answers、bibliographic-guidance | 自作 | SRC-MSC-2020 | USE-MSC-BOOK-91 | Git blob OID確認済み |
 | [book/92-研究最前線の読み方.md](book/92-研究最前線の読み方.md) | book-text、tables、problems、answers、bibliographic-guidance | 自作 | SRC-MSC-2020<br>SRC-ZBMATH-OPEN<br>SRC-MATHSCINET<br>SRC-ARXIV-MATH<br>SRC-CROSSREF<br>SRC-DOI-RESOLVER<br>SRC-IMU-ICM-PROCEEDINGS |  | Git blob OID確認済み |
@@ -178,6 +188,7 @@
 | [book/assets/uni009-affine-localization.svg](book/assets/uni009-affine-localization.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
 | [book/assets/uni009-chain-homology.svg](book/assets/uni009-chain-homology.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
 | [book/assets/uni009-smooth-local-global.svg](book/assets/uni009-smooth-local-global.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
+| [book/assets/uni010-four-layers.svg](book/assets/uni010-four-layers.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
 | [book/SUMMARY.md](book/SUMMARY.md) | navigation、dependency-map、mermaid-diagram | 自作 |  |  | Git blob OID確認済み |
 | [book/概念の地図.md](book/概念の地図.md) | navigation、dependency-map、mermaid-diagram | 自作 |  |  | Git blob OID確認済み |
 | [book/記号と用語.md](book/記号と用語.md) | generated-reference、machine-readable-metadata、validation-code | 自作 | SRC-BIPM-2026-SI-9-401<br>SRC-GITHUB-2026-MATH-MARKDOWN |  | Git blob OID確認済み |
@@ -187,6 +198,7 @@
 | [examples/uni007-ode-methods.ps1](examples/uni007-ode-methods.ps1) | examples、algorithms | 自作 |  |  | Git blob OID確認済み |
 | [examples/uni008-discrete-structures.ps1](examples/uni008-discrete-structures.ps1) | examples、algorithms | 自作 |  |  | Git blob OID確認済み |
 | [examples/uni009-geometry-topology.ps1](examples/uni009-geometry-topology.ps1) | examples、algorithms | 自作 |  |  | Git blob OID確認済み |
+| [examples/uni010-foundations.ps1](examples/uni010-foundations.ps1) | examples、algorithms、proof-checkers | 自作 |  |  | Git blob OID確認済み |
 | [LICENSE.md](LICENSE.md) | policy、template、project-metadata | 自作 |  | USE-OSI-MIT-LICENSE | Git blob OID確認済み |
 | [metadata/coverage.json](metadata/coverage.json) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2017-JUNIOR-MATH<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS | USE-MSC-COVERAGE-JSON<br>USE-MEXT-COVERAGE-JSON | Git blob OID確認済み |
 | [metadata/dependencies.json](metadata/dependencies.json) | machine-readable-metadata、validation-code | 自作 |  |  | Git blob OID確認済み |
@@ -217,6 +229,7 @@
 | [ops/runs/2026-07-18-UNI-007.md](ops/runs/2026-07-18-UNI-007.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-18-UNI-008.md](ops/runs/2026-07-18-UNI-008.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-18-UNI-009.md](ops/runs/2026-07-18-UNI-009.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [ops/runs/2026-07-18-UNI-010.md](ops/runs/2026-07-18-UNI-010.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [README.md](README.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [RIGHTS.md](RIGHTS.md) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2026-WEB-TERMS |  | generated-ledger |
 | [ROADMAP.md](ROADMAP.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
@@ -253,9 +266,9 @@
 
 ## 問題・引用枠・図版の監査
 
-- 問題・練習: 32ファイル。すべて自作として確認。
-- Markdown引用枠: 9件（自作9件、適法な引用0件）。
-- 追跡画像・PDF・文書・音声・動画: 45件。Markdown画像参照: 45件。
+- 問題・練習: 33ファイル。すべて自作として確認。
+- Markdown引用枠: 12件（自作12件、適法な引用0件）。
+- 追跡画像・PDF・文書・音声・動画: 46件。Markdown画像参照: 46件。
 - Mermaid図: 1件。本書の依存関係から作成した自作図。
 
 ## 要確認素材の分離

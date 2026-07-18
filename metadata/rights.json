@@ -75,6 +75,7 @@
         "ops/runs/2026-07-18-UNI-007.md",
         "ops/runs/2026-07-18-UNI-008.md",
         "ops/runs/2026-07-18-UNI-009.md",
+        "ops/runs/2026-07-18-UNI-010.md",
         "README.md",
         "ROADMAP.md",
         "SOURCES.md"
@@ -753,6 +754,49 @@
       "sourceIds": [],
       "provenanceJa": "第22章の独自説明に合わせ、滑らかな局所座標から大域不変量へ進む関係、鎖・サイクル・境界からホモロジーを作る関係、多項式零点集合から座標環・局所化・茎へ進む反変な関係を示す箱、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
       "nextActionJa": "章内の定義、局所大域対応、鎖複体、局所化、数式、ラベルまたは配色を変更するときに本文と同期する。"
+    },
+    {
+      "id": "BASE-BOOK-LOGIC-SET-THEORY-CATEGORY-COMPUTATION-UNI010",
+      "paths": [
+        "book/23-論理・集合論・圏論・計算理論.md"
+      ],
+      "materialTypes": ["book-text", "proofs", "examples", "problems", "answers", "tables", "algorithms", "diagrams", "code-fragments"],
+      "rightsClass": "original",
+      "sourceIds": [
+        "SRC-OPENLOGIC-2026-SLC",
+        "SRC-OPENLOGIC-2026-IC",
+        "SRC-OPENLOGIC-2026-SET-THEORY",
+        "SRC-LEINSTER-2014-BCT-V2",
+        "SRC-MARKER-2024-INVITATION-LOGIC",
+        "SRC-JECH-2003-SET-THEORY3",
+        "SRC-LEAN-2026-REFERENCE-4-32-0",
+        "SRC-CHEN-2023-COMPUTABILITY-COMPLEXITY",
+        "SRC-CLAY-2026-P-VS-NP"
+      ],
+      "provenanceJa": "形式言語・意味論・証明体系・メタ理論、公理的集合論、不完全性、計算可能性・計算量、圏・関手・自然変換・普遍性、形式化数学について、公式・著者・出版社資料から数学的事実、定義、定理の仮定、版、適用境界だけを独立照合し、四層を軸にした説明順、証明、固定例、表、96問と全96解答を本書用に新規作成した。Leanのmodus ponens断片も命題と証明項の対応を示す一般的な概念例として独自作成した。第三者資料の文章、証明表現、章構成、比喩、図、表、コード、数値例、問題、解答、TeXを複製・翻訳・書換えしていない。",
+      "nextActionJa": "論理体系、公理、計算モデル、複雑性クラス、圏論上の仮定、Leanの版・コード、問題、解答または参照版を変更するときに出典確認と独自性レビューを同期する。"
+    },
+    {
+      "id": "BASE-EXAMPLE-FOUNDATIONS-UNI010",
+      "paths": [
+        "examples/uni010-foundations.ps1"
+      ],
+      "materialTypes": ["examples", "algorithms", "proof-checkers"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "命題論理式の真理値評価、有限導出の規則検査、三元全順序を圏とみなした恒等射・結合律の検査、固定有限オートマトンの受理判定を行うPowerShellコードとして新規作成した。第三者コード、外部データ、乱数、ネットワーク、ファイル入力、外部パッケージを利用していない。",
+      "nextActionJa": "章内の論理式、導出規則、半順序圏、有限オートマトン、固定入力、期待値または許容条件を変更するときにコード、実行結果、OIDを同期する。"
+    },
+    {
+      "id": "BASE-BOOK-UNI010-ASSETS",
+      "paths": [
+        "book/assets/uni010-four-layers.svg"
+      ],
+      "materialTypes": ["svg-diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "第23章の独自説明に合わせ、対象言語、意味論、証明体系、メタ理論を四層に分け、意味論的帰結と形式的導出の比較から健全性・完全性・無矛盾性・決定可能性へ進む関係を示す箱、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
+      "nextActionJa": "四層の区別、意味論的帰結、形式的導出、メタ理論の用語、数式、ラベルまたは配色を変更するときに本文と同期する。"
     },
     {
       "id": "BASE-BOOK-FIELD-MAP",
@@ -1442,6 +1486,96 @@
       "copiedOrTranslatedExpressionFound": false,
       "findingJa": "Princeton University Press刊行のAll Rights Reserved資料と著者公式正誤情報を権利留保資料として扱い、数学的事実、定義、定理の仮定、用語の範囲だけを独立照合した。文章、証明、比喩、章構成、図、表、例題、演習、解答、TeXを複製・翻訳・書換えしていない。",
       "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-OPENLOGIC-SLC-UNI010-BOOK-23",
+      "filePath": "book/23-論理・集合論・圏論・計算理論.md",
+      "sourceIds": ["SRC-OPENLOGIC-2026-SLC"],
+      "comparedLocationJa": "Open Logic Project『Sets, Logic, Computation』book revision 6178f32、OLT revision 9620cc7のPart I--IVと、第23章の一階言語、構文・意味論・導出、健全性・完全性・コンパクト性・Löwenheim--Skolem、計算可能性・Turing機械・停止問題",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "本文CC BY 4.0、表紙画像CC BY-NC 4.0の公式継続更新資料であることを確認したが、本リポジトリでは許諾された表現も再利用・翻案していない。数学的事実、定義、定理の仮定、適用範囲だけを独立照合し、文章、証明表現、章構成、比喩、図、表、コード、例、演習、解答、TeXを複製・翻訳・書換えしていないため、第23章はoriginalとして扱う。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-OPENLOGIC-IC-UNI010-BOOK-23",
+      "filePath": "book/23-論理・集合論・圏論・計算理論.md",
+      "sourceIds": ["SRC-OPENLOGIC-2026-IC"],
+      "comparedLocationJa": "Open Logic Project『Incompleteness and Computability』book revision 6b09d98、OLT revision 9620cc7の再帰関数、表現可能性、算術化、対角補題、Gödelの第一・第二不完全性定理と、第23章の真・証明可能・決定可能の区別および定理の適用条件",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "本文CC BY 4.0、表紙画像CC BY-NC 4.0の公式継続更新資料であることを確認したが、参照と独立照合だけに使用した。版ごとに異なる無矛盾性条件、実効的公理化、算術表現力、標準的証明述語の条件を照合し、文章、証明表現、章構成、比喩、図、表、コード、例、演習、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-OPENLOGIC-SET-THEORY-UNI010-BOOK-23",
+      "filePath": "book/23-論理・集合論・圏論・計算理論.md",
+      "sourceIds": ["SRC-OPENLOGIC-2026-SET-THEORY"],
+      "comparedLocationJa": "Button『Set Theory: An Open Introduction』book revision 2138a50、OLT revision 9620cc7のRussellの逆理、ZF・ZFC、累積階層、順序数・基数、Cantorの定理、選択公理、連続体仮説への入口と、第23章の公理的集合論経路",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "本文CC BY 4.0、表紙画像CC BY-NC 4.0の公式継続更新資料であることを確認したが、参照と独立照合だけに使用した。集合と真のクラス、公理と公理図式、独立性と偽の区別を照合し、文章、証明表現、章構成、比喩、図、表、例、演習、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-LEINSTER-BCT-V2-UNI010-BOOK-23",
+      "filePath": "book/23-論理・集合論・圏論・計算理論.md",
+      "sourceIds": ["SRC-LEINSTER-2014-BCT-V2"],
+      "comparedLocationJa": "Leinster『Basic Category Theory』arXiv v2のCh.1--2、4--5と、第23章の圏・関手・自然変換・随伴・表現可能性・Yoneda・極限・余極限",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "arXiv v2のCC BY-NC-SA 4.0と出版社刊行版の別個の権利を確認し、MIT本文へ同ライセンス表現を混在させず、定義、定理の仮定、分散、普遍性の適用範囲だけを独立照合した。文章、証明表現、章構成、比喩、図、表、例、演習、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-MARKER-LOGIC-UNI010-BOOK-23",
+      "filePath": "book/23-論理・集合論・圏論・計算理論.md",
+      "sourceIds": ["SRC-MARKER-2024-INVITATION-LOGIC"],
+      "comparedLocationJa": "Marker『An Invitation to Mathematical Logic』の命題・一階論理、モデル理論、計算可能性、Gödel不完全性、Peano算術と順序数への導線と、第23章の完全性・コンパクト性・不完全性の仮定",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springer Nature Switzerland AGの権利留保資料をOpen Logic Projectとは独立した照合資料として扱い、数学的事実、定義、定理の仮定、分野間の接続だけを確認した。文章、証明表現、章構成、図、表、例、演習、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-JECH-SET-THEORY3-UNI010-BOOK-23",
+      "filePath": "book/23-論理・集合論・圏論・計算理論.md",
+      "sourceIds": ["SRC-JECH-2003-SET-THEORY3"],
+      "comparedLocationJa": "Jech『Set Theory: The Third Millennium Edition, revised and expanded』第3版のZFC、順序数・基数、選択公理、構成可能集合、forcing、CHの独立性、巨大基数の配置と、第23章の集合論入口および後続範囲",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springer-Verlag Berlin Heidelbergの権利留保資料として、数学的事実、定理の仮定、高度な独立性結果の位置付けだけを独立照合した。文章、証明表現、章構成、図、表、例、演習、解答、TeXを複製・翻訳・書換えせず、forcingや巨大基数の証明も要約転載していない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-LEAN-REFERENCE-4-32-0-UNI010-BOOK-23",
+      "filePath": "book/23-論理・集合論・圏論・計算理論.md",
+      "sourceIds": ["SRC-LEAN-2026-REFERENCE-4-32-0"],
+      "comparedLocationJa": "Lean Project『The Lean Language Reference』安定版4.32.0の項・型・命題、宣言、axiom、theorem、sorry、カーネル検査、環境・import・版管理と、第23章の形式化数学節およびmodus ponens概念コード断片",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "ReferenceソースとLean 4公式リポジトリのApache License 2.0を確認した。第23章の4行のmodus ponens断片は一般的な命題と証明項を示すため独自作成し、公式文書やリポジトリのコード、文章、図を複製・翻訳・書換えしていない。公式資料は機能、検査境界、安定版番号の事実照合だけに使用したため、第23章の断片をoriginalとして扱う。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-CHEN-COMPUTABILITY-COMPLEXITY-UNI010-BOOK-23",
+      "filePath": "book/23-論理・集合論・圏論・計算理論.md",
+      "sourceIds": ["SRC-CHEN-2023-COMPUTABILITY-COMPLEXITY"],
+      "comparedLocationJa": "Chen『Computability and Complexity』の有限オートマトン、計算可能性、決定不能性、時間・空間計算量、P・NP・coNP、NP完全性、パラメータ化計算量への導線と、第23章の計算理論経路",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "MIT Press刊行の権利留保資料として、数学的事実、定義、適用範囲だけを独立照合した。決定不能性と計算量的困難、入力値と入力長、NP困難とNP完全を区別し、文章、証明表現、章構成、図、表、コード、例、演習、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-CLAY-P-VS-NP-UNI010-BOOK-23",
+      "filePath": "book/23-論理・集合論・圏論・計算理論.md",
+      "sourceIds": ["SRC-CLAY-2026-P-VS-NP"],
+      "comparedLocationJa": "Clay Mathematics InstituteのP vs NP公式問題ページ、Millennium Prize Problems未解決一覧、Stephen Cookによる公式問題記述と、第23章のP対NPの定義および2026-07-18時点の未解決性",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Clay Mathematics Instituteの公式ページとPDFを権利留保資料として扱い、P対NPが確認日時点の未解決一覧にあることと問題の形式的範囲だけを独立照合した。文章、公式問題記述、図、写真、例、TeXを複製・翻訳・書換えせず、第23章の定義、説明、例、演習、解答を独自に作成した。",
+      "reviewedAt": "2026-07-18"
     }
   ],
   "problemSetReview": {
@@ -1476,11 +1610,12 @@
       "book/20-微分方程式・力学系・数値解析.md",
       "book/21-整数論・組合せ論・グラフ理論.md",
       "book/22-微分幾何・代数的位相・代数幾何.md",
+      "book/23-論理・集合論・圏論・計算理論.md",
       "book/90-大学数学への地図.md",
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答、第21章の独自96問と全96解答、第22章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答、第21章の独自96問と全96解答、第22章の独自96問と全96解答、第23章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -1546,6 +1681,27 @@
       "rightsClass": "original",
       "disposition": "original-formatting",
       "provenanceJa": "次元だけでは曲面を分類できないことを監査させるために作成した独自の誤主張であり、第三者文章の引用ではない。"
+    },
+    {
+      "path": "book/23-論理・集合論・圏論・計算理論.md",
+      "marker": "何を記号として書き",
+      "rightsClass": "original",
+      "disposition": "original-formatting",
+      "provenanceJa": "第23章の学習軸を短く提示するために新規作成した独自の要旨であり、第三者文章の引用ではない。"
+    },
+    {
+      "path": "book/23-論理・集合論・圏論・計算理論.md",
+      "marker": "任意の有限部分集合がモデルを持つ",
+      "rightsClass": "original",
+      "disposition": "original-formatting",
+      "provenanceJa": "古典一階論理のコンパクト性定理を仮定と範囲が分かる形で独自に記述した数学的主張であり、第三者文章の引用ではない。"
+    },
+    {
+      "path": "book/23-論理・集合論・圏論・計算理論.md",
+      "marker": "Turing機械で計算できる",
+      "rightsClass": "original",
+      "disposition": "original-formatting",
+      "provenanceJa": "Church--Turing thesisの標準的な内容を定理ではない主張として独自に再記述したものであり、第三者文章の引用ではない。"
     }
   ],
   "assetReview": {
@@ -1960,6 +2116,15 @@
         "provenanceJa": "第22章の独自説明に合わせ、多項式方程式の零点集合と座標環の反変対応から、点での局所化、茎、構造層、アフィンスキームへ進む局所大域関係を示す箱、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
         "sourceIds": [],
         "nextActionJa": "零点集合、座標環、局所化、茎、数式、ラベルまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni010-four-layers.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第23章の独自説明に合わせ、対象言語、意味論、証明体系、メタ理論の四層と、解釈・推論規則・意味論的帰結・形式的導出の関係を示す箱、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "四層の区別、意味論的帰結、形式的導出、メタ理論の用語、数式、ラベルまたは配色を変更するときに本文と同期する。"
       }
     ],
     "embeddedDiagrams": [
@@ -2200,6 +2365,31 @@
     {"path":"SOURCES.md","url":"https://press.princeton.edu/books/paperback/9780691268675/the-rising-sea","purposeJa":"Vakil『The Rising Sea』出版社公式ページ","sourceIds":["SRC-VAKIL-2025-RISING-SEA"]},
     {"path":"SOURCES.md","url":"https://math.stanford.edu/~vakil/preprints.html","purposeJa":"Vakil著者公式出版物一覧","sourceIds":["SRC-VAKIL-2025-RISING-SEA"]},
     {"path":"SOURCES.md","url":"https://math216.wordpress.com/2025/10/26/october-2025-final-prepublication-pdf-and-appearance-of-the-book/","purposeJa":"Vakil『The Rising Sea』刊行版・正誤情報","sourceIds":["SRC-VAKIL-2025-RISING-SEA"]},
+    {"path":"ops/runs/2026-07-18-UNI-010.md","url":"https://github.com/kamoyouhei/mathematics/pull/10","purposeJa":"UNI-010積み重ね型ドラフトプルリクエストの基点","sourceIds":[]},
+    {"path":"SOURCES.md","url":"https://builds.openlogicproject.org/courses/phil379/","purposeJa":"Open Logic Project『Sets, Logic, Computation』公式案内","sourceIds":["SRC-OPENLOGIC-2026-SLC"]},
+    {"path":"SOURCES.md","url":"https://slc.openlogicproject.org/slc-screen.pdf","purposeJa":"Open Logic Project『Sets, Logic, Computation』公式固定表示PDF","sourceIds":["SRC-OPENLOGIC-2026-SLC"]},
+    {"path":"SOURCES.md","url":"https://builds.openlogicproject.org/","purposeJa":"Open Logic Project継続更新教材の公式一覧","sourceIds":["SRC-OPENLOGIC-2026-IC"]},
+    {"path":"SOURCES.md","url":"https://ic.openlogicproject.org/ic-screen.pdf","purposeJa":"Open Logic Project『Incompleteness and Computability』公式固定表示PDF","sourceIds":["SRC-OPENLOGIC-2026-IC"]},
+    {"path":"SOURCES.md","url":"https://builds.openlogicproject.org/courses/set-theory/","purposeJa":"Open Logic Project『Set Theory: An Open Introduction』公式案内","sourceIds":["SRC-OPENLOGIC-2026-SET-THEORY"]},
+    {"path":"SOURCES.md","url":"https://st.openlogicproject.org/settheory-screen.pdf","purposeJa":"Open Logic Project『Set Theory: An Open Introduction』公式固定表示PDF","sourceIds":["SRC-OPENLOGIC-2026-SET-THEORY"]},
+    {"path":"SOURCES.md","url":"https://openlogicproject.org/olp-license/","purposeJa":"Open Logic Project本文と表紙画像のライセンス条件","sourceIds":["SRC-OPENLOGIC-2026-SLC","SRC-OPENLOGIC-2026-IC","SRC-OPENLOGIC-2026-SET-THEORY"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1017/CBO9781107360068","purposeJa":"Leinster『Basic Category Theory』DOI","sourceIds":["SRC-LEINSTER-2014-BCT-V2"]},
+    {"path":"SOURCES.md","url":"https://webhomes.maths.ed.ac.uk/~tl/bct/","purposeJa":"Leinster『Basic Category Theory』著者公式ページ","sourceIds":["SRC-LEINSTER-2014-BCT-V2"]},
+    {"path":"SOURCES.md","url":"https://arxiv.org/abs/1612.09375","purposeJa":"Leinster『Basic Category Theory』arXiv版履歴・概要","sourceIds":["SRC-LEINSTER-2014-BCT-V2"]},
+    {"path":"SOURCES.md","url":"https://arxiv.org/pdf/1612.09375","purposeJa":"Leinster『Basic Category Theory』arXiv v2 PDF","sourceIds":["SRC-LEINSTER-2014-BCT-V2"]},
+    {"path":"SOURCES.md","url":"https://www.cambridge.org/core/books/basic-category-theory/A72533879BBC7BD956CC415777B7DA99","purposeJa":"Leinster『Basic Category Theory』出版社公式ページ","sourceIds":["SRC-LEINSTER-2014-BCT-V2"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-3-031-55368-4","purposeJa":"Marker『An Invitation to Mathematical Logic』DOI","sourceIds":["SRC-MARKER-2024-INVITATION-LOGIC"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-3-031-55368-4","purposeJa":"Marker『An Invitation to Mathematical Logic』出版社公式ページ","sourceIds":["SRC-MARKER-2024-INVITATION-LOGIC"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/3-540-44761-X","purposeJa":"Jech『Set Theory: The Third Millennium Edition』第3版DOI","sourceIds":["SRC-JECH-2003-SET-THEORY3"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/3-540-44761-X","purposeJa":"Jech『Set Theory: The Third Millennium Edition』第3版出版社公式ページ","sourceIds":["SRC-JECH-2003-SET-THEORY3"]},
+    {"path":"SOURCES.md","url":"https://lean-lang.org/doc/reference/latest/releases/v4.32.0/","purposeJa":"Lean 4.32.0公式安定版リリース記録","sourceIds":["SRC-LEAN-2026-REFERENCE-4-32-0"]},
+    {"path":"SOURCES.md","url":"https://lean-lang.org/doc/reference/latest/","purposeJa":"Lean公式言語リファレンス入口","sourceIds":["SRC-LEAN-2026-REFERENCE-4-32-0"]},
+    {"path":"SOURCES.md","url":"https://github.com/leanprover/reference-manual","purposeJa":"Lean言語リファレンス公式ソースとライセンス","sourceIds":["SRC-LEAN-2026-REFERENCE-4-32-0"]},
+    {"path":"SOURCES.md","url":"https://github.com/leanprover/lean4","purposeJa":"Lean 4公式ソースとライセンス","sourceIds":["SRC-LEAN-2026-REFERENCE-4-32-0"]},
+    {"path":"SOURCES.md","url":"https://mitpress.mit.edu/9780262048620/computability-and-complexity/","purposeJa":"Chen『Computability and Complexity』出版社公式ページ","sourceIds":["SRC-CHEN-2023-COMPUTABILITY-COMPLEXITY"]},
+    {"path":"SOURCES.md","url":"https://www.claymath.org/millennium/p-vs-np/","purposeJa":"Clay Mathematics InstituteのP対NP公式問題ページ","sourceIds":["SRC-CLAY-2026-P-VS-NP"]},
+    {"path":"SOURCES.md","url":"https://www.claymath.org/millennium-problems/","purposeJa":"Clay Mathematics InstituteのMillennium Prize Problems未解決一覧","sourceIds":["SRC-CLAY-2026-P-VS-NP"]},
+    {"path":"SOURCES.md","url":"https://www.claymath.org/wp-content/uploads/2022/02/MPPc.pdf","purposeJa":"Stephen CookによるP対NP公式問題記述","sourceIds":["SRC-CLAY-2026-P-VS-NP"]},
     {"path":"scripts/validate_rights.ps1","url":"https://\\S+$","purposeJa":"https参照だけを認める検証正規表現のテキスト","sourceIds":[]}
   ],
   "contentVerificationExceptions": {
@@ -2211,7 +2401,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "8c454c8cd3b0e38edf8b71a4bd137dce62ed71c5",
+    "BACKLOG.md": "7cea58ff606e523d84613199c3f85cc4bb7201ed",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -2242,10 +2432,11 @@
     "book/20-微分方程式・力学系・数値解析.md": "482438c3de3a5f4f377654dbfc18f463b2e5fafd",
     "book/21-整数論・組合せ論・グラフ理論.md": "72f77f49b461458ea4e6c4556129ec192873074e",
     "book/22-微分幾何・代数的位相・代数幾何.md": "cf8e67b8c9ebee05125e43d2a388fa4cb0ac9298",
-    "book/90-大学数学への地図.md": "5d960d6263f846635b932f8c3d7d6acfc8fca7f2",
-    "book/91-現代数学の分野地図.md": "0a886fd8e724ae6987b11b6f43828b5ea1bf28b9",
+    "book/23-論理・集合論・圏論・計算理論.md": "f603423e9e62cdb9f52b730880d576ee00946606",
+    "book/90-大学数学への地図.md": "3becdd5a4f2a30feac855cbceba41e1e77813d15",
+    "book/91-現代数学の分野地図.md": "9d419648b2badde63fd70c0581da17ad81dc42e9",
     "book/92-研究最前線の読み方.md": "3e7cebc85fb544f90e6b3754c8aa98ca8c086ee6",
-    "book/SUMMARY.md": "12b1f72eaff77e9ca721a20a3195879fa9f08e6c",
+    "book/SUMMARY.md": "5913be048f946b3a06faf649233410742e03a61c",
     "book/assets/elem11-inverse-proportion.svg": "2bb433c02638b87e2aebbd601804a194e7daf9a4",
     "book/assets/elem11-temperature-line.svg": "5bd80e502a6a44333b6b8f730f1dca10b2b04385",
     "book/assets/sec002-function-families.svg": "74b4f44a770392839eed2046714831035a2b3275",
@@ -2291,18 +2482,20 @@
     "book/assets/uni009-affine-localization.svg": "18d2ca86161109cb93fa7750be8c471f38580814",
     "book/assets/uni009-chain-homology.svg": "99c438085f25705b66e61c7bb22068a9e5daf0bd",
     "book/assets/uni009-smooth-local-global.svg": "dcba17b10ba7b586fc5e8d148d9b60e7ef7cbf63",
-    "book/概念の地図.md": "ffe979b13caf776159536fa0c76fd9fbc6c22d61",
-    "book/記号と用語.md": "72ac62d6a55a62334d72fafbea0589a01f6693b8",
+    "book/assets/uni010-four-layers.svg": "21601fb83151a7052363fc6180be0f968d0fefb6",
+    "book/概念の地図.md": "39d4d60c8c5782a6cf5dc4501fb04716f9bd0bd9",
+    "book/記号と用語.md": "479c401cd5ab5068aec6487804344362d27109d1",
     "CONTRIBUTING.md": "d6981efc9cc9afc63d7ffcca2c51dbcdaebd5a26",
-    "COVERAGE.md": "81c6db0f99e81d50c95b2ce50b995956be8ef860",
+    "COVERAGE.md": "0cd2d11df49d761bad975663f1be3f0a2126b4e1",
     "examples/uni006-bernoulli.ps1": "b1986868eeef6e2816998ce9f54f3b180c1677e6",
     "examples/uni007-ode-methods.ps1": "ca5b57024eeca9b5e883ef2d950b68b7a52a55b3",
     "examples/uni008-discrete-structures.ps1": "9aaaf4fbd18e1323248189ac404c50afe4961db7",
     "examples/uni009-geometry-topology.ps1": "0774191e1cbea0bb29ed4cc993d1bf7f4ea18458",
+    "examples/uni010-foundations.ps1": "685c46d7b70fa2a4a79628992ab42db8c8e00c0a",
     "LICENSE.md": "e07a7a6f8641be30614b72f3bbfb3d662e337e32",
-    "metadata/coverage.json": "2514e9a9dd8fd3ea2babaf24ba424bd29fc4c2e6",
-    "metadata/dependencies.json": "0034f16d34fa48c8595c42e09ee077b61897cd0f",
-    "metadata/notation.json": "72a1ea986a34453718020361d9682df6919010da",
+    "metadata/coverage.json": "17dc57bd3de086e7452cbddbab26170286a6b110",
+    "metadata/dependencies.json": "760cc621e9d6717d35b32d54e0c121e41f7bf9c2",
+    "metadata/notation.json": "ce676ec95fd2a6da7db0ba892fb6a2d9f44d3168",
     "ops/DAILY_TASK.md": "a40a5e527def4d7b781c40c44a3c558dd8efa730",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
@@ -2327,15 +2520,16 @@
     "ops/runs/2026-07-18-UNI-007.md": "84287f2a98b8b413dd69e2edcb93716b6eae2220",
     "ops/runs/2026-07-18-UNI-008.md": "5792e41f429c2067b4e7c2c5ff48205a9b56a7a2",
     "ops/runs/2026-07-18-UNI-009.md": "ca4b55ccc8426c075a632101ec19f96731dc7f63",
+    "ops/runs/2026-07-18-UNI-010.md": "8a67f3575cce9620b0e7ce0a57446aa5826711d1",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
-    "README.md": "9ca7655d53f07fa6a805e8e0ee58d08eb99ae8ae",
-    "ROADMAP.md": "6da5716b8670a22433e7c65900247ee2f1e3db34",
+    "README.md": "15d186656579d4bf8475765b1125b85903ee2d49",
+    "ROADMAP.md": "1a662ef8fed6ac10a39717e2dd924ffd528dd8d9",
     "scripts/validate.ps1": "225af356cc6fc137d16a07486d2332f68f1ff87d",
     "scripts/validate_coverage.ps1": "8bc7200989fe3c57d3f262dee614907141d74687",
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
     "scripts/validate_notation.ps1": "560d589a97b2261549d1503093742f54e05a02dd",
     "scripts/validate_rights.ps1": "c897cce7e0d6794ede557cdbc8ae23aa0a3c1445",
-    "SOURCES.md": "b72f522ad44888584ed8edb78fc532336957b891"
+    "SOURCES.md": "2b2f1c224c2a325bb126d824f377a67831dacd52"
   },
   "unresolvedCandidates": []
 }
