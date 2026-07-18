@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="uni012-local-global-title uni012-local-global-desc">
+  <title id="uni012-local-global-title">環の局所化とスペクトル上の局所情報</title>
+  <desc id="uni012-local-global-desc">環Aから局所化S逆A、素イデアルpでの局所環A下付きp、剰余体カッパpへ進む環の写像と、反対向きに進むスペクトルの写像を並べる。加群Mの台は局所化M下付きpがゼロでない素イデアル全体であり、台は非消滅点を記録する。全点での局所化を照合して、零性、単射性、全射性、完全性などの大域的性質を判定する。</desc>
+  <defs>
+    <marker id="uni012-local-global-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#315a7d"/>
+    </marker>
+    <marker id="uni012-local-global-arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#337a46"/>
+    </marker>
+    <style>
+      .global { fill: #f7fbff; stroke: #315a7d; stroke-width: 2.7; }
+      .localized { fill: #edf8ef; stroke: #337a46; stroke-width: 2.7; }
+      .point { fill: #f4f1fa; stroke: #6b4c8f; stroke-width: 2.7; }
+      .support { fill: #fff6df; stroke: #a86700; stroke-width: 2.7; }
+      .heading { font-family: sans-serif; font-size: 25px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .label { font-family: sans-serif; font-size: 20px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .formula { font-family: sans-serif; font-size: 20px; fill: #16324a; text-anchor: middle; }
+      .small { font-family: sans-serif; font-size: 15px; fill: #31485a; text-anchor: middle; }
+      .edge { fill: none; stroke: #315a7d; stroke-width: 2.6; marker-end: url(#uni012-local-global-arrow); }
+      .reverse-edge { fill: none; stroke: #337a46; stroke-width: 2.6; marker-end: url(#uni012-local-global-arrow-green); }
+    </style>
+  </defs>
+
+  <text x="600" y="38" class="heading">大域的な環から一点の局所情報へ</text>
+
+  <text x="70" y="90" class="label">環の写像</text>
+
+  <rect x="170" y="65" width="190" height="122" rx="17" class="global"/>
+  <text x="265" y="111" class="label">A</text>
+  <text x="265" y="145" class="small">大域的な関数の環</text>
+
+  <rect x="420" y="65" width="190" height="122" rx="17" class="localized"/>
+  <text x="515" y="111" class="label">S⁻¹A</text>
+  <text x="515" y="145" class="small">S の元を可逆にする</text>
+
+  <rect x="670" y="65" width="190" height="122" rx="17" class="point"/>
+  <text x="765" y="111" class="label">Aₚ</text>
+  <text x="765" y="145" class="small">p の近くで見る</text>
+
+  <rect x="920" y="65" width="190" height="122" rx="17" class="support"/>
+  <text x="1015" y="111" class="label">κ(p)</text>
+  <text x="1015" y="145" class="small">Aₚ / pAₚ：点の剰余体</text>
+
+  <path d="M360 126 H415" class="edge"/>
+  <path d="M610 126 H665" class="edge"/>
+  <path d="M860 126 H915" class="edge"/>
+  <text x="640" y="177" class="small">S ⊆ A ∖ p のとき</text>
+
+  <rect x="92" y="230" width="1016" height="184" rx="19" class="global"/>
+  <text x="600" y="267" class="label">スペクトルでは矢印が反対向きになる</text>
+  <text x="600" y="302" class="small">環準同型 f : R → T は、素イデアルの逆像を取る写像 Spec(T) → Spec(R) を定める</text>
+
+  <text x="214" y="359" class="formula">Spec(A)</text>
+  <text x="462" y="359" class="formula">Spec(S⁻¹A)</text>
+  <text x="738" y="359" class="formula">Spec(Aₚ)</text>
+  <text x="998" y="359" class="formula">Spec(κ(p)) = {(0)}</text>
+
+  <path d="M402 352 H278" class="reverse-edge"/>
+  <path d="M676 352 H552" class="reverse-edge"/>
+  <path d="M922 352 H824" class="reverse-edge"/>
+
+  <text x="338" y="392" class="small">S と交わらない素点だけ残る</text>
+  <text x="615" y="392" class="small">p に含まれる素点を見る</text>
+  <text x="873" y="392" class="small">像は pAₚ</text>
+
+  <rect x="92" y="456" width="1016" height="180" rx="19" class="support"/>
+  <text x="600" y="495" class="label">加群の台は「消えない局所情報」の集合</text>
+  <text x="600" y="539" class="formula">Supp(M) = { p ∈ Spec(A) │ Mₚ ≠ 0 }</text>
+  <line x1="238" y1="561" x2="962" y2="561" stroke="#a86700" stroke-width="1.5"/>
+  <text x="600" y="594" class="small">各点で Mₚ を調べると、M がどこに存在するかが分かる</text>
+  <text x="600" y="620" class="small">全点の局所化を照合し、零性・単射性・全射性・完全性を大域的に判定する</text>
+</svg>

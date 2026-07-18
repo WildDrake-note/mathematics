@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="uni012-derived-defect-title uni012-derived-defect-desc">
+  <title id="uni012-derived-defect-title">完全列に対するHomとテンソルの不足をExtとTorで測る</title>
+  <desc id="uni012-derived-defect-desc">加群の短完全列0からL、M、N、0に、固定加群Pを第一変数とするHom関手、またはPを第二変数に固定するテンソル関手を適用する。Homは左完全、テンソルは右完全であり、保たれない側をそれぞれExtとTorが次数別に補って長完全列を作る流れを示す。</desc>
+  <defs>
+    <marker id="uni012-derived-defect-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#315a7d"/>
+    </marker>
+    <marker id="uni012-derived-defect-arrow-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#6b4c8f"/>
+    </marker>
+    <marker id="uni012-derived-defect-arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#337a46"/>
+    </marker>
+    <style>
+      .sequence { fill: #f7fbff; stroke: #315a7d; stroke-width: 2.7; }
+      .hom { fill: #f4f1fa; stroke: #6b4c8f; stroke-width: 2.7; }
+      .tensor { fill: #edf8ef; stroke: #337a46; stroke-width: 2.7; }
+      .defect { fill: #fff6df; stroke: #a86700; stroke-width: 2.7; }
+      .heading { font-family: sans-serif; font-size: 25px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .label { font-family: sans-serif; font-size: 20px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .formula { font-family: sans-serif; font-size: 18px; fill: #16324a; text-anchor: middle; }
+      .small { font-family: sans-serif; font-size: 15px; fill: #31485a; text-anchor: middle; }
+      .edge { fill: none; stroke: #315a7d; stroke-width: 2.6; marker-end: url(#uni012-derived-defect-arrow); }
+      .hom-edge { fill: none; stroke: #6b4c8f; stroke-width: 2.6; marker-end: url(#uni012-derived-defect-arrow-purple); }
+      .tensor-edge { fill: none; stroke: #337a46; stroke-width: 2.6; marker-end: url(#uni012-derived-defect-arrow-green); }
+    </style>
+  </defs>
+
+  <text x="600" y="38" class="heading">完全性の不足を次数ごとに記録する</text>
+
+  <rect x="178" y="66" width="844" height="112" rx="18" class="sequence"/>
+  <text x="600" y="101" class="label">出発点：短完全列</text>
+  <text x="600" y="145" class="formula">0 → L → M → N → 0</text>
+
+  <path d="M600 178 V218" class="edge"/>
+  <text x="638" y="207" class="small">関手を適用</text>
+
+  <rect x="74" y="224" width="496" height="174" rx="18" class="hom"/>
+  <text x="322" y="261" class="label">Hom(P, −)：左完全</text>
+  <text x="322" y="302" class="formula">0 → Hom(P,L) → Hom(P,M) → Hom(P,N)</text>
+  <line x1="116" y1="324" x2="528" y2="324" stroke="#6b4c8f" stroke-width="1.5"/>
+  <text x="322" y="355" class="small">単射側は保つが、右端で全射とは限らない</text>
+  <text x="322" y="381" class="small">右導来関手 RⁿHom(P,−) = Extⁿ(P,−) が不足を追う</text>
+
+  <rect x="630" y="224" width="496" height="174" rx="18" class="tensor"/>
+  <text x="878" y="261" class="label">− ⊗ P：右完全</text>
+  <text x="878" y="302" class="formula">L⊗P → M⊗P → N⊗P → 0</text>
+  <line x1="672" y1="324" x2="1084" y2="324" stroke="#337a46" stroke-width="1.5"/>
+  <text x="878" y="355" class="small">全射側は保つが、左端で単射とは限らない</text>
+  <text x="878" y="381" class="small">左導来関手 Lₙ(−⊗P) = Torₙ(−,P) が不足を追う</text>
+
+  <path d="M322 398 V443" class="hom-edge"/>
+  <path d="M878 398 V443" class="tensor-edge"/>
+
+  <rect x="50" y="450" width="540" height="228" rx="18" class="hom"/>
+  <text x="320" y="487" class="label">Ext で延長した長完全列</text>
+  <text x="320" y="529" class="formula">0 → Hom(P,L) → Hom(P,M) → Hom(P,N)</text>
+  <text x="320" y="568" class="formula">→ Ext¹(P,L) → Ext¹(P,M) → Ext¹(P,N) → ⋯</text>
+  <line x1="94" y1="592" x2="546" y2="592" stroke="#6b4c8f" stroke-width="1.5"/>
+  <text x="320" y="623" class="small">一般に Extⁿ(P,N) → Extⁿ⁺¹(P,L)</text>
+  <text x="320" y="651" class="small">つなぎ写像が次数を一つ上げて不足を運ぶ</text>
+
+  <rect x="610" y="450" width="540" height="228" rx="18" class="tensor"/>
+  <text x="880" y="487" class="label">Tor で延長した長完全列</text>
+  <text x="880" y="529" class="formula">⋯ → Tor₁(M,P) → Tor₁(N,P) → L⊗P</text>
+  <text x="880" y="568" class="formula">→ M⊗P → N⊗P → 0</text>
+  <line x1="654" y1="592" x2="1106" y2="592" stroke="#337a46" stroke-width="1.5"/>
+  <text x="880" y="623" class="small">一般に Torₙ(N,P) → Torₙ₋₁(L,P)</text>
+  <text x="880" y="651" class="small">つなぎ写像が次数を一つ下げて不足を運ぶ</text>
+
+  <rect x="178" y="698" width="844" height="45" rx="14" class="defect"/>
+  <text x="600" y="727" class="small">Ext と Tor は「壊れた」という印ではなく、完全性のずれを比較可能な代数的不変量として保存する</text>
+</svg>

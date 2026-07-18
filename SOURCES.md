@@ -437,6 +437,97 @@ DOI・恒久識別子:
 - 確認した主張・箇所: Commutative Algebraのtag `00AO`、Basic notions §10.3のtag `00AR`で可換単位環、イデアル、加群等の規約を、Fieldsのtag `09FA`とFinite extensions §9.7のtag `09G2`で体拡大・有限拡大の定義と基本命題を確認した。PDFページは更新で変わり得るため、本文からは恒久タグを優先して参照する。
 - 確認者メモ: Stacks Projectでは「環」を可換単位環、「加群」を単位的加群とするため、非可換環・非単位環の主張の単独根拠にはしない。文章、証明、章構成、図、表、例、演習、TeXを複製、翻訳または改変利用せず、Judson、Sharifi、Milneとの独立照合に限る。
 
+### 大学可換代数・ホモロジー代数
+
+#### SRC-ATIYAH-MACDONALD-1969-ICA
+
+- 種別: 大学・大学院可換代数教科書・出版社刊行物
+- 書誌情報: M. F. Atiyah and I. G. Macdonald, *Introduction to Commutative Algebra*, Addison-Wesley, 1969
+- 版・更新日: 初版1969年。Routledge公式ページが扱う再刊版の書誌と原著年を区別する。
+- DOI・恒久識別子: https://doi.org/10.1201/9780429493638 。Print ISBN 978-0-367-09128-6。
+- 出版社公式ページ: https://www.routledge.com/Introduction-To-Commutative-Algebra/Atiyah-MacDonald/p/book/9780367091286
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Routledge公式書誌で著者、題名、原著年、ISBN、DOIを確認した。撤回表示は確認されない。
+- 利用条件: 出版社の権利留保資料であり、一般的なオープンライセンスは確認できない。参照・数学的事実の独立照合に限定し、文章、証明表現、章構成、例題、演習、解答、図、表、TeXを転載・翻訳・改変利用しない。
+- 使用箇所: `book/25-可換代数とホモロジー代数.md`、`ops/runs/2026-07-18-UNI-012.md`
+- 確認した主張・箇所: 環・イデアル・加群、局所化、Noether条件、整拡大・going-up、素イデアル鎖と次元に関する標準的な定義・定理の仮定を確認した。
+- 確認者メモ: 第25章の説明順、証明、例、反例、問題、解答は独立に構成する。本資料が扱う一次分解・完備化などの発展範囲は第25章へ詰め込まず、`UNI-033` で別途追跡する。
+
+#### SRC-MATSUMURA-1987-CRT
+
+- 種別: 大学院可換環論専門書・出版社刊行物
+- 書誌情報: Hideyuki Matsumura, *Commutative Ring Theory*, translated by M. Reid, Cambridge Studies in Advanced Mathematics 8, Cambridge University Press
+- 版・更新日: Cambridge Core公式記録の印刷版刊行年は1987年、オンライン版刊行年は2012年。この記録を、別の書誌で見られる1989年の「第2版」表示と混同しない。
+- DOI・恒久識別子: https://doi.org/10.1017/CBO9781139171762 。Cambridge Core book identifier `02819830750568B06C16E6199F3562C1`。
+- 出版社公式ページ: https://www.cambridge.org/core/books/commutative-ring-theory/02819830750568B06C16E6199F3562C1
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Cambridge Core公式記録で題名、著者、翻訳者、シリーズ、印刷版・オンライン版の日付、DOIを確認した。撤回表示は確認されない。
+- 利用条件: Cambridge University Pressの権利留保資料であり、一般的なオープンライセンスは確認できない。参照・事実照合だけに使用し、文章、証明表現、章構成、例題、演習、解答、図、表、TeXを転載・翻訳・改変利用しない。
+- 使用箇所: `book/25-可換代数とホモロジー代数.md`、`ops/runs/2026-07-18-UNI-012.md`
+- 確認した主張・箇所: Noether環、局所環、Nakayamaの補題、整拡大、素イデアル鎖、Krull次元、平坦性、付録のホモロジー代数について、有限生成・局所性・Noether性などの仮定と次数規約を照合した。
+- 確認者メモ: 第25章では基礎範囲の仮定監査に限定する。一次分解、完備化、Artin--Rees、正則列、深さ、Cohen--Macaulay環、正則局所環、局所コホモロジーは `UNI-033` の資料調査時に該当箇所を改めて確認する。
+
+#### SRC-EISENBUD-1995-CAAG-CORR
+
+- 種別: 大学院可換代数専門書・出版社刊行物・著者公式訂正資料
+- 書誌情報: David Eisenbud, *Commutative Algebra with a View Toward Algebraic Geometry*, Graduate Texts in Mathematics 150, Springer New York, 1995, xvi + 800 pp.
+- 版・更新日: 第1版、1995年。
+- DOI・恒久識別子: https://doi.org/10.1007/978-1-4612-5350-1 。eBook ISBN 978-1-4612-5350-1。
+- 出版社公式ページ: https://link.springer.com/book/10.1007/978-1-4612-5350-1
+- 著者公式ページ: https://eisenbud.github.io/
+- 著者公式訂正PDF: https://eisenbud.github.io/corr2-3.pdf
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Springer公式書誌で版、年、シリーズ、ページ数、DOIを、著者公式サイトで訂正資料への導線を確認した。利用時は本文だけでなく公式訂正も照合する。
+- 利用条件: Springerの権利留保資料であり、一般的なオープンライセンスは確認できない。著者公式訂正資料も閲覧可能性を再利用許諾とみなさず、数学的事実と訂正状態の参照だけに使用する。文章、証明表現、章構成、例題、演習、解答、図、表、TeXを転載・翻訳・改変利用しない。
+- 使用箇所: `book/25-可換代数とホモロジー代数.md`、`ops/runs/2026-07-18-UNI-012.md`
+- 確認した主張・箇所: 加群の有限生成・有限表示、局所化、Noether性、整拡大、次元、自由・射影分解、Tor・Extと代数幾何への接続について、定義と主要仮定を確認した。
+- 確認者メモ: 訂正PDFに掲載された箇所を未訂正のまま根拠にしない。第25章の文章、証明、例、演習、図、計算コードは独立に作成する。
+
+#### SRC-WEIBEL-1994-IHA-CORR
+
+- 種別: 大学院ホモロジー代数教科書・出版社刊行物・著者公式訂正一覧
+- 書誌情報: Charles A. Weibel, *An Introduction to Homological Algebra*, Cambridge Studies in Advanced Mathematics 38, Cambridge University Press
+- 版・更新日: 印刷版刊行年1994年。Cambridge Coreのオンライン版刊行年は2013年。
+- DOI・恒久識別子: https://doi.org/10.1017/CBO9781139644136 。Cambridge Core book identifier `AAA3F16482097015CD12D4376D505282`。
+- 出版社公式ページ: https://www.cambridge.org/core/books/an-introduction-to-homological-algebra/AAA3F16482097015CD12D4376D505282
+- 著者公式訂正一覧: https://sites.math.rutgers.edu/~weibel/Hbook-corrections.html
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Cambridge Core公式書誌で題名、著者、シリーズ、印刷版・オンライン版の日付、DOIを確認し、Rutgers大学ドメインの著者公式訂正一覧を照合した。
+- 利用条件: Cambridge University Pressの権利留保資料であり、一般的なオープンライセンスは確認できない。訂正一覧を含めて参照・事実照合だけに使用し、文章、証明表現、章構成、例題、演習、解答、図、表、TeXを転載・翻訳・改変利用しない。
+- 使用箇所: `book/25-可換代数とホモロジー代数.md`、`ops/runs/2026-07-18-UNI-012.md`
+- 確認した主張・箇所: 鎖複体・ホモロジー・鎖写像、完全列と連結準同型、射影・入射分解、Tor・Ext、導来関手の定義と次数規約を確認した。
+- 確認者メモ: 第25章では加群圏における基礎構成へ範囲を限定する。アーベル圏・導来圏・三角圏・スペクトル系列などは `UNI-034` で改めて版・規約を固定する。
+
+#### SRC-ROTMAN-2009-IHA2
+
+- 種別: 大学院ホモロジー代数教科書・出版社刊行物
+- 書誌情報: Joseph J. Rotman, *An Introduction to Homological Algebra*, 2nd ed., Universitext, Springer New York, 2009, xiv + 710 pp.
+- 版・更新日: 第2版、Copyright © 2009。Springer公式書誌ではsoftcoverを2008-10-14、eBookを2008-12-10刊行としており、版・著作権年と媒体別刊行日を区別する。
+- DOI・恒久識別子: https://doi.org/10.1007/b98977 。
+- 出版社公式ページ: https://link.springer.com/book/10.1007/b98977
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Springer公式書誌で版、刊行年、シリーズ、ページ数、DOIを確認した。撤回表示は確認されない。
+- 利用条件: Springerの権利留保資料であり、一般的なオープンライセンスは確認できない。参照・数学的事実の独立照合に限定し、文章、証明表現、章構成、例題、演習、解答、図、表、TeXを転載・翻訳・改変利用しない。
+- 使用箇所: `book/25-可換代数とホモロジー代数.md`、`ops/runs/2026-07-18-UNI-012.md`
+- 確認した主張・箇所: Hom・テンソル積の完全性、射影・入射・平坦加群、分解、Tor・Ext、長完全列、導来関手について、Weibelから独立して定義・定理の仮定と規約を照合した。
+- 確認者メモ: 複数の流儀で変わる鎖・余鎖の次数と符号、左・右導来の向きを本文の規約と照合する。例題・演習・解答は本書独自に構成する。
+
+#### SRC-STACKS-ED88FF78-2026
+
+- 種別: 専門家が維持するオンライン数学リファレンス・公式ソース
+- 書誌情報: The Stacks Project Authors, *The Stacks Project*
+- 版・更新日: version `ed88ff78`、compiled 2026-07-14。ウェブ本文は継続更新されるため、版ハッシュ、コンパイル日、恒久タグを固定する。
+- DOI・恒久識別子: DOIではなく節ごとの恒久タグを使用する。
+- 公式ページ: https://stacks.math.columbia.edu/
+- 公式About: https://stacks.math.columbia.edu/about
+- 公式ソースと利用条件: https://github.com/stacks/stacks-project/blob/master/COPYING
+- 確認日: 2026-07-18
+- 査読・訂正・撤回状態: 査読論文ではなく、保守者と共同執筆者が継続更新する研究者向けリファレンスである。公式ページ、About、ソース、恒久タグ、版 `ed88ff78` とコンパイル日を確認した。
+- 利用条件: GNU Free Documentation License 1.2またはそれ以降。MIT Licenseだけの本書へ互換性を未確認の表現を組み込まず、恒久タグを用いた数学的事実・定義・仮定の独立照合だけに使用する。文章、証明表現、章構成、例、演習、解答、図、表、TeX、ソースコードを複製、翻訳または改変利用しない。
+- 使用箇所: `book/25-可換代数とホモロジー代数.md`、`ops/runs/2026-07-18-UNI-012.md`
+- 確認した主張・箇所: 局所化tag `00CM`、Nakayamaの補題tag `00DV`、Noether性tag `00FM`、次元tag `00KD`、整拡大とgoing-up tag `00GH`、Ext tag `00LO`、Tor tag `00LY`、複体tag `010V`、長完全列tag `0117`、射影分解tag `0643`、導来圏概観tag `05QI`、右導来関手tag `0156` を確認した。
+- 確認者メモ: Stacks Projectの可換単位環・単位的加群などの規約を本文と照合する。PDFページ番号ではなく恒久タグを優先し、版更新時にも同じタグの内容と仮定を再確認する。同じsnapshotを扱う既存のStacks資料IDとは、章ごとに確認した恒久タグ集合と使用箇所を独立監査できるよう別レコードにしているため、版・ライセンス更新時は関連するStacks資料IDを一括して再確認する。
+
 ### 大学有限群・表現論
 
 #### SRC-MILNE-2025-GT401

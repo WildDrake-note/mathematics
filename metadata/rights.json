@@ -77,6 +77,7 @@
         "ops/runs/2026-07-18-UNI-009.md",
         "ops/runs/2026-07-18-UNI-010.md",
         "ops/runs/2026-07-18-UNI-011.md",
+        "ops/runs/2026-07-18-UNI-012.md",
         "README.md",
         "ROADMAP.md",
         "SOURCES.md"
@@ -842,6 +843,47 @@
       "sourceIds": [],
       "provenanceJa": "第24章の独自説明に合わせ、群作用から置換表現・群代数加群・既約分解へ進む流れと標数による分岐、およびS3の共役類上の指標値から重み付き内積で重複度を求める流れを示す箱、矢印、数式、指標表、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
       "nextActionJa": "群作用、線形化、標数条件、指標値、重複度、数式、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+    },
+    {
+      "id": "BASE-BOOK-COMMUTATIVE-HOMOLOGICAL-ALGEBRA-UNI012",
+      "paths": [
+        "book/25-可換代数とホモロジー代数.md"
+      ],
+      "materialTypes": ["book-text", "proofs", "examples", "problems", "answers", "tables", "algorithms", "diagrams", "code-fragments"],
+      "rightsClass": "original",
+      "sourceIds": [
+        "SRC-ATIYAH-MACDONALD-1969-ICA",
+        "SRC-MATSUMURA-1987-CRT",
+        "SRC-EISENBUD-1995-CAAG-CORR",
+        "SRC-WEIBEL-1994-IHA-CORR",
+        "SRC-ROTMAN-2009-IHA2",
+        "SRC-STACKS-ED88FF78-2026"
+      ],
+      "provenanceJa": "局所化、局所環、台、有限生成・有限表示、Noether性、Hilbertの基底定理、Nakayamaの補題、整拡大、lying-over・going-up、Krull次元、鎖複体、完全列、Hom・テンソル積、射影・入射・平坦加群、分解、Tor・Ext、導来関手について、公式・著者・出版社資料から数学的事実、定義、定理の仮定、版、訂正状態だけを独立照合した。局所大域原理と完全性の破れを軸にした説明順、本文、証明、固定例、表、コード断片、独自96問と全96解答を本書用に新規作成した。第三者資料の文章、証明表現、章構成、比喩、図、表、コード、数値例、例題、演習、解答、TeXを複製・翻訳・書換えしていない。",
+      "nextActionJa": "環・加群の可換性・単位性・有限性、次数・符号規約、完全性、問題、解答、表、コード断片または参照版を変更するときに出典確認と独自性レビューを同期する。"
+    },
+    {
+      "id": "BASE-EXAMPLE-COMMUTATIVE-HOMOLOGICAL-UNI012",
+      "paths": [
+        "examples/uni012-commutative-homological.ps1"
+      ],
+      "materialTypes": ["examples", "algorithms", "verification-code"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "有限剰余環のイデアル、局所化、有限局所環、準同型の核・像・余核、整数加群のTorを、固定入力と明示した期待値で検算するPowerShellコードとして新規作成した。第三者コード、外部データ、乱数、ネットワーク、ファイル入力、外部パッケージを利用していない。",
+      "nextActionJa": "章内の環・加群、固定入力、期待値、CHECKまたはSUMMARY条件を変更するときにコード、実行結果、OIDを同期する。"
+    },
+    {
+      "id": "BASE-BOOK-UNI012-ASSETS",
+      "paths": [
+        "book/assets/uni012-derived-defect.svg",
+        "book/assets/uni012-local-global.svg"
+      ],
+      "materialTypes": ["svg-diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "第25章の独自説明に合わせ、素イデアルでの局所化による性質の局所大域判定と、Hom・テンソル積の完全性の破れをExt・Torで測る流れを示す箱、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+      "nextActionJa": "局所化、台、局所大域判定、完全列、Ext・Tor、数式、ラベル、title、descまたは配色を変更するときに本文と同期する。"
     },
     {
       "id": "BASE-BOOK-FIELD-MAP",
@@ -1711,6 +1753,66 @@
       "copiedOrTranslatedExpressionFound": false,
       "findingJa": "GAPコアを含む配布物の大部分がGPLv2であり、構成要素ごとに条件が異なることを確認した。公式マニュアルはRelease 4.16.0の仕様と停止しない可能性などの計算境界の照合だけに使用し、一般定理の証明代替とはしていない。第24章と独自PowerShell検算の文章、証明表現、例題、演習、図、表、解答、TeX、マニュアル記述、GAPコード、出力例は複製・翻訳・書換えしていない。",
       "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-ATIYAH-MACDONALD-ICA-UNI012-BOOK-25",
+      "filePath": "book/25-可換代数とホモロジー代数.md",
+      "sourceIds": ["SRC-ATIYAH-MACDONALD-1969-ICA"],
+      "comparedLocationJa": "Atiyah--Macdonald『Introduction to Commutative Algebra』の環・イデアル・加群、局所化、Noether条件、整拡大、going-up、素イデアル鎖・次元と、第25章の可換代数基礎",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Routledgeの権利留保資料として、数学的事実、定義、定理の仮定と適用範囲だけを独立照合した。第25章の説明順、文章、証明表現、例、反例、表、図、コード、独自96問、全96解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-MATSUMURA-CRT-UNI012-BOOK-25",
+      "filePath": "book/25-可換代数とホモロジー代数.md",
+      "sourceIds": ["SRC-MATSUMURA-1987-CRT"],
+      "comparedLocationJa": "Matsumura『Commutative Ring Theory』のNoether環、局所環、Nakayamaの補題、整拡大、素イデアル鎖、Krull次元、平坦性、ホモロジー代数付録と、第25章の有限性・局所性・次数規約",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Cambridge University Pressの権利留保資料として、数学的事実、定義、定理の有限生成・Noether性・局所性などの仮定と次数規約だけを独立照合した。文章、証明表現、章構成、例題、演習、解答、図、表、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-EISENBUD-CAAG-CORR-UNI012-BOOK-25",
+      "filePath": "book/25-可換代数とホモロジー代数.md",
+      "sourceIds": ["SRC-EISENBUD-1995-CAAG-CORR"],
+      "comparedLocationJa": "Eisenbud『Commutative Algebra with a View Toward Algebraic Geometry』と著者公式訂正資料の有限生成・有限表示、局所化、Noether性、整拡大、次元、自由・射影分解、Tor・Extと、第25章の対応範囲",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springerの権利留保資料と著者公式訂正資料について、数学的事実、定義、主要仮定、訂正状態だけを独立照合した。閲覧可能性を再利用許諾と解釈せず、文章、証明表現、章構成、例題、演習、解答、図、表、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-WEIBEL-IHA-CORR-UNI012-BOOK-25",
+      "filePath": "book/25-可換代数とホモロジー代数.md",
+      "sourceIds": ["SRC-WEIBEL-1994-IHA-CORR"],
+      "comparedLocationJa": "Weibel『An Introduction to Homological Algebra』と著者公式訂正一覧の鎖複体・ホモロジー・鎖写像、完全列、連結準同型、射影・入射分解、Tor・Ext、導来関手と、第25章の加群圏における基礎構成",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Cambridge University Pressの権利留保資料と著者公式訂正一覧について、数学的事実、定義、定理の仮定、次数規約、訂正状態だけを独立照合した。文章、証明表現、章構成、例題、演習、解答、図、表、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-ROTMAN-IHA2-UNI012-BOOK-25",
+      "filePath": "book/25-可換代数とホモロジー代数.md",
+      "sourceIds": ["SRC-ROTMAN-2009-IHA2"],
+      "comparedLocationJa": "Rotman『An Introduction to Homological Algebra』第2版のHom・テンソル積の完全性、射影・入射・平坦加群、分解、Tor・Ext、長完全列、導来関手と、第25章の対応する定義・仮定・規約",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springerの権利留保資料として、Weibelから独立して数学的事実、定義、定理の仮定、鎖・余鎖の次数と符号、左・右導来の向きだけを照合した。文章、証明表現、章構成、例題、演習、解答、図、表、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-STACKS-ED88FF78-UNI012-BOOK-25",
+      "filePath": "book/25-可換代数とホモロジー代数.md",
+      "sourceIds": ["SRC-STACKS-ED88FF78-2026"],
+      "comparedLocationJa": "Stacks Project version ed88ff78の恒久タグ00CM、00DV、00FM、00KD、00GH、00LO、00LY、010V、0117、0643、05QI、0156と、第25章の局所化、Nakayama、Noether性、次元、整拡大、Ext・Tor、複体、長完全列、分解、導来関手",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "GNU Free Documentation License 1.2またはそれ以降の公式資料として、版ハッシュ、恒久タグ、数学的事実、定義、仮定、規約だけを独立照合した。GFDL表現をMIT本文へ混在させず、文章、証明表現、章構成、例、演習、解答、図、表、TeX、ソースコードを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-18"
     }
   ],
   "problemSetReview": {
@@ -1747,11 +1849,12 @@
       "book/22-微分幾何・代数的位相・代数幾何.md",
       "book/23-論理・集合論・圏論・計算理論.md",
       "book/24-有限群と表現論.md",
+      "book/25-可換代数とホモロジー代数.md",
       "book/90-大学数学への地図.md",
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答、第21章の独自96問と全96解答、第22章の独自96問と全96解答、第23章の独自96問と全96解答、第24章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答、第21章の独自96問と全96解答、第22章の独自96問と全96解答、第23章の独自96問と全96解答、第24章の独自96問と全96解答、第25章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -1845,6 +1948,13 @@
       "rightsClass": "original",
       "disposition": "original-formatting",
       "provenanceJa": "第24章の学習軸を群作用、群表示、線形表現、指標分解へつなげて短く提示するために新規作成した独自の要旨であり、第三者文章の引用ではない。"
+    },
+    {
+      "path": "book/25-可換代数とホモロジー代数.md",
+      "marker": "環と加群を素イデアルごとに調べ",
+      "rightsClass": "original",
+      "disposition": "original-formatting",
+      "provenanceJa": "第25章の学習軸を局所化、有限性、局所大域判定、Tor・Extへつなげて短く提示するために新規作成した独自の要旨であり、第三者文章の引用ではない。"
     }
   ],
   "assetReview": {
@@ -2286,6 +2396,24 @@
         "provenanceJa": "第24章の独自説明に合わせ、集合上の群作用から置換表現、体上の線形化、群代数加群、既約成分への直和分解へ進み、標数が群位数を割る場合に分岐する流れを示す箱、矢印、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
         "sourceIds": [],
         "nextActionJa": "群作用、置換表現、群代数加群、標数条件、数式、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni012-derived-defect.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第25章の独自説明に合わせ、短完全列にHomまたはテンソル積を施したときの完全性の破れをExtまたはTorが測る関係を示す箱、矢印、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "短完全列、Hom・テンソル積、Ext・Tor、数式、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni012-local-global.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第25章の独自説明に合わせ、加群を素イデアルごとに局所化し、零性・完全性・有限生成加群の同型などの性質を局所的に判定する流れを示す箱、矢印、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "素イデアル、局所化、台、局所大域判定、数式、ラベル、title、descまたは配色を変更するときに本文と同期する。"
       }
     ],
     "embeddedDiagrams": [
@@ -2377,8 +2505,8 @@
     {"path":"SOURCES.md","url":"https://www.jirka.org/ra/realanal2.pdf","purposeJa":"Lebl『Basic Analysis II』v6.3公式PDF","sourceIds":["SRC-LEBL-2026-BASIC-ANALYSIS-II"]},
     {"path":"SOURCES.md","url":"https://www.jirka.org/ca/","purposeJa":"Lebl『Guide to Cultivating Complex Analysis』著者公式ページ","sourceIds":["SRC-LEBL-2026-COMPLEX-ANALYSIS"]},
     {"path":"SOURCES.md","url":"https://www.jirka.org/ca/ca.pdf","purposeJa":"Lebl『Guide to Cultivating Complex Analysis』v1.9公式PDF","sourceIds":["SRC-LEBL-2026-COMPLEX-ANALYSIS"]},
-    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/","purposeJa":"Stacks Project公式ページ","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS","SRC-STACKS-2026"]},
-    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/about","purposeJa":"Stacks Project公式説明","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS","SRC-STACKS-2026"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/","purposeJa":"Stacks Project公式ページ","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS","SRC-STACKS-2026","SRC-STACKS-ED88FF78-2026"]},
+    {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/about","purposeJa":"Stacks Project公式説明","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS","SRC-STACKS-2026","SRC-STACKS-ED88FF78-2026"]},
     {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/download/algebra.pdf","purposeJa":"Stacks Project Commutative Algebra PDF","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS"]},
     {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/download/introduction.pdf","purposeJa":"Stacks Project版・権利表示を含むIntroduction PDF","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS"]},
     {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/00AO","purposeJa":"Stacks Project Commutative Algebra恒久タグ","sourceIds":["SRC-STACKS-2026-ALGEBRA-FIELDS"]},
@@ -2519,7 +2647,7 @@
     {"path":"SOURCES.md","url":"https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html","purposeJa":"Hatcher『Algebraic Topology』章別公式ページ","sourceIds":["SRC-HATCHER-2002-AT"]},
     {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/download/index.pdf","purposeJa":"Stacks Project版確認用公式索引PDF","sourceIds":["SRC-STACKS-2026"]},
     {"path":"SOURCES.md","url":"https://github.com/stacks/stacks-project","purposeJa":"Stacks Project公式ソースリポジトリ","sourceIds":["SRC-STACKS-2026"]},
-    {"path":"SOURCES.md","url":"https://github.com/stacks/stacks-project/blob/master/COPYING","purposeJa":"Stacks Project公式GNU FDL利用条件","sourceIds":["SRC-STACKS-2026"]},
+    {"path":"SOURCES.md","url":"https://github.com/stacks/stacks-project/blob/master/COPYING","purposeJa":"Stacks Project公式GNU FDL利用条件","sourceIds":["SRC-STACKS-2026","SRC-STACKS-ED88FF78-2026"]},
     {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/01IJ","purposeJa":"Stacks Project Scheme定義の恒久タグ","sourceIds":["SRC-STACKS-2026"]},
     {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/01JX","purposeJa":"Stacks Project base change定義の恒久タグ","sourceIds":["SRC-STACKS-2026"]},
     {"path":"SOURCES.md","url":"https://stacks.math.columbia.edu/tag/020D","purposeJa":"Stacks Project variety定義の恒久タグ","sourceIds":["SRC-STACKS-2026"]},
@@ -2582,6 +2710,20 @@
     {"path":"SOURCES.md","url":"https://docs.gap-system.org/doc/ref/manual.pdf","purposeJa":"GAP Reference Manual Release 4.16.0公式PDF","sourceIds":["SRC-GAP-REF-4.16.0"]},
     {"path":"SOURCES.md","url":"https://github.com/gap-system/gap/releases/tag/v4.16.0","purposeJa":"GAP 4.16.0公式GitHubリリース","sourceIds":["SRC-GAP-REF-4.16.0"]},
     {"path":"SOURCES.md","url":"https://github.com/gap-system/gap/blob/v4.16.0/LICENSE","purposeJa":"GAP 4.16.0公式ライセンスファイル","sourceIds":["SRC-GAP-REF-4.16.0"]},
+    {"path":"ops/runs/2026-07-18-UNI-012.md","url":"https://github.com/kamoyouhei/mathematics/pull/12","purposeJa":"UNI-012積み重ね型ドラフトプルリクエストの基点","sourceIds":[]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1201/9780429493638","purposeJa":"Atiyah--Macdonald『Introduction to Commutative Algebra』再刊版DOI","sourceIds":["SRC-ATIYAH-MACDONALD-1969-ICA"]},
+    {"path":"SOURCES.md","url":"https://www.routledge.com/Introduction-To-Commutative-Algebra/Atiyah-MacDonald/p/book/9780367091286","purposeJa":"Atiyah--Macdonald『Introduction to Commutative Algebra』出版社公式ページ","sourceIds":["SRC-ATIYAH-MACDONALD-1969-ICA"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1017/CBO9781139171762","purposeJa":"Matsumura『Commutative Ring Theory』DOI","sourceIds":["SRC-MATSUMURA-1987-CRT"]},
+    {"path":"SOURCES.md","url":"https://www.cambridge.org/core/books/commutative-ring-theory/02819830750568B06C16E6199F3562C1","purposeJa":"Matsumura『Commutative Ring Theory』出版社公式ページ","sourceIds":["SRC-MATSUMURA-1987-CRT"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-1-4612-5350-1","purposeJa":"Eisenbud『Commutative Algebra with a View Toward Algebraic Geometry』DOI","sourceIds":["SRC-EISENBUD-1995-CAAG-CORR"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-1-4612-5350-1","purposeJa":"Eisenbud『Commutative Algebra with a View Toward Algebraic Geometry』出版社公式ページ","sourceIds":["SRC-EISENBUD-1995-CAAG-CORR"]},
+    {"path":"SOURCES.md","url":"https://eisenbud.github.io/","purposeJa":"Eisenbud著者公式ページ","sourceIds":["SRC-EISENBUD-1995-CAAG-CORR"]},
+    {"path":"SOURCES.md","url":"https://eisenbud.github.io/corr2-3.pdf","purposeJa":"Eisenbud『Commutative Algebra with a View Toward Algebraic Geometry』著者公式訂正PDF","sourceIds":["SRC-EISENBUD-1995-CAAG-CORR"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1017/CBO9781139644136","purposeJa":"Weibel『An Introduction to Homological Algebra』DOI","sourceIds":["SRC-WEIBEL-1994-IHA-CORR"]},
+    {"path":"SOURCES.md","url":"https://www.cambridge.org/core/books/an-introduction-to-homological-algebra/AAA3F16482097015CD12D4376D505282","purposeJa":"Weibel『An Introduction to Homological Algebra』出版社公式ページ","sourceIds":["SRC-WEIBEL-1994-IHA-CORR"]},
+    {"path":"SOURCES.md","url":"https://sites.math.rutgers.edu/~weibel/Hbook-corrections.html","purposeJa":"Weibel『An Introduction to Homological Algebra』著者公式訂正一覧","sourceIds":["SRC-WEIBEL-1994-IHA-CORR"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/b98977","purposeJa":"Rotman『An Introduction to Homological Algebra』第2版DOI","sourceIds":["SRC-ROTMAN-2009-IHA2"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/b98977","purposeJa":"Rotman『An Introduction to Homological Algebra』第2版出版社公式ページ","sourceIds":["SRC-ROTMAN-2009-IHA2"]},
     {"path":"scripts/validate_rights.ps1","url":"https://\\S+$","purposeJa":"https参照だけを認める検証正規表現のテキスト","sourceIds":[]}
   ],
   "contentVerificationExceptions": {
@@ -2593,7 +2735,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "0c34d1b5dac528e663f98efbce1c671a7f29cab4",
+    "BACKLOG.md": "186297836b040f0dbea569ca0b7359bba5e4c5f4",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -2622,14 +2764,15 @@
     "book/18-多変数・複素・関数解析.md": "a72e73fe34af9d892ab5cdf6c7868f34d6310bb8",
     "book/19-測度・確率・統計推測.md": "e47e9a391524acb0938251c8c1365618ae8f9577",
     "book/20-微分方程式・力学系・数値解析.md": "482438c3de3a5f4f377654dbfc18f463b2e5fafd",
-    "book/21-整数論・組合せ論・グラフ理論.md": "72f77f49b461458ea4e6c4556129ec192873074e",
-    "book/22-微分幾何・代数的位相・代数幾何.md": "cf8e67b8c9ebee05125e43d2a388fa4cb0ac9298",
-    "book/23-論理・集合論・圏論・計算理論.md": "f603423e9e62cdb9f52b730880d576ee00946606",
-    "book/24-有限群と表現論.md": "0ce1598b66c8f0650424c47fff7cee0a8d4d6cfe",
-    "book/90-大学数学への地図.md": "4ae5988e7e90200fd8414f1fc47063e92f65a154",
-    "book/91-現代数学の分野地図.md": "7f073a13eb6aa6c1548b5cf2dd862f8dd891c539",
+    "book/21-整数論・組合せ論・グラフ理論.md": "77ea62ec74e8d2ef94c927c2d852e710aac99a9f",
+    "book/22-微分幾何・代数的位相・代数幾何.md": "ed0182a359dff6ff338d75697cba66a697be1f1e",
+    "book/23-論理・集合論・圏論・計算理論.md": "56d9cdcb605ec0d136e32eb2fbea764da3ac2dae",
+    "book/24-有限群と表現論.md": "7a7c5d9e1d3a6f5679d123494ceef0b9d360ddd5",
+    "book/25-可換代数とホモロジー代数.md": "f7f34b310cf6912b3ad14649a98b68fc5755c937",
+    "book/90-大学数学への地図.md": "b29d6424998a74e815c92ab838418ee89d1a300b",
+    "book/91-現代数学の分野地図.md": "fcfd58f3cb516d0e8d27b91594e86dc9edb3a0f3",
     "book/92-研究最前線の読み方.md": "3e7cebc85fb544f90e6b3754c8aa98ca8c086ee6",
-    "book/SUMMARY.md": "7b2a4cc15561b54fe09914e04bfa37b214b6140a",
+    "book/SUMMARY.md": "936d57226ae957b8328ce9985778faac06dacd25",
     "book/assets/elem11-inverse-proportion.svg": "2bb433c02638b87e2aebbd601804a194e7daf9a4",
     "book/assets/elem11-temperature-line.svg": "5bd80e502a6a44333b6b8f730f1dca10b2b04385",
     "book/assets/sec002-function-families.svg": "74b4f44a770392839eed2046714831035a2b3275",
@@ -2678,20 +2821,23 @@
     "book/assets/uni010-four-layers.svg": "21601fb83151a7052363fc6180be0f968d0fefb6",
     "book/assets/uni011-character-decomposition.svg": "d20da1e126338d72299f5151ae54296863911243",
     "book/assets/uni011-linearization.svg": "edcfac273908915d350fb00bd542e4197c7a8b15",
-    "book/概念の地図.md": "fa996086afafc0fb69757aee8e0d4977b38e18ac",
-    "book/記号と用語.md": "4ce90d967fed993ffddb04796930f27518db239e",
+    "book/assets/uni012-derived-defect.svg": "6a5c7893483d9b7dddc32067618ba6df53f7ab06",
+    "book/assets/uni012-local-global.svg": "edeca6ccb386942385209513effab88c7b2c8a70",
+    "book/概念の地図.md": "8d7021c6d8650d72cfa6d94d3f6df905bf44ef25",
+    "book/記号と用語.md": "e578104fd5a8fd3b42eb174bc712118be800bd07",
     "CONTRIBUTING.md": "d6981efc9cc9afc63d7ffcca2c51dbcdaebd5a26",
-    "COVERAGE.md": "a82e062499c9e63e01a6cf9e1a3a8b5b7aeb0b97",
+    "COVERAGE.md": "7a7b416318b5c73365a823325d2fc4c3fa3c7f67",
     "examples/uni006-bernoulli.ps1": "b1986868eeef6e2816998ce9f54f3b180c1677e6",
     "examples/uni007-ode-methods.ps1": "ca5b57024eeca9b5e883ef2d950b68b7a52a55b3",
     "examples/uni008-discrete-structures.ps1": "9aaaf4fbd18e1323248189ac404c50afe4961db7",
     "examples/uni009-geometry-topology.ps1": "0774191e1cbea0bb29ed4cc993d1bf7f4ea18458",
     "examples/uni010-foundations.ps1": "685c46d7b70fa2a4a79628992ab42db8c8e00c0a",
     "examples/uni011-finite-groups.ps1": "91a8805455fd724be04ce468a4a92b3bc81ac094",
+    "examples/uni012-commutative-homological.ps1": "36fcd9559d9ac87900a41969d4b6334291e32ddf",
     "LICENSE.md": "e07a7a6f8641be30614b72f3bbfb3d662e337e32",
-    "metadata/coverage.json": "8c6026ea862af6ccde86131e957cda82bfd61254",
-    "metadata/dependencies.json": "fa17cf2f36a6ff61c886683792d6f8406eb13023",
-    "metadata/notation.json": "520cb66c579f6005cbe17971932f0497b5e4092a",
+    "metadata/coverage.json": "2d6a735379a8927c8ba80aed3eaf8caf11b20a75",
+    "metadata/dependencies.json": "3ebf2b5b4ecac9eef45a1e2cd48415ee16cb0766",
+    "metadata/notation.json": "0b98f5e1f093483ecfb9136be38dbddf236d37ba",
     "ops/DAILY_TASK.md": "a40a5e527def4d7b781c40c44a3c558dd8efa730",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
@@ -2718,15 +2864,16 @@
     "ops/runs/2026-07-18-UNI-009.md": "ca4b55ccc8426c075a632101ec19f96731dc7f63",
     "ops/runs/2026-07-18-UNI-010.md": "fbb941a65de0df9169390e77c658a8773bdf8050",
     "ops/runs/2026-07-18-UNI-011.md": "fde34ea480d4ddf66b48daead7d4acf859792375",
+    "ops/runs/2026-07-18-UNI-012.md": "be2fb7628ffc83505283972f53d1887afbba0253",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
-    "README.md": "116060f36f8fe2419b6767f0abe43887f789e80b",
-    "ROADMAP.md": "7f6697d8bd4b723c26129aef1c3a7f20119e3048",
+    "README.md": "1709031c0dc67121706287ad0bb3eb6816ee1162",
+    "ROADMAP.md": "29c31ec2d330aa6c1c34efea1048f93a3a2c2f0d",
     "scripts/validate.ps1": "225af356cc6fc137d16a07486d2332f68f1ff87d",
     "scripts/validate_coverage.ps1": "5faa0fa05a959e505e0cb960fc402ae8bdb13999",
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
     "scripts/validate_notation.ps1": "cab6b70f6cd2d6607c6644e3f3ebcd6e3f98b617",
     "scripts/validate_rights.ps1": "36c727d6377ca6f84aa00fed33a94ff729f8f8b7",
-    "SOURCES.md": "1b5e3d5423adc2a720d43c3223c85f4f50d6de02"
+    "SOURCES.md": "c6df781a2ee983b1817844d74425a363a4026e02"
   },
   "unresolvedCandidates": []
 }
