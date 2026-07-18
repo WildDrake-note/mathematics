@@ -1601,6 +1601,7 @@
     {"path":"BACKLOG.md","url":"https://github.com/kamoyouhei/mathematics/pull/4","purposeJa":"UNI-003積み重ね型ドラフトプルリクエストの追跡先","sourceIds":[]},
     {"path":"BACKLOG.md","url":"https://github.com/kamoyouhei/mathematics/pull/5","purposeJa":"UNI-004積み重ね型ドラフトプルリクエストの追跡先","sourceIds":[]},
     {"path":"BACKLOG.md","url":"https://github.com/kamoyouhei/mathematics/pull/6","purposeJa":"UNI-005積み重ね型ドラフトプルリクエストの追跡先","sourceIds":[]},
+    {"path":"BACKLOG.md","url":"https://github.com/kamoyouhei/mathematics/pull/7","purposeJa":"UNI-006積み重ね型ドラフトプルリクエストの追跡先","sourceIds":[]},
     {"path":"book.toml","url":"https://github.com/kamoyouhei/mathematics","purposeJa":"リポジトリURL設定","sourceIds":[]},
     {"path":"book.toml","url":"https://github.com/kamoyouhei/mathematics/edit/main/{path}","purposeJa":"mdBookの編集URLテンプレート","sourceIds":[]},
     {"path":"book/91-現代数学の分野地図.md","url":"https://creativecommons.org/licenses/by-nc-sa/4.0/","purposeJa":"MSC2020適応物のライセンス表示","sourceIds":["SRC-MSC-2020"]},
@@ -1747,6 +1748,7 @@
     {"path":"ops/runs/2026-07-18-UNI-005.md","url":"https://github.com/kamoyouhei/mathematics/pull/5","purposeJa":"UNI-005積み重ね型ドラフトプルリクエストの基点","sourceIds":[]},
     {"path":"ops/runs/2026-07-18-UNI-005.md","url":"https://github.com/kamoyouhei/mathematics/pull/6","purposeJa":"UNI-005積み重ね型ドラフトプルリクエストの追跡先","sourceIds":[]},
     {"path":"ops/runs/2026-07-18-UNI-006.md","url":"https://github.com/kamoyouhei/mathematics/pull/6","purposeJa":"UNI-006積み重ね型ドラフトプルリクエストの基点","sourceIds":[]},
+    {"path":"ops/runs/2026-07-18-UNI-006.md","url":"https://github.com/kamoyouhei/mathematics/pull/7","purposeJa":"UNI-006積み重ね型ドラフトプルリクエストの追跡先","sourceIds":[]},
     {"path":"scripts/validate_rights.ps1","url":"https://\\S+$","purposeJa":"https参照だけを認める検証正規表現のテキスト","sourceIds":[]}
   ],
   "contentVerificationExceptions": {
@@ -1758,7 +1760,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "2371321cdf6ae20759affdbb9ca8baff23ff3875",
+    "BACKLOG.md": "a5ba57437a2a4d438dd18df58effc2cfb2da532f",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -1855,7 +1857,7 @@
     "ops/runs/2026-07-18-UNI-003.md": "9c4b86378c2a05955ab121d460f3bac1645bee5e",
     "ops/runs/2026-07-18-UNI-004.md": "57e90baffd9f10e3203b664e77a957c2c3a25538",
     "ops/runs/2026-07-18-UNI-005.md": "338e82ff135ba66033da5f9bceb28036664fafa3",
-    "ops/runs/2026-07-18-UNI-006.md": "b86054b5573e50227ace5c98416b5381b36f25b7",
+    "ops/runs/2026-07-18-UNI-006.md": "fceebaaca9be05e3e6321c66f2cb4f9f7184be5e",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
     "README.md": "9ca7655d53f07fa6a805e8e0ee58d08eb99ae8ae",
     "ROADMAP.md": "2dfbcf7a62a21f482f362bd1a00dfe2f18ed0ca6",
