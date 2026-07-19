@@ -3430,6 +3430,8 @@
     {"path":"SOURCES.md","url":"https://math.mit.edu/classes/18.952/2018SP/","purposeJa":"MIT 18.952 Theory of Differential Forms公式講義ページ","sourceIds":["SRC-GUILLEMIN-HAINE-2018-DIFFERENTIAL-FORMS"]},
     {"path":"SOURCES.md","url":"https://math.mit.edu/classes/18.952/2018SP/materials.html","purposeJa":"MIT 18.952公式教材ページ","sourceIds":["SRC-GUILLEMIN-HAINE-2018-DIFFERENTIAL-FORMS"]},
     {"path":"SOURCES.md","url":"https://math.mit.edu/classes/18.952/2018SP/files/18.952_book.pdf","purposeJa":"Guillemin--Haine『Differential Forms』2018-03-28版公式草稿PDF","sourceIds":["SRC-GUILLEMIN-HAINE-2018-DIFFERENTIAL-FORMS"]},
+    {"path":"BACKLOG.md","url":"https://github.com/kamoyouhei/mathematics/pull/18","purposeJa":"UNI-017ドラフトプルリクエスト追跡先","sourceIds":[]},
+    {"path":"ops/runs/2026-07-19-UNI-017.md","url":"https://github.com/kamoyouhei/mathematics/pull/18","purposeJa":"UNI-017ドラフトプルリクエスト","sourceIds":[]},
     {"path":"scripts/validate_rights.ps1","url":"https://\\S+$","purposeJa":"https参照だけを認める検証正規表現のテキスト","sourceIds":[]}
   ],
   "contentVerificationExceptions": {
@@ -3441,7 +3443,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "ef5a5d55975a4a38a2b99ca0c421f601e76822bc",
+    "BACKLOG.md": "722c6613c760f5f8aa84628b1b877849acc4419a",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -3599,7 +3601,7 @@
     "ops/runs/2026-07-18-UNI-014.md": "c3a67e468aa9d8cad072654b101f3070f73ba6a3",
     "ops/runs/2026-07-18-UNI-015.md": "18d961c543b127580db74bdfb8d183fdf16aa516",
     "ops/runs/2026-07-19-UNI-016.md": "54183c928816df09c38023a56463707fbedf3bbe",
-    "ops/runs/2026-07-19-UNI-017.md": "5b42426edc7284edd3c30e9c731d4e190acf50f1",
+    "ops/runs/2026-07-19-UNI-017.md": "70fb546651e6a5b1e46b1d0c79cfef33ad00eb58",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
     "README.md": "ed9405d3ae11ac1bb86bc2d0d186e59fbe76b534",
     "ROADMAP.md": "5c35ec86b0f61b8112bc6a3cada8731b8eb5543c",
