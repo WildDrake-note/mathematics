@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "ledgerPath": "RIGHTS.md",
-  "lastChecked": "2026-07-18",
+  "lastChecked": "2026-07-19",
   "publication": {
     "allTrackedFilesPublic": true,
     "unresolvedTrackedPolicy": "forbid",
@@ -81,6 +81,7 @@
         "ops/runs/2026-07-18-UNI-013.md",
         "ops/runs/2026-07-18-UNI-014.md",
         "ops/runs/2026-07-18-UNI-015.md",
+        "ops/runs/2026-07-19-UNI-016.md",
         "README.md",
         "ROADMAP.md",
         "SOURCES.md"
@@ -1009,6 +1010,48 @@
       "sourceIds": [],
       "provenanceJa": "第28章の独自説明に合わせ、数列からネット・フィルターへ進む収束の関係、有限座標型の積位相・箱位相・Tychonoffの定理の関係、分離公理・可算性から距離化へ進み局所コンパクト性・完全正則性からコンパクト化へ進む関係を示す箱、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
       "nextActionJa": "収束、積、距離化・コンパクト化の関係、仮定、数式、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+    },
+    {
+      "id": "BASE-BOOK-ALGEBRAIC-TOPOLOGY-UNI016",
+      "paths": [
+        "book/29-代数的位相・被覆・ホモロジー.md"
+      ],
+      "materialTypes": ["book-text", "proofs", "examples", "problems", "answers", "tables", "algorithms", "diagrams", "code-fragments"],
+      "rightsClass": "original",
+      "sourceIds": [
+        "SRC-LEE-2011-ITM2",
+        "SRC-HATCHER-2002-AT",
+        "SRC-MIT-OCW-2016-18-905",
+        "SRC-MIT-OCW-2020-18-906",
+        "SRC-MAY-1999-CCAT",
+        "SRC-MUNKRES-KRANTZ-PARKS-2025-EAT2"
+      ],
+      "provenanceJa": "被覆写像、持ち上げ、モノドロミー、被覆分類、van Kampen、CW複体、特異・単体・胞体ホモロジー、相対・切除・Mayer--Vietoris、係数変更、コホモロジー環、高次ホモトピー、Hurewicz・Whiteheadについて、著者・出版社・大学の公式資料から数学的事実、定義、定理の仮定、版、適用範囲だけを独立照合した。道の持ち上げから不変量の検出力と限界へ進む説明順、本文、証明、固定例、比較表、コード断片、独自96問と全96解答を本書用に新規作成した。第三者資料の文章、証明表現、章構成、比喩、図、表、コード、数値例、例題、演習、解答、TeXを複製・翻訳・書換えしていない。",
+      "nextActionJa": "基点、連結・局所条件、係数、CW条件、定理の仮定、問題、解答、表、コード断片または参照版を変更するときに出典確認と独自性レビューを同期する。"
+    },
+    {
+      "id": "BASE-EXAMPLE-ALGEBRAIC-TOPOLOGY-UNI016",
+      "paths": [
+        "examples/uni016-algebraic-topology.ps1"
+      ],
+      "materialTypes": ["examples", "algorithms", "verification-code"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "有限グラフ被覆と固定始点の道の持ち上げ、円・木・トーラスの胞体境界、mod 2単体Betti数、Euler標数、有限Mayer--Vietoris、実射影平面の係数依存と2捩れ、同じホモロジーで異なる基本群の有限CW例を、固定入力と明示した期待値で検算するPowerShellコードとして新規作成した。第三者コード、外部データ、乱数、ネットワーク、ファイル入力、外部パッケージを利用していない。",
+      "nextActionJa": "有限被覆、鎖行列、係数体、固定入力、期待値、CHECKまたはSUMMARY条件を変更するときにコード、実行結果、OIDを同期する。"
+    },
+    {
+      "id": "BASE-BOOK-UNI016-ASSETS",
+      "paths": [
+        "book/assets/uni016-covering-lifting.svg",
+        "book/assets/uni016-cellular-homology.svg",
+        "book/assets/uni016-invariants-limits.svg"
+      ],
+      "materialTypes": ["svg-diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "第29章の独自説明に合わせ、有限二重被覆と道の一意持ち上げ、CW胞体から境界行列・ホモロジーへの変換、基本群・ホモロジー・コホモロジー環の検出力と限界を示す箱、有限グラフ、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+      "nextActionJa": "被覆、胞体鎖、不変量の関係、仮定、数式、ラベル、title、descまたは配色を変更するときに本文と同期する。"
     },
     {
       "id": "BASE-BOOK-FIELD-MAP",
@@ -2088,6 +2131,66 @@
       "copiedOrTranslatedExpressionFound": false,
       "findingJa": "MIT OpenCourseWareのCC BY-NC-SA 4.0公開資料として、講義範囲、数学的事実、定理の仮定、選択公理の使用箇所だけを独立照合した。非営利・継承条件を本書のMIT License対象部分へ持ち込まず、補助ノートの文章、証明表現、反例の表現、図、例、問題、演習、解答、TeXを複製・翻訳・書換えしていない。",
       "reviewedAt": "2026-07-18"
+    },
+    {
+      "id": "RESTRICTED-LEE-ITM2-UNI016-BOOK-29",
+      "filePath": "book/29-代数的位相・被覆・ホモロジー.md",
+      "sourceIds": ["SRC-LEE-2011-ITM2"],
+      "comparedLocationJa": "Lee『Introduction to Topological Manifolds』第2版 Ch.5、7、10--13と、第29章のCW複体、基本群、Seifert--van Kampen、被覆写像・群作用・分類、ホモロジー",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springerの権利留保された市販教科書と著者公式正誤表から、数学的事実、定義、定理の仮定、訂正状態だけを独立照合した。第29章の説明順、文章、証明表現、固定例、反例、比較表、図、PowerShellコード、独自96問、全96解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-19"
+    },
+    {
+      "id": "RESTRICTED-HATCHER-AT-UNI016-BOOK-29",
+      "filePath": "book/29-代数的位相・被覆・ホモロジー.md",
+      "sourceIds": ["SRC-HATCHER-2002-AT"],
+      "comparedLocationJa": "Hatcher『Algebraic Topology』最新著者訂正版 Ch.0、§§1.2--1.3、2.1--2.2、3.1--3.2、4.1と公式訂正一覧、および第29章のCW、van Kampen、被覆分類、三種のホモロジー、Mayer--Vietoris、コホモロジー・cup積、高次ホモトピー",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Cambridge University Pressの権利留保資料と著者公式継続訂正版として、数学的事実、定義、定理の仮定、版・訂正状態だけを独立照合した。非商用個人利用の限定的複製許諾を翻案・翻訳へ拡張せず、第29章の文章、証明表現、章構成、図、表、例題、独自96問、全96解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-19"
+    },
+    {
+      "id": "RESTRICTED-MIT-OCW-18905-UNI016-BOOK-29",
+      "filePath": "book/29-代数的位相・被覆・ホモロジー.md",
+      "sourceIds": ["SRC-MIT-OCW-2016-18-905"],
+      "comparedLocationJa": "MIT OpenCourseWare 18.905 Fall 2016 Lectures 1--16、26--29と、第29章の特異・相対・胞体ホモロジー、切除、CW複体、コホモロジー・cup積",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "MIT OpenCourseWareのCC BY-NC-SA 4.0公開資料として、講義範囲、数学的事実、定理の仮定、適用範囲だけを独立照合した。BY・NC・SA素材をMIT License対象本文へ混在させず、講義文、証明表現、図、表、例、問題、演習、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-19"
+    },
+    {
+      "id": "RESTRICTED-MIT-OCW-18906-UNI016-BOOK-29",
+      "filePath": "book/29-代数的位相・被覆・ホモロジー.md",
+      "sourceIds": ["SRC-MIT-OCW-2020-18-906"],
+      "comparedLocationJa": "MIT OpenCourseWare 18.906 Spring 2020 Unit 1 §§5--9、Unit 2 §§10--15と、第29章のファイブレーションとしての被覆、高次ホモトピー、CW近似、Hurewicz・Whitehead",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "MIT OpenCourseWareのCC BY-NC-SA 4.0公開資料として、数学的事実、定義、定理の仮定、後続範囲だけを独立照合した。BY・NC・SA素材をMIT License対象本文へ混在させず、講義文、証明表現、図、表、例、問題、演習、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-19"
+    },
+    {
+      "id": "RESTRICTED-MAY-CCAT-UNI016-BOOK-29",
+      "filePath": "book/29-代数的位相・被覆・ホモロジー.md",
+      "sourceIds": ["SRC-MAY-1999-CCAT"],
+      "comparedLocationJa": "May『A Concise Course in Algebraic Topology』Ch.2--3、9--10、13、14 §5、16、18、19 §3と、第29章の基本亜群版van Kampen、被覆分類、高次ホモトピー、CW、三種の（コ）ホモロジー、Mayer--Vietoris、cup積",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "著者公式公開だがUniversity of Chicago Pressが権利を留保する資料として、数学的事実、定義、定理の仮定、適用範囲だけを独立照合した。閲覧可能性を翻訳・改変の許諾とみなさず、第29章の文章、証明表現、章構成、図、表、例題、独自96問、全96解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-19"
+    },
+    {
+      "id": "RESTRICTED-MUNKRES-KRANTZ-PARKS-EAT2-UNI016-BOOK-29",
+      "filePath": "book/29-代数的位相・被覆・ホモロジー.md",
+      "sourceIds": ["SRC-MUNKRES-KRANTZ-PARKS-2025-EAT2"],
+      "comparedLocationJa": "Munkres--Krantz--Parks『Elements of Algebraic Topology』第2版 Ch.1--2、§3.4、Ch.4、§§4.6--4.7、4.12--4.13、Ch.5、§5.9と、第29章の単体・特異・胞体ホモロジー比較、Mayer--Vietoris、CW、コホモロジー・cup積",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Chapman & Hall/CRCの権利留保された市販教科書として、数学的事実、定義、定理の仮定、三種のホモロジーの比較範囲だけを独立照合した。第29章の文章、証明表現、章構成、図、表、例題、独自96問、全96解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-19"
     }
   ],
   "problemSetReview": {
@@ -2128,11 +2231,12 @@
       "book/26-体とGalois理論.md",
       "book/27-結合・非結合・普遍代数.md",
       "book/28-一般位相・ネット・距離化.md",
+      "book/29-代数的位相・被覆・ホモロジー.md",
       "book/90-大学数学への地図.md",
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答、第21章の独自96問と全96解答、第22章の独自96問と全96解答、第23章の独自96問と全96解答、第24章の独自96問と全96解答、第25章の独自96問と全96解答、第26章の独自96問と全96解答、第27章の独自96問と全96解答、第28章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答、第21章の独自96問と全96解答、第22章の独自96問と全96解答、第23章の独自96問と全96解答、第24章の独自96問と全96解答、第25章の独自96問と全96解答、第26章の独自96問と全96解答、第27章の独自96問と全96解答、第28章の独自96問と全96解答、第29章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -2261,6 +2365,13 @@
       "rightsClass": "original",
       "disposition": "original-formatting",
       "provenanceJa": "第28章の学習軸を数列からネット・フィルター、任意積、距離化・コンパクト化へつなげて短く提示するために新規作成した独自の要旨であり、第三者文章の引用ではない。"
+    },
+    {
+      "path": "book/29-代数的位相・被覆・ホモロジー.md",
+      "marker": "道の持ち上げから被覆を分類し",
+      "rightsClass": "original",
+      "disposition": "original-formatting",
+      "provenanceJa": "第29章の学習軸を道の持ち上げ、被覆分類、貼り合わせ、鎖、コホモロジー積へつなげて短く提示するために新規作成した独自の要旨であり、第三者文章の引用ではない。"
     }
   ],
   "assetReview": {
@@ -2792,6 +2903,33 @@
         "provenanceJa": "第28章の独自説明に合わせ、分離公理・可算性・局所有限性から距離化へ進む経路と、局所コンパクト性・完全正則性から一点・Stone--Čechコンパクト化へ進む経路を比較する箱、矢印、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
         "sourceIds": [],
         "nextActionJa": "分離・可算性、距離化・コンパクト化の仮定、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni016-covering-lifting.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第29章の独自説明と有限検算に合わせ、六頂点巡回グラフから三頂点巡回グラフへの二重被覆、ファイバー、底空間の道、固定始点からの一意な持ち上げを示す頂点、辺、矢印、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "有限被覆、道、基点、持ち上げ、数式、ラベル、title、descまたは配色を変更するときに本文と検算コードを同期する。"
+      },
+      {
+        "path": "book/assets/uni016-cellular-homology.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第29章の独自説明に合わせ、CW複体の胞体数と付着写像から胞体鎖群・境界行列を作り、核と像の商としてホモロジーを求める流れを示す箱、矢印、行列、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "胞体、付着次数、境界行列、ホモロジー、数式、ラベル、title、descまたは配色を変更するときに本文と検算コードを同期する。"
+      },
+      {
+        "path": "book/assets/uni016-invariants-limits.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第29章の独自説明に合わせ、空間から基本群、可換化としてのH1、全ホモロジー、コホモロジー環へ情報を送り、各段階で失う情報と反例を比較する箱、矢印、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "不変量の順序、反例、数式、ラベル、title、descまたは配色を変更するときに本文と同期する。"
       }
     ],
     "embeddedDiagrams": [
@@ -2956,7 +3094,7 @@
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/pages/week-2/","purposeJa":"MIT OCW 18.335J Week 2","sourceIds":["SRC-MIT-OCW-2019-18-335J"]},
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/pages/week-3/","purposeJa":"MIT OCW 18.335J Week 3","sourceIds":["SRC-MIT-OCW-2019-18-335J"]},
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/pages/week-4/","purposeJa":"MIT OCW 18.335J Week 4","sourceIds":["SRC-MIT-OCW-2019-18-335J"]},
-    {"path":"SOURCES.md","url":"https://ocw.mit.edu/pages/privacy-and-terms-of-use/","purposeJa":"MIT OpenCourseWare利用条件","sourceIds":["SRC-MIT-OCW-2019-18-335J","SRC-MIT-OCW-2010-18-02SC","SRC-MIT-OCW-2018-18-04","SRC-MIT-OCW-2021-18-102","SRC-MIT-OCW-2016-18-650","SRC-MIT-OCW-2023-18-706","SRC-MIT-OCW-2020-18-745","SRC-MIT-OCW-2004-18-901"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/pages/privacy-and-terms-of-use/","purposeJa":"MIT OpenCourseWare利用条件","sourceIds":["SRC-MIT-OCW-2019-18-335J","SRC-MIT-OCW-2010-18-02SC","SRC-MIT-OCW-2018-18-04","SRC-MIT-OCW-2021-18-102","SRC-MIT-OCW-2016-18-650","SRC-MIT-OCW-2023-18-706","SRC-MIT-OCW-2020-18-745","SRC-MIT-OCW-2004-18-901","SRC-MIT-OCW-2016-18-905","SRC-MIT-OCW-2020-18-906"]},
     {"path":"SOURCES.md","url":"https://www.mat.univie.ac.at/~gerald/ftp/book-ode/ode","purposeJa":"Teschl『Ordinary Differential Equations and Dynamical Systems』著者公式ページ","sourceIds":["SRC-TESCHL-2012-ODEDS"]},
     {"path":"SOURCES.md","url":"https://www.mat.univie.ac.at/~gerald/ftp/book-ode/ode.pdf","purposeJa":"Teschl『Ordinary Differential Equations and Dynamical Systems』著者公式電子版","sourceIds":["SRC-TESCHL-2012-ODEDS"]},
     {"path":"SOURCES.md","url":"https://bookstore.ams.org/gsm-140","purposeJa":"Teschl『Ordinary Differential Equations and Dynamical Systems』AMS公式書誌","sourceIds":["SRC-TESCHL-2012-ODEDS"]},
@@ -3156,6 +3294,14 @@
     {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/11601562","purposeJa":"Herrlich『Axiom of Choice』出版社公式ページ","sourceIds":["SRC-HERRLICH-2006-AC"]},
     {"path":"BACKLOG.md","url":"https://github.com/kamoyouhei/mathematics/pull/16","purposeJa":"UNI-015ドラフトプルリクエスト追跡先","sourceIds":[]},
     {"path":"ops/runs/2026-07-18-UNI-015.md","url":"https://github.com/kamoyouhei/mathematics/pull/16","purposeJa":"UNI-015ドラフトプルリクエスト","sourceIds":[]},
+    {"path":"ops/runs/2026-07-19-UNI-016.md","url":"https://github.com/kamoyouhei/mathematics/pull/16","purposeJa":"UNI-016積み重ね型ドラフトプルリクエストの基点","sourceIds":[]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-905-algebraic-topology-i-fall-2016/pages/lecture-notes/","purposeJa":"MIT OCW 18.905公式講義ノート一覧","sourceIds":["SRC-MIT-OCW-2016-18-905"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-905-algebraic-topology-i-fall-2016/2dad3dd8354992d877fbeca4049817ee_MIT18_905F16_lecture_notes.pdf","purposeJa":"MIT OCW 18.905公式統合講義ノート","sourceIds":["SRC-MIT-OCW-2016-18-905"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-906-algebraic-topology-ii-spring-2020/","purposeJa":"MIT OCW 18.906公式コース","sourceIds":["SRC-MIT-OCW-2020-18-906"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-906-algebraic-topology-ii-spring-2020/e8a061a73ca1a451df8809c7a7fbc846_MIT18_906S20_notes.pdf","purposeJa":"MIT OCW 18.906公式統合講義ノート","sourceIds":["SRC-MIT-OCW-2020-18-906"]},
+    {"path":"SOURCES.md","url":"https://www.math.uchicago.edu/~may/CONCISE/ConciseRevised.pdf","purposeJa":"May『A Concise Course in Algebraic Topology』著者公式改訂PDF","sourceIds":["SRC-MAY-1999-CCAT"]},
+    {"path":"SOURCES.md","url":"https://press.uchicago.edu/ucp/books/book/chicago/C/bo3777031.html","purposeJa":"May『A Concise Course in Algebraic Topology』出版社公式ページ","sourceIds":["SRC-MAY-1999-CCAT"]},
+    {"path":"SOURCES.md","url":"https://www.routledge.com/Elements-of-Algebraic-Topology/Munkres-Krantz-Parks/p/book/9781032765549","purposeJa":"Munkres--Krantz--Parks『Elements of Algebraic Topology』第2版出版社公式ページ","sourceIds":["SRC-MUNKRES-KRANTZ-PARKS-2025-EAT2"]},
     {"path":"scripts/validate_rights.ps1","url":"https://\\S+$","purposeJa":"https参照だけを認める検証正規表現のテキスト","sourceIds":[]}
   ],
   "contentVerificationExceptions": {
@@ -3167,7 +3313,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "2014e9ee06c5f4b60ddb0ba8ba338f61725d79b7",
+    "BACKLOG.md": "1ec3fdfd51a486e871fdee74bb397289a03a0876",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -3204,10 +3350,11 @@
     "book/26-体とGalois理論.md": "7b7098e98bfa38a34d90b670cf72e2831a5cc086",
     "book/27-結合・非結合・普遍代数.md": "c3c818af7eca33262c40f48c2667b17c0a601bd6",
     "book/28-一般位相・ネット・距離化.md": "9a995f1983b8f18097d9aaa325a996030dd8dace",
+    "book/29-代数的位相・被覆・ホモロジー.md": "5611ecaf2ad6dd2f7a75d4895e62e085ff06b227",
     "book/90-大学数学への地図.md": "18ac4bdd4cf3990b09eaaf5ac7be125a75c482b6",
     "book/91-現代数学の分野地図.md": "f2dd0b31b2bbead183abb17668672ea32eed9d39",
     "book/92-研究最前線の読み方.md": "3e7cebc85fb544f90e6b3754c8aa98ca8c086ee6",
-    "book/SUMMARY.md": "7a44ef7d0f8ca33f951c14e84e5670dc787f83df",
+    "book/SUMMARY.md": "27d62e98a5a1a084d5814e31c5a2cc28fcc7352d",
     "book/assets/elem11-inverse-proportion.svg": "2bb433c02638b87e2aebbd601804a194e7daf9a4",
     "book/assets/elem11-temperature-line.svg": "5bd80e502a6a44333b6b8f730f1dca10b2b04385",
     "book/assets/sec002-function-families.svg": "74b4f44a770392839eed2046714831035a2b3275",
@@ -3266,10 +3413,13 @@
     "book/assets/uni015-metrization-compactification.svg": "02e8583e80c44a1cf61431c92b33d1d289a750da",
     "book/assets/uni015-net-filter-convergence.svg": "08bc06c6ec3c4b7d984b3aa33c8db4d514438f0c",
     "book/assets/uni015-product-tychonoff.svg": "d5638d3912373bc06826e5ad8156ae77b46b846b",
-    "book/概念の地図.md": "3c867443346543802938279d0853b611d4941a56",
-    "book/記号と用語.md": "55f4adf30ce19415f315457eb3623ccefe9c72f9",
+    "book/assets/uni016-cellular-homology.svg": "1db96dfbb9488eca6a8a53252e27233d28eebe2b",
+    "book/assets/uni016-covering-lifting.svg": "8ba1e5291fd413b5ef1f4952b4af3ac72ee4b2d1",
+    "book/assets/uni016-invariants-limits.svg": "6322ba14caa6ebc07e669bde0f7871324e66019d",
+    "book/概念の地図.md": "2be7866b412c50fc794e3fc502ae13fedbce2daa",
+    "book/記号と用語.md": "f5ebe277d84167d485b29be912140f9c0aaeeefa",
     "CONTRIBUTING.md": "d6981efc9cc9afc63d7ffcca2c51dbcdaebd5a26",
-    "COVERAGE.md": "a25294eaf1f618dc5012df8763ca078ad2cd8998",
+    "COVERAGE.md": "b3bf7a8125a9288513e661dd40828d1bca898882",
     "examples/uni006-bernoulli.ps1": "b1986868eeef6e2816998ce9f54f3b180c1677e6",
     "examples/uni007-ode-methods.ps1": "ca5b57024eeca9b5e883ef2d950b68b7a52a55b3",
     "examples/uni008-discrete-structures.ps1": "9aaaf4fbd18e1323248189ac404c50afe4961db7",
@@ -3280,10 +3430,11 @@
     "examples/uni013-field-galois.ps1": "99893d4d0aaf833510924e1c2e975ac6f4820d59",
     "examples/uni014-algebra-systems.ps1": "0a027f538084816fe85ce546671a9914b7e086c9",
     "examples/uni015-general-topology.ps1": "111068608d5b7ef5ac84db70194509a04e97e7e3",
+    "examples/uni016-algebraic-topology.ps1": "b1f5ddf9d6e6f57789d1a5de7a4ae2fc1b138fc6",
     "LICENSE.md": "e07a7a6f8641be30614b72f3bbfb3d662e337e32",
-    "metadata/coverage.json": "3910d7bb99d0a4a1e168c0a14a6a3a05cdf99713",
-    "metadata/dependencies.json": "5293db18125590b2a1cfea895795fc79d148a46a",
-    "metadata/notation.json": "29ed1f443f8339c655c4f32aa33be0a6432fa4b1",
+    "metadata/coverage.json": "a35c74ab1d9ed336e9690cda93aa47a3e0f6dc30",
+    "metadata/dependencies.json": "89082456ed4410ce10df0c93e87630efff58e37c",
+    "metadata/notation.json": "8d88835e60ddd4d118f4f8a076815191eb3de5c1",
     "ops/DAILY_TASK.md": "a40a5e527def4d7b781c40c44a3c558dd8efa730",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
@@ -3314,15 +3465,16 @@
     "ops/runs/2026-07-18-UNI-013.md": "a4fd48cad428c50b3fa355c59f8b6e0a004e0178",
     "ops/runs/2026-07-18-UNI-014.md": "c3a67e468aa9d8cad072654b101f3070f73ba6a3",
     "ops/runs/2026-07-18-UNI-015.md": "18d961c543b127580db74bdfb8d183fdf16aa516",
+    "ops/runs/2026-07-19-UNI-016.md": "f4206f7ac55b24acb1d32ec24d0ccb041ea13edc",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
-    "README.md": "c7b6ee30b82cc210049c61842f4c3de44c3e1d16",
-    "ROADMAP.md": "21ead08cb922a22cb45d1a8d6ee6f945134e41ca",
+    "README.md": "b022342ea6e08adf17f9f9df21e8ce139e2986a3",
+    "ROADMAP.md": "c98e8cc17af98e16e5e97e08f8e58c271f04e3db",
     "scripts/validate.ps1": "225af356cc6fc137d16a07486d2332f68f1ff87d",
     "scripts/validate_coverage.ps1": "5faa0fa05a959e505e0cb960fc402ae8bdb13999",
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
     "scripts/validate_notation.ps1": "cab6b70f6cd2d6607c6644e3f3ebcd6e3f98b617",
     "scripts/validate_rights.ps1": "36c727d6377ca6f84aa00fed33a94ff729f8f8b7",
-    "SOURCES.md": "7f3549f38862564fad6f1dfcad1641bdaf3ca90c"
+    "SOURCES.md": "ac98dfe4aae76d7b4a5f77a177cf41073ce1e713"
   },
   "unresolvedCandidates": []
 }

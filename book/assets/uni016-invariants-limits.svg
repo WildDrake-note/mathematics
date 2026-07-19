@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" lang="ja" xml:lang="ja" aria-labelledby="uni016-invariants-limits-title uni016-invariants-limits-desc">
+  <title id="uni016-invariants-limits-title">代数的位相の不変量が見える情報と見えない情報</title>
+  <desc id="uni016-invariants-limits-desc">トーラスと二つの円周および二次元球面の一点和は同じBetti数1、2、1を持つが、基本群は可換な整数格子と非可換な階数2自由群で異なる。実射影平面では整数係数の二捩れが有理係数Betti数から消え、二元体係数では別のBetti数になる。四角形の周を二つの道に分けた有限Mayer–Vietoris例では、CW部分複体の胞体鎖版として、交わりの二連結成分が周の一次ホモロジーを作る。特異ホモロジーの開被覆版では各道を開近傍へ太らせる。不変量、係数、基点、積構造など、何を保持し何を忘れたかを明記する。</desc>
+  <defs>
+    <marker id="uni016-invariants-limits-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#345d7e"/>
+    </marker>
+    <marker id="uni016-invariants-limits-green-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#337a46"/>
+    </marker>
+    <style>
+      .heading { font-family: sans-serif; font-size: 27px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .subheading { font-family: sans-serif; font-size: 19px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .label { font-family: sans-serif; font-size: 17px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .formula { font-family: sans-serif; font-size: 16px; fill: #16324a; text-anchor: middle; }
+      .small { font-family: sans-serif; font-size: 14px; fill: #31485a; text-anchor: middle; }
+      .tiny { font-family: sans-serif; font-size: 12px; fill: #31485a; text-anchor: middle; }
+      .comparison-panel { fill: #eef6fb; stroke: #345d7e; stroke-width: 2.5; }
+      .coefficient-panel { fill: #fff6df; stroke: #a86700; stroke-width: 2.5; }
+      .mv-panel { fill: #edf8ef; stroke: #337a46; stroke-width: 2.5; }
+      .audit-panel { fill: #fff0ef; stroke: #a8483e; stroke-width: 2.5; }
+      .space-box { fill: #ffffff; stroke: #8ba0af; stroke-width: 1.8; }
+      .same-box { fill: #d9eaf5; stroke: #345d7e; stroke-width: 2.1; }
+      .different-box { fill: #f7d7d3; stroke: #a8483e; stroke-width: 2.1; }
+      .table-head { fill: #f4dfb0; stroke: #a86700; stroke-width: 1.5; }
+      .table-cell { fill: #ffffff; stroke: #c0a46c; stroke-width: 1.3; }
+      .edge { fill: none; stroke: #345d7e; stroke-width: 2.5; marker-end: url(#uni016-invariants-limits-arrow); }
+      .green-edge { fill: none; stroke: #337a46; stroke-width: 2.8; marker-end: url(#uni016-invariants-limits-green-arrow); }
+      .graph-u { fill: none; stroke: #345d7e; stroke-width: 5; }
+      .graph-v { fill: none; stroke: #a86700; stroke-width: 5; }
+      .node { fill: #ffffff; stroke: #337a46; stroke-width: 2.2; }
+      .intersection-node { fill: #d8efdc; stroke: #236435; stroke-width: 3; }
+    </style>
+  </defs>
+
+  <text x="600" y="41" class="heading">不変量は強力な圧縮であり、空間の全情報ではない</text>
+
+  <rect x="42" y="76" width="670" height="316" rx="18" class="comparison-panel"/>
+  <text x="377" y="109" class="subheading">同じホモロジーでも基本群が異なる有限CW複体</text>
+
+  <rect x="72" y="135" width="263" height="128" rx="14" class="space-box"/>
+  <text x="204" y="163" class="label">トーラス T²</text>
+  <rect x="99" y="181" width="74" height="58" fill="#fde6a8" stroke="#a86700" stroke-width="2.2"/>
+  <path d="M99 181 L173 181 M99 239 L173 239" stroke="#6b4c8f" stroke-width="4"/>
+  <path d="M99 181 L99 239 M173 181 L173 239" stroke="#337a46" stroke-width="4"/>
+  <text x="242" y="191" class="small">胞体：1, 2, 1</text>
+  <text x="242" y="217" class="small">2胞体の境界語</text>
+  <text x="242" y="241" class="formula">aba⁻¹b⁻¹</text>
+
+  <rect x="419" y="135" width="263" height="128" rx="14" class="space-box"/>
+  <text x="551" y="163" class="label">S¹ ∨ S¹ ∨ S²</text>
+  <circle cx="475" cy="208" r="29" fill="none" stroke="#6b4c8f" stroke-width="4"/>
+  <circle cx="529" cy="208" r="29" fill="none" stroke="#337a46" stroke-width="4"/>
+  <circle cx="586" cy="208" r="27" fill="#d9eaf5" stroke="#345d7e" stroke-width="2.5"/>
+  <circle cx="502" cy="208" r="6" fill="#16324a"/>
+  <text x="643" y="191" class="small">胞体：1, 2, 1</text>
+  <text x="643" y="218" class="small">2胞体は定値写像で貼る</text>
+  <text x="643" y="242" class="tiny">一点で三空間を合わせる</text>
+
+  <path d="M204 269 L204 292" class="edge"/>
+  <path d="M551 269 L551 292" class="edge"/>
+  <rect x="101" y="298" width="552" height="44" rx="12" class="same-box"/>
+  <text x="377" y="326" class="formula">どちらも H₀≅Z, H₁≅Z², H₂≅Z　　Betti数 (1,2,1)</text>
+
+  <rect x="101" y="350" width="552" height="30" rx="10" class="different-box"/>
+  <text x="377" y="371" class="small">しかし π₁(T²)≅Z² は可換、π₁(S¹∨S¹∨S²)≅F₂ は非可換</text>
+
+  <rect x="746" y="76" width="412" height="316" rx="18" class="coefficient-panel"/>
+  <text x="952" y="109" class="subheading">係数を変えると見える情報が変わる</text>
+  <text x="952" y="142" class="label">実射影平面 RP²</text>
+  <text x="952" y="171" class="formula">C₂ → C₁ → C₀　　∂₂=[2], ∂₁=[0]</text>
+
+  <rect x="784" y="196" width="103" height="39" class="table-head"/>
+  <rect x="887" y="196" width="116" height="39" class="table-head"/>
+  <rect x="1003" y="196" width="116" height="39" class="table-head"/>
+  <text x="835" y="221" class="label">係数</text>
+  <text x="945" y="221" class="label">Betti数</text>
+  <text x="1061" y="221" class="label">見えるもの</text>
+
+  <rect x="784" y="235" width="103" height="43" class="table-cell"/>
+  <rect x="887" y="235" width="116" height="43" class="table-cell"/>
+  <rect x="1003" y="235" width="116" height="43" class="table-cell"/>
+  <text x="835" y="262" class="formula">Q</text>
+  <text x="945" y="262" class="formula">(1,0,0)</text>
+  <text x="1061" y="262" class="tiny">捩れは消える</text>
+
+  <rect x="784" y="278" width="103" height="43" class="table-cell"/>
+  <rect x="887" y="278" width="116" height="43" class="table-cell"/>
+  <rect x="1003" y="278" width="116" height="43" class="table-cell"/>
+  <text x="835" y="305" class="formula">F₂</text>
+  <text x="945" y="305" class="formula">(1,1,1)</text>
+  <text x="1061" y="305" class="tiny">2=0になる</text>
+
+  <rect x="784" y="321" width="103" height="43" class="table-cell"/>
+  <rect x="887" y="321" width="116" height="43" class="table-cell"/>
+  <rect x="1003" y="321" width="116" height="43" class="table-cell"/>
+  <text x="835" y="348" class="formula">Z</text>
+  <text x="945" y="348" class="formula">H₁≅Z/2</text>
+  <text x="1061" y="348" class="tiny">2捩れを保持</text>
+  <text x="952" y="383" class="tiny">「Betti数」だけでなく係数環と捩れを明記する</text>
+
+  <rect x="42" y="426" width="714" height="294" rx="18" class="mv-panel"/>
+  <text x="399" y="459" class="subheading">有限Mayer–Vietoris模型（CW部分複体版）</text>
+
+  <path d="M132 531 L300 531 L300 655" class="graph-u"/>
+  <path d="M132 531 L132 655 L300 655" class="graph-v"/>
+  <circle cx="132" cy="531" r="14" class="intersection-node"/>
+  <circle cx="300" cy="531" r="12" class="node"/>
+  <circle cx="300" cy="655" r="14" class="intersection-node"/>
+  <circle cx="132" cy="655" r="12" class="node"/>
+  <text x="216" y="510" class="small">U：上と右の道</text>
+  <text x="216" y="686" class="small">V：左と下の道</text>
+  <text x="105" y="535" class="tiny">x</text>
+  <text x="326" y="659" class="tiny">y</text>
+  <text x="216" y="711" class="tiny">U∩V={x,y} は2連結成分、UとVはそれぞれ可縮</text>
+
+  <path d="M349 594 L401 594" class="green-edge"/>
+
+  <rect x="417" y="495" width="305" height="178" rx="14" class="space-box"/>
+  <text x="570" y="524" class="label">長完全列の該当部分</text>
+  <text x="570" y="558" class="formula">0 → H₁(U∪V)</text>
+  <text x="570" y="586" class="formula">→ H̃₀(U∩V)</text>
+  <text x="570" y="614" class="formula">→ H̃₀(U)⊕H̃₀(V) → 0</text>
+  <text x="570" y="648" class="small">dim H₁(U∪V)=1</text>
+  <text x="399" y="701" class="small">交わりの「二つに分かれた情報」が、和集合の一次元の穴へ移る</text>
+
+  <rect x="790" y="426" width="368" height="294" rx="18" class="audit-panel"/>
+  <text x="974" y="459" class="subheading">不変量を使う前の監査</text>
+
+  <rect x="824" y="487" width="300" height="42" rx="11" class="space-box"/>
+  <text x="974" y="513" class="label">1　同値関係は何か</text>
+  <rect x="824" y="538" width="300" height="42" rx="11" class="space-box"/>
+  <text x="974" y="564" class="label">2　係数と基点は何か</text>
+  <rect x="824" y="589" width="300" height="42" rx="11" class="space-box"/>
+  <text x="974" y="615" class="label">3　積・作用・捩れを残すか</text>
+  <rect x="824" y="640" width="300" height="42" rx="11" class="space-box"/>
+  <text x="974" y="666" class="label">4　逆向きの主張は成り立つか</text>
+
+  <text x="974" y="704" class="small">同相 ⇒ ホモトピー同値 ⇒ 同じホモロジー</text>
+  <text x="974" y="724" class="tiny">逆は一般に成り立たない。反例と追加仮定を記録する</text>
+</svg>

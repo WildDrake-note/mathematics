@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" lang="ja" xml:lang="ja" aria-labelledby="uni016-cellular-homology-title uni016-cellular-homology-desc">
+  <title id="uni016-cellular-homology-title">胞体境界からホモロジーとEuler標数を計算する</title>
+  <desc id="uni016-cellular-homology-desc">胞体または単体を次数別の鎖群へ並べ、境界写像を行列として計算する流れを示す。円周はBetti数1、1、木は1、0、トーラスは1、2、1になる。三角形の境界と中身を埋めた三角形は1次ホモロジーで区別できる。四面体境界では胞体数の交代和4引く6足す4とBetti数の交代和1引く0足す1がともに2となる。</desc>
+  <defs>
+    <marker id="uni016-cellular-homology-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#345d7e"/>
+    </marker>
+    <marker id="uni016-cellular-homology-green-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#337a46"/>
+    </marker>
+    <style>
+      .heading { font-family: sans-serif; font-size: 27px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .subheading { font-family: sans-serif; font-size: 19px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .label { font-family: sans-serif; font-size: 17px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .formula { font-family: sans-serif; font-size: 16px; fill: #16324a; text-anchor: middle; }
+      .small { font-family: sans-serif; font-size: 14px; fill: #31485a; text-anchor: middle; }
+      .tiny { font-family: sans-serif; font-size: 12px; fill: #31485a; text-anchor: middle; }
+      .chain-panel { fill: #eef6fb; stroke: #345d7e; stroke-width: 2.5; }
+      .circle-panel { fill: #f4f1fa; stroke: #6b4c8f; stroke-width: 2.4; }
+      .tree-panel { fill: #edf8ef; stroke: #337a46; stroke-width: 2.4; }
+      .torus-panel { fill: #fff6df; stroke: #a86700; stroke-width: 2.4; }
+      .simplicial-panel { fill: #f7f9fb; stroke: #4c6273; stroke-width: 2.4; }
+      .euler-panel { fill: #fff0ef; stroke: #a8483e; stroke-width: 2.4; }
+      .edge { fill: none; stroke: #345d7e; stroke-width: 2.6; marker-end: url(#uni016-cellular-homology-arrow); }
+      .green-edge { fill: none; stroke: #337a46; stroke-width: 2.8; marker-end: url(#uni016-cellular-homology-green-arrow); }
+      .graph-edge { fill: none; stroke: #4c6273; stroke-width: 3; }
+      .cell-edge { fill: none; stroke: #6b4c8f; stroke-width: 4; }
+      .cell-face { fill: #fde6a8; stroke: #a86700; stroke-width: 2.5; }
+      .simplex-face { fill: #d7eadb; stroke: #337a46; stroke-width: 2.4; }
+      .node { fill: #ffffff; stroke: #345d7e; stroke-width: 2.2; }
+      .matrix { fill: #ffffff; stroke: #8ba0af; stroke-width: 1.7; }
+    </style>
+  </defs>
+
+  <text x="600" y="41" class="heading">空間を有限の胞体へ分け、境界行列の核と像を比べる</text>
+
+  <rect x="42" y="76" width="1116" height="126" rx="18" class="chain-panel"/>
+  <text x="600" y="108" class="subheading">鎖複体とホモロジー</text>
+  <rect x="174" y="130" width="132" height="46" rx="11" fill="#ffffff" stroke="#345d7e" stroke-width="2"/>
+  <rect x="440" y="130" width="132" height="46" rx="11" fill="#ffffff" stroke="#345d7e" stroke-width="2"/>
+  <rect x="706" y="130" width="132" height="46" rx="11" fill="#ffffff" stroke="#345d7e" stroke-width="2"/>
+  <rect x="941" y="130" width="150" height="46" rx="11" fill="#ffffff" stroke="#337a46" stroke-width="2"/>
+  <text x="240" y="159" class="formula">C₂</text>
+  <text x="506" y="159" class="formula">C₁</text>
+  <text x="772" y="159" class="formula">C₀</text>
+  <text x="1016" y="159" class="formula">Hₖ=ker ∂ₖ / im ∂ₖ₊₁</text>
+  <path d="M310 153 L432 153" class="edge"/>
+  <path d="M576 153 L698 153" class="edge"/>
+  <text x="371" y="139" class="tiny">∂₂</text>
+  <text x="637" y="139" class="tiny">∂₁</text>
+  <path d="M844 153 L933 153" class="green-edge"/>
+  <text x="600" y="193" class="tiny">∂ₖ₋₁∂ₖ=0 だから、境界は必ずサイクルになる</text>
+
+  <rect x="42" y="230" width="342" height="270" rx="18" class="circle-panel"/>
+  <text x="213" y="263" class="subheading">円周 S¹</text>
+  <circle cx="151" cy="346" r="61" class="cell-edge"/>
+  <circle cx="151" cy="285" r="9" fill="#6b4c8f"/>
+  <text x="151" y="371" class="small">1個の0胞体 v</text>
+  <text x="151" y="394" class="small">1個の1胞体 e</text>
+  <rect x="232" y="303" width="116" height="92" rx="12" class="matrix"/>
+  <text x="290" y="331" class="label">境界</text>
+  <text x="290" y="359" class="formula">∂₁(e)=0</text>
+  <text x="290" y="384" class="tiny">始点と終点が同じ</text>
+  <text x="213" y="438" class="formula">(β₀,β₁)=(1,1)</text>
+  <text x="213" y="472" class="small">連結成分1個、一次元の穴1個</text>
+
+  <rect x="429" y="230" width="342" height="270" rx="18" class="tree-panel"/>
+  <text x="600" y="263" class="subheading">木：3頂点の道</text>
+  <line x1="481" y1="332" x2="599" y2="332" class="graph-edge"/>
+  <line x1="599" y1="332" x2="717" y2="332" class="graph-edge"/>
+  <circle cx="481" cy="332" r="13" class="node"/>
+  <circle cx="599" cy="332" r="13" class="node"/>
+  <circle cx="717" cy="332" r="13" class="node"/>
+  <text x="481" y="366" class="tiny">v₀</text>
+  <text x="599" y="366" class="tiny">v₁</text>
+  <text x="717" y="366" class="tiny">v₂</text>
+  <rect x="475" y="389" width="250" height="55" rx="11" class="matrix"/>
+  <text x="600" y="414" class="formula">∂₁ = [−1  0; 1 −1; 0  1]</text>
+  <text x="600" y="436" class="tiny">rank ∂₁=2</text>
+  <text x="600" y="472" class="formula">(β₀,β₁)=(1,0)</text>
+
+  <rect x="816" y="230" width="342" height="270" rx="18" class="torus-panel"/>
+  <text x="987" y="263" class="subheading">トーラス T²</text>
+  <rect x="856" y="294" width="132" height="132" class="cell-face"/>
+  <path d="M856 294 L988 294" stroke="#6b4c8f" stroke-width="5"/>
+  <path d="M856 426 L988 426" stroke="#6b4c8f" stroke-width="5"/>
+  <path d="M856 294 L856 426" stroke="#337a46" stroke-width="5"/>
+  <path d="M988 294 L988 426" stroke="#337a46" stroke-width="5"/>
+  <circle cx="856" cy="294" r="9" fill="#345d7e"/>
+  <text x="922" y="322" class="tiny">a</text>
+  <text x="970" y="363" class="tiny">b</text>
+  <text x="922" y="373" class="label">2胞体</text>
+  <text x="922" y="399" class="tiny">境界語 aba⁻¹b⁻¹</text>
+  <rect x="1009" y="294" width="116" height="132" rx="12" class="matrix"/>
+  <text x="1067" y="323" class="label">胞体境界</text>
+  <text x="1067" y="353" class="formula">∂₁=0</text>
+  <text x="1067" y="382" class="formula">∂₂=0</text>
+  <text x="1067" y="410" class="tiny">指数和が0</text>
+  <text x="987" y="472" class="formula">(β₀,β₁,β₂)=(1,2,1)</text>
+
+  <rect x="42" y="534" width="714" height="184" rx="18" class="simplicial-panel"/>
+  <text x="399" y="566" class="subheading">F₂係数の単体ホモロジー</text>
+  <polygon points="116,670 194,586 272,670" fill="none" stroke="#345d7e" stroke-width="4"/>
+  <circle cx="116" cy="670" r="7" fill="#345d7e"/>
+  <circle cx="194" cy="586" r="7" fill="#345d7e"/>
+  <circle cx="272" cy="670" r="7" fill="#345d7e"/>
+  <text x="194" y="703" class="formula">三角形の境界：(1,1,0)</text>
+
+  <path d="M306 633 L368 633" class="green-edge"/>
+  <text x="337" y="616" class="tiny">2単体を貼る</text>
+
+  <polygon points="410,670 488,586 566,670" class="simplex-face"/>
+  <circle cx="410" cy="670" r="7" fill="#337a46"/>
+  <circle cx="488" cy="586" r="7" fill="#337a46"/>
+  <circle cx="566" cy="670" r="7" fill="#337a46"/>
+  <text x="488" y="703" class="formula">埋めた三角形：(1,0,0)</text>
+
+  <rect x="594" y="586" width="132" height="104" rx="13" class="matrix"/>
+  <text x="660" y="614" class="label">階数公式</text>
+  <text x="660" y="643" class="formula">βₖ=dim Cₖ</text>
+  <text x="660" y="665" class="formula">−rank ∂ₖ</text>
+  <text x="660" y="687" class="formula">−rank ∂ₖ₊₁</text>
+
+  <rect x="790" y="534" width="368" height="184" rx="18" class="euler-panel"/>
+  <text x="974" y="566" class="subheading">Euler標数の二つの計算</text>
+  <text x="974" y="607" class="label">四面体の境界 ≃ S²</text>
+  <text x="974" y="641" class="formula">単体数：4 − 6 + 4 = 2</text>
+  <text x="974" y="674" class="formula">Betti数：1 − 0 + 1 = 2</text>
+  <text x="974" y="704" class="small">鎖群の交代和とホモロジーの交代和が一致</text>
+</svg>

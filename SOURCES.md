@@ -2,7 +2,7 @@
 
 このファイルは、本文の数学的主張を追跡可能にし、教育課程と研究動向を継続的に更新するための基準です。リンクが存在すること、検索上位に出ること、広く読まれていることだけでは、主張の正しさや複製許可の根拠になりません。
 
-最終確認日: 2026-07-18
+最終確認日: 2026-07-19
 
 各リポジトリファイル、問題、図、引用候補、第三者ライセンス区画の公開可否は [RIGHTS.md](RIGHTS.md) に記録します。この資料台帳は主張の根拠、権利台帳は素材の利用可否を扱い、相互に参照します。
 
@@ -893,12 +893,12 @@ DOI・恒久識別子:
 - 著者公式ページ: https://sites.math.washington.edu/~lee/Books/ITM/
 - 出版社公式ページ: https://link.springer.com/book/10.1007/978-1-4419-7940-7
 - 著者公式正誤表: https://sites.math.washington.edu/~lee/Books/ITM/errata.pdf
-- 確認日: 2026-07-18
+- 確認日: 2026-07-19
 - 査読・訂正・撤回状態: 学術誌の査読論文ではない。著者公式ページ、Springerの第2版書誌・章別ページ範囲、著者正誤表の更新日を照合した。本文の主張を使う際は正誤表を併用する。
 - 利用条件: Springer Science+Business Media, LLC © 2011。出版社前付は権利を留保しており、一般的なオープンライセンスは表示されない。文章、証明、図、例、演習を再利用せず、定義・定理の事実確認に限定する。
-- 使用箇所: `book/17-距離・位相・多様体.md`
-- 確認した主張・箇所: Ch.1（pp.1--17）の多様体の非形式的導入、Ch.2（pp.19--48）の位相空間、Hausdorff性、基底・可算性、多様体、Ch.3（pp.49--84）の部分・積・商・貼り合わせ、Ch.4（pp.85--126）の連結性・コンパクト性・局所コンパクト性・パラコンパクト性、Ch.7（pp.183--216）のホモトピーと基本群、Ch.8（pp.217--231）の円周、Ch.10（pp.251--275）のSeifert--van Kampen、Ch.11（pp.277--305）の被覆写像を確認対象とした。
-- 確認者メモ: 第17章の位相多様体は、Hausdorff、第二可算、局所Euclid的という規約を採用する。正式な定義、定理の仮定、ページを出版社版と正誤表で照合し、本文の文章・証明・図・例・問題・TeXは利用しない。
+- 使用箇所: `book/17-距離・位相・多様体.md`、`book/29-代数的位相・被覆・ホモロジー.md`、`ops/runs/2026-07-19-UNI-016.md`
+- 確認した主張・箇所: Ch.1（pp.1--17）の多様体の非形式的導入、Ch.2（pp.19--48）の位相空間、Hausdorff性、基底・可算性、多様体、Ch.3（pp.49--84）の部分・積・商・貼り合わせ、Ch.4（pp.85--126）の連結性・コンパクト性・局所コンパクト性・パラコンパクト性、Ch.5（pp.127--158）の胞体複体、Ch.7（pp.183--216）のホモトピーと基本群、Ch.8（pp.217--231）の円周、Ch.10（pp.251--275）のSeifert--van Kampen、Ch.11（pp.277--305）の被覆写像、Ch.12（pp.307--337）の群作用と被覆、Ch.13（pp.339--380）のホモロジーを確認対象とした。
+- 確認者メモ: 第17章の位相多様体ではHausdorff、第二可算、局所Euclid的という規約を、第29章では被覆分類の道連結・局所道連結・半局所単連結、van Kampenの交わり、CW複体、係数の仮定を監査する。正式な定義、定理の仮定、ページを出版社版と正誤表で照合し、本文の文章・証明・図・例・問題・TeXは利用しない。
 
 #### SRC-HATCHER-2002-ALGEBRAIC-TOPOLOGY
 
@@ -965,12 +965,73 @@ DOI・恒久識別子:
 - 章別公式ページ: https://pi.math.cornell.edu/~hatcher/AT/ATchapters.html
 - 累積訂正一覧: https://pi.math.cornell.edu/~hatcher/AT/corrections.html
 - 現行著作権表示: https://pi.math.cornell.edu/~hatcher/AT/ATcopyright.html
-- 確認日: 2026-07-18
+- 確認日: 2026-07-19
 - 査読・訂正・撤回状態: 学術誌の査読論文ではなく、Cambridge University Press刊行の教科書と著者公式継続訂正版である。2015年以後の再版に取り込まれた改訂、ローリング電子版、累積訂正一覧を確認した。著者公式URL、電子版種別、累積訂正一覧の更新日、確認日を記録して版の状態を再確認できるようにする。
 - 利用条件: 現行noticeはCopyright © 2002 Cambridge University Pressとし、非商用の個人的利用のための紙または電子の単一コピーだけを無許可で認め、その他の権利を留保する。PDF内に残る旧い権利文言より、配布ページが参照させる現行noticeを優先し、転載、翻訳、改変、図・演習の再利用を行わない。
-- 使用箇所: `book/22-微分幾何・代数的位相・代数幾何.md`、`ops/runs/2026-07-18-UNI-009.md`
-- 確認した主張・箇所: Ch.0--1のホモトピー、CW複体、基本群、van Kampen、被覆空間、Ch.2の単体・特異・胞体ホモロジー、相対ホモロジー、長完全列、切除、Mayer--Vietoris、Ch.3のコホモロジー、カップ積、Poincaré双対性を確認した。基点、開被覆と連結性、係数、有限CW性、コンパクト性、向き、局所係数等の仮定と、簡約ホモロジー・次数付き符号の規約を照合した。
-- 確認者メモ: 第22章では鎖複体からホモロジーを定義し、写像が誘導する準同型、不変量、Euler標数、de Rham側との橋を独立に構成する。原文、証明表現、章構成、図、例、演習、解答、TeXを複製・翻訳・改変利用しない。
+- 使用箇所: `book/22-微分幾何・代数的位相・代数幾何.md`、`book/29-代数的位相・被覆・ホモロジー.md`、`ops/runs/2026-07-18-UNI-009.md`、`ops/runs/2026-07-19-UNI-016.md`
+- 確認した主張・箇所: Ch.0--1のホモトピー、CW複体、基本群、van Kampen、被覆空間・持ち上げ・分類・デッキ変換、Ch.2の単体・特異・胞体ホモロジー、相対ホモロジー、長完全列、切除、Mayer--Vietoris、Ch.3のコホモロジー、cup積、Poincaré双対性、§4.1の高次ホモトピー群、CW近似、Whitehead型の主張を確認した。基点、開被覆と連結性、係数、CW性、有限性、コンパクト性、向き、局所係数等の仮定と、被約ホモロジー・次数付き符号の規約を照合した。
+- 確認者メモ: 第22章では鎖複体からホモロジーへの共通入口を、第29章では持ち上げ、被覆分類、貼り合わせ、三種のホモロジー比較、cup積、高次ホモトピーへの専門経路を独立に構成する。原文、証明表現、章構成、図、例、演習、解答、TeXを複製・翻訳・改変利用しない。
+
+#### SRC-MIT-OCW-2016-18-905
+
+- 種別: 大学院講義・大学公式オープンコースウェア
+- 書誌情報: Haynes Miller, *Algebraic Topology I*, MIT course 18.905, Fall 2016。講義記録はSanath Devalapurkar、図版はXianglong Ni。
+- 版・更新日: Fall 2016講義のMIT OpenCourseWare公開版。2026-07-19確認。
+- 恒久識別子: コース番号18.905、学期Fall 2016、公式URL、確認日を固定して識別する。
+- 公式講義ノート一覧: https://ocw.mit.edu/courses/18-905-algebraic-topology-i-fall-2016/pages/lecture-notes/
+- 公式統合講義ノート: https://ocw.mit.edu/courses/18-905-algebraic-topology-i-fall-2016/2dad3dd8354992d877fbeca4049817ee_MIT18_905F16_lecture_notes.pdf
+- MIT OpenCourseWare利用条件: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
+- 確認日: 2026-07-19
+- 査読・訂正・撤回状態: 学術誌の査読論文ではなく、MIT OpenCourseWareが公開する大学院講義資料である。コース、講師、講義記録者、資料一覧、統合PDFを公式ページで照合した。継続訂正版とは表示されないため、参照時の公開版と確認日を固定する。
+- 利用条件: MIT OpenCourseWareの教材は原則CC BY-NC-SA 4.0だが、第三者素材は別条件の場合がある。本書のMIT License対象本文へBY、NC、SA素材を混在させず、数学的事実、定義、定理の仮定と適用範囲の確認だけに使用する。
+- 使用箇所: `book/29-代数的位相・被覆・ホモロジー.md`、`ops/runs/2026-07-19-UNI-016.md`
+- 確認した主張・箇所: Lectures 1--13の特異鎖・特異ホモロジー・相対ホモロジー・長完全列・切除、Lectures 14--16のCW複体と胞体ホモロジー、Lectures 26--29のコホモロジー・積・cup積を照合した。
+- 確認者メモ: 被覆と基本群は別資料で照合する。講義文、証明表現、図、問題、演習、解答、TeXを複製・翻訳・改変利用せず、CC BY-NC-SA条件を本書独自部分へ持ち込まない。
+
+#### SRC-MIT-OCW-2020-18-906
+
+- 種別: 大学院講義・大学公式オープンコースウェア
+- 書誌情報: Haynes Miller, *Lectures on Algebraic Topology II*, MIT course 18.906, Spring 2020。ノートはSanath Devalapurkarによる講義のliveTeX記録を一部基礎として、Haynes Millerが改訂・執筆。
+- 版・更新日: Spring 2020講義のMIT OpenCourseWare公開版。2026-07-19確認。
+- 恒久識別子: コース番号18.906、学期Spring 2020、公式URL、確認日を固定して識別する。
+- 公式コースページ: https://ocw.mit.edu/courses/18-906-algebraic-topology-ii-spring-2020/
+- 公式統合講義ノート: https://ocw.mit.edu/courses/18-906-algebraic-topology-ii-spring-2020/e8a061a73ca1a451df8809c7a7fbc846_MIT18_906S20_notes.pdf
+- MIT OpenCourseWare利用条件: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
+- 確認日: 2026-07-19
+- 査読・訂正・撤回状態: 学術誌の査読論文ではなく、MIT OpenCourseWareが公開する大学院講義資料である。コース、講師、統合PDF、Sanath Devalapurkarによる講義記録の寄与を公式ページとPDF標題紙で照合した。継続訂正版とは表示されないため、参照時の公開版と確認日を固定する。
+- 利用条件: MIT OpenCourseWareの教材は原則CC BY-NC-SA 4.0だが、第三者素材は別条件の場合がある。本書のMIT License対象本文へBY、NC、SA素材を混在させず、数学的事実、定義、定理の仮定と適用範囲の確認だけに使用する。
+- 使用箇所: `book/29-代数的位相・被覆・ホモロジー.md`、`ops/runs/2026-07-19-UNI-016.md`
+- 確認した主張・箇所: Unit 1 §§5--9のファイブレーション、コファイブレーション、高次ホモトピー群、Whitehead型の主張とホモトピー長完全列、Unit 2 §§10--15のCW複体のホモトピー論、近似、Postnikov塔、Hurewiczの定理、障害理論を照合した。
+- 確認者メモ: 第29章では高次ホモトピー、Hurewicz、Whiteheadへの入口だけを扱い、Postnikov塔、障害理論、スペクトル系列は後続へ分ける。講義文、証明表現、図、問題、演習、解答、TeXを複製・翻訳・改変利用しない。
+
+#### SRC-MAY-1999-CCAT
+
+- 種別: 大学院代数的位相教科書・著者公式公開版・出版社刊行書
+- 書誌情報: J. P. May, *A Concise Course in Algebraic Topology*, Chicago Lectures in Mathematics, University of Chicago Press, 1999
+- 版・更新日: 1999年刊。著者公式の改訂PDFと出版社書誌を2026-07-19確認。
+- 恒久識別子: ISBN 978-0-226-51183-2、著者公式URL、出版社公式URL、確認日を固定して識別する。
+- 著者公式改訂PDF: https://www.math.uchicago.edu/~may/CONCISE/ConciseRevised.pdf
+- 出版社公式ページ: https://press.uchicago.edu/ucp/books/book/chicago/C/bo3777031.html
+- 確認日: 2026-07-19
+- 査読・訂正・撤回状態: 学術誌の査読論文ではなく、University of Chicago Press刊行の教科書と著者公式改訂PDFである。著者、書名、シリーズ、ISBN、公開PDFを公式資料で照合した。
+- 利用条件: 著者公式PDFは無料で閲覧できるが、一般的な自由ライセンスは表示されない。Copyright © 1999 University of Chicago Pressの権利留保資料として扱い、閲覧可能性を翻訳・改変・再配布の許諾とはみなさない。
+- 使用箇所: `book/29-代数的位相・被覆・ホモロジー.md`、`ops/runs/2026-07-19-UNI-016.md`
+- 確認した主張・箇所: Ch.2の基本亜群によるvan Kampen、Ch.3の被覆空間と分類、Ch.9の高次ホモトピー群、Ch.10のCW複体、Ch.13の公理的・胞体ホモロジー、Ch.14 §5のMayer--Vietoris、Ch.16の特異ホモロジーと単体的対象、Ch.18の胞体・特異コホモロジーとcup積、Ch.19 §3のコホモロジー版Mayer--Vietorisを照合した。
+- 確認者メモ: 基本亜群を使う非連結交叉の整理と各定理の仮定を独立に監査する。文章、証明表現、章構成、図、表、例題、演習、解答、TeXを複製・翻訳・改変利用しない。
+
+#### SRC-MUNKRES-KRANTZ-PARKS-2025-EAT2
+
+- 種別: 大学・大学院代数的位相教科書・出版社刊行書
+- 書誌情報: James R. Munkres, Steven G. Krantz, Harold R. Parks, *Elements of Algebraic Topology*, second edition, Textbooks in Mathematics, Chapman & Hall/CRC, 2025
+- 版・更新日: 第2版、Copyright 2025、583ページ。出版社公式書誌を2026-07-19確認。
+- 恒久識別子: ISBN 978-1-032-76554-9、出版社公式URL、確認日を固定して識別する。
+- 出版社公式ページ・目次: https://www.routledge.com/Elements-of-Algebraic-Topology/Munkres-Krantz-Parks/p/book/9781032765549
+- 確認日: 2026-07-19
+- 査読・訂正・撤回状態: 学術誌の査読論文ではなく、Chapman & Hall/CRC刊行の教科書である。著者、書名、版、シリーズ、年、ISBN、ページ数、公式目次を出版社ページで照合した。正誤表または継続訂正版は確認できないため、主張を採用するときは版と確認日を固定する。
+- 利用条件: 販売中の出版社資料で、一般的なオープンアクセスまたは自由ライセンスの表示はない。権利留保資料として、書誌、数学的事実、定理の仮定、構成間の比較だけに使用する。
+- 使用箇所: `book/29-代数的位相・被覆・ホモロジー.md`、`ops/runs/2026-07-19-UNI-016.md`
+- 確認した主張・箇所: Ch.1の単体複体と単体ホモロジー、Ch.2の単体近似と位相不変性、§3.4のMayer--Vietoris、Ch.4の特異ホモロジー、§4.6の特異版Mayer--Vietoris、§4.7の単体・特異ホモロジー比較、§§4.12--4.13のCW複体と胞体ホモロジー、Ch.5と§5.9のコホモロジーとcup積を照合した。
+- 確認者メモ: 三種のホモロジーの入力、鎖複体、比較定理、有限性の役割を独立に監査する。文章、証明表現、章構成、図、表、例題、演習、解答、TeXを複製・翻訳・改変利用しない。
 
 #### SRC-STACKS-2026
 

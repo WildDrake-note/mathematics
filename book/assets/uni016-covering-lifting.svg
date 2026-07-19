@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" lang="ja" xml:lang="ja" aria-labelledby="uni016-covering-lifting-title uni016-covering-lifting-desc">
+  <title id="uni016-covering-lifting-title">二重被覆と道の持上げ</title>
+  <desc id="uni016-covering-lifting-desc">六頂点の巡回グラフから三頂点の巡回グラフへの写像を有限模型として、各頂点の近傍が一対一に写る被覆条件を示す。基点の上の一点を選ぶと、底空間の道0、1、2、0、2、1は被覆空間の道3、4、5、0、5、4へ一意に持ち上がる。位相空間の被覆における持上げ定理では、道連結性や局所条件と基点を監査する。</desc>
+  <defs>
+    <marker id="uni016-covering-lifting-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#345d7e"/>
+    </marker>
+    <marker id="uni016-covering-lifting-green-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#337a46"/>
+    </marker>
+    <style>
+      .heading { font-family: sans-serif; font-size: 27px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .subheading { font-family: sans-serif; font-size: 19px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .label { font-family: sans-serif; font-size: 17px; font-weight: 700; fill: #16324a; text-anchor: middle; }
+      .formula { font-family: sans-serif; font-size: 16px; fill: #16324a; text-anchor: middle; }
+      .small { font-family: sans-serif; font-size: 14px; fill: #31485a; text-anchor: middle; }
+      .tiny { font-family: sans-serif; font-size: 12px; fill: #31485a; text-anchor: middle; }
+      .cover-panel { fill: #eef6fb; stroke: #345d7e; stroke-width: 2.5; }
+      .lift-panel { fill: #edf8ef; stroke: #337a46; stroke-width: 2.5; }
+      .condition-panel { fill: #fff6df; stroke: #a86700; stroke-width: 2.4; }
+      .warning-panel { fill: #fff0ef; stroke: #a8483e; stroke-width: 2.4; }
+      .graph-edge { fill: none; stroke: #607d91; stroke-width: 3; }
+      .map-edge { fill: none; stroke: #345d7e; stroke-width: 2; stroke-dasharray: 7 5; marker-end: url(#uni016-covering-lifting-arrow); }
+      .path-edge { fill: none; stroke: #337a46; stroke-width: 3; marker-end: url(#uni016-covering-lifting-green-arrow); }
+      .fiber-a { fill: #d9eaf5; stroke: #345d7e; stroke-width: 2.2; }
+      .fiber-b { fill: #d8efdc; stroke: #337a46; stroke-width: 2.2; }
+      .fiber-c { fill: #f4dfb0; stroke: #a86700; stroke-width: 2.2; }
+      .base-node { fill: #ffffff; stroke: #4c6273; stroke-width: 2.4; }
+      .path-node { fill: #ffffff; stroke: #337a46; stroke-width: 2.2; }
+      .start-node { fill: #cfe9d5; stroke: #236435; stroke-width: 3; }
+    </style>
+  </defs>
+
+  <text x="600" y="41" class="heading">局所的な被覆条件が、基点つきの道を一意に持ち上げる</text>
+
+  <rect x="42" y="76" width="714" height="506" rx="18" class="cover-panel"/>
+  <text x="399" y="111" class="subheading">有限模型：C₆ → C₃ は二重被覆</text>
+  <text x="399" y="139" class="small">p(v)=v mod 3　　各底頂点の逆像は2点</text>
+
+  <text x="96" y="194" class="label">被覆側 C₆</text>
+  <path d="M236 188 L382 188 L455 282 L382 376 L236 376 L163 282 Z" class="graph-edge"/>
+  <circle cx="236" cy="188" r="24" class="fiber-a"/>
+  <circle cx="382" cy="188" r="24" class="fiber-b"/>
+  <circle cx="455" cy="282" r="24" class="fiber-c"/>
+  <circle cx="382" cy="376" r="24" class="fiber-a"/>
+  <circle cx="236" cy="376" r="24" class="fiber-b"/>
+  <circle cx="163" cy="282" r="24" class="fiber-c"/>
+  <text x="236" y="194" class="label">0</text>
+  <text x="382" y="194" class="label">1</text>
+  <text x="455" y="288" class="label">2</text>
+  <text x="382" y="382" class="label">3</text>
+  <text x="236" y="382" class="label">4</text>
+  <text x="163" y="288" class="label">5</text>
+
+  <text x="624" y="194" class="label">底空間 C₃</text>
+  <path d="M560 251 L676 251 L618 352 Z" class="graph-edge"/>
+  <circle cx="560" cy="251" r="25" class="base-node"/>
+  <circle cx="676" cy="251" r="25" class="base-node"/>
+  <circle cx="618" cy="352" r="25" class="base-node"/>
+  <text x="560" y="257" class="label">0</text>
+  <text x="676" y="257" class="label">1</text>
+  <text x="618" y="358" class="label">2</text>
+
+  <path d="M249 207 C316 248 453 254 538 254" class="map-edge"/>
+  <path d="M395 207 C480 218 566 226 653 247" class="map-edge"/>
+  <path d="M439 300 C407 342 490 369 594 354" class="map-edge"/>
+  <path d="M398 358 C463 331 496 292 541 265" class="map-edge"/>
+  <path d="M246 358 C355 338 528 284 651 260" class="map-edge"/>
+  <path d="M181 297 C283 335 445 364 593 357" class="map-edge"/>
+
+  <rect x="82" y="433" width="634" height="112" rx="15" fill="#ffffff" stroke="#8ba0af" stroke-width="1.8"/>
+  <text x="399" y="464" class="label">局所的な一対一対応</text>
+  <text x="399" y="495" class="formula">N(v) → N(p(v)) は全単射</text>
+  <text x="399" y="524" class="small">例：N(3)={2,4} は N(0)={2,1} へ一対一に写る</text>
+
+  <rect x="790" y="76" width="368" height="506" rx="18" class="lift-panel"/>
+  <text x="974" y="111" class="subheading">始点を選んで道を持ち上げる</text>
+  <text x="974" y="141" class="small">底の始点0の上で、被覆側の3を選択</text>
+
+  <text x="824" y="201" class="label">底</text>
+  <path d="M857 193 L1117 193" class="path-edge"/>
+  <circle cx="864" cy="193" r="19" class="path-node"/>
+  <circle cx="914" cy="193" r="19" class="path-node"/>
+  <circle cx="964" cy="193" r="19" class="path-node"/>
+  <circle cx="1014" cy="193" r="19" class="path-node"/>
+  <circle cx="1064" cy="193" r="19" class="path-node"/>
+  <circle cx="1114" cy="193" r="19" class="path-node"/>
+  <text x="864" y="199" class="label">0</text>
+  <text x="914" y="199" class="label">1</text>
+  <text x="964" y="199" class="label">2</text>
+  <text x="1014" y="199" class="label">0</text>
+  <text x="1064" y="199" class="label">2</text>
+  <text x="1114" y="199" class="label">1</text>
+
+  <path d="M864 227 L864 283" class="map-edge"/>
+  <path d="M914 227 L914 283" class="map-edge"/>
+  <path d="M964 227 L964 283" class="map-edge"/>
+  <path d="M1014 227 L1014 283" class="map-edge"/>
+  <path d="M1064 227 L1064 283" class="map-edge"/>
+  <path d="M1114 227 L1114 283" class="map-edge"/>
+
+  <text x="824" y="327" class="label">上</text>
+  <path d="M857 319 L1117 319" class="path-edge"/>
+  <circle cx="864" cy="319" r="20" class="start-node"/>
+  <circle cx="914" cy="319" r="19" class="path-node"/>
+  <circle cx="964" cy="319" r="19" class="path-node"/>
+  <circle cx="1014" cy="319" r="19" class="path-node"/>
+  <circle cx="1064" cy="319" r="19" class="path-node"/>
+  <circle cx="1114" cy="319" r="19" class="path-node"/>
+  <text x="864" y="325" class="label">3</text>
+  <text x="914" y="325" class="label">4</text>
+  <text x="964" y="325" class="label">5</text>
+  <text x="1014" y="325" class="label">0</text>
+  <text x="1064" y="325" class="label">5</text>
+  <text x="1114" y="325" class="label">4</text>
+
+  <rect x="824" y="382" width="300" height="158" rx="14" fill="#ffffff" stroke="#79a889" stroke-width="1.8"/>
+  <text x="974" y="414" class="label">一意性は「次の一歩」で働く</text>
+  <text x="974" y="447" class="small">現在点と底の次頂点が決まると</text>
+  <text x="974" y="474" class="small">局所全単射により上の次頂点は1個</text>
+  <text x="974" y="510" class="formula">始点3からの持上げはただ一つ</text>
+
+  <rect x="42" y="615" width="714" height="105" rx="17" class="condition-panel"/>
+  <text x="399" y="648" class="subheading">位相空間へ戻るときの監査</text>
+  <text x="399" y="680" class="small">被覆写像の定義域・終域、基点、道連結性、局所道連結性、半局所単連結性を区別する</text>
+  <text x="399" y="705" class="tiny">被覆の分類定理には追加仮定が要る。道の持上げそのものと分類定理を同一視しない</text>
+
+  <rect x="790" y="615" width="368" height="105" rx="17" class="warning-panel"/>
+  <text x="974" y="648" class="subheading">基点を選ばなければ二通り</text>
+  <text x="974" y="680" class="small">0の逆像は {0,3}。どちらから始めるかで</text>
+  <text x="974" y="705" class="small">別の持上げになるため、始点指定を省けない</text>
+</svg>
