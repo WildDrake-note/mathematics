@@ -82,6 +82,7 @@
         "ops/runs/2026-07-18-UNI-014.md",
         "ops/runs/2026-07-18-UNI-015.md",
         "ops/runs/2026-07-19-UNI-016.md",
+        "ops/runs/2026-07-19-UNI-017.md",
         "README.md",
         "ROADMAP.md",
         "SOURCES.md"
@@ -1052,6 +1053,46 @@
       "sourceIds": [],
       "provenanceJa": "第29章の独自説明に合わせ、有限二重被覆と道の一意持ち上げ、CW胞体から境界行列・ホモロジーへの変換、基本群・ホモロジー・コホモロジー環の検出力と限界を示す箱、有限グラフ、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
       "nextActionJa": "被覆、胞体鎖、不変量の関係、仮定、数式、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+    },
+    {
+      "id": "BASE-BOOK-SMOOTH-MANIFOLDS-DIFFERENTIAL-TOPOLOGY-UNI017",
+      "paths": [
+        "book/30-滑らかな多様体・微分位相.md"
+      ],
+      "materialTypes": ["book-text", "proofs", "examples", "problems", "answers", "tables", "algorithms", "diagrams", "code-fragments"],
+      "rightsClass": "original",
+      "sourceIds": [
+        "SRC-LEE-2013-SMOOTH2",
+        "SRC-GUILLEMIN-POLLACK-1974-DT",
+        "SRC-BOTT-TU-1982-DFAT",
+        "SRC-GUILLEMIN-HAINE-2018-DIFFERENTIAL-FORMS"
+      ],
+      "provenanceJa": "滑らかな構造、接空間・接写像、階数一定、はめ込み・沈め込み・埋め込み、正則値、Sardの定理、横断性、ベクトル場・流れ・Lie括弧、Frobeniusの定理、1の分割、Morse関数、微分形式、向き、積分、Stokesの定理、de Rhamコホモロジー、写像度について、著者・出版社・大学の公式資料から数学的事実、定義、定理の仮定、版、適用範囲だけを独立照合した。局所座標から大域不変量へ進む説明順、本文、証明、固定例、比較表、コード断片、独自96問と全96解答を本書用に新規作成した。第三者資料の文章、証明表現、章構成、比喩、図、表、コード、数値例、例題、演習、解答、TeXを複製・翻訳・書換えしていない。",
+      "nextActionJa": "境界、向き、コンパクト性、固有性、階数、正則値、横断性、係数、定理の仮定、問題、解答、表、コード断片または参照版を変更するときに出典確認と独自性レビューを同期する。"
+    },
+    {
+      "id": "BASE-EXAMPLE-DIFFERENTIAL-TOPOLOGY-UNI017",
+      "paths": [
+        "examples/uni017-differential-topology.ps1"
+      ],
+      "materialTypes": ["examples", "algorithms", "verification-code"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "線形座標変換と連鎖律、球面の正則レベルと接空間、はめ込み・沈め込み・特異点の階数、横断交差と接触、円周写像の次数、微分形式の符号・外微分・引戻し、正方形上のStokes、Morse指数と有限コチェイン複体を、固定入力と明示した期待値で検算するPowerShellコードとして新規作成した。第三者コード、外部データ、乱数、ネットワーク、ファイル入力、外部パッケージを利用していない。",
+      "nextActionJa": "座標変換、階数、横断性、次数、微分形式、積分、有限複体、固定入力、期待値、CHECKまたはSUMMARY条件を変更するときにコード、実行結果、OIDを同期する。"
+    },
+    {
+      "id": "BASE-BOOK-UNI017-ASSETS",
+      "paths": [
+        "book/assets/uni017-atlas-tangent.svg",
+        "book/assets/uni017-regular-value-transversality.svg",
+        "book/assets/uni017-forms-stokes-derham.svg"
+      ],
+      "materialTypes": ["svg-diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "第30章の独自説明に合わせ、チャートから滑らかな構造・接空間を作る関係、正則値・横断性・交わりの次元、微分形式・Stokesの定理・de Rhamコホモロジーの関係を示す箱、曲線、接ベクトル、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+      "nextActionJa": "アトラス、接空間、正則値、横断性、微分形式、境界積分、de Rham比較の関係、仮定、数式、ラベル、title、descまたは配色を変更するときに本文と同期する。"
     },
     {
       "id": "BASE-BOOK-FIELD-MAP",
@@ -2191,6 +2232,46 @@
       "copiedOrTranslatedExpressionFound": false,
       "findingJa": "Chapman & Hall/CRCの権利留保された市販教科書として、数学的事実、定義、定理の仮定、三種のホモロジーの比較範囲だけを独立照合した。第29章の文章、証明表現、章構成、図、表、例題、独自96問、全96解答、TeXを複製・翻訳・書換えしていない。",
       "reviewedAt": "2026-07-19"
+    },
+    {
+      "id": "RESTRICTED-LEE-SMOOTH2-UNI017-BOOK-30",
+      "filePath": "book/30-滑らかな多様体・微分位相.md",
+      "sourceIds": ["SRC-LEE-2013-SMOOTH2"],
+      "comparedLocationJa": "Lee『Introduction to Smooth Manifolds』第2版 Ch.1--6（pp.1--149）、Ch.10--12（pp.249--326）、Ch.14--18（pp.349--489）、著者公式正誤表と、第30章の滑らかな構造、接空間、階数、部分多様体、Sard、横断性、ベクトル束、微分形式、向き、積分、Stokes、de Rham",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springerの権利留保された市販教科書と著者公式正誤表から、数学的事実、定義、定理の仮定、版・訂正状態だけを独立照合した。第30章の説明順、文章、証明表現、固定例、反例、比較表、図、PowerShellコード、独自96問、全96解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-19"
+    },
+    {
+      "id": "RESTRICTED-GUILLEMIN-POLLACK-DT-UNI017-BOOK-30",
+      "filePath": "book/30-滑らかな多様体・微分位相.md",
+      "sourceIds": ["SRC-GUILLEMIN-POLLACK-1974-DT"],
+      "comparedLocationJa": "Guillemin--Pollack『Differential Topology』Ch.1--4（pp.1--201）、Appendix 1（pp.202--207）と、第30章の階数、はめ込み・沈め込み・埋め込み、Sard、横断性、境界、向き、交点数、微分形式、積分、Stokes",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "American Mathematical Societyが権利を留保する市販教科書として、数学的事実、定義、定理の仮定、符号規約、適用範囲だけを独立照合した。第30章の文章、証明表現、章構成、図、表、例題、独自96問、全96解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-19"
+    },
+    {
+      "id": "RESTRICTED-BOTT-TU-DFAT-UNI017-BOOK-30",
+      "filePath": "book/30-滑らかな多様体・微分位相.md",
+      "sourceIds": ["SRC-BOTT-TU-1982-DFAT"],
+      "comparedLocationJa": "Bott--Tu『Differential Forms in Algebraic Topology』Introduction（pp.1--11）、Part I（pp.13--88）と、第30章の微分形式、外微分、Poincaréの補題、de Rhamコホモロジー、Mayer--Vietoris、de Rhamの定理",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springerの権利留保された市販教科書として、数学的事実、定義、定理の仮定、係数、自然性、適用範囲だけを独立照合した。第30章の文章、証明表現、章構成、図、表、例題、独自96問、全96解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-19"
+    },
+    {
+      "id": "RESTRICTED-GUILLEMIN-HAINE-DIFFERENTIAL-FORMS-UNI017-BOOK-30",
+      "filePath": "book/30-滑らかな多様体・微分位相.md",
+      "sourceIds": ["SRC-GUILLEMIN-HAINE-2018-DIFFERENTIAL-FORMS"],
+      "comparedLocationJa": "Guillemin--Haine『Differential Forms』2018-03-28版 Ch.1--3（pp.1--96）、Ch.4（pp.97--148）、Ch.5（pp.149--200）と、第30章の多重線形代数、微分形式、引戻し、外微分、Sard、向き、積分、Stokes、de Rhamコホモロジー",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "MIT数学科公式公開の権利留保された講義草稿として、数学的事実、定義、定理の仮定、符号規約、講義範囲だけを独立照合した。公開閲覧を翻訳・改変・再配布の許諾とみなさず、第30章の文章、証明表現、章構成、図、表、例題、独自96問、全96解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-19"
     }
   ],
   "problemSetReview": {
@@ -2232,11 +2313,12 @@
       "book/27-結合・非結合・普遍代数.md",
       "book/28-一般位相・ネット・距離化.md",
       "book/29-代数的位相・被覆・ホモロジー.md",
+      "book/30-滑らかな多様体・微分位相.md",
       "book/90-大学数学への地図.md",
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答、第21章の独自96問と全96解答、第22章の独自96問と全96解答、第23章の独自96問と全96解答、第24章の独自96問と全96解答、第25章の独自96問と全96解答、第26章の独自96問と全96解答、第27章の独自96問と全96解答、第28章の独自96問と全96解答、第29章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答、第21章の独自96問と全96解答、第22章の独自96問と全96解答、第23章の独自96問と全96解答、第24章の独自96問と全96解答、第25章の独自96問と全96解答、第26章の独自96問と全96解答、第27章の独自96問と全96解答、第28章の独自96問と全96解答、第29章の独自96問と全96解答、第30章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -2372,6 +2454,13 @@
       "rightsClass": "original",
       "disposition": "original-formatting",
       "provenanceJa": "第29章の学習軸を道の持ち上げ、被覆分類、貼り合わせ、鎖、コホモロジー積へつなげて短く提示するために新規作成した独自の要旨であり、第三者文章の引用ではない。"
+    },
+    {
+      "path": "book/30-滑らかな多様体・微分位相.md",
+      "marker": "座標で微分し、階数で局所形を読み",
+      "rightsClass": "original",
+      "disposition": "original-formatting",
+      "provenanceJa": "第30章の学習軸を局所座標、階数、横断性、微分形式、積分、大域不変量へつなげて短く提示するために新規作成した独自の要旨であり、第三者文章の引用ではない。"
     }
   ],
   "assetReview": {
@@ -2930,6 +3019,33 @@
         "provenanceJa": "第29章の独自説明に合わせ、空間から基本群、可換化としてのH1、全ホモロジー、コホモロジー環へ情報を送り、各段階で失う情報と反例を比較する箱、矢印、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
         "sourceIds": [],
         "nextActionJa": "不変量の順序、反例、数式、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni017-atlas-tangent.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第30章の独自説明に合わせ、位相多様体に両立するチャートを加えて滑らかな構造を作り、座標ベクトルを座標変換のJacobianで貼り合わせて接空間と接束を得る流れを示す箱、曲線、接ベクトル、矢印、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "チャート、座標変換、接空間、接束、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni017-regular-value-transversality.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第30章の独自説明に合わせ、写像の微分が不足する方向を部分多様体の接空間が補う横断性を、正則値、横断交差、接する交差で比較する曲線、接空間、矢印、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "正則値、横断性、接空間、交わりの次元、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni017-forms-stokes-derham.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第30章の独自説明に合わせ、外微分、境界積分、閉形式と完全形式、特異コチェインへの積分を結び、Stokesの定理からde Rham比較写像へ進む関係を示す領域、境界、矢印、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "外微分、境界向き、積分、閉形式・完全形式、de Rham比較、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
       }
     ],
     "embeddedDiagrams": [
@@ -3304,6 +3420,16 @@
     {"path":"SOURCES.md","url":"https://www.math.uchicago.edu/~may/CONCISE/ConciseRevised.pdf","purposeJa":"May『A Concise Course in Algebraic Topology』著者公式改訂PDF","sourceIds":["SRC-MAY-1999-CCAT"]},
     {"path":"SOURCES.md","url":"https://press.uchicago.edu/ucp/books/book/chicago/C/bo3777031.html","purposeJa":"May『A Concise Course in Algebraic Topology』出版社公式ページ","sourceIds":["SRC-MAY-1999-CCAT"]},
     {"path":"SOURCES.md","url":"https://www.routledge.com/Elements-of-Algebraic-Topology/Munkres-Krantz-Parks/p/book/9781032765549","purposeJa":"Munkres--Krantz--Parks『Elements of Algebraic Topology』第2版出版社公式ページ","sourceIds":["SRC-MUNKRES-KRANTZ-PARKS-2025-EAT2"]},
+    {"path":"ops/runs/2026-07-19-UNI-017.md","url":"https://github.com/kamoyouhei/mathematics/pull/17","purposeJa":"UNI-017積み重ね型ドラフトプルリクエストの基点","sourceIds":[]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1090/chel/370","purposeJa":"Guillemin--Pollack『Differential Topology』DOI","sourceIds":["SRC-GUILLEMIN-POLLACK-1974-DT"]},
+    {"path":"SOURCES.md","url":"https://bookstore.ams.org/chel-370-h","purposeJa":"Guillemin--Pollack『Differential Topology』AMS公式書誌","sourceIds":["SRC-GUILLEMIN-POLLACK-1974-DT"]},
+    {"path":"SOURCES.md","url":"https://www.ams.org/bookstore/pspdf/chel-370-h-toc.pdf","purposeJa":"Guillemin--Pollack『Differential Topology』AMS公式目次","sourceIds":["SRC-GUILLEMIN-POLLACK-1974-DT"]},
+    {"path":"SOURCES.md","url":"https://www.ams.org/books/chel/370/chel370-endmatter.pdf","purposeJa":"Guillemin--Pollack『Differential Topology』AMS公式後付・権利表示","sourceIds":["SRC-GUILLEMIN-POLLACK-1974-DT"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-1-4757-3951-0","purposeJa":"Bott--Tu『Differential Forms in Algebraic Topology』DOI","sourceIds":["SRC-BOTT-TU-1982-DFAT"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-1-4757-3951-0","purposeJa":"Bott--Tu『Differential Forms in Algebraic Topology』出版社公式ページ","sourceIds":["SRC-BOTT-TU-1982-DFAT"]},
+    {"path":"SOURCES.md","url":"https://math.mit.edu/classes/18.952/2018SP/","purposeJa":"MIT 18.952 Theory of Differential Forms公式講義ページ","sourceIds":["SRC-GUILLEMIN-HAINE-2018-DIFFERENTIAL-FORMS"]},
+    {"path":"SOURCES.md","url":"https://math.mit.edu/classes/18.952/2018SP/materials.html","purposeJa":"MIT 18.952公式教材ページ","sourceIds":["SRC-GUILLEMIN-HAINE-2018-DIFFERENTIAL-FORMS"]},
+    {"path":"SOURCES.md","url":"https://math.mit.edu/classes/18.952/2018SP/files/18.952_book.pdf","purposeJa":"Guillemin--Haine『Differential Forms』2018-03-28版公式草稿PDF","sourceIds":["SRC-GUILLEMIN-HAINE-2018-DIFFERENTIAL-FORMS"]},
     {"path":"scripts/validate_rights.ps1","url":"https://\\S+$","purposeJa":"https参照だけを認める検証正規表現のテキスト","sourceIds":[]}
   ],
   "contentVerificationExceptions": {
@@ -3315,7 +3441,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "1498b4e4a4b7d622e93d4f13326823fd7507e275",
+    "BACKLOG.md": "ef5a5d55975a4a38a2b99ca0c421f601e76822bc",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -3340,12 +3466,12 @@
     "book/14-実数と一変数解析.md": "2694a6ee06bd865afb5e2d80e77a76a0187b4b3b",
     "book/15-線形写像と線形代数.md": "53eeed4504ffc771b450e6a52be286b00cd50c12",
     "book/16-群・環・体・加群.md": "b7fef67a21a139a68dc3b3337d3a9d69c45c7cda",
-    "book/17-距離・位相・多様体.md": "d435d5e5fbb7909d1e2cd499f4f80fe62fbcc392",
-    "book/18-多変数・複素・関数解析.md": "d8378aae7899be40245d06a04127c216ce14b154",
+    "book/17-距離・位相・多様体.md": "d9322c7fd1cd3d599bd2dc0337413e85899d3322",
+    "book/18-多変数・複素・関数解析.md": "a482f88ae27768e9112d1163713ff670dd56474d",
     "book/19-測度・確率・統計推測.md": "e47e9a391524acb0938251c8c1365618ae8f9577",
     "book/20-微分方程式・力学系・数値解析.md": "482438c3de3a5f4f377654dbfc18f463b2e5fafd",
     "book/21-整数論・組合せ論・グラフ理論.md": "f8c5d42db98c8071207fa70cfc70adcedd38df9a",
-    "book/22-微分幾何・代数的位相・代数幾何.md": "00defbf27981ad2df05cae1ddad409205191f166",
+    "book/22-微分幾何・代数的位相・代数幾何.md": "4701d2389ce2b282b4168d359779ac6952191e28",
     "book/23-論理・集合論・圏論・計算理論.md": "dc165b22abdeecb3a578ec6f9409f16994a0d03f",
     "book/24-有限群と表現論.md": "4a068829d190d0e773a98c938818c49b455b3b3c",
     "book/25-可換代数とホモロジー代数.md": "09daa824dc7e27f660fd585d4359e69c3a866ce1",
@@ -3353,10 +3479,11 @@
     "book/27-結合・非結合・普遍代数.md": "c3c818af7eca33262c40f48c2667b17c0a601bd6",
     "book/28-一般位相・ネット・距離化.md": "9a995f1983b8f18097d9aaa325a996030dd8dace",
     "book/29-代数的位相・被覆・ホモロジー.md": "5611ecaf2ad6dd2f7a75d4895e62e085ff06b227",
+    "book/30-滑らかな多様体・微分位相.md": "b94fd534c8eb218bfe4bd3c7b15e1dc9ca08fa2c",
     "book/90-大学数学への地図.md": "18ac4bdd4cf3990b09eaaf5ac7be125a75c482b6",
-    "book/91-現代数学の分野地図.md": "f2dd0b31b2bbead183abb17668672ea32eed9d39",
+    "book/91-現代数学の分野地図.md": "393a11b6f3544fb7f5c201773992e072aad9d4f3",
     "book/92-研究最前線の読み方.md": "3e7cebc85fb544f90e6b3754c8aa98ca8c086ee6",
-    "book/SUMMARY.md": "27d62e98a5a1a084d5814e31c5a2cc28fcc7352d",
+    "book/SUMMARY.md": "0dafa3fe7ab1c7e57511f1a513f477a2f0661852",
     "book/assets/elem11-inverse-proportion.svg": "2bb433c02638b87e2aebbd601804a194e7daf9a4",
     "book/assets/elem11-temperature-line.svg": "5bd80e502a6a44333b6b8f730f1dca10b2b04385",
     "book/assets/sec002-function-families.svg": "74b4f44a770392839eed2046714831035a2b3275",
@@ -3418,10 +3545,13 @@
     "book/assets/uni016-cellular-homology.svg": "1db96dfbb9488eca6a8a53252e27233d28eebe2b",
     "book/assets/uni016-covering-lifting.svg": "8ba1e5291fd413b5ef1f4952b4af3ac72ee4b2d1",
     "book/assets/uni016-invariants-limits.svg": "6322ba14caa6ebc07e669bde0f7871324e66019d",
-    "book/概念の地図.md": "2be7866b412c50fc794e3fc502ae13fedbce2daa",
-    "book/記号と用語.md": "f5ebe277d84167d485b29be912140f9c0aaeeefa",
+    "book/assets/uni017-atlas-tangent.svg": "b10a0addbc9f63030e3ea62901b60bb0a37d80dc",
+    "book/assets/uni017-forms-stokes-derham.svg": "eb2deb8cd74d00cd707e2a877b29789effedc9d4",
+    "book/assets/uni017-regular-value-transversality.svg": "03505c236ec0cab43cd87a032f6c432f63738739",
+    "book/概念の地図.md": "f3b90fbb94ddbcb35041599c892966d868ede8f0",
+    "book/記号と用語.md": "7d45084b2d9abdb6738ee73157f6024ffd9d8c1e",
     "CONTRIBUTING.md": "d6981efc9cc9afc63d7ffcca2c51dbcdaebd5a26",
-    "COVERAGE.md": "b3bf7a8125a9288513e661dd40828d1bca898882",
+    "COVERAGE.md": "be1eaa2f2385ace8eec094ee6b858f6e6f880fea",
     "examples/uni006-bernoulli.ps1": "b1986868eeef6e2816998ce9f54f3b180c1677e6",
     "examples/uni007-ode-methods.ps1": "ca5b57024eeca9b5e883ef2d950b68b7a52a55b3",
     "examples/uni008-discrete-structures.ps1": "9aaaf4fbd18e1323248189ac404c50afe4961db7",
@@ -3433,10 +3563,11 @@
     "examples/uni014-algebra-systems.ps1": "0a027f538084816fe85ce546671a9914b7e086c9",
     "examples/uni015-general-topology.ps1": "111068608d5b7ef5ac84db70194509a04e97e7e3",
     "examples/uni016-algebraic-topology.ps1": "b1f5ddf9d6e6f57789d1a5de7a4ae2fc1b138fc6",
+    "examples/uni017-differential-topology.ps1": "d6eadc3e8bf92d0ef85b0778a19329456aa6e125",
     "LICENSE.md": "e07a7a6f8641be30614b72f3bbfb3d662e337e32",
-    "metadata/coverage.json": "a35c74ab1d9ed336e9690cda93aa47a3e0f6dc30",
-    "metadata/dependencies.json": "89082456ed4410ce10df0c93e87630efff58e37c",
-    "metadata/notation.json": "8d88835e60ddd4d118f4f8a076815191eb3de5c1",
+    "metadata/coverage.json": "cd9acbf34d518699f02966641551b33767a8f259",
+    "metadata/dependencies.json": "845992a50727176e2b1386a6d4c9d3bed0422e23",
+    "metadata/notation.json": "d31496bf3a3b170e1a984ba492deaff7571bef1f",
     "ops/DAILY_TASK.md": "a40a5e527def4d7b781c40c44a3c558dd8efa730",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
@@ -3468,15 +3599,16 @@
     "ops/runs/2026-07-18-UNI-014.md": "c3a67e468aa9d8cad072654b101f3070f73ba6a3",
     "ops/runs/2026-07-18-UNI-015.md": "18d961c543b127580db74bdfb8d183fdf16aa516",
     "ops/runs/2026-07-19-UNI-016.md": "54183c928816df09c38023a56463707fbedf3bbe",
+    "ops/runs/2026-07-19-UNI-017.md": "5b42426edc7284edd3c30e9c731d4e190acf50f1",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
-    "README.md": "b022342ea6e08adf17f9f9df21e8ce139e2986a3",
-    "ROADMAP.md": "c98e8cc17af98e16e5e97e08f8e58c271f04e3db",
+    "README.md": "ed9405d3ae11ac1bb86bc2d0d186e59fbe76b534",
+    "ROADMAP.md": "5c35ec86b0f61b8112bc6a3cada8731b8eb5543c",
     "scripts/validate.ps1": "225af356cc6fc137d16a07486d2332f68f1ff87d",
     "scripts/validate_coverage.ps1": "5faa0fa05a959e505e0cb960fc402ae8bdb13999",
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
     "scripts/validate_notation.ps1": "cab6b70f6cd2d6607c6644e3f3ebcd6e3f98b617",
     "scripts/validate_rights.ps1": "36c727d6377ca6f84aa00fed33a94ff729f8f8b7",
-    "SOURCES.md": "ac98dfe4aae76d7b4a5f77a177cf41073ce1e713"
+    "SOURCES.md": "e599653660fb58c7542537e1783266a21b5653c1"
   },
   "unresolvedCandidates": []
 }

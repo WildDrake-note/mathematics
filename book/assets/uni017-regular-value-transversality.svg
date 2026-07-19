@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" lang="ja" xml:lang="ja" aria-labelledby="uni017-regular-transversality-title uni017-regular-transversality-desc">
+  <title id="uni017-regular-transversality-title">正則値と横断性と交わりの次元</title>
+  <desc id="uni017-regular-transversality-desc">写像の微分が不足する方向を部分多様体の接空間が補う横断性を、正則値、横断交差、接する交差の三つで比較する。</desc>
+  <defs>
+    <marker id="uni017-regular-transversality-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#315b7a"/>
+    </marker>
+    <style>
+      .title { font: 700 28px sans-serif; fill: #17364d; text-anchor: middle; }
+      .head { font: 700 20px sans-serif; fill: #17364d; text-anchor: middle; }
+      .label { font: 700 16px sans-serif; fill: #17364d; text-anchor: middle; }
+      .text { font: 15px sans-serif; fill: #304b5e; text-anchor: middle; }
+      .small { font: 13px sans-serif; fill: #304b5e; text-anchor: middle; }
+      .formula { font: 17px sans-serif; fill: #17364d; text-anchor: middle; }
+      .panel-blue { fill: #edf6fb; stroke: #315b7a; stroke-width: 2.5; }
+      .panel-green { fill: #eef8f0; stroke: #39764c; stroke-width: 2.5; }
+      .panel-red { fill: #fff1ef; stroke: #a74840; stroke-width: 2.5; }
+      .box { fill: #ffffff; stroke: #7891a2; stroke-width: 1.6; }
+      .surface { fill: none; stroke: #315b7a; stroke-width: 5; }
+      .level { fill: none; stroke: #39764c; stroke-width: 5; }
+      .tangent { fill: none; stroke: #a74840; stroke-width: 4; }
+      .normal { fill: none; stroke: #9a6500; stroke-width: 3; marker-end: url(#uni017-regular-transversality-arrow); }
+      .point { fill: #b8473f; }
+      .good { fill: #d8efdc; stroke: #39764c; stroke-width: 1.5; }
+      .bad { fill: #f5d7d3; stroke: #a74840; stroke-width: 1.5; }
+    </style>
+  </defs>
+
+  <text x="600" y="42" class="title">横断性は「足りない方向を合わせて全て得る」条件</text>
+
+  <rect x="38" y="78" width="354" height="564" rx="18" class="panel-blue"/>
+  <text x="215" y="114" class="head">正則値は点への横断性</text>
+  <ellipse cx="215" cy="288" rx="126" ry="77" class="surface"/>
+  <path d="M96 288 C145 241 285 241 334 288" class="level"/>
+  <circle cx="215" cy="256" r="7" class="point"/>
+  <path d="M215 256 L215 162" class="normal"/>
+  <text x="215" y="150" class="small">dFₚ が標的の全方向を作る</text>
+  <text x="215" y="385" class="formula">q が正則値 ⇔ F ⟂ {q}</text>
+  <rect x="72" y="421" width="286" height="116" rx="13" class="box"/>
+  <text x="215" y="452" class="formula">TₚF⁻¹(q) = ker dFₚ</text>
+  <text x="215" y="482" class="formula">dim F⁻¹(q) = m − n</text>
+  <text x="215" y="514" class="small">逆像が空なら正則条件は空虚に成立</text>
+  <rect x="72" y="558" width="286" height="51" rx="12" class="good"/>
+  <text x="215" y="589" class="label">最大階数を逆像の全点で確認</text>
+
+  <rect x="423" y="78" width="354" height="564" rx="18" class="panel-green"/>
+  <text x="600" y="114" class="head">横断交差は期待次元になる</text>
+  <path d="M475 325 C516 218 656 191 728 267" class="surface"/>
+  <path d="M475 225 C552 331 666 352 728 220" class="level"/>
+  <circle cx="600" cy="272" r="8" class="point"/>
+  <path d="M537 310 L665 229" class="normal"/>
+  <path d="M537 227 L665 315" class="normal"/>
+  <text x="600" y="380" class="formula">TₚA + TₚB = TₚN</text>
+  <rect x="457" y="421" width="286" height="116" rx="13" class="box"/>
+  <text x="600" y="452" class="formula">dim(A∩B)</text>
+  <text x="600" y="482" class="formula">= dim A + dim B − dim N</text>
+  <text x="600" y="514" class="small">期待次元が負なら横断交差は空</text>
+  <rect x="457" y="558" width="286" height="51" rx="12" class="good"/>
+  <text x="600" y="589" class="label">期待次元0でも有限性にはコンパクト性</text>
+
+  <rect x="808" y="78" width="354" height="564" rx="18" class="panel-red"/>
+  <text x="985" y="114" class="head">接して交わると定理は使えない</text>
+  <path d="M860 298 L1110 298" class="tangent"/>
+  <path d="M860 215 Q985 380 1110 215" class="surface"/>
+  <circle cx="985" cy="298" r="8" class="point"/>
+  <path d="M905 298 L1065 298" class="normal"/>
+  <text x="985" y="380" class="formula">TₚA + TₚB ≠ TₚN</text>
+  <rect x="842" y="421" width="286" height="116" rx="13" class="box"/>
+  <text x="985" y="452" class="formula">横断性は十分条件</text>
+  <text x="985" y="482" class="formula">必要条件ではない</text>
+  <text x="985" y="514" class="small">非横断でも交わりが多様体の場合はある</text>
+  <rect x="842" y="558" width="286" height="51" rx="12" class="bad"/>
+  <text x="985" y="589" class="label">次元公式を機械的に適用しない</text>
+
+  <rect x="115" y="662" width="970" height="43" rx="12" class="box"/>
+  <text x="600" y="689" class="text">境界付き定義域では F と境界制限 F|∂M の双方の横断性を別々に監査する</text>
+</svg>

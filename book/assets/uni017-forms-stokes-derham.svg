@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" lang="ja" xml:lang="ja" aria-labelledby="uni017-forms-stokes-derham-title uni017-forms-stokes-derham-desc">
+  <title id="uni017-forms-stokes-derham-title">微分形式からStokesの定理とde Rhamコホモロジーへ</title>
+  <desc id="uni017-forms-stokes-derham-desc">外微分、境界積分、閉形式と完全形式、特異コチェインへの積分を一つの図で結び、Stokesの定理がde Rham比較写像をコチェイン写像にすることを示す。</desc>
+  <defs>
+    <marker id="uni017-forms-stokes-derham-blue-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#315b7a"/>
+    </marker>
+    <marker id="uni017-forms-stokes-derham-green-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#39764c"/>
+    </marker>
+    <style>
+      .title { font: 700 28px sans-serif; fill: #17364d; text-anchor: middle; }
+      .head { font: 700 20px sans-serif; fill: #17364d; text-anchor: middle; }
+      .label { font: 700 16px sans-serif; fill: #17364d; text-anchor: middle; }
+      .text { font: 15px sans-serif; fill: #304b5e; text-anchor: middle; }
+      .small { font: 13px sans-serif; fill: #304b5e; text-anchor: middle; }
+      .formula { font: 18px sans-serif; fill: #17364d; text-anchor: middle; }
+      .panel-blue { fill: #edf6fb; stroke: #315b7a; stroke-width: 2.5; }
+      .panel-gold { fill: #fff7e2; stroke: #9a6500; stroke-width: 2.5; }
+      .panel-green { fill: #eef8f0; stroke: #39764c; stroke-width: 2.5; }
+      .box { fill: #ffffff; stroke: #7891a2; stroke-width: 1.7; }
+      .cochain { fill: #f5f9fc; stroke: #315b7a; stroke-width: 2; }
+      .cohomology { fill: #dff1e3; stroke: #39764c; stroke-width: 2; }
+      .edge { fill: none; stroke: #315b7a; stroke-width: 2.5; marker-end: url(#uni017-forms-stokes-derham-blue-arrow); }
+      .green-edge { fill: none; stroke: #39764c; stroke-width: 2.7; marker-end: url(#uni017-forms-stokes-derham-green-arrow); }
+      .manifold { fill: #dcecf7; stroke: #315b7a; stroke-width: 3; }
+      .boundary { fill: none; stroke: #b8473f; stroke-width: 5; }
+    </style>
+  </defs>
+
+  <text x="600" y="42" class="title">局所微分を境界積分へ送り、大域的な穴を測る</text>
+
+  <rect x="42" y="78" width="338" height="548" rx="18" class="panel-blue"/>
+  <text x="211" y="114" class="head">微分形式の複体</text>
+  <rect x="76" y="147" width="270" height="58" rx="12" class="box"/>
+  <text x="211" y="183" class="formula">Ω⁰(M)</text>
+  <path d="M211 205 L211 246" class="edge"/>
+  <text x="240" y="232" class="label">d</text>
+  <rect x="76" y="246" width="270" height="58" rx="12" class="box"/>
+  <text x="211" y="282" class="formula">Ω¹(M)</text>
+  <path d="M211 304 L211 345" class="edge"/>
+  <text x="240" y="331" class="label">d</text>
+  <rect x="76" y="345" width="270" height="58" rx="12" class="box"/>
+  <text x="211" y="381" class="formula">Ω²(M) → …</text>
+  <rect x="76" y="438" width="270" height="128" rx="13" class="cochain"/>
+  <text x="211" y="470" class="formula">d² = 0</text>
+  <text x="211" y="504" class="label">完全形式 ⊂ 閉形式</text>
+  <text x="211" y="536" class="small">局所ではPoincaré補題</text>
+  <text x="211" y="558" class="small">大域では差がコホモロジーになる</text>
+  <text x="211" y="604" class="formula">HᵏdR(M) = ker d / im d</text>
+
+  <rect x="410" y="78" width="380" height="548" rx="18" class="panel-gold"/>
+  <text x="600" y="114" class="head">Stokesの定理</text>
+  <path d="M476 223 Q600 129 724 223 L699 379 Q600 442 501 379 Z" class="manifold"/>
+  <path d="M476 223 Q600 129 724 223 L699 379 Q600 442 501 379 Z" class="boundary"/>
+  <text x="600" y="278" class="label">向き付き n 次元 M</text>
+  <text x="600" y="312" class="small">赤い輪郭は誘導向きを持つ ∂M</text>
+  <rect x="450" y="456" width="300" height="82" rx="14" class="box"/>
+  <text x="600" y="490" class="formula">∫M dω = ∫∂M i*ω</text>
+  <text x="600" y="520" class="small">非コンパクトなら ω はコンパクト台</text>
+  <text x="600" y="575" class="text">境界向き・次数・台の仮定が符号と収束を決める</text>
+
+  <rect x="820" y="78" width="338" height="548" rx="18" class="panel-green"/>
+  <text x="989" y="114" class="head">特異コホモロジーとの比較</text>
+  <rect x="854" y="151" width="270" height="70" rx="12" class="cochain"/>
+  <text x="989" y="180" class="label">微分形式</text>
+  <text x="989" y="207" class="formula">ω ∈ Ωᵏ(M)</text>
+  <path d="M989 221 L989 283" class="green-edge"/>
+  <text x="1038" y="256" class="small">I(ω)(σ)=∫Δᵏ σ*ω</text>
+  <rect x="854" y="283" width="270" height="70" rx="12" class="cochain"/>
+  <text x="989" y="312" class="label">実係数特異コチェイン</text>
+  <text x="989" y="339" class="formula">I(ω) ∈ Cᵏ(M; R)</text>
+  <rect x="854" y="388" width="270" height="79" rx="12" class="box"/>
+  <text x="989" y="418" class="formula">δI(ω) = I(dω)</text>
+  <text x="989" y="448" class="small">単体上のStokesにより従う</text>
+  <path d="M989 467 L989 518" class="green-edge"/>
+  <rect x="854" y="518" width="270" height="75" rx="12" class="cohomology"/>
+  <text x="989" y="548" class="label">de Rhamの定理</text>
+  <text x="989" y="578" class="formula">HᵏdR(M) ≅ Hᵏ(M; R)</text>
+
+  <rect x="122" y="654" width="956" height="45" rx="12" class="box"/>
+  <text x="600" y="682" class="text">実係数de Rham理論はねじれを検出しない。wedge積とcup積はコホモロジー環上で対応する</text>
+</svg>
