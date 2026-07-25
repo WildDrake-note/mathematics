@@ -1379,12 +1379,12 @@ DOI・恒久識別子:
 - 公式講義ノート一覧: https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/pages/lecture-notes-and-readings/
 - 公式統合PDF: https://ocw.mit.edu/courses/18-102-introduction-to-functional-analysis-spring-2021/8fb8d5c170f1613151aca71de21027bc_MIT18_102s21_full_lec.pdf
 - 利用条件URL: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
-- 確認日: 2026-07-18
+- 確認日: 2026-07-25
 - 査読・訂正・撤回状態: 学術誌の査読論文ではない。MIT OpenCourseWare公式ページで担当者、開講期、講義ノート一覧、統合PDFへの導線を確認した。
 - 利用条件: MIT OpenCourseWareは [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) を表示する。本書のMIT License本文へ講義資料の表現を混在させず、定義と仮定の確認だけに使用する。
-- 使用箇所: `book/18-多変数・複素・関数解析.md`
-- 確認した主張・箇所: Weeks 1--3のノルム・Banach空間と有界作用素、Week 8のBaireカテゴリーと一様有界性、Weeks 10--12のHilbert空間、Riesz表現、コンパクト作用素を確認範囲とした。
-- 確認者メモ: 文章、証明、章構成、例、問題、解答、TeXを複製・翻訳・改変利用せず、第18章の有限次元との比較、反例、演習を独立に作成する。
+- 使用箇所: `book/18-多変数・複素・関数解析.md`、`book/32-関数解析・作用素論.md`
+- 確認した主張・箇所: Week 1のノルム・Banach空間と有界作用素、Week 2のBaireカテゴリー・一様有界性・開写像・閉グラフ、Week 3のHahn--Banachと二重双対、Week 8の $L^p$・Hilbert空間、Weeks 10--13のRiesz表現・随伴・コンパクト作用素・スペクトル・コンパクト自己共役作用素を確認した。加えて、統合講義ノートpp.106--123の有界作用素のレゾルベントとスペクトル、固有値とスペクトルの相違、コンパクト自己共役作用素に対するFredholm alternativeとスペクトル分解を確認範囲とした。一般のFredholm作用素、弱スター位相、Banach--Alaoglu、非有界作用素の根拠には使用しない。
+- 確認者メモ: 文章、証明、章構成、例、問題、解答、TeXを複製・翻訳・改変利用せず、第18章と第32章の有限次元との比較、反例、演習を独立に作成する。CC BY-NC-SA 4.0の非営利・継承条件をMIT License対象部分へ持ち込まない。
 
 #### SRC-BOTELHO-PELLEGRINO-TEIXEIRA-2025-FA
 
@@ -1399,6 +1399,108 @@ DOI・恒久識別子:
 - 使用箇所: `book/18-多変数・複素・関数解析.md`
 - 確認した主張・箇所: Ch.1--7（pp.1--178）のノルム空間、有界作用素、Hahn--Banach、Baireカテゴリー、一様有界性、開写像・閉グラフ、Hilbert空間について、章範囲と定理の仮定を確認した。
 - 確認者メモ: 書籍本文の文章、証明表現、図、表、例、問題、解答、TeXを複製・翻訳・改変利用せず、MIT License本文の説明は独立に構成する。
+
+### 大学発展関数解析・作用素論
+
+#### SRC-BREZIS-2011-FA-SOBOLEV-PDE
+
+- 種別: 大学院関数解析・偏微分方程式教科書・出版社刊行書
+- 書誌情報: Haim Brezis, *Functional Analysis, Sobolev Spaces and Partial Differential Equations*, Universitext, Springer, first edition
+- 版・更新日: 第1版、© 2011。公式書誌上のeBook刊行日は2010-11-02。
+- DOI・恒久識別子: https://doi.org/10.1007/978-0-387-70914-7
+- 出版社公式ページ: https://link.springer.com/book/10.1007/978-0-387-70914-7
+- 確認日: 2026-07-25
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Springer公式書誌で著者、版、刊行情報、章構成、ページ範囲を確認し、公式ページに訂正・撤回表示がないことを確認した。
+- 利用条件: Springer Science+Business Media, LLC © 2011。一般的なオープンライセンス表示はなく、権利留保資料として扱う。数学的事実、定義、定理の仮定、章範囲の独立照合だけに使用する。
+- 使用箇所: `book/32-関数解析・作用素論.md`
+- 確認した主張・箇所: Ch.3（pp.55--87）の弱位相・弱スター位相、反射的空間、分離可能性、一様凸性、Ch.6（pp.157--179）のコンパクト作用素とコンパクト自己共役作用素のスペクトル分解、Ch.7（pp.181--199）のHille--Yosidaの定理、Ch.8--9（pp.201--323）の弱微分、Sobolev空間、変分形式、埋込みと楕円型境界値問題について、定義、仮定、成立範囲を確認した。
+- 確認者メモ: 書籍本文の文章、証明表現、章構成、図、表、例、反例、問題、解答、TeXを複製・翻訳・改変利用しない。第32章の説明順、証明、比較表、例、反例、演習、解答は独立に作成する。
+
+#### SRC-CONWAY-1990-FA2
+
+- 種別: 大学院関数解析・作用素論教科書・出版社刊行書
+- 書誌情報: John B. Conway, *A Course in Functional Analysis*, Graduate Texts in Mathematics 96, Springer, second edition
+- 版・更新日: 第2版。公式書誌上のハードカバー刊行日は1990-09-07、eBook刊行日は2019-03-09。
+- DOI・恒久識別子: https://doi.org/10.1007/978-1-4757-4383-8
+- 出版社公式ページ: https://link.springer.com/book/10.1007/978-1-4757-4383-8
+- 確認日: 2026-07-25
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Springer公式書誌で第2版、著者、刊行情報、章構成、ページ範囲を確認し、公式ページに訂正・撤回表示がないことを確認した。
+- 利用条件: Springer-Verlag New York © 2007と公式eBookページに表示される。一般的なオープンライセンス表示はなく、権利留保資料として扱う。数学的事実、定義、定理の仮定、章範囲の独立照合だけに使用する。
+- 使用箇所: `book/32-関数解析・作用素論.md`
+- 確認した主張・箇所: Ch.IV（pp.99--123）の局所凸空間、Ch.V（pp.124--165）の弱位相・弱スター位相、Banach--Alaogluと反射性、Ch.VII（pp.187--231）のBanach代数と作用素のスペクトル、Ch.VIII（pp.232--254）のC*代数、Ch.IX（pp.255--302）のHilbert空間上の正常作用素、Ch.X（pp.303--346）の閉・非有界作用素、Ch.XI（pp.347--368）のFredholm理論について、定義、仮定、成立範囲を確認した。
+- 確認者メモ: 書籍本文の文章、証明表現、章構成、図、表、例、反例、問題、解答、TeXを複製・翻訳・改変利用しない。第32章では局所凸性、双対性、スペクトル、定義域、指数の関係を独自の順序と表現で構成する。
+
+#### SRC-DYATLOV-2022-18-155
+
+- 種別: 大学院公開講義資料・著者大学公式公開版
+- 書誌情報: Semyon Dyatlov, *Lecture Notes for 18.155: Distributions, Elliptic Regularity, and Applications to PDEs*, MIT, Fall 2022
+- 版・更新日: PDF日付2022-12-10。公式コースページ最終更新2022-12-08。
+- DOI・恒久識別子: なし。PDF日付、コース開講期、MIT数学科公式URLを固定して識別する。
+- 大学公式コース: https://math.mit.edu/~dyatlov/18.155/
+- 著者大学公式PDF: https://math.mit.edu/~dyatlov/18.155/155-notes.pdf
+- 確認日: 2026-07-25
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。MIT数学科公式コースページと著者公式PDFで担当者、開講期、版日、講義日程、章構成、ページ範囲を確認した。
+- 利用条件: 一般的なオープンライセンス、Creative Commons表示、複製・翻案許諾をPDFと公式コースページで確認できないため、権利留保資料として扱う。公開閲覧を再利用許諾とみなさず、数学的事実、定義、定理の仮定、符号規約、講義範囲の独立照合だけに使用する。
+- 使用箇所: `book/32-関数解析・作用素論.md`
+- 確認した主張・箇所: Ch.2--4（pp.27--55）の分布、収束、局所化、台、Fréchet距離と分布版Banach--Steinhaus、Ch.11--12（pp.119--152）のSchwartz関数・緩増加分布上のFourier変換、Sobolev空間、楕円型正則性、Ch.15（pp.199--214）のSobolev埋込み・コンパクト埋込み・Fredholm理論、Ch.16（pp.217--229）の自己共役楕円作用素のスペクトル、Ch.17（pp.231--257）のHodge理論への接続を確認した。
+- 確認者メモ: 講義資料の文章、証明表現、章構成、図、表、例、問題、解答、TeXを複製・翻訳・改変利用しない。Fourier変換とLaplacianの符号・正規化は第32章で明示して独立に固定する。
+
+#### SRC-SCHMUDGEN-2012-UNBOUNDED
+
+- 種別: 大学院作用素論教科書・出版社刊行書
+- 書誌情報: Konrad Schmüdgen, *Unbounded Self-adjoint Operators on Hilbert Space*, Graduate Texts in Mathematics 265, Springer, first edition
+- 版・更新日: 第1版、2012。第2版は2026-09-03刊行予定で、2026-07-25時点では未刊のため参照対象外とする。
+- DOI・恒久識別子: https://doi.org/10.1007/978-94-007-4753-1
+- 出版社公式ページ: https://link.springer.com/book/10.1007/978-94-007-4753-1
+- 確認日: 2026-07-25
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Springer公式書誌で第1版の著者、刊行情報、章構成、ページ範囲と、第2版が未刊であることを確認した。第1版の公式ページに訂正・撤回表示はない。
+- 利用条件: Springer Science+Business Media Dordrecht © 2012。一般的なオープンライセンス表示はなく、権利留保資料として扱う。数学的事実、定義、定理の仮定、章範囲の独立照合だけに使用する。
+- 使用箇所: `book/32-関数解析・作用素論.md`
+- 確認した主張・箇所: “Closed and Adjoint Operators”（pp.3--23）、“The Spectrum of a Closed Operator”（pp.25--36）、“Some Classes of Unbounded Operators”（pp.37--57）、“Spectral Measures and Spectral Integrals”（pp.61--84）、“Spectral Decompositions of Self-adjoint and Normal Operators”（pp.85--114）について、稠密な定義域、閉・可閉、対称・自己共役、レゾルベント、スペクトル測度、関数計算の仮定と成立範囲を確認した。
+- 確認者メモ: 書籍本文の文章、証明表現、章構成、図、表、例、問題、解答、TeXを複製・翻訳・改変利用しない。未刊の第2版の説明や追加内容を既刊の根拠として使用しない。
+
+#### SRC-STRUNG-2021-CSTAR
+
+- 種別: 大学院C*代数教科書・出版社刊行書
+- 書誌情報: Karen R. Strung, *An Introduction to C*-Algebras and the Classification Program*, edited by Francesc Perera, Advanced Courses in Mathematics - CRM Barcelona, Birkhäuser
+- 版・更新日: 第1版、© 2021。公式書誌上のeBook刊行日は2020-12-15。
+- DOI・恒久識別子: https://doi.org/10.1007/978-3-030-47465-2
+- 出版社公式ページ: https://link.springer.com/book/10.1007/978-3-030-47465-2
+- 確認日: 2026-07-25
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Birkhäuser・Springer公式書誌で著者、編者、版、刊行情報、章構成、ページ範囲を確認し、公式ページに訂正・撤回表示がないことを確認した。
+- 利用条件: The Editor(s) and The Author(s), under exclusive license to Springer Nature Switzerland AG © 2021。一般的なオープンライセンス表示はなく、権利留保資料として扱う。数学的事実、定義、定理の仮定、章範囲の独立照合だけに使用する。
+- 使用箇所: `book/32-関数解析・作用素論.md`
+- 確認した主張・箇所: Ch.1（pp.1--13）のBanach代数とスペクトル、Ch.2（pp.14--25）のC*代数の基礎、Ch.3（pp.26--41）の正元、Ch.4（pp.42--50）の正線形汎関数と表現、Ch.5（pp.51--64）のvon Neumann代数と既約表現への入口を確認した。後半の分類理論、Cuntz半群、Jiang--Su代数はUNI-019の確認範囲外とする。
+- 確認者メモ: 書籍本文の文章、証明表現、章構成、図、表、例、問題、解答、TeXを複製・翻訳・改変利用しない。第32章ではBanach代数からC*恒等式、正値性、表現へ進む入口を独自に構成する。
+
+#### SRC-ALAOGLU-1940-WEAK-TOPOLOGIES
+
+- 種別: 学術誌掲載原論文・一次資料
+- 書誌情報: Leon Alaoglu, “Weak Topologies of Normed Linear Spaces,” *Annals of Mathematics*, Second Series, Vol. 41, No. 1, 1940, pp.252--267
+- 版・更新日: 1940-01刊行。版番号なし。
+- DOI・恒久識別子: https://doi.org/10.2307/1968829
+- 公式書誌・本文提供ページ: https://www.jstor.org/stable/1968829
+- 確認日: 2026-07-25
+- 査読・訂正・撤回状態: *Annals of Mathematics* 掲載原論文である。JSTOR公式巻号ページで著者、題名、巻号、刊行年、ページ範囲、DOIを確認し、公式記録に訂正・撤回表示がないことを確認した。
+- 利用条件: JSTOR公式記録に一般的なオープンライセンス表示はなく、権利留保資料として扱う。定理の歴史的帰属、原論文の問題設定と適用範囲の確認だけに使用する。
+- 使用箇所: `book/32-関数解析・作用素論.md`
+- 確認した主張・箇所: ノルム空間の双対単位球に対する弱スターコンパクト性として現代的に定式化されるBanach--Alaogluの定理について、原論文の帰属、弱位相を用いる設定、積位相によるコンパクト性の射程を確認した。現代的な定式化と証明の教材上の照合にはBrezisとConwayを併用する。
+- 確認者メモ: 原論文の文章、証明、記法、例、数式配置を複製・翻訳・現代語化して利用しない。第32章の証明と説明は現代的な定義を固定して独立に作成し、一般のコンパクト性と列コンパクト性を区別する。
+
+#### SRC-GELFAND-NEUMARK-1943-CSTAR
+
+- 種別: 学術誌掲載原論文・一次資料
+- 書誌情報: I. Gelfand and M. Neumark, “On the Imbedding of Normed Rings into the Ring of Operators in Hilbert Space,” *Matematicheskii Sbornik*, New Series, Vol. 12(54), No. 2, 1943, pp.197--217
+- 版・更新日: 1943刊行。受理日1941-08-22。版番号なし。
+- DOI・恒久識別子: DOIなし。Math-Net.Ru識別子 `sm6155` を使用する。
+- 公式書誌・本文提供ページ: https://www.mathnet.ru/eng/sm6155
+- 利用条件URL: https://www.mathnet.ru/php/agreement.phtml?option_lang=eng
+- 確認日: 2026-07-25
+- 査読・訂正・撤回状態: *Matematicheskii Sbornik* 掲載原論文である。Math-Net.Ru公式記録で著者、題名、巻号、刊行年、ページ範囲、受理日を確認し、公式記録に訂正・撤回表示がないことを確認した。
+- 利用条件: Math-Net.Ru利用条件はall rights reservedとし、資料の複製・再公開には権利者の許諾を要求する。権利留保資料として、定理の歴史的帰属、原論文の問題設定と適用範囲の確認だけに使用する。
+- 使用箇所: `book/32-関数解析・作用素論.md`
+- 確認した主張・箇所: 現代のGelfand--Naimark表現定理につながる、ノルム付き対合環をHilbert空間上の作用素環へ表現する原論文について、歴史的帰属と原設定の射程を確認した。現代的なC*代数の定義、正値性、忠実な表現の定式化はConwayとStrungで独立に照合する。
+- 確認者メモ: 原論文の文章、証明、記法、例、数式配置を複製・翻訳・現代語化して利用しない。第32章では現代的なC*代数の仮定を明記し、証明、例、演習、解答を独立に作成する。
 
 ### 大学測度・確率・統計推測
 

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "ledgerPath": "RIGHTS.md",
-  "lastChecked": "2026-07-19",
+  "lastChecked": "2026-07-25",
   "publication": {
     "allTrackedFilesPublic": true,
     "unresolvedTrackedPolicy": "forbid",
@@ -84,6 +84,7 @@
         "ops/runs/2026-07-19-UNI-016.md",
         "ops/runs/2026-07-19-UNI-017.md",
         "ops/runs/2026-07-19-UNI-018.md",
+        "ops/runs/2026-07-25-UNI-019.md",
         "README.md",
         "ROADMAP.md",
         "SOURCES.md"
@@ -1137,6 +1138,50 @@
       "sourceIds": [],
       "provenanceJa": "第31章の独自説明に合わせ、位相・滑らか・計量・シンプレクティック・束の構造層、接続・平行移動・曲率・ホロノミー、シンプレクティック形式・Hamilton流・Lagrange部分多様体の関係を示す箱、曲線、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
       "nextActionJa": "構造間の関係、規約、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+    },
+    {
+      "id": "BASE-BOOK-FUNCTIONAL-OPERATOR-UNI019",
+      "paths": [
+        "book/32-関数解析・作用素論.md"
+      ],
+      "materialTypes": ["book-text", "proofs", "examples", "problems", "answers", "tables", "algorithms", "diagrams", "code-fragments"],
+      "rightsClass": "original",
+      "sourceIds": [
+        "SRC-MIT-OCW-2021-18-102",
+        "SRC-BREZIS-2011-FA-SOBOLEV-PDE",
+        "SRC-CONWAY-1990-FA2",
+        "SRC-DYATLOV-2022-18-155",
+        "SRC-SCHMUDGEN-2012-UNBOUNDED",
+        "SRC-STRUNG-2021-CSTAR",
+        "SRC-ALAOGLU-1940-WEAK-TOPOLOGIES",
+        "SRC-GELFAND-NEUMARK-1943-CSTAR"
+      ],
+      "provenanceJa": "弱位相・弱スター位相、Banach--Alaoglu、反射性、局所凸空間、分布、Fourier変換、Sobolev空間、弱解、非有界作用素、レゾルベントとスペクトル、Fredholm理論、Banach代数・Cスター代数、Dirichlet Laplacianについて、大学・著者・出版社・学術誌の公式資料から数学的事実、定義、定理の仮定、符号・正規化規約、歴史的帰属、版、適用範囲だけを独立照合した。弱位相から分布・弱微分を経て作用素の定義域・スペクトル・作用素環へ進む説明順、本文、証明、固定例、比較表、コード断片、独自96問と全96解答を本書用に新規作成し、第三者資料の表現、図、表、例題、演習、解答、TeX、コードを複製・翻訳・書換えしていない。",
+      "nextActionJa": "位相、可分性・反射性、領域・境界・係数の正則性、作用素の定義域、自己随伴性、Fourier正規化、スペクトル、Fredholm指数、問題、解答または参照版を変更するときに出典確認と独自性レビューを同期する。"
+    },
+    {
+      "id": "BASE-EXAMPLE-FUNCTIONAL-OPERATOR-UNI019",
+      "paths": [
+        "examples/uni019-functional-operator-analysis.ps1"
+      ],
+      "materialTypes": ["examples", "algorithms", "verification-code"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "弱収束とノルム収束、弱スター評価、分布微分、離散Fourier変換とParseval、Sobolev・Poincare等式、非有界作用素の有限切断とグラフノルム、有限行列のレゾルベント・スペクトル、有限次元シフトのFredholm指数と具体的なCスター恒等式を、固定入力と明示した期待値で検算するPowerShellコードとして新規作成した。第三者コード、外部データ、乱数、ネットワーク、ファイル入力、外部パッケージを利用していない。",
+      "nextActionJa": "規約、固定入力、期待値、有限モデルである旨、CHECKまたはSUMMARY条件を変更するときに本文、実行結果、OIDを同期する。"
+    },
+    {
+      "id": "BASE-BOOK-UNI019-ASSETS",
+      "paths": [
+        "book/assets/uni019-weak-topology-duality.svg",
+        "book/assets/uni019-distribution-sobolev-weak-solution.svg",
+        "book/assets/uni019-operator-spectrum-fredholm.svg"
+      ],
+      "materialTypes": ["svg-diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "第32章の独自説明に合わせ、ノルム・弱・弱スター位相と双対性、古典微分から分布・Sobolev空間・弱解への流れ、作用素の分類からレゾルベント・スペクトル・Fredholm指数・作用素環への関係を示す箱、曲線、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+      "nextActionJa": "位相・双対性、弱微分・弱解、作用素・スペクトル・Fredholm理論・作用素環の関係、規約、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
     },
     {
       "id": "BASE-BOOK-FIELD-MAP",
@@ -2386,6 +2431,86 @@
       "copiedOrTranslatedExpressionFound": false,
       "findingJa": "Springerの権利留保された市販教科書から数学的事実、定義、定理の仮定、版情報だけを独立照合した。第31章の文章、証明表現、章構成、図、表、固定例、独自96問、全96解答、TeXを複製・翻訳・書換えしていない。",
       "reviewedAt": "2026-07-19"
+    },
+    {
+      "id": "RESTRICTED-MIT-OCW-FUNCTIONAL-UNI019-BOOK-32",
+      "filePath": "book/32-関数解析・作用素論.md",
+      "sourceIds": ["SRC-MIT-OCW-2021-18-102"],
+      "comparedLocationJa": "MIT OCW 18.102 Weeks 1--3、8、10--13、統合講義ノートpp.106--123と、第32章のBanach空間、有界作用素、Baire系定理、Hahn--Banach、二重双対、Hilbert空間、随伴、コンパクト作用素、レゾルベント、スペクトル、コンパクト自己随伴作用素",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "MIT OpenCourseWareのCC BY-NC-SA 4.0講義資料から、数学的事実、定義、定理の仮定、講義範囲だけを独立照合した。非営利・継承条件を本書のMIT License対象部分へ持ち込まず、第32章の文章、証明表現、章構成、例、比較表、独自96問、全96解答、TeXを複製・翻訳・書換えしていない。一般のFredholm作用素、弱スター位相、Banach--Alaoglu、非有界作用素の根拠には使用していない。",
+      "reviewedAt": "2026-07-25"
+    },
+    {
+      "id": "RESTRICTED-BREZIS-FA-SOBOLEV-PDE-UNI019-BOOK-32",
+      "filePath": "book/32-関数解析・作用素論.md",
+      "sourceIds": ["SRC-BREZIS-2011-FA-SOBOLEV-PDE"],
+      "comparedLocationJa": "Brezis『Functional Analysis, Sobolev Spaces and Partial Differential Equations』Ch.3、6--9（pp.55--87、157--323）と、第32章の弱・弱スター位相、反射性、コンパクト作用素、弱微分、Sobolev空間、変分形式、埋込み、楕円型境界値問題",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springerの権利留保された市販教科書から、数学的事実、定義、定理の仮定、章範囲だけを独立照合した。第32章の説明順、文章、証明表現、図、表、例、反例、独自96問、全96解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-25"
+    },
+    {
+      "id": "RESTRICTED-CONWAY-FA2-UNI019-BOOK-32",
+      "filePath": "book/32-関数解析・作用素論.md",
+      "sourceIds": ["SRC-CONWAY-1990-FA2"],
+      "comparedLocationJa": "Conway『A Course in Functional Analysis』第2版 Ch.IV--V、VII--XI（pp.99--165、187--368）と、第32章の局所凸空間、弱・弱スター位相、Banach--Alaoglu、反射性、Banach代数、スペクトル、Cスター代数、正常作用素、閉・非有界作用素、Fredholm理論",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springerの権利留保された市販教科書から、数学的事実、定義、定理の仮定、章範囲だけを独立照合した。第32章の説明順、文章、証明表現、章構成、図、表、例、反例、独自96問、全96解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-25"
+    },
+    {
+      "id": "RESTRICTED-DYATLOV-18-155-UNI019-BOOK-32",
+      "filePath": "book/32-関数解析・作用素論.md",
+      "sourceIds": ["SRC-DYATLOV-2022-18-155"],
+      "comparedLocationJa": "Dyatlov『Lecture Notes for 18.155』2022-12-10版 Ch.2--4、11--12、15--17（pp.27--55、119--152、199--257）と、第32章の分布、局所化、Schwartz関数、緩増加分布、Fourier変換、Sobolev空間、楕円型正則性、コンパクト埋込み、Fredholm理論、自己随伴楕円作用素",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "一般的なオープンライセンスを確認できないMIT数学科・著者公式公開講義資料から、数学的事実、定義、定理の仮定、符号・正規化規約、講義範囲だけを独立照合した。公開閲覧を再利用許諾とみなさず、第32章の文章、証明表現、章構成、図、表、例、問題、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-25"
+    },
+    {
+      "id": "RESTRICTED-SCHMUDGEN-UNBOUNDED-UNI019-BOOK-32",
+      "filePath": "book/32-関数解析・作用素論.md",
+      "sourceIds": ["SRC-SCHMUDGEN-2012-UNBOUNDED"],
+      "comparedLocationJa": "Schmüdgen『Unbounded Self-adjoint Operators on Hilbert Space』第1版 pp.3--114と、第32章の稠密な定義域、閉・可閉作用素、対称・自己随伴作用素、レゾルベント、スペクトル測度、スペクトル分解",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springerの権利留保された市販教科書第1版から、数学的事実、定義、定理の仮定、章範囲だけを独立照合した。2026-07-25時点で未刊の第2版は根拠に用いず、第32章の文章、証明表現、章構成、図、表、例、問題、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-25"
+    },
+    {
+      "id": "RESTRICTED-STRUNG-CSTAR-UNI019-BOOK-32",
+      "filePath": "book/32-関数解析・作用素論.md",
+      "sourceIds": ["SRC-STRUNG-2021-CSTAR"],
+      "comparedLocationJa": "Strung『An Introduction to C*-Algebras and the Classification Program』Ch.1--5（pp.1--64）と、第32章のBanach代数、スペクトル、Cスター恒等式、正元、正線形汎関数、表現",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Birkhäuser・Springerの権利留保された市販教科書から、数学的事実、定義、定理の仮定、章範囲だけを独立照合した。後半の分類理論は確認範囲外とし、第32章の文章、証明表現、章構成、図、表、例、問題、解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-25"
+    },
+    {
+      "id": "RESTRICTED-ALAOGLU-WEAK-TOPOLOGIES-UNI019-BOOK-32",
+      "filePath": "book/32-関数解析・作用素論.md",
+      "sourceIds": ["SRC-ALAOGLU-1940-WEAK-TOPOLOGIES"],
+      "comparedLocationJa": "Alaoglu “Weak Topologies of Normed Linear Spaces,” pp.252--267と、第32章のBanach--Alaogluの定理の歴史的帰属、弱位相を用いる設定、積位相によるコンパクト性",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "JSTOR公式記録の権利留保された原論文から、歴史的帰属、問題設定、適用範囲だけを確認した。原論文の文章、証明、記法、例、数式配置を複製・翻訳・現代語化せず、第32章の現代的な定式化、証明、説明、例、演習、解答を独立に作成した。",
+      "reviewedAt": "2026-07-25"
+    },
+    {
+      "id": "RESTRICTED-GELFAND-NEUMARK-CSTAR-UNI019-BOOK-32",
+      "filePath": "book/32-関数解析・作用素論.md",
+      "sourceIds": ["SRC-GELFAND-NEUMARK-1943-CSTAR"],
+      "comparedLocationJa": "Gelfand--Neumark “On the Imbedding of Normed Rings into the Ring of Operators in Hilbert Space,” pp.197--217と、第32章のGelfand--Naimark表現定理の歴史的帰属、ノルム付き対合環を作用素環へ表現する原設定",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Math-Net.Ruがall rights reservedとする原論文から、歴史的帰属、問題設定、適用範囲だけを確認した。原論文の文章、証明、記法、例、数式配置を複製・翻訳・現代語化せず、第32章の現代的なCスター代数の定義、証明、例、演習、解答を独立に作成した。",
+      "reviewedAt": "2026-07-25"
     }
   ],
   "problemSetReview": {
@@ -2429,11 +2554,12 @@
       "book/29-代数的位相・被覆・ホモロジー.md",
       "book/30-滑らかな多様体・微分位相.md",
       "book/31-Riemann・シンプレクティック幾何と束.md",
+      "book/32-関数解析・作用素論.md",
       "book/90-大学数学への地図.md",
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答、第21章の独自96問と全96解答、第22章の独自96問と全96解答、第23章の独自96問と全96解答、第24章の独自96問と全96解答、第25章の独自96問と全96解答、第26章の独自96問と全96解答、第27章の独自96問と全96解答、第28章の独自96問と全96解答、第29章の独自96問と全96解答、第30章の独自96問と全96解答、第31章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答、第21章の独自96問と全96解答、第22章の独自96問と全96解答、第23章の独自96問と全96解答、第24章の独自96問と全96解答、第25章の独自96問と全96解答、第26章の独自96問と全96解答、第27章の独自96問と全96解答、第28章の独自96問と全96解答、第29章の独自96問と全96解答、第30章の独自96問と全96解答、第31章の独自96問と全96解答、第32章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -2583,6 +2709,20 @@
       "rightsClass": "original",
       "disposition": "original-formatting",
       "provenanceJa": "第31章の学習軸を追加構造、接続、曲率、特性類、Hamilton力学へつなげて短く提示するために新規作成した独自の要旨であり、第三者文章の引用ではない。"
+    },
+    {
+      "path": "book/32-関数解析・作用素論.md",
+      "marker": "任意の実ノルム空間で双対球は列コンパクト",
+      "rightsClass": "original",
+      "disposition": "original-pedagogical-prompt",
+      "provenanceJa": "弱コンパクト性、非有界作用素、スペクトル、楕円型正則性について欠けた仮定を特定し修正させるために新規作成した独自の演習文であり、第三者文章の引用ではない。"
+    },
+    {
+      "path": "book/32-関数解析・作用素論.md",
+      "marker": "ノルム空間 $X$ の双対閉単位球は",
+      "rightsClass": "original",
+      "disposition": "original-pedagogical-answer",
+      "provenanceJa": "演習96の誤主張へ仮定と例外を補うために新規作成した独自の解答文であり、第三者文章の引用・翻訳・要約ではない。"
     }
   ],
   "assetReview": {
@@ -3195,6 +3335,33 @@
         "provenanceJa": "第31章の独自説明に合わせ、標準シンプレクティック平面上のHamilton流と、余接束における閉1形式のグラフとしてのLagrange部分多様体を示す曲線、矢印、数式、ラベル、title、descを新規作成した。XML、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、第三者素材を利用・トレースしていない。",
         "sourceIds": [],
         "nextActionJa": "Hamilton流、Lagrange条件、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni019-weak-topology-duality.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第32章の独自説明に合わせ、ノルム収束・弱収束・弱スター収束、標準埋め込み、反射性、Banach--Alaogluによる双対閉単位球の弱スターコンパクト性を区別する箱、矢印、数式、ラベル、title、descを新規作成した。XML、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "位相、収束、双対性、反射性、コンパクト性の仮定、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni019-distribution-sobolev-weak-solution.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第32章の独自説明に合わせ、滑らかな関数から試験関数との双対で分布へ進み、部分積分による分布微分、弱微分、Sobolev空間、変分形式、Lax--Milgramによる弱解へ接続する箱、矢印、数式、ラベル、title、descを新規作成した。XML、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "試験関数、分布、弱微分、Sobolev空間、変分形式、弱解の仮定、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni019-operator-spectrum-fredholm.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第32章の独自説明に合わせ、有界・コンパクト・閉非有界作用素を区別し、レゾルベントとスペクトル、Fredholm作用素と指数、Banach代数とCスター代数へ接続する箱、矢印、数式、ラベル、title、descを新規作成した。XML、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "作用素のクラス、定義域、レゾルベント、スペクトル、Fredholm指数、作用素環の仮定、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
       }
     ],
     "embeddedDiagrams": [
@@ -3592,6 +3759,21 @@
     {"path":"SOURCES.md","url":"https://math.mit.edu/classes/18.157/2017sp/lecturesonsymplecticgeometryanacannas.pdf","purposeJa":"Cannas da Silva『Lectures on Symplectic Geometry』MIT数学科公式改訂PDF","sourceIds":["SRC-CANNAS-DA-SILVA-2008-SYMPLECTIC"]},
     {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-1-4757-2261-1","purposeJa":"Husemoller『Fibre Bundles』第3版DOI","sourceIds":["SRC-HUSEMOLLER-1994-FIBRE-BUNDLES3"]},
     {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-1-4757-2261-1","purposeJa":"Husemoller『Fibre Bundles』第3版出版社公式ページ","sourceIds":["SRC-HUSEMOLLER-1994-FIBRE-BUNDLES3"]},
+    {"path":"ops/runs/2026-07-25-UNI-019.md","url":"https://github.com/kamoyouhei/mathematics/pull/19","purposeJa":"UNI-019積み重ね型ドラフトプルリクエストの基点","sourceIds":[]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-0-387-70914-7","purposeJa":"Brezis『Functional Analysis, Sobolev Spaces and Partial Differential Equations』DOI","sourceIds":["SRC-BREZIS-2011-FA-SOBOLEV-PDE"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-0-387-70914-7","purposeJa":"Brezis『Functional Analysis, Sobolev Spaces and Partial Differential Equations』出版社公式ページ","sourceIds":["SRC-BREZIS-2011-FA-SOBOLEV-PDE"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-1-4757-4383-8","purposeJa":"Conway『A Course in Functional Analysis』第2版DOI","sourceIds":["SRC-CONWAY-1990-FA2"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-1-4757-4383-8","purposeJa":"Conway『A Course in Functional Analysis』第2版出版社公式ページ","sourceIds":["SRC-CONWAY-1990-FA2"]},
+    {"path":"SOURCES.md","url":"https://math.mit.edu/~dyatlov/18.155/","purposeJa":"Dyatlov MIT 18.155公式コースページ","sourceIds":["SRC-DYATLOV-2022-18-155"]},
+    {"path":"SOURCES.md","url":"https://math.mit.edu/~dyatlov/18.155/155-notes.pdf","purposeJa":"Dyatlov『Lecture Notes for 18.155』著者大学公式PDF","sourceIds":["SRC-DYATLOV-2022-18-155"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-94-007-4753-1","purposeJa":"Schmüdgen『Unbounded Self-adjoint Operators on Hilbert Space』第1版DOI","sourceIds":["SRC-SCHMUDGEN-2012-UNBOUNDED"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-94-007-4753-1","purposeJa":"Schmüdgen『Unbounded Self-adjoint Operators on Hilbert Space』第1版出版社公式ページ","sourceIds":["SRC-SCHMUDGEN-2012-UNBOUNDED"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-3-030-47465-2","purposeJa":"Strung『An Introduction to C*-Algebras and the Classification Program』DOI","sourceIds":["SRC-STRUNG-2021-CSTAR"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-3-030-47465-2","purposeJa":"Strung『An Introduction to C*-Algebras and the Classification Program』出版社公式ページ","sourceIds":["SRC-STRUNG-2021-CSTAR"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.2307/1968829","purposeJa":"Alaoglu “Weak Topologies of Normed Linear Spaces” DOI","sourceIds":["SRC-ALAOGLU-1940-WEAK-TOPOLOGIES"]},
+    {"path":"SOURCES.md","url":"https://www.jstor.org/stable/1968829","purposeJa":"Alaoglu原論文JSTOR公式書誌・提供ページ","sourceIds":["SRC-ALAOGLU-1940-WEAK-TOPOLOGIES"]},
+    {"path":"SOURCES.md","url":"https://www.mathnet.ru/eng/sm6155","purposeJa":"Gelfand--Neumark原論文Math-Net.Ru公式書誌・提供ページ","sourceIds":["SRC-GELFAND-NEUMARK-1943-CSTAR"]},
+    {"path":"SOURCES.md","url":"https://www.mathnet.ru/php/agreement.phtml?option_lang=eng","purposeJa":"Math-Net.Ru利用条件","sourceIds":["SRC-GELFAND-NEUMARK-1943-CSTAR"]},
     {"path":"scripts/validate_rights.ps1","url":"https://\\S+$","purposeJa":"https参照だけを認める検証正規表現のテキスト","sourceIds":[]}
   ],
   "contentVerificationExceptions": {
@@ -3603,7 +3785,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "1017d3895a741ee3874763b991e1c0cf96f85c10",
+    "BACKLOG.md": "22a68d95de60446d412c93213e58279a53460f18",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -3626,12 +3808,12 @@
     "book/12-極限と微積分.md": "577dea4ce6278a35efc33a12d7a3b4923f949322",
     "book/13-構造と空間.md": "6596cacd87d1e6c5ff011a636dbc3f6726c7b8d9",
     "book/14-実数と一変数解析.md": "2694a6ee06bd865afb5e2d80e77a76a0187b4b3b",
-    "book/15-線形写像と線形代数.md": "739233b4802200018f98b7bc206d377fd9046a95",
+    "book/15-線形写像と線形代数.md": "23d1376ec1f76d4900951f8bb755aff593c2360d",
     "book/16-群・環・体・加群.md": "b7fef67a21a139a68dc3b3337d3a9d69c45c7cda",
     "book/17-距離・位相・多様体.md": "d9322c7fd1cd3d599bd2dc0337413e85899d3322",
-    "book/18-多変数・複素・関数解析.md": "a482f88ae27768e9112d1163713ff670dd56474d",
-    "book/19-測度・確率・統計推測.md": "e47e9a391524acb0938251c8c1365618ae8f9577",
-    "book/20-微分方程式・力学系・数値解析.md": "482438c3de3a5f4f377654dbfc18f463b2e5fafd",
+    "book/18-多変数・複素・関数解析.md": "7f830ba68781dc31d202469dd73767b68384ce96",
+    "book/19-測度・確率・統計推測.md": "dabbc802172f33f0e0310372327ba838e169c175",
+    "book/20-微分方程式・力学系・数値解析.md": "cae0d4816924fef7f6fb436507fdb2c2db6f2d0c",
     "book/21-整数論・組合せ論・グラフ理論.md": "f8c5d42db98c8071207fa70cfc70adcedd38df9a",
     "book/22-微分幾何・代数的位相・代数幾何.md": "4701d2389ce2b282b4168d359779ac6952191e28",
     "book/23-論理・集合論・圏論・計算理論.md": "dc165b22abdeecb3a578ec6f9409f16994a0d03f",
@@ -3639,14 +3821,15 @@
     "book/25-可換代数とホモロジー代数.md": "09daa824dc7e27f660fd585d4359e69c3a866ce1",
     "book/26-体とGalois理論.md": "7b7098e98bfa38a34d90b670cf72e2831a5cc086",
     "book/27-結合・非結合・普遍代数.md": "c3c818af7eca33262c40f48c2667b17c0a601bd6",
-    "book/28-一般位相・ネット・距離化.md": "9a995f1983b8f18097d9aaa325a996030dd8dace",
+    "book/28-一般位相・ネット・距離化.md": "3ca3171934b169bd2effefe592c5be48446589bb",
     "book/29-代数的位相・被覆・ホモロジー.md": "54c0578e15dc1f0468987e6d62d8d4179c0e95d9",
     "book/30-滑らかな多様体・微分位相.md": "b516e2c26b17ccd79ca560a73d16af0200176257",
-    "book/31-Riemann・シンプレクティック幾何と束.md": "5b3a747304813617108c77e556b43f3fc06b6200",
+    "book/31-Riemann・シンプレクティック幾何と束.md": "d02c3fad038d3d3c36f48d53babf7f3c2433fc44",
+    "book/32-関数解析・作用素論.md": "058f79fc35a3a2adafc703307a20f6f590e0024a",
     "book/90-大学数学への地図.md": "18ac4bdd4cf3990b09eaaf5ac7be125a75c482b6",
-    "book/91-現代数学の分野地図.md": "4529b07b325f5817bf49ff096579a7162029fd95",
+    "book/91-現代数学の分野地図.md": "da34e5647c2717cc2fa2bf1a7f1960a00ade8588",
     "book/92-研究最前線の読み方.md": "3e7cebc85fb544f90e6b3754c8aa98ca8c086ee6",
-    "book/SUMMARY.md": "b72402c935aca6d13c4e7711ad38cc632e649c09",
+    "book/SUMMARY.md": "67d32f74f1d999e5e7706265b9d93067bf724ab5",
     "book/assets/elem11-inverse-proportion.svg": "2bb433c02638b87e2aebbd601804a194e7daf9a4",
     "book/assets/elem11-temperature-line.svg": "5bd80e502a6a44333b6b8f730f1dca10b2b04385",
     "book/assets/sec002-function-families.svg": "74b4f44a770392839eed2046714831035a2b3275",
@@ -3714,10 +3897,13 @@
     "book/assets/uni018-connection-curvature.svg": "faded9483ac566eced00a1976262c5d16128b179",
     "book/assets/uni018-structure-layers.svg": "385121ca51ab14aff9a7a21c94fa78f9aa2e4b3c",
     "book/assets/uni018-symplectic-hamiltonian.svg": "360bc14ba1546fa1f36d323ab5f5f0a39aac1933",
-    "book/概念の地図.md": "d4de696a754fbe50abaa07315a5780569d909e44",
-    "book/記号と用語.md": "77ba2c6c07fdf0951373e7a573878fd1506ae77c",
+    "book/assets/uni019-distribution-sobolev-weak-solution.svg": "7f93fdda438ed45fec02752f0d08e27a99e12f59",
+    "book/assets/uni019-operator-spectrum-fredholm.svg": "5ed547bf09eb77a273e1de54b9f40bfa7f0a2034",
+    "book/assets/uni019-weak-topology-duality.svg": "1fa721ece41a8ced3a57685382d2d411f22c1302",
+    "book/概念の地図.md": "63c0fad3a9f3b5240d3498f67ce84636a361b3ca",
+    "book/記号と用語.md": "5cc7ff0ab1c477feb1db003d47fa262508076afc",
     "CONTRIBUTING.md": "d6981efc9cc9afc63d7ffcca2c51dbcdaebd5a26",
-    "COVERAGE.md": "9a2efd84358a4462f697bf534834ca421b683edb",
+    "COVERAGE.md": "7c1095ce8cb3c85861d69438bc19f8acb438ce3d",
     "examples/uni006-bernoulli.ps1": "b1986868eeef6e2816998ce9f54f3b180c1677e6",
     "examples/uni007-ode-methods.ps1": "ca5b57024eeca9b5e883ef2d950b68b7a52a55b3",
     "examples/uni008-discrete-structures.ps1": "9aaaf4fbd18e1323248189ac404c50afe4961db7",
@@ -3731,10 +3917,11 @@
     "examples/uni016-algebraic-topology.ps1": "b1f5ddf9d6e6f57789d1a5de7a4ae2fc1b138fc6",
     "examples/uni017-differential-topology.ps1": "d6eadc3e8bf92d0ef85b0778a19329456aa6e125",
     "examples/uni018-geometric-structures.ps1": "f9e2d132322d3b72d5d2bc5d76f2e20228ed26f5",
+    "examples/uni019-functional-operator-analysis.ps1": "8d5f502cd859adf6884959deba6e64b3d1f29b46",
     "LICENSE.md": "e07a7a6f8641be30614b72f3bbfb3d662e337e32",
-    "metadata/coverage.json": "807bd33765c38faffbaec55171065ae70391550b",
-    "metadata/dependencies.json": "6080c50a44924821c261238c393087aa5d255fbf",
-    "metadata/notation.json": "28b281a57d22ae8188b6dcd8cc1b644547135662",
+    "metadata/coverage.json": "7de8113f5726d9e1c32b769f941d7416a643dc77",
+    "metadata/dependencies.json": "1536e39e8e18fbe014a9c78b1fa5d01e0cb2ff92",
+    "metadata/notation.json": "4fc3593d634c71788e2e58907ff1783d67f537b1",
     "ops/DAILY_TASK.md": "a40a5e527def4d7b781c40c44a3c558dd8efa730",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
@@ -3768,15 +3955,16 @@
     "ops/runs/2026-07-19-UNI-016.md": "54183c928816df09c38023a56463707fbedf3bbe",
     "ops/runs/2026-07-19-UNI-017.md": "70fb546651e6a5b1e46b1d0c79cfef33ad00eb58",
     "ops/runs/2026-07-19-UNI-018.md": "5706419a19aa11fdbad9ab68e433afb8bcb5151b",
+    "ops/runs/2026-07-25-UNI-019.md": "ad58d3273e6ce1c2d1ae5309a2226fa0ba502e35",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
-    "README.md": "103c86c3ba343a19af2434fe70656122e4b47b64",
-    "ROADMAP.md": "7a6d4f911e9b3d15cb73c8e87777b7bf8889e146",
+    "README.md": "336278f840adcfb04e396def1582c7017552cc55",
+    "ROADMAP.md": "88fe79d88825feb0caccfcf5fc2150704103408b",
     "scripts/validate.ps1": "225af356cc6fc137d16a07486d2332f68f1ff87d",
     "scripts/validate_coverage.ps1": "5faa0fa05a959e505e0cb960fc402ae8bdb13999",
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
     "scripts/validate_notation.ps1": "cab6b70f6cd2d6607c6644e3f3ebcd6e3f98b617",
     "scripts/validate_rights.ps1": "36c727d6377ca6f84aa00fed33a94ff729f8f8b7",
-    "SOURCES.md": "2842d013efd2e15ee2a649d9c8adc18b45ac2002"
+    "SOURCES.md": "d7cf7c1b0a73ba59bfa36807f69affbd9663576e"
   },
   "unresolvedCandidates": []
 }

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">ノルム位相・弱位相・弱スター位相と双対性</title>
+  <desc id="desc">ノルム収束から弱収束への含意、双対空間上の弱収束から弱スター収束への含意、標準埋め込みと反射性、Banach--Alaogluによる弱スターコンパクト性を区別する図。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#315b7d"/>
+    </marker>
+    <style>
+      .background { fill: #f7fafc; }
+      .panel { fill: #ffffff; stroke: #315b7d; stroke-width: 3; rx: 18; }
+      .compact { fill: #edf8f1; stroke: #287a4b; stroke-width: 3; rx: 18; }
+      .warning { fill: #fff6e5; stroke: #b36b00; stroke-width: 3; rx: 18; }
+      .heading { font: 700 30px system-ui, sans-serif; fill: #17324d; }
+      .label { font: 700 25px system-ui, sans-serif; fill: #17324d; }
+      .text { font: 21px system-ui, sans-serif; fill: #263746; }
+      .small { font: 18px system-ui, sans-serif; fill: #3b4f61; }
+      .arrow { stroke: #315b7d; stroke-width: 4; fill: none; marker-end: url(#arrow); }
+      .dashed { stroke-dasharray: 10 8; }
+    </style>
+  </defs>
+  <rect class="background" width="1200" height="720"/>
+  <text class="heading" x="600" y="50" text-anchor="middle">三つの収束と双対性を混同しない</text>
+
+  <rect class="panel" x="70" y="100" width="300" height="150"/>
+  <text class="label" x="220" y="145" text-anchor="middle">ノルム位相</text>
+  <text class="text" x="220" y="185" text-anchor="middle">‖xₙ−x‖ → 0</text>
+  <text class="small" x="220" y="220" text-anchor="middle">最も強い収束</text>
+
+  <rect class="panel" x="450" y="100" width="300" height="150"/>
+  <text class="label" x="600" y="140" text-anchor="middle">弱位相</text>
+  <text class="text" x="600" y="178" text-anchor="middle">X 上では σ(X,X*)</text>
+  <text class="small" x="600" y="208" text-anchor="middle">X* 上では σ(X*,X**)</text>
+  <text class="small" x="600" y="232" text-anchor="middle">すべての連続双対で検査</text>
+
+  <rect class="panel" x="830" y="100" width="300" height="150"/>
+  <text class="label" x="980" y="145" text-anchor="middle">弱*位相 σ(X*,X)</text>
+  <text class="text" x="980" y="185" text-anchor="middle">fα(x) → f(x)</text>
+  <text class="small" x="980" y="220" text-anchor="middle">すべての x∈X で検査</text>
+
+  <path class="arrow" d="M370 175 H440"/>
+  <text class="small" x="405" y="155" text-anchor="middle">常に</text>
+  <path class="arrow" d="M750 175 H820"/>
+  <text class="small" x="785" y="142" text-anchor="middle">X*上では</text>
+  <text class="small" x="785" y="164" text-anchor="middle">弱 ⇒ 弱*</text>
+
+  <rect class="compact" x="70" y="330" width="480" height="230"/>
+  <text class="label" x="310" y="375" text-anchor="middle">Banach--Alaoglu</text>
+  <text class="text" x="310" y="418" text-anchor="middle">X がノルム空間なら</text>
+  <text class="text" x="310" y="455" text-anchor="middle">B<tspan baseline-shift="sub" font-size="16">X*</tspan> は弱*コンパクト</text>
+  <text class="small" x="310" y="500" text-anchor="middle">完備性も分離可能性も不要</text>
+  <text class="small" x="310" y="530" text-anchor="middle">一般には「列」だけでは足りない</text>
+
+  <rect class="panel" x="650" y="330" width="480" height="230"/>
+  <text class="label" x="890" y="375" text-anchor="middle">標準埋め込み J:X→X**</text>
+  <text class="text" x="890" y="418" text-anchor="middle">J(x)(f)=f(x)</text>
+  <text class="text" x="890" y="455" text-anchor="middle">J が全射 ⇔ X は反射的</text>
+  <text class="small" x="890" y="500" text-anchor="middle">Banach空間では</text>
+  <text class="small" x="890" y="530" text-anchor="middle">反射的 ⇔ B<tspan baseline-shift="sub" font-size="14">X</tspan> が弱コンパクト</text>
+
+  <path class="arrow dashed" d="M550 445 H640"/>
+  <text class="small" x="595" y="425" text-anchor="middle">双対性</text>
+
+  <rect class="warning" x="170" y="615" width="860" height="70"/>
+  <text class="text" x="600" y="646" text-anchor="middle">逆向きの含意には追加条件が必要。</text>
+  <text class="small" x="600" y="674" text-anchor="middle">例：ℓ² の標準基底は弱収束するがノルム収束しない。</text>
+</svg>

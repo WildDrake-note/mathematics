@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">作用素の分類からスペクトル・Fredholm指数・作用素環へ</title>
+  <desc id="desc">有界作用素、コンパクト作用素、閉じた非有界作用素を区別し、レゾルベントとスペクトル、Fredholm作用素と指数、Banach代数とCスター代数へ接続する図。</desc>
+  <defs>
+    <marker id="arrow3" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#315b7d"/>
+    </marker>
+    <style>
+      .background { fill: #f8f8fc; }
+      .box { fill: #ffffff; stroke: #315b7d; stroke-width: 3; rx: 18; }
+      .purple { fill: #f4effa; stroke: #6a3d91; stroke-width: 3; rx: 18; }
+      .green { fill: #edf8f1; stroke: #287a4b; stroke-width: 3; rx: 18; }
+      .orange { fill: #fff6e5; stroke: #b36b00; stroke-width: 3; rx: 18; }
+      .heading { font: 700 30px system-ui, sans-serif; fill: #17324d; }
+      .label { font: 700 23px system-ui, sans-serif; fill: #17324d; }
+      .text { font: 20px system-ui, sans-serif; fill: #263746; }
+      .small { font: 17px system-ui, sans-serif; fill: #3b4f61; }
+      .arrow { stroke: #315b7d; stroke-width: 4; fill: none; marker-end: url(#arrow3); }
+      .dashed { stroke-dasharray: 10 8; }
+    </style>
+  </defs>
+  <rect class="background" width="1200" height="720"/>
+  <text class="heading" x="600" y="48" text-anchor="middle">作用素は「定義域・位相・代数構造」を一緒に読む</text>
+
+  <rect class="box" x="50" y="95" width="300" height="165"/>
+  <text class="label" x="200" y="135" text-anchor="middle">有界作用素 T∈ℬ(X)</text>
+  <text class="text" x="200" y="178" text-anchor="middle">D(T)=X、連続</text>
+  <text class="small" x="200" y="218" text-anchor="middle">Banach空間上で作用素ノルム</text>
+
+  <rect class="green" x="450" y="95" width="300" height="165"/>
+  <text class="label" x="600" y="135" text-anchor="middle">コンパクト作用素 K</text>
+  <text class="text" x="600" y="178" text-anchor="middle">有界集合を相対コンパクトへ</text>
+  <text class="small" x="600" y="218" text-anchor="middle">無限次元では恒等作用素は非コンパクト</text>
+
+  <rect class="purple" x="850" y="95" width="300" height="165"/>
+  <text class="label" x="1000" y="135" text-anchor="middle">閉作用素 A:D(A)⊂H→H</text>
+  <text class="text" x="1000" y="178" text-anchor="middle">グラフが閉集合</text>
+  <text class="small" x="1000" y="218" text-anchor="middle">非有界なら D(A)≠H</text>
+
+  <path class="arrow" d="M450 178 H360"/>
+  <text class="small" x="405" y="158" text-anchor="middle">ならば有界</text>
+  <path class="arrow dashed" d="M350 235 C410 300 790 300 850 235"/>
+  <text class="small" x="600" y="310" text-anchor="middle">有界作用素は全域で閉じているが、閉作用素は有界とは限らない</text>
+
+  <rect class="box" x="70" y="365" width="320" height="200"/>
+  <text class="label" x="230" y="405" text-anchor="middle">レゾルベントとスペクトル</text>
+  <text class="text" x="230" y="445" text-anchor="middle">ρ(T): λI−T が全単射</text>
+  <text class="text" x="230" y="477" text-anchor="middle">(λI−T)⁻¹ が有界</text>
+  <text class="small" x="230" y="510" text-anchor="middle">σ(T)=ℂ∖ρ(T)</text>
+  <text class="small" x="230" y="535" text-anchor="middle">複素単位的Banach代数では</text>
+  <text class="small" x="230" y="560" text-anchor="middle">有界元のスペクトルは非空コンパクト</text>
+
+  <rect class="green" x="440" y="365" width="320" height="200"/>
+  <text class="label" x="600" y="405" text-anchor="middle">Fredholm作用素</text>
+  <text class="text" x="600" y="448" text-anchor="middle">ker有限、range閉、coker有限</text>
+  <text class="text" x="600" y="482" text-anchor="middle">ind T=dim ker T−dim coker T</text>
+  <text class="small" x="600" y="525" text-anchor="middle">コンパクト摂動で指数は不変</text>
+  <text class="small" x="600" y="550" text-anchor="middle">I−K の二者択一へ接続</text>
+
+  <rect class="purple" x="810" y="365" width="320" height="200"/>
+  <text class="label" x="970" y="405" text-anchor="middle">Banach代数・C*代数</text>
+  <text class="text" x="970" y="448" text-anchor="middle">積・ノルム・完備性</text>
+  <text class="text" x="970" y="482" text-anchor="middle">‖a*a‖=‖a‖²</text>
+  <text class="small" x="970" y="525" text-anchor="middle">ℬ(H)、C(K) が基本例</text>
+  <text class="small" x="970" y="550" text-anchor="middle">作用素を一つずつでなく環として調べる</text>
+
+  <path class="arrow" d="M200 260 V355"/>
+  <path class="arrow" d="M600 260 V355"/>
+  <path class="arrow" d="M1000 260 C1000 335 230 315 230 355"/>
+  <path class="arrow dashed" d="M390 465 H430"/>
+  <path class="arrow dashed" d="M760 465 H800"/>
+
+  <rect class="orange" x="145" y="625" width="910" height="62"/>
+  <text class="text" x="600" y="652" text-anchor="middle">稠密定義 A では、対称 A⊂A* と自己随伴 A=A* は別条件。</text>
+  <text class="small" x="600" y="678" text-anchor="middle">非有界作用素では式だけでなく定義域を必ず記録する。</text>
+</svg>
