@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" lang="ja" xml:lang="ja" aria-labelledby="uni018-structure-layers-title uni018-structure-layers-desc">
+  <title id="uni018-structure-layers-title">多様体に追加する構造と不変量の層</title>
+  <desc id="uni018-structure-layers-desc">位相多様体から滑らかな多様体へ進み、Riemann計量、シンプレクティック形式、束と接続を追加すると、距離、曲率、Hamilton流、ホロノミー、特性類が得られる関係を示す。</desc>
+  <defs>
+    <marker id="uni018-structure-layers-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#315b7a"/>
+    </marker>
+    <style>
+      .title { font: 700 28px sans-serif; fill: #17364d; text-anchor: middle; }
+      .head { font: 700 19px sans-serif; fill: #17364d; text-anchor: middle; }
+      .label { font: 700 16px sans-serif; fill: #17364d; text-anchor: middle; }
+      .text { font: 14px sans-serif; fill: #304b5e; text-anchor: middle; }
+      .small { font: 13px sans-serif; fill: #304b5e; text-anchor: middle; }
+      .topology { fill: #edf6fb; stroke: #315b7a; stroke-width: 2.5; }
+      .smooth { fill: #eef8f0; stroke: #39764c; stroke-width: 2.5; }
+      .metric { fill: #fff7e2; stroke: #9a6500; stroke-width: 2.5; }
+      .symplectic { fill: #f5eef9; stroke: #76518c; stroke-width: 2.5; }
+      .bundle { fill: #fcefed; stroke: #a44a42; stroke-width: 2.5; }
+      .box { fill: #ffffff; stroke: #7891a2; stroke-width: 1.7; }
+      .edge { fill: none; stroke: #315b7a; stroke-width: 2.4; marker-end: url(#uni018-structure-layers-arrow); }
+      .dash { fill: none; stroke: #7891a2; stroke-width: 2; stroke-dasharray: 8 7; }
+    </style>
+  </defs>
+
+  <text x="600" y="42" class="title">構造を加えると、保存すべき量と不変量が増える</text>
+
+  <rect x="58" y="86" width="1084" height="112" rx="18" class="topology"/>
+  <text x="600" y="119" class="head">土台</text>
+  <rect x="96" y="137" width="310" height="43" rx="10" class="box"/>
+  <text x="251" y="164" class="label">位相多様体</text>
+  <path d="M406 158 L506 158" class="edge"/>
+  <text x="456" y="137" class="small">滑らかなアトラス</text>
+  <rect x="506" y="137" width="310" height="43" rx="10" class="box"/>
+  <text x="661" y="164" class="label">滑らかな多様体 M</text>
+  <path d="M816 158 L924 158" class="edge"/>
+  <text x="870" y="137" class="small">接空間を貼る</text>
+  <rect x="924" y="137" width="180" height="43" rx="10" class="box"/>
+  <text x="1014" y="164" class="label">接束 TM</text>
+
+  <rect x="58" y="230" width="338" height="400" rx="18" class="metric"/>
+  <text x="227" y="266" class="head">Riemann構造</text>
+  <rect x="94" y="294" width="266" height="70" rx="12" class="box"/>
+  <text x="227" y="322" class="label">正定値対称形式 g</text>
+  <text x="227" y="347" class="small">各 TₚM の長さと角度</text>
+  <path d="M227 364 L227 405" class="edge"/>
+  <rect x="94" y="405" width="266" height="78" rx="12" class="box"/>
+  <text x="227" y="433" class="label">Levi–Civita接続 ∇</text>
+  <text x="227" y="459" class="small">捩率なし・計量整合</text>
+  <path d="M227 483 L227 524" class="edge"/>
+  <rect x="94" y="524" width="266" height="76" rx="12" class="box"/>
+  <text x="227" y="551" class="label">距離・測地線・曲率</text>
+  <text x="227" y="578" class="small">完備性、体積、Gauss–Bonnet</text>
+
+  <rect x="431" y="230" width="338" height="400" rx="18" class="symplectic"/>
+  <text x="600" y="266" class="head">シンプレクティック構造</text>
+  <rect x="467" y="294" width="266" height="70" rx="12" class="box"/>
+  <text x="600" y="322" class="label">閉・非退化2形式 ω</text>
+  <text x="600" y="347" class="small">偶数次元と向き</text>
+  <path d="M600 364 L600 405" class="edge"/>
+  <rect x="467" y="405" width="266" height="78" rx="12" class="box"/>
+  <text x="600" y="433" class="label">ιX_H ω = dH</text>
+  <text x="600" y="459" class="small">Hamiltonベクトル場</text>
+  <path d="M600 483 L600 524" class="edge"/>
+  <rect x="467" y="524" width="266" height="76" rx="12" class="box"/>
+  <text x="600" y="551" class="label">Hamilton流・Poisson括弧</text>
+  <text x="600" y="578" class="small">Lagrange部分多様体、大域類 [ω]</text>
+
+  <rect x="804" y="230" width="338" height="400" rx="18" class="bundle"/>
+  <text x="973" y="266" class="head">束と接続</text>
+  <rect x="840" y="294" width="266" height="70" rx="12" class="box"/>
+  <text x="973" y="322" class="label">局所自明化・遷移関数</text>
+  <text x="973" y="347" class="small">ベクトル束・主束</text>
+  <path d="M973 364 L973 405" class="edge"/>
+  <rect x="840" y="405" width="266" height="78" rx="12" class="box"/>
+  <text x="973" y="433" class="label">接続 A と曲率 F</text>
+  <text x="973" y="459" class="small">平行移動・ゲージ変換</text>
+  <path d="M973 483 L973 524" class="edge"/>
+  <rect x="840" y="524" width="266" height="76" rx="12" class="box"/>
+  <text x="973" y="551" class="label">ホロノミー・特性類</text>
+  <text x="973" y="578" class="small">局所の貼り合わせを大域的に測る</text>
+
+  <path d="M661 180 L227 230" class="dash"/>
+  <path d="M661 180 L600 230" class="dash"/>
+  <path d="M1014 180 L973 230" class="dash"/>
+  <text x="600" y="680" class="text">忘却すると下の構造へ戻れるが、下の構造だけから上の構造は一意に復元できない</text>
+</svg>

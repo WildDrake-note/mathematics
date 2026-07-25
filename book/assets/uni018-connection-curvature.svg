@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" lang="ja" xml:lang="ja" aria-labelledby="uni018-connection-curvature-title uni018-connection-curvature-desc">
+  <title id="uni018-connection-curvature-title">接続、平行移動、曲率、ホロノミー</title>
+  <desc id="uni018-connection-curvature-desc">ベクトル束の局所枠で接続行列がゲージ変換し、微小な閉曲線では曲率が平行移動のずれを測り、大域的な閉曲線ではホロノミーが残る関係を示す。</desc>
+  <defs>
+    <marker id="uni018-connection-curvature-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#315b7a"/>
+    </marker>
+    <style>
+      .title { font: 700 28px sans-serif; fill: #17364d; text-anchor: middle; }
+      .head { font: 700 20px sans-serif; fill: #17364d; text-anchor: middle; }
+      .label { font: 700 16px sans-serif; fill: #17364d; text-anchor: middle; }
+      .text { font: 14px sans-serif; fill: #304b5e; text-anchor: middle; }
+      .small { font: 13px sans-serif; fill: #304b5e; text-anchor: middle; }
+      .formula { font: 17px sans-serif; fill: #17364d; text-anchor: middle; }
+      .panel-blue { fill: #edf6fb; stroke: #315b7a; stroke-width: 2.5; }
+      .panel-green { fill: #eef8f0; stroke: #39764c; stroke-width: 2.5; }
+      .panel-gold { fill: #fff7e2; stroke: #9a6500; stroke-width: 2.5; }
+      .box { fill: #ffffff; stroke: #7891a2; stroke-width: 1.7; }
+      .edge { fill: none; stroke: #315b7a; stroke-width: 2.5; marker-end: url(#uni018-connection-curvature-arrow); }
+      .loop { fill: none; stroke: #39764c; stroke-width: 4; marker-end: url(#uni018-connection-curvature-arrow); }
+      .fiber { stroke: #9a6500; stroke-width: 3; }
+      .vector { stroke: #b8473f; stroke-width: 4; marker-end: url(#uni018-connection-curvature-arrow); }
+      .base { fill: #dcecf7; stroke: #315b7a; stroke-width: 3; }
+    </style>
+  </defs>
+
+  <text x="600" y="42" class="title">局所の微分規則が、閉曲線を回る大域的なずれを生む</text>
+
+  <rect x="42" y="78" width="350" height="570" rx="18" class="panel-blue"/>
+  <text x="217" y="114" class="head">局所枠とゲージ変換</text>
+  <rect x="76" y="148" width="282" height="82" rx="13" class="box"/>
+  <text x="217" y="180" class="formula">s = e v</text>
+  <text x="217" y="209" class="small">∇s = e(dv + Av)</text>
+  <path d="M217 230 L217 277" class="edge"/>
+  <rect x="76" y="277" width="282" height="96" rx="13" class="box"/>
+  <text x="217" y="309" class="formula">e′ = e g</text>
+  <text x="217" y="339" class="formula">A′ = g⁻¹Ag + g⁻¹dg</text>
+  <text x="217" y="365" class="small">A はテンソルではない</text>
+  <path d="M217 373 L217 420" class="edge"/>
+  <rect x="76" y="420" width="282" height="100" rx="13" class="box"/>
+  <text x="217" y="451" class="formula">F = dA + A∧A</text>
+  <text x="217" y="482" class="formula">F′ = g⁻¹Fg</text>
+  <text x="217" y="510" class="small">曲率は大域的な End(E) 値2形式</text>
+  <rect x="76" y="554" width="282" height="55" rx="12" class="box"/>
+  <text x="217" y="588" class="formula">d∇F = 0　(Bianchi)</text>
+
+  <rect x="425" y="78" width="733" height="570" rx="18" class="panel-green"/>
+  <text x="792" y="114" class="head">平行移動を小さい輪と大きい輪で比較する</text>
+  <path d="M496 487 Q643 338 798 453 Q948 557 1084 403 L1084 542 Q921 638 758 549 Q610 468 496 584 Z" class="base"/>
+  <text x="789" y="615" class="label">底多様体 M</text>
+
+  <line x1="576" y1="447" x2="576" y2="326" class="fiber"/>
+  <line x1="931" y1="487" x2="931" y2="344" class="fiber"/>
+  <text x="576" y="309" class="small">Eₚ</text>
+  <text x="931" y="327" class="small">E_q</text>
+  <line x1="576" y1="421" x2="622" y2="365" class="vector"/>
+  <line x1="931" y1="455" x2="982" y2="392" class="vector"/>
+  <path d="M586 474 Q752 372 922 485" class="edge"/>
+  <text x="758" y="399" class="label">経路 γ に沿う平行移動 Pγ</text>
+
+  <path d="M683 512 C642 463 674 414 732 428 C788 441 793 506 750 532 C718 552 688 536 683 512 Z" class="loop"/>
+  <text x="721" y="474" class="label">微小ループ</text>
+  <text x="721" y="500" class="small">一次のずれは消え、面積二次で F が現れる</text>
+
+  <path d="M526 565 C544 250 1021 231 1070 454" class="loop"/>
+  <text x="813" y="228" class="label">大域的な閉曲線</text>
+  <rect x="630" y="257" width="360" height="72" rx="13" class="panel-gold"/>
+  <text x="810" y="285" class="formula">Holγ : Eₚ → Eₚ</text>
+  <text x="810" y="313" class="small">F = 0 でも非自明なホロノミーが残り得る</text>
+
+  <path d="M392 362 L425 362" class="edge"/>
+  <text x="792" y="680" class="text">曲率は局所的な非可換性、ホロノミーは経路を一周して戻った大域的な変化</text>
+</svg>

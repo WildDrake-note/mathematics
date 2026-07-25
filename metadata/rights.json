@@ -83,6 +83,7 @@
         "ops/runs/2026-07-18-UNI-015.md",
         "ops/runs/2026-07-19-UNI-016.md",
         "ops/runs/2026-07-19-UNI-017.md",
+        "ops/runs/2026-07-19-UNI-018.md",
         "README.md",
         "ROADMAP.md",
         "SOURCES.md"
@@ -1093,6 +1094,49 @@
       "sourceIds": [],
       "provenanceJa": "第30章の独自説明に合わせ、チャートから滑らかな構造・接空間を作る関係、正則値・横断性・交わりの次元、微分形式・Stokesの定理・de Rhamコホモロジーの関係を示す箱、曲線、接ベクトル、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
       "nextActionJa": "アトラス、接空間、正則値、横断性、微分形式、境界積分、de Rham比較の関係、仮定、数式、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+    },
+    {
+      "id": "BASE-BOOK-RIEMANN-SYMPLECTIC-BUNDLES-UNI018",
+      "paths": [
+        "book/31-Riemann・シンプレクティック幾何と束.md"
+      ],
+      "materialTypes": ["book-text", "proofs", "examples", "problems", "answers", "tables", "algorithms", "diagrams", "code-fragments"],
+      "rightsClass": "original",
+      "sourceIds": [
+        "SRC-LEE-2018-RIEMANNIAN2",
+        "SRC-MIT-OCW-2020-18-745",
+        "SRC-LEE-2013-SMOOTH2",
+        "SRC-BOTT-TU-1982-DFAT",
+        "SRC-TU-2017-DIFFERENTIAL-GEOMETRY",
+        "SRC-CANNAS-DA-SILVA-2008-SYMPLECTIC",
+        "SRC-HUSEMOLLER-1994-FIBRE-BUNDLES3"
+      ],
+      "provenanceJa": "Riemann計量、Levi--Civita接続、測地線、完備性、曲率、Gauss--Bonnet、Lie群・Lie代数・同次空間、ファイバー束・ベクトル束・主束、束の接続・曲率・ホロノミー、特性類・Chern--Weil、シンプレクティック形式、Darboux・Moser理論、Hamilton力学、モーメント写像について、著者・出版社・大学の公式資料から数学的事実、定義、定理の仮定、符号規約、版、適用範囲だけを独立照合した。局所座標から大域不変量へ進む説明順、本文、証明、固定例、比較表、コード断片、独自96問と全96解答を本書用に新規作成し、第三者資料の表現、図、表、例題、演習、解答、TeX、コードを複製・翻訳・書換えしていない。",
+      "nextActionJa": "次元、境界、向き、連結性、コンパクト性、完備性、作用の自由性・固有性、曲率・Hamilton・モーメント写像の符号、係数、問題、解答または参照版を変更するときに出典確認と独自性レビューを同期する。"
+    },
+    {
+      "id": "BASE-EXAMPLE-GEOMETRIC-STRUCTURES-UNI018",
+      "paths": [
+        "examples/uni018-geometric-structures.ps1"
+      ],
+      "materialTypes": ["examples", "algorithms", "verification-code"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "計量とmusical同型、極座標接続、球面曲率とGauss--Bonnet、Lie代数行列、束のゲージ変換と曲率、特性類の次数、シンプレクティック形式とHamilton方程式、Lagrange条件と大域仮定を、固定入力と明示した期待値で検算するPowerShellコードとして新規作成した。第三者コード、外部データ、乱数、ネットワーク、ファイル入力、外部パッケージを利用していない。",
+      "nextActionJa": "規約、固定入力、期待値、CHECKまたはSUMMARY条件を変更するときに本文、実行結果、OIDを同期する。"
+    },
+    {
+      "id": "BASE-BOOK-UNI018-ASSETS",
+      "paths": [
+        "book/assets/uni018-structure-layers.svg",
+        "book/assets/uni018-connection-curvature.svg",
+        "book/assets/uni018-symplectic-hamiltonian.svg"
+      ],
+      "materialTypes": ["svg-diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "第31章の独自説明に合わせ、位相・滑らか・計量・シンプレクティック・束の構造層、接続・平行移動・曲率・ホロノミー、シンプレクティック形式・Hamilton流・Lagrange部分多様体の関係を示す箱、曲線、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+      "nextActionJa": "構造間の関係、規約、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
     },
     {
       "id": "BASE-BOOK-FIELD-MAP",
@@ -2272,6 +2316,76 @@
       "copiedOrTranslatedExpressionFound": false,
       "findingJa": "MIT数学科公式公開の権利留保された講義草稿として、数学的事実、定義、定理の仮定、符号規約、講義範囲だけを独立照合した。公開閲覧を翻訳・改変・再配布の許諾とみなさず、第30章の文章、証明表現、章構成、図、表、例題、独自96問、全96解答、TeXを複製・翻訳・書換えしていない。",
       "reviewedAt": "2026-07-19"
+    },
+    {
+      "id": "RESTRICTED-LEE-RIEMANNIAN2-UNI018-BOOK-31",
+      "filePath": "book/31-Riemann・シンプレクティック幾何と束.md",
+      "sourceIds": ["SRC-LEE-2018-RIEMANNIAN2"],
+      "comparedLocationJa": "Lee『Introduction to Riemannian Manifolds』第2版 Ch.2（pp.9--54）、Ch.4--6（pp.85--191）、Ch.7--12（pp.193--370）、著者公式正誤表と、第31章のRiemann計量、接続、測地線、指数写像、Hopf--Rinow、曲率、Gauss--Bonnet",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springerの権利留保された市販教科書と著者公式正誤表から、数学的事実、定義、定理の仮定、曲率の符号規約、訂正状態だけを独立照合した。第31章の文章、証明表現、章構成、図、表、固定例、独自96問、全96解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-19"
+    },
+    {
+      "id": "RESTRICTED-MIT-OCW-18-745-UNI018-BOOK-31",
+      "filePath": "book/31-Riemann・シンプレクティック幾何と束.md",
+      "sourceIds": ["SRC-MIT-OCW-2020-18-745"],
+      "comparedLocationJa": "Etingof『Lie Groups and Lie Algebras I』§§2--10（pp.20--61）と、第31章のLie群、閉Lie部分群、同次空間、群作用、指数写像、Lie代数、随伴作用",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "MIT OpenCourseWareのCC BY-NC-SA 4.0公開資料から数学的事実、定義、定理の仮定だけを独立照合した。非営利・継承条件を本書のMIT License対象部分へ持ち込まず、文章、証明表現、章構成、例題、演習、解答、図、表、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-19"
+    },
+    {
+      "id": "RESTRICTED-LEE-SMOOTH2-UNI018-BOOK-31",
+      "filePath": "book/31-Riemann・シンプレクティック幾何と束.md",
+      "sourceIds": ["SRC-LEE-2013-SMOOTH2"],
+      "comparedLocationJa": "Lee『Introduction to Smooth Manifolds』第2版 Ch.7（pp.150--173）、Ch.10--13（pp.249--348）、Ch.20--22（pp.515--595）、著者公式正誤表と、第31章のLie群、束、Riemann計量、指数写像、商多様体、シンプレクティック多様体",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springerの権利留保された市販教科書と著者公式正誤表から、数学的事実、定義、定理の仮定、版・訂正状態だけを独立照合した。第31章の文章、証明表現、章構成、図、表、固定例、独自96問、全96解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-19"
+    },
+    {
+      "id": "RESTRICTED-BOTT-TU-DFAT-UNI018-BOOK-31",
+      "filePath": "book/31-Riemann・シンプレクティック幾何と束.md",
+      "sourceIds": ["SRC-BOTT-TU-1982-DFAT"],
+      "comparedLocationJa": "Bott--Tu『Differential Forms in Algebraic Topology』Part IV（pp.266--305）と、第31章のThom類、Euler類、Chern類、Pontryagin類、係数、向き、自然性",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springerの権利留保された市販教科書から数学的事実、定義、定理の仮定、係数、次数、自然性だけを独立照合した。第31章の文章、証明表現、章構成、図、表、固定例、独自96問、全96解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-19"
+    },
+    {
+      "id": "RESTRICTED-TU-DIFFERENTIAL-GEOMETRY-UNI018-BOOK-31",
+      "filePath": "book/31-Riemann・シンプレクティック幾何と束.md",
+      "sourceIds": ["SRC-TU-2017-DIFFERENTIAL-GEOMETRY"],
+      "comparedLocationJa": "Tu『Differential Geometry: Connections, Curvature, and Characteristic Classes』Ch.1--3（pp.1--150）、Ch.5--6（pp.199--291）と、第31章の接続行列、ゲージ変換、曲率、Bianchi恒等式、ホロノミー、ベクトル束・主束、特性類、Chern--Weil",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springerの権利留保された市販教科書から数学的事実、定義、定理の仮定、接続と曲率の符号規約だけを独立照合した。第31章の文章、証明表現、章構成、図、表、固定例、独自96問、全96解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-19"
+    },
+    {
+      "id": "RESTRICTED-CANNAS-DA-SILVA-SYMPLECTIC-UNI018-BOOK-31",
+      "filePath": "book/31-Riemann・シンプレクティック幾何と束.md",
+      "sourceIds": ["SRC-CANNAS-DA-SILVA-2008-SYMPLECTIC"],
+      "comparedLocationJa": "Cannas da Silva『Lectures on Symplectic Geometry』出版社版 pp.3--66、MIT公式2006年改訂PDF Parts I--III §§1--9（内部pp.1--55）、Parts VII--IX §§18--24（内部pp.105--152）と、第31章のシンプレクティック線形代数、余接束、Lagrange部分多様体、Darboux・Moser理論、Hamiltonベクトル場、Poisson括弧、モーメント写像、還元",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springerの権利留保資料と、一般的なオープンライセンスを確認できないMIT公式公開PDFから、数学的事実、定義、定理の仮定、Hamilton・Poissonの符号規約だけを独立照合した。第31章の文章、証明表現、章構成、図、表、固定例、独自96問、全96解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-19"
+    },
+    {
+      "id": "RESTRICTED-HUSEMOLLER-FIBRE-BUNDLES3-UNI018-BOOK-31",
+      "filePath": "book/31-Riemann・シンプレクティック幾何と束.md",
+      "sourceIds": ["SRC-HUSEMOLLER-1994-FIBRE-BUNDLES3"],
+      "comparedLocationJa": "Husemoller『Fibre Bundles』第3版 Generalities（pp.11--23）、Vector Bundles（pp.24--39）、General Fibre Bundles（pp.40--60）、Local Coordinate Description（pp.61--72）、Change of Structure Group（pp.73--78）、Gauge Group of a Principal Bundle（pp.79--86）と、第31章の局所自明化、遷移関数、ベクトル束、主束、随伴束、構造群、ゲージ群",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springerの権利留保された市販教科書から数学的事実、定義、定理の仮定、版情報だけを独立照合した。第31章の文章、証明表現、章構成、図、表、固定例、独自96問、全96解答、TeXを複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-07-19"
     }
   ],
   "problemSetReview": {
@@ -2314,11 +2428,12 @@
       "book/28-一般位相・ネット・距離化.md",
       "book/29-代数的位相・被覆・ホモロジー.md",
       "book/30-滑らかな多様体・微分位相.md",
+      "book/31-Riemann・シンプレクティック幾何と束.md",
       "book/90-大学数学への地図.md",
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答、第21章の独自96問と全96解答、第22章の独自96問と全96解答、第23章の独自96問と全96解答、第24章の独自96問と全96解答、第25章の独自96問と全96解答、第26章の独自96問と全96解答、第27章の独自96問と全96解答、第28章の独自96問と全96解答、第29章の独自96問と全96解答、第30章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答、第21章の独自96問と全96解答、第22章の独自96問と全96解答、第23章の独自96問と全96解答、第24章の独自96問と全96解答、第25章の独自96問と全96解答、第26章の独自96問と全96解答、第27章の独自96問と全96解答、第28章の独自96問と全96解答、第29章の独自96問と全96解答、第30章の独自96問と全96解答、第31章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -2461,6 +2576,13 @@
       "rightsClass": "original",
       "disposition": "original-formatting",
       "provenanceJa": "第30章の学習軸を局所座標、階数、横断性、微分形式、積分、大域不変量へつなげて短く提示するために新規作成した独自の要旨であり、第三者文章の引用ではない。"
+    },
+    {
+      "path": "book/31-Riemann・シンプレクティック幾何と束.md",
+      "marker": "滑らかな多様体に構造を載せ",
+      "rightsClass": "original",
+      "disposition": "original-formatting",
+      "provenanceJa": "第31章の学習軸を追加構造、接続、曲率、特性類、Hamilton力学へつなげて短く提示するために新規作成した独自の要旨であり、第三者文章の引用ではない。"
     }
   ],
   "assetReview": {
@@ -3046,6 +3168,33 @@
         "provenanceJa": "第30章の独自説明に合わせ、外微分、境界積分、閉形式と完全形式、特異コチェインへの積分を結び、Stokesの定理からde Rham比較写像へ進む関係を示す領域、境界、矢印、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
         "sourceIds": [],
         "nextActionJa": "外微分、境界向き、積分、閉形式・完全形式、de Rham比較、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni018-structure-layers.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第31章の独自説明に合わせ、位相多様体から滑らかな多様体へ進み、Riemann計量、シンプレクティック形式、束と接続から距離、曲率、Hamilton流、ホロノミー、特性類を得る関係を示す箱、矢印、数式、ラベル、title、descを新規作成した。XML、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、第三者素材を利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "構造層、不変量、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni018-connection-curvature.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第31章の独自説明に合わせ、局所枠、接続行列、ゲージ変換、平行移動、微小閉曲線の曲率、大域閉曲線のホロノミーの関係を示す箱、曲線、矢印、数式、ラベル、title、descを新規作成した。XML、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、第三者素材を利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "接続、曲率、ホロノミー、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni018-symplectic-hamiltonian.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第31章の独自説明に合わせ、標準シンプレクティック平面上のHamilton流と、余接束における閉1形式のグラフとしてのLagrange部分多様体を示す曲線、矢印、数式、ラベル、title、descを新規作成した。XML、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、第三者素材を利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "Hamilton流、Lagrange条件、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
       }
     ],
     "embeddedDiagrams": [
@@ -3432,6 +3581,15 @@
     {"path":"SOURCES.md","url":"https://math.mit.edu/classes/18.952/2018SP/files/18.952_book.pdf","purposeJa":"Guillemin--Haine『Differential Forms』2018-03-28版公式草稿PDF","sourceIds":["SRC-GUILLEMIN-HAINE-2018-DIFFERENTIAL-FORMS"]},
     {"path":"BACKLOG.md","url":"https://github.com/kamoyouhei/mathematics/pull/18","purposeJa":"UNI-017ドラフトプルリクエスト追跡先","sourceIds":[]},
     {"path":"ops/runs/2026-07-19-UNI-017.md","url":"https://github.com/kamoyouhei/mathematics/pull/18","purposeJa":"UNI-017ドラフトプルリクエスト","sourceIds":[]},
+    {"path":"ops/runs/2026-07-19-UNI-018.md","url":"https://github.com/kamoyouhei/mathematics/pull/18","purposeJa":"UNI-018積み重ね型ドラフトプルリクエストの基点","sourceIds":[]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-3-319-55084-8","purposeJa":"Tu『Differential Geometry: Connections, Curvature, and Characteristic Classes』DOI","sourceIds":["SRC-TU-2017-DIFFERENTIAL-GEOMETRY"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-3-319-55084-8","purposeJa":"Tu『Differential Geometry: Connections, Curvature, and Characteristic Classes』出版社公式ページ","sourceIds":["SRC-TU-2017-DIFFERENTIAL-GEOMETRY"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-3-540-45330-7","purposeJa":"Cannas da Silva『Lectures on Symplectic Geometry』DOI","sourceIds":["SRC-CANNAS-DA-SILVA-2008-SYMPLECTIC"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-3-540-45330-7","purposeJa":"Cannas da Silva『Lectures on Symplectic Geometry』出版社公式ページ","sourceIds":["SRC-CANNAS-DA-SILVA-2008-SYMPLECTIC"]},
+    {"path":"SOURCES.md","url":"https://math.mit.edu/classes/18.157/2017sp/links.html","purposeJa":"MIT数学科18.157公式教材ページ","sourceIds":["SRC-CANNAS-DA-SILVA-2008-SYMPLECTIC"]},
+    {"path":"SOURCES.md","url":"https://math.mit.edu/classes/18.157/2017sp/lecturesonsymplecticgeometryanacannas.pdf","purposeJa":"Cannas da Silva『Lectures on Symplectic Geometry』MIT数学科公式改訂PDF","sourceIds":["SRC-CANNAS-DA-SILVA-2008-SYMPLECTIC"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-1-4757-2261-1","purposeJa":"Husemoller『Fibre Bundles』第3版DOI","sourceIds":["SRC-HUSEMOLLER-1994-FIBRE-BUNDLES3"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-1-4757-2261-1","purposeJa":"Husemoller『Fibre Bundles』第3版出版社公式ページ","sourceIds":["SRC-HUSEMOLLER-1994-FIBRE-BUNDLES3"]},
     {"path":"scripts/validate_rights.ps1","url":"https://\\S+$","purposeJa":"https参照だけを認める検証正規表現のテキスト","sourceIds":[]}
   ],
   "contentVerificationExceptions": {
@@ -3443,7 +3601,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "722c6613c760f5f8aa84628b1b877849acc4419a",
+    "BACKLOG.md": "1dcd9af9bcf7ed4ada09b54e5194cb46ea9f1af7",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -3466,7 +3624,7 @@
     "book/12-極限と微積分.md": "577dea4ce6278a35efc33a12d7a3b4923f949322",
     "book/13-構造と空間.md": "6596cacd87d1e6c5ff011a636dbc3f6726c7b8d9",
     "book/14-実数と一変数解析.md": "2694a6ee06bd865afb5e2d80e77a76a0187b4b3b",
-    "book/15-線形写像と線形代数.md": "53eeed4504ffc771b450e6a52be286b00cd50c12",
+    "book/15-線形写像と線形代数.md": "739233b4802200018f98b7bc206d377fd9046a95",
     "book/16-群・環・体・加群.md": "b7fef67a21a139a68dc3b3337d3a9d69c45c7cda",
     "book/17-距離・位相・多様体.md": "d9322c7fd1cd3d599bd2dc0337413e85899d3322",
     "book/18-多変数・複素・関数解析.md": "a482f88ae27768e9112d1163713ff670dd56474d",
@@ -3480,12 +3638,13 @@
     "book/26-体とGalois理論.md": "7b7098e98bfa38a34d90b670cf72e2831a5cc086",
     "book/27-結合・非結合・普遍代数.md": "c3c818af7eca33262c40f48c2667b17c0a601bd6",
     "book/28-一般位相・ネット・距離化.md": "9a995f1983b8f18097d9aaa325a996030dd8dace",
-    "book/29-代数的位相・被覆・ホモロジー.md": "5611ecaf2ad6dd2f7a75d4895e62e085ff06b227",
-    "book/30-滑らかな多様体・微分位相.md": "b94fd534c8eb218bfe4bd3c7b15e1dc9ca08fa2c",
+    "book/29-代数的位相・被覆・ホモロジー.md": "54c0578e15dc1f0468987e6d62d8d4179c0e95d9",
+    "book/30-滑らかな多様体・微分位相.md": "b516e2c26b17ccd79ca560a73d16af0200176257",
+    "book/31-Riemann・シンプレクティック幾何と束.md": "5b3a747304813617108c77e556b43f3fc06b6200",
     "book/90-大学数学への地図.md": "18ac4bdd4cf3990b09eaaf5ac7be125a75c482b6",
-    "book/91-現代数学の分野地図.md": "393a11b6f3544fb7f5c201773992e072aad9d4f3",
+    "book/91-現代数学の分野地図.md": "4529b07b325f5817bf49ff096579a7162029fd95",
     "book/92-研究最前線の読み方.md": "3e7cebc85fb544f90e6b3754c8aa98ca8c086ee6",
-    "book/SUMMARY.md": "0dafa3fe7ab1c7e57511f1a513f477a2f0661852",
+    "book/SUMMARY.md": "b72402c935aca6d13c4e7711ad38cc632e649c09",
     "book/assets/elem11-inverse-proportion.svg": "2bb433c02638b87e2aebbd601804a194e7daf9a4",
     "book/assets/elem11-temperature-line.svg": "5bd80e502a6a44333b6b8f730f1dca10b2b04385",
     "book/assets/sec002-function-families.svg": "74b4f44a770392839eed2046714831035a2b3275",
@@ -3550,10 +3709,13 @@
     "book/assets/uni017-atlas-tangent.svg": "b10a0addbc9f63030e3ea62901b60bb0a37d80dc",
     "book/assets/uni017-forms-stokes-derham.svg": "eb2deb8cd74d00cd707e2a877b29789effedc9d4",
     "book/assets/uni017-regular-value-transversality.svg": "03505c236ec0cab43cd87a032f6c432f63738739",
-    "book/概念の地図.md": "f3b90fbb94ddbcb35041599c892966d868ede8f0",
-    "book/記号と用語.md": "7d45084b2d9abdb6738ee73157f6024ffd9d8c1e",
+    "book/assets/uni018-connection-curvature.svg": "faded9483ac566eced00a1976262c5d16128b179",
+    "book/assets/uni018-structure-layers.svg": "385121ca51ab14aff9a7a21c94fa78f9aa2e4b3c",
+    "book/assets/uni018-symplectic-hamiltonian.svg": "360bc14ba1546fa1f36d323ab5f5f0a39aac1933",
+    "book/概念の地図.md": "d4de696a754fbe50abaa07315a5780569d909e44",
+    "book/記号と用語.md": "77ba2c6c07fdf0951373e7a573878fd1506ae77c",
     "CONTRIBUTING.md": "d6981efc9cc9afc63d7ffcca2c51dbcdaebd5a26",
-    "COVERAGE.md": "be1eaa2f2385ace8eec094ee6b858f6e6f880fea",
+    "COVERAGE.md": "9a2efd84358a4462f697bf534834ca421b683edb",
     "examples/uni006-bernoulli.ps1": "b1986868eeef6e2816998ce9f54f3b180c1677e6",
     "examples/uni007-ode-methods.ps1": "ca5b57024eeca9b5e883ef2d950b68b7a52a55b3",
     "examples/uni008-discrete-structures.ps1": "9aaaf4fbd18e1323248189ac404c50afe4961db7",
@@ -3566,10 +3728,11 @@
     "examples/uni015-general-topology.ps1": "111068608d5b7ef5ac84db70194509a04e97e7e3",
     "examples/uni016-algebraic-topology.ps1": "b1f5ddf9d6e6f57789d1a5de7a4ae2fc1b138fc6",
     "examples/uni017-differential-topology.ps1": "d6eadc3e8bf92d0ef85b0778a19329456aa6e125",
+    "examples/uni018-geometric-structures.ps1": "f9e2d132322d3b72d5d2bc5d76f2e20228ed26f5",
     "LICENSE.md": "e07a7a6f8641be30614b72f3bbfb3d662e337e32",
-    "metadata/coverage.json": "cd9acbf34d518699f02966641551b33767a8f259",
-    "metadata/dependencies.json": "845992a50727176e2b1386a6d4c9d3bed0422e23",
-    "metadata/notation.json": "d31496bf3a3b170e1a984ba492deaff7571bef1f",
+    "metadata/coverage.json": "807bd33765c38faffbaec55171065ae70391550b",
+    "metadata/dependencies.json": "6080c50a44924821c261238c393087aa5d255fbf",
+    "metadata/notation.json": "28b281a57d22ae8188b6dcd8cc1b644547135662",
     "ops/DAILY_TASK.md": "a40a5e527def4d7b781c40c44a3c558dd8efa730",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
@@ -3602,15 +3765,16 @@
     "ops/runs/2026-07-18-UNI-015.md": "18d961c543b127580db74bdfb8d183fdf16aa516",
     "ops/runs/2026-07-19-UNI-016.md": "54183c928816df09c38023a56463707fbedf3bbe",
     "ops/runs/2026-07-19-UNI-017.md": "70fb546651e6a5b1e46b1d0c79cfef33ad00eb58",
+    "ops/runs/2026-07-19-UNI-018.md": "4035388bda746a4801f897566bfe8217d9dae98c",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
-    "README.md": "ed9405d3ae11ac1bb86bc2d0d186e59fbe76b534",
-    "ROADMAP.md": "5c35ec86b0f61b8112bc6a3cada8731b8eb5543c",
+    "README.md": "103c86c3ba343a19af2434fe70656122e4b47b64",
+    "ROADMAP.md": "7a6d4f911e9b3d15cb73c8e87777b7bf8889e146",
     "scripts/validate.ps1": "225af356cc6fc137d16a07486d2332f68f1ff87d",
     "scripts/validate_coverage.ps1": "5faa0fa05a959e505e0cb960fc402ae8bdb13999",
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
     "scripts/validate_notation.ps1": "cab6b70f6cd2d6607c6644e3f3ebcd6e3f98b617",
     "scripts/validate_rights.ps1": "36c727d6377ca6f84aa00fed33a94ff729f8f8b7",
-    "SOURCES.md": "e599653660fb58c7542537e1783266a21b5653c1"
+    "SOURCES.md": "2842d013efd2e15ee2a649d9c8adc18b45ac2002"
   },
   "unresolvedCandidates": []
 }
