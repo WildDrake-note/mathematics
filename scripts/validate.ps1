@@ -26,6 +26,9 @@ $ignoredDirectories = @(
     'coverage',
     'site'
 )
+$ignoredFiles = @(
+    'codexのゴール.txt'
+)
 $textExtensions = @(
     '.md', '.markdown', '.mdx', '.txt',
     '.yml', '.yaml', '.json', '.toml', '.ini', '.cfg', '.conf',
@@ -86,6 +89,9 @@ function Test-IgnoredPath {
 
     $relative = Get-RepositoryRelativePath -FullName $FullName
     if ($relative -eq '<repository-outside>') {
+        return $true
+    }
+    if ($ignoredFiles -ccontains $relative) {
         return $true
     }
 

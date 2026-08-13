@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">関数要素の解析接続と対数のモノドロミー</title>
+  <desc id="desc">重なる円板で正則関数の芽を一致させながら経路に沿って解析接続する流れ、単連結領域でのモノドロミー定理、原点を一周した対数が二パイ・アイだけ変化する障害を示す図。</desc>
+  <defs>
+    <marker id="arrow-analytic" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#315b7d"/>
+    </marker>
+    <style>
+      .background { fill: #f8fbfd; }
+      .panel { fill: #ffffff; stroke: #315b7d; stroke-width: 3; rx: 18; }
+      .disc-a { fill: #dceef8; fill-opacity: 0.78; stroke: #246b91; stroke-width: 3; }
+      .disc-b { fill: #e7f5e9; fill-opacity: 0.78; stroke: #287a4b; stroke-width: 3; }
+      .disc-c { fill: #f4eafa; fill-opacity: 0.78; stroke: #76439a; stroke-width: 3; }
+      .good { fill: #edf8f1; stroke: #287a4b; stroke-width: 3; rx: 18; }
+      .warning { fill: #fff3df; stroke: #b36b00; stroke-width: 3; rx: 18; }
+      .heading { font: 700 30px system-ui, sans-serif; fill: #17324d; }
+      .label { font: 700 23px system-ui, sans-serif; fill: #17324d; }
+      .text { font: 20px system-ui, sans-serif; fill: #263746; }
+      .small { font: 17px system-ui, sans-serif; fill: #3b4f61; }
+      .path { stroke: #315b7d; stroke-width: 5; fill: none; marker-end: url(#arrow-analytic); }
+      .loop { stroke: #a34f00; stroke-width: 5; fill: none; marker-end: url(#arrow-analytic); }
+      .point { fill: #17324d; }
+      .puncture { fill: #ffffff; stroke: #b33a3a; stroke-width: 4; }
+    </style>
+  </defs>
+  <rect class="background" width="1200" height="720"/>
+  <text class="heading" x="600" y="48" text-anchor="middle">局所的な正則関数を、重なりと経路でつなぐ</text>
+
+  <rect class="panel" x="45" y="82" width="735" height="345"/>
+  <text class="label" x="412" y="120" text-anchor="middle">関数要素（芽）の解析接続</text>
+  <circle class="disc-a" cx="195" cy="270" r="105"/>
+  <circle class="disc-b" cx="365" cy="235" r="105"/>
+  <circle class="disc-c" cx="535" cy="275" r="105"/>
+  <circle class="disc-a" cx="675" cy="225" r="86"/>
+  <path class="path" d="M130 305 C230 205 315 275 410 220 S575 315 700 205"/>
+  <circle class="point" cx="130" cy="305" r="7"/>
+  <circle class="point" cx="700" cy="205" r="7"/>
+  <text class="small" x="113" y="334" text-anchor="middle">始点 z₀</text>
+  <text class="small" x="716" y="190">終点</text>
+  <text class="text" x="190" y="190" text-anchor="middle">(D₀,f₀)</text>
+  <text class="text" x="365" y="205" text-anchor="middle">(D₁,f₁)</text>
+  <text class="text" x="535" y="250" text-anchor="middle">(D₂,f₂)</text>
+  <text class="small" x="365" y="370" text-anchor="middle">各重なりの連結成分で f<tspan baseline-shift="sub" font-size="13">j</tspan>=f<tspan baseline-shift="sub" font-size="13">j+1</tspan></text>
+  <text class="small" x="365" y="398" text-anchor="middle">一致定理が「同じ続きを選んだ」ことを保証する</text>
+
+  <rect class="good" x="820" y="82" width="335" height="160"/>
+  <text class="label" x="988" y="121" text-anchor="middle">モノドロミー定理</text>
+  <text class="text" x="988" y="157" text-anchor="middle">領域 Ω が単連結で、芽が</text>
+  <text class="text" x="988" y="187" text-anchor="middle">Ω 内の全経路に沿って</text>
+  <text class="text" x="988" y="217" text-anchor="middle">接続できれば一価に貼り合う</text>
+
+  <rect class="panel" x="45" y="465" width="735" height="205"/>
+  <text class="label" x="412" y="503" text-anchor="middle">log z を ℂ∖{0} で一周させる</text>
+  <circle cx="240" cy="585" r="67" fill="none" stroke="#315b7d" stroke-width="3"/>
+  <circle class="puncture" cx="240" cy="585" r="9"/>
+  <text class="small" x="240" y="590" text-anchor="middle">0</text>
+  <path class="loop" d="M307 585 A67 67 0 1 0 305 568"/>
+  <circle class="point" cx="307" cy="585" r="7"/>
+  <text class="small" x="317" y="614">1</text>
+  <text class="text" x="500" y="555" text-anchor="middle">開始：L(1)=0</text>
+  <text class="text" x="500" y="592" text-anchor="middle">正向きに一周：L(1)=2πi</text>
+  <text class="small" x="500" y="630" text-anchor="middle">局所微分 L′(z)=1/z は同じでも、値は経路を記憶する</text>
+
+  <rect class="warning" x="820" y="275" width="335" height="395"/>
+  <text class="label" x="988" y="318" text-anchor="middle">一価性を壊す穴</text>
+  <text class="text" x="988" y="363" text-anchor="middle">ℂ∖{0} は単連結でない</text>
+  <text class="text" x="988" y="402" text-anchor="middle">したがって大域的な</text>
+  <text class="text" x="988" y="433" text-anchor="middle">正則対数は存在しない</text>
+  <path d="M875 475 H1100" stroke="#b36b00" stroke-width="2"/>
+  <text class="small" x="988" y="515" text-anchor="middle">切断した領域で枝を選ぶか、</text>
+  <text class="small" x="988" y="544" text-anchor="middle">Riemann面で全ての値を保つ</text>
+  <text class="small" x="988" y="594" text-anchor="middle">「接続できる」ことと</text>
+  <text class="small" x="988" y="623" text-anchor="middle">「一価になる」ことは別条件</text>
+</svg>

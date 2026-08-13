@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">等角写像とPoisson核による境界値問題</title>
+  <desc id="desc">単位円板から上半平面へのCayley変換、Riemann写像定理の領域条件と正規化、Poisson核が境界データを調和関数へ運ぶこと、境界延長には追加条件が要ることを示す図。</desc>
+  <defs>
+    <marker id="arrow-conformal" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#315b7d"/>
+    </marker>
+    <style>
+      .background { fill: #fbfcf7; }
+      .panel { fill: #ffffff; stroke: #315b7d; stroke-width: 3; rx: 18; }
+      .green { fill: #edf8f1; stroke: #287a4b; stroke-width: 3; rx: 18; }
+      .orange { fill: #fff5df; stroke: #b36b00; stroke-width: 3; rx: 18; }
+      .disk { fill: #dceef8; stroke: #246b91; stroke-width: 4; }
+      .halfplane { fill: #e7f5e9; stroke: #287a4b; stroke-width: 4; }
+      .heading { font: 700 30px system-ui, sans-serif; fill: #17324d; }
+      .label { font: 700 23px system-ui, sans-serif; fill: #17324d; }
+      .text { font: 20px system-ui, sans-serif; fill: #263746; }
+      .small { font: 17px system-ui, sans-serif; fill: #3b4f61; }
+      .arrow { stroke: #315b7d; stroke-width: 4; fill: none; marker-end: url(#arrow-conformal); }
+      .boundary { stroke: #b36b00; stroke-width: 7; fill: none; }
+      .point { fill: #17324d; }
+    </style>
+  </defs>
+  <rect class="background" width="1200" height="720"/>
+  <text class="heading" x="600" y="48" text-anchor="middle">等角写像で領域を移し、境界値から内部を復元する</text>
+
+  <rect class="panel" x="45" y="80" width="730" height="325"/>
+  <text class="label" x="410" y="117" text-anchor="middle">単位円板 𝔻 と上半平面 ℍ</text>
+  <circle class="disk" cx="220" cy="255" r="112"/>
+  <path class="boundary" d="M220 143 A112 112 0 0 1 332 255"/>
+  <circle class="point" cx="220" cy="255" r="6"/>
+  <circle class="point" cx="332" cy="255" r="6"/>
+  <text class="small" x="201" y="280">0</text>
+  <text class="small" x="342" y="260">1</text>
+  <text class="small" x="220" y="387" text-anchor="middle">円周は境界、内部で角を保つ</text>
+
+  <path class="arrow" d="M360 250 H465"/>
+  <text class="text" x="413" y="208" text-anchor="middle">C(z)=i(1+z)/(1−z)</text>
+  <text class="small" x="413" y="232" text-anchor="middle">双正則</text>
+
+  <path class="halfplane" d="M500 345 V180 H725 V345 Z"/>
+  <line x1="500" y1="345" x2="725" y2="345" stroke="#287a4b" stroke-width="5"/>
+  <path d="M525 315 Q610 205 700 300" stroke="#246b91" stroke-width="4" fill="none"/>
+  <text class="text" x="613" y="225" text-anchor="middle">Im w&gt;0</text>
+  <text class="small" x="613" y="382" text-anchor="middle">z=1 は無限遠点へ</text>
+
+  <rect class="green" x="815" y="80" width="340" height="325"/>
+  <text class="label" x="985" y="119" text-anchor="middle">Riemann写像定理</text>
+  <text class="text" x="985" y="160" text-anchor="middle">空でない単連結領域</text>
+  <text class="text" x="985" y="192" text-anchor="middle">Ω⊊ℂ は 𝔻 と双正則</text>
+  <path d="M855 225 H1115" stroke="#287a4b" stroke-width="2"/>
+  <text class="small" x="985" y="263" text-anchor="middle">z₀∈Ω を 0 へ送り、</text>
+  <text class="small" x="985" y="291" text-anchor="middle">導関数を正の実数にすれば一意</text>
+  <text class="small" x="985" y="337" text-anchor="middle">Ω=ℂ は除外する</text>
+  <text class="small" x="985" y="366" text-anchor="middle">境界までの延長は定理の外</text>
+
+  <rect class="panel" x="45" y="450" width="760" height="220"/>
+  <text class="label" x="425" y="489" text-anchor="middle">Poisson核：境界データ g から円板内の調和関数 u へ</text>
+  <text class="text" x="425" y="533" text-anchor="middle">P<tspan baseline-shift="sub" font-size="14">r</tspan>(t)=(1−r²)/(1−2r cos t+r²)、P<tspan baseline-shift="sub" font-size="14">r</tspan>&gt;0</text>
+  <text class="text" x="425" y="573" text-anchor="middle">u(re<tspan baseline-shift="super" font-size="14">iθ</tspan>)=(1/2π)∫P<tspan baseline-shift="sub" font-size="14">r</tspan>(θ−t)g(e<tspan baseline-shift="super" font-size="14">it</tspan>)dt</text>
+  <text class="small" x="425" y="611" text-anchor="middle">平均 (1/2π)∫P<tspan baseline-shift="sub" font-size="13">r</tspan>=1：定数を保ち、境界値を重み付き平均する</text>
+  <text class="small" x="425" y="643" text-anchor="middle">円板のGreen関数：G(z,a)=log |(1−āz)/(z−a)|</text>
+
+  <rect class="orange" x="845" y="450" width="310" height="220"/>
+  <text class="label" x="1000" y="490" text-anchor="middle">境界では追加仮定</text>
+  <text class="text" x="1000" y="533" text-anchor="middle">連続境界値なら</text>
+  <text class="text" x="1000" y="563" text-anchor="middle">Poisson積分が連続に到達</text>
+  <text class="small" x="1000" y="606" text-anchor="middle">一般領域では境界の正則性や</text>
+  <text class="small" x="1000" y="634" text-anchor="middle">調和測度を別に確認する</text>
+</svg>

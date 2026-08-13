@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "ledgerPath": "RIGHTS.md",
-  "lastChecked": "2026-07-25",
+  "lastChecked": "2026-08-13",
   "publication": {
     "allTrackedFilesPublic": true,
     "unresolvedTrackedPolicy": "forbid",
@@ -85,6 +85,7 @@
         "ops/runs/2026-07-19-UNI-017.md",
         "ops/runs/2026-07-19-UNI-018.md",
         "ops/runs/2026-07-25-UNI-019.md",
+        "ops/runs/2026-08-13-UNI-020.md",
         "README.md",
         "ROADMAP.md",
         "SOURCES.md"
@@ -1182,6 +1183,52 @@
       "sourceIds": [],
       "provenanceJa": "第32章の独自説明に合わせ、ノルム・弱・弱スター位相と双対性、古典微分から分布・Sobolev空間・弱解への流れ、作用素の分類からレゾルベント・スペクトル・Fredholm指数・作用素環への関係を示す箱、曲線、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
       "nextActionJa": "位相・双対性、弱微分・弱解、作用素・スペクトル・Fredholm理論・作用素環の関係、規約、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+    },
+    {
+      "id": "BASE-BOOK-COMPLEX-MAPPING-SEVERAL-UNI020",
+      "paths": [
+        "book/33-複素解析・写像論・多変数.md"
+      ],
+      "materialTypes": ["book-text", "proofs", "examples", "problems", "answers", "tables", "algorithms", "diagrams", "code-fragments"],
+      "rightsClass": "original",
+      "sourceIds": [
+        "SRC-LEBL-2026-COMPLEX-ANALYSIS",
+        "SRC-CONWAY-1978-FOCV1-2E",
+        "SRC-FORSTER-1981-RIEMANN-SURFACES",
+        "SRC-RANSFORD-1995-POTENTIAL",
+        "SRC-CHANDRASEKHARAN-1985-ELLIPTIC",
+        "SRC-BEALS-WONG-2010-SPECIAL-FUNCTIONS",
+        "SRC-LEBL-2026-SCV",
+        "SRC-MONTEL-1907-SUITES-FONCTIONS",
+        "SRC-HARTOGS-1906-SEVERAL-VARIABLES",
+        "SRC-NIST-DLMF"
+      ],
+      "provenanceJa": "解析接続・芽・monodromy・Riemann面、正規族、Montel・Hurwitz・Vitaliの定理、Möbius変換・Schwarz--Pick・Riemann写像定理、Poisson核・Dirichlet問題・Green関数・劣調和関数・対数ポテンシャル・容量、Gamma・Beta関数と漸近展開、格子・複素トーラス・楕円関数・テータ関数、多変数正則性・Hartogs現象・解析集合・正則領域・擬凸性・bar-partial問題・複素多様体について、著者・出版社・公的機関の公式資料と歴史的一次論文から数学的事実、定義、定理の仮定、符号・枝・正規化の規約、版・訂正状態、歴史的帰属だけを独立照合した。一変数と多変数の相違を中心にした説明順、本文、証明、固定例、反例、比較表、コード断片、独自96問と全96解答を本書用に新規作成し、第三者資料の文章、証明表現、章構成、図、表、数式配置、例題、演習、解答、TeX、コードを複製・翻訳・書換えしていない。",
+      "nextActionJa": "領域の単連結性、正規族の位相、境界正則性、枝とパラメータ条件、漸近展開のセクター、多変数の次元・連結性・凸性、問題、解答または参照版を変更するときに出典確認と独自性レビューを同期する。"
+    },
+    {
+      "id": "BASE-EXAMPLE-COMPLEX-MAPPING-SEVERAL-UNI020",
+      "paths": [
+        "examples/uni020-complex-mapping-several-variables.ps1"
+      ],
+      "materialTypes": ["examples", "algorithms", "verification-code"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "対数のmonodromy、円板自己同型、Schwarz--Pick不等式、Poisson核の正規化、Gamma関数の漸化式、楕円関数の格子周期モデル、二変数Cauchy係数、多変数の非孤立零点集合を、固定入力と明示した期待値で検算する8件のPowerShellコードとして新規作成した。第三者コード、外部データ、乱数、ネットワーク、ファイル入力、外部パッケージを利用していない。",
+      "nextActionJa": "複素関数の枝・周期・正規化、固定入力、許容誤差、期待値、CHECKまたはSUMMARY条件を変更するときに本文、実行結果、OIDを同期する。"
+    },
+    {
+      "id": "BASE-BOOK-UNI020-ASSETS",
+      "paths": [
+        "book/assets/uni020-analytic-continuation.svg",
+        "book/assets/uni020-conformal-potential.svg",
+        "book/assets/uni020-one-several-variables.svg"
+      ],
+      "materialTypes": ["svg-diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "第33章の独自説明に合わせ、芽・道に沿う解析接続・monodromy、円板の等角写像・Riemann写像・Poisson核・境界値問題、一変数と多変数の零点・Cauchy公式・Hartogs現象の相違を示す円板、領域、曲線、箱、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+      "nextActionJa": "解析接続、周回による値の変化、写像の領域条件、Poisson核、一変数・多変数の相違、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
     },
     {
       "id": "BASE-BOOK-FIELD-MAP",
@@ -2511,6 +2558,106 @@
       "copiedOrTranslatedExpressionFound": false,
       "findingJa": "Math-Net.Ruがall rights reservedとする原論文から、歴史的帰属、問題設定、適用範囲だけを確認した。原論文の文章、証明、記法、例、数式配置を複製・翻訳・現代語化せず、第32章の現代的なCスター代数の定義、証明、例、演習、解答を独立に作成した。",
       "reviewedAt": "2026-07-25"
+    },
+    {
+      "id": "RESTRICTED-LEBL-COMPLEX-UNI020-BOOK-33",
+      "filePath": "book/33-複素解析・写像論・多変数.md",
+      "sourceIds": ["SRC-LEBL-2026-COMPLEX-ANALYSIS"],
+      "comparedLocationJa": "Lebl『Guide to Cultivating Complex Analysis』v1.9 Ch.6--10〈pp.148--230〉と、第33章の正規族・Montelの定理・Riemann写像定理、調和・劣調和関数、Weierstrass因子分解、Runge・Mittag--Lefflerの定理、解析接続・monodromy",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "CC BY-SA 4.0またはCC BY-NC-SA 4.0の著者公式資料から、数学的事実、定義、定理の仮定、成立範囲、版情報だけを独立照合した。継承・非営利条件をMIT License対象部分へ持ち込まず、文章、証明表現、章構成、図、例、問題、解答、TeXを複製・翻訳・書換えしていない。資料の表現は使用していない。",
+      "reviewedAt": "2026-08-13"
+    },
+    {
+      "id": "RESTRICTED-CONWAY-FOCV1-UNI020-BOOK-33",
+      "filePath": "book/33-複素解析・写像論・多変数.md",
+      "sourceIds": ["SRC-CONWAY-1978-FOCV1-2E"],
+      "comparedLocationJa": "Conway『Functions of One Complex Variable I』第2版 Ch. VII--XII〈pp.142--301〉と、第33章の正規族、Riemann写像、Weierstrass因子分解、Runge近似、Mittag--Lefflerの定理、解析接続・Riemann面、調和関数・Green関数、整関数",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springerの権利留保された市販教科書から、数学的事実、定義、定理の仮定、版・訂正刷、章範囲だけを独立照合した。文章、証明表現、章構成、図、表、例、問題、解答、TeXを複製・翻訳・書換えしていない。資料の表現は使用していない。",
+      "reviewedAt": "2026-08-13"
+    },
+    {
+      "id": "RESTRICTED-FORSTER-RIEMANN-SURFACES-UNI020-BOOK-33",
+      "filePath": "book/33-複素解析・写像論・多変数.md",
+      "sourceIds": ["SRC-FORSTER-1981-RIEMANN-SURFACES"],
+      "comparedLocationJa": "Forster『Lectures on Riemann Surfaces』Ch.1--3〈pp.1--235〉と、第33章の解析接続、芽、被覆・分岐、Riemann面、多価関数、Runge・Mittag--Leffler・Weierstrass・Riemann写像定理への接続",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springerの権利留保された市販教科書と著者公式書誌から、数学的事実、定義、定理の仮定、訂正刷、章範囲だけを独立照合した。文章、証明表現、章構成、図、表、例、問題、解答、TeXを複製・翻訳・書換えしていない。資料の表現は使用していない。",
+      "reviewedAt": "2026-08-13"
+    },
+    {
+      "id": "RESTRICTED-RANSFORD-POTENTIAL-UNI020-BOOK-33",
+      "filePath": "book/33-複素解析・写像論・多変数.md",
+      "sourceIds": ["SRC-RANSFORD-1995-POTENTIAL"],
+      "comparedLocationJa": "Ransford『Potential Theory in the Complex Plane』Ch.1--6〈pp.3--208〉と、第33章の調和・劣調和関数、Dirichlet問題、調和測度、Green関数、対数ポテンシャル、容量",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Cambridge University Pressの権利留保された市販教科書から、数学的事実、定義、定理の仮定、符号規約、境界正則性、章範囲だけを独立照合した。文章、証明表現、章構成、図、表、例、問題、解答、TeXを複製・翻訳・書換えしていない。資料の表現は使用していない。",
+      "reviewedAt": "2026-08-13"
+    },
+    {
+      "id": "RESTRICTED-CHANDRASEKHARAN-ELLIPTIC-UNI020-BOOK-33",
+      "filePath": "book/33-複素解析・写像論・多変数.md",
+      "sourceIds": ["SRC-CHANDRASEKHARAN-1985-ELLIPTIC"],
+      "comparedLocationJa": "Chandrasekharan『Elliptic Functions』pp.1--121と、第33章の周期格子、楕円関数、Weierstrassの楕円関数、ゼータ・シグマ・テータ関数、modular J関数、Jacobi楕円関数",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springerの権利留保された市販教科書から、数学的事実、定義、周期・準周期性、零点・極、記法の規約差、版、章範囲だけを独立照合した。文章、証明表現、数式配置、章構成、図、表、例、問題、解答、TeXを複製・翻訳・書換えしていない。資料の表現は使用していない。",
+      "reviewedAt": "2026-08-13"
+    },
+    {
+      "id": "RESTRICTED-BEALS-WONG-SPECIAL-FUNCTIONS-UNI020-BOOK-33",
+      "filePath": "book/33-複素解析・写像論・多変数.md",
+      "sourceIds": ["SRC-BEALS-WONG-2010-SPECIAL-FUNCTIONS"],
+      "comparedLocationJa": "Beals--Wong『Special Functions: A Graduate Text』Ch.2--11〈pp.18--418〉と、第33章のGamma・Beta関数、特殊関数の微分方程式・正規化・枝・パラメータ・漸近展開の読み方、直交多項式・Bessel・超幾何・楕円関数への学習路",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Cambridge University Pressの権利留保された市販教科書から、数学的事実、定義、正規化、枝、パラメータの除外値、漸近式の有効セクター、章範囲だけを独立照合した。文章、証明表現、数式配置、章構成、図、表、数値表、例、問題、解答、TeXを複製・翻訳・書換えしていない。資料の表現は使用していない。",
+      "reviewedAt": "2026-08-13"
+    },
+    {
+      "id": "RESTRICTED-LEBL-SCV-UNI020-BOOK-33",
+      "filePath": "book/33-複素解析・写像論・多変数.md",
+      "sourceIds": ["SRC-LEBL-2026-SCV"],
+      "comparedLocationJa": "Lebl『Tasty Bits of Several Complex Variables』v4.4 Ch.1--6〈pp.13--202〉、公式訂正表のp.89 Radóの定理に関する訂正と、第33章の多重冪級数、polydisc上のCauchy公式、個別正則性、Hartogs拡張、零点・解析集合、正則領域・擬凸性、bar-partial問題、複素多様体への入口",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "CC BY-SA 4.0またはCC BY-NC-SA 4.0の著者公式資料から、数学的事実、定義、定理の仮定、次元・連結性・正則性の成立範囲、版・訂正状態だけを独立照合した。継承・非営利条件をMIT License対象部分へ持ち込まず、文章、証明表現、章構成、数式配置、図、表、例、問題、解答、TeXを複製・翻訳・書換えしていない。資料の表現は使用していない。",
+      "reviewedAt": "2026-08-13"
+    },
+    {
+      "id": "RESTRICTED-MONTEL-1907-UNI020-BOOK-33",
+      "filePath": "book/33-複素解析・写像論・多変数.md",
+      "sourceIds": ["SRC-MONTEL-1907-SUITES-FONCTIONS"],
+      "comparedLocationJa": "Montel “Sur les suites infinies de fonctions,” pp.233--334と、第33章の正規族・Montelの定理の歴史的帰属",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "NUMDAMの書誌メタデータはCC0だが、電子化全文は再利用許諾の譲渡を意味しないため権利留保資料として扱った。原論文は歴史的帰属の確認に限定し、現代の定理文と仮定は現代的教科書で別途照合した。文章、証明表現、数式配置、図、例を複製・翻訳・現代語化していない。資料の表現は使用していない。",
+      "reviewedAt": "2026-08-13"
+    },
+    {
+      "id": "RESTRICTED-HARTOGS-1906-UNI020-BOOK-33",
+      "filePath": "book/33-複素解析・写像論・多変数.md",
+      "sourceIds": ["SRC-HARTOGS-1906-SEVERAL-VARIABLES"],
+      "comparedLocationJa": "Hartogs “Zur Theorie der analytischen Funktionen mehrerer unabhängiger Veränderlichen, insbesondere über die Darstellung derselben durch Reihen, welche nach Potenzen einer Veränderlichen fortschreiten,” pp.1--88と、第33章の個別正則性・Hartogs拡張現象の歴史的帰属",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springer・EuDML公式書誌に本文の一般的なオープンライセンス表示がないため、原論文を権利留保資料として扱った。歴史的帰属の確認に限定し、現代の定理文、次元、領域の仮定は現代的教科書で別途照合した。文章、証明表現、数式配置、図、例を複製・翻訳・現代語化していない。資料の表現は使用していない。",
+      "reviewedAt": "2026-08-13"
+    },
+    {
+      "id": "RESTRICTED-NIST-DLMF-UNI020-BOOK-33",
+      "filePath": "book/33-複素解析・写像論・多変数.md",
+      "sourceIds": ["SRC-NIST-DLMF"],
+      "comparedLocationJa": "NIST DLMF v1.2.7 Ch.2、5、10、13、15、18、20、22、23と、第33章のGamma関数、漸近展開の条件、Bessel・合流型超幾何・超幾何関数・直交多項式への学習路、テータ関数、Jacobi・Weierstrass楕円関数の記法と規約",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "NISTがサイト上の全資料を所有し、研究・教育目的の限定的な複製と内部配布だけを認める権利表示を確認し、権利留保資料として扱った。定義域、枝、正規化、パラメータ条件、特異点、漸近式の有効セクターを独立照合した。解説文、証明表現、数式配置、表、図、数値表、コード、TeXを複製・翻訳・書換えしていない。DLMFの表現は使用していない。",
+      "reviewedAt": "2026-08-13"
     }
   ],
   "problemSetReview": {
@@ -2555,11 +2702,12 @@
       "book/30-滑らかな多様体・微分位相.md",
       "book/31-Riemann・シンプレクティック幾何と束.md",
       "book/32-関数解析・作用素論.md",
+      "book/33-複素解析・写像論・多変数.md",
       "book/90-大学数学への地図.md",
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答、第21章の独自96問と全96解答、第22章の独自96問と全96解答、第23章の独自96問と全96解答、第24章の独自96問と全96解答、第25章の独自96問と全96解答、第26章の独自96問と全96解答、第27章の独自96問と全96解答、第28章の独自96問と全96解答、第29章の独自96問と全96解答、第30章の独自96問と全96解答、第31章の独自96問と全96解答、第32章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答、第21章の独自96問と全96解答、第22章の独自96問と全96解答、第23章の独自96問と全96解答、第24章の独自96問と全96解答、第25章の独自96問と全96解答、第26章の独自96問と全96解答、第27章の独自96問と全96解答、第28章の独自96問と全96解答、第29章の独自96問と全96解答、第30章の独自96問と全96解答、第31章の独自96問と全96解答、第32章の独自96問と全96解答、第33章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -3362,6 +3510,33 @@
         "provenanceJa": "第32章の独自説明に合わせ、有界・コンパクト・閉非有界作用素を区別し、レゾルベントとスペクトル、Fredholm作用素と指数、Banach代数とCスター代数へ接続する箱、矢印、数式、ラベル、title、descを新規作成した。XML、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
         "sourceIds": [],
         "nextActionJa": "作用素のクラス、定義域、レゾルベント、スペクトル、Fredholm指数、作用素環の仮定、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni020-analytic-continuation.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第33章の独自説明に合わせ、重なる円板上の芽を道に沿って貼り合わせる解析接続、単連結領域でのmonodromy定理、原点を回る対数の値の変化を示す円板、経路、矢印、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "芽の貼り合わせ、解析接続の経路、monodromyの仮定、対数の値の変化、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni020-conformal-potential.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第33章の独自説明に合わせ、単位円板と上半平面のCayley変換、Riemann写像定理の領域条件と正規化、Poisson核が境界データを調和関数へ運ぶ関係、境界延長の追加仮定を示す領域、矢印、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "Cayley変換、Riemann写像定理の領域条件・正規化、Poisson核、境界延長の仮定、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni020-one-several-variables.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第33章の独自説明に合わせ、一変数の孤立零点と多変数の超曲面状の零点集合、二重Cauchy積分、個別正則性、Hartogs拡張を対比する座標、領域、零点集合、矢印、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "一変数・多変数の零点の相違、Cauchy積分、個別正則性・Hartogs拡張の次元・連結性の仮定、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
       }
     ],
     "embeddedDiagrams": [
@@ -3408,9 +3583,9 @@
     {"path":"COVERAGE.md","url":"https://msc2020.org/","purposeJa":"MSC2020公式出典","sourceIds":["SRC-MSC-2020"]},
     {"path":"SOURCES.md","url":"https://arxiv.org/archive/math","purposeJa":"arXiv Mathematics公式索引","sourceIds":["SRC-ARXIV-MATH"]},
     {"path":"SOURCES.md","url":"https://cir.nii.ac.jp/","purposeJa":"CiNii Research公式検索先","sourceIds":["SRC-CINII-RESEARCH"]},
-    {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-nc-sa/4.0/","purposeJa":"MSC2020、Lebl実・複素解析資料、MIT OpenCourseWare各資料、Milne体論・群論資料のライセンス条件","sourceIds":["SRC-MSC-2020","SRC-LEBL-2021-BASIC-ANALYSIS-I","SRC-MIT-OCW-2019-18-335J","SRC-MILNE-2022-FT510","SRC-LEBL-2026-BASIC-ANALYSIS-II","SRC-MIT-OCW-2010-18-02SC","SRC-LEBL-2026-COMPLEX-ANALYSIS","SRC-MIT-OCW-2018-18-04","SRC-MIT-OCW-2021-18-102","SRC-MIT-OCW-2016-18-650","SRC-MILNE-2025-GT401","SRC-MIT-OCW-2023-18-706","SRC-MIT-OCW-2020-18-745","SRC-MIT-OCW-2004-18-901"]},
+    {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-nc-sa/4.0/","purposeJa":"MSC2020、Lebl実・複素・多変数複素解析資料、MIT OpenCourseWare各資料、Milne体論・群論資料のライセンス条件","sourceIds":["SRC-MSC-2020","SRC-LEBL-2021-BASIC-ANALYSIS-I","SRC-MIT-OCW-2019-18-335J","SRC-MILNE-2022-FT510","SRC-LEBL-2026-BASIC-ANALYSIS-II","SRC-MIT-OCW-2010-18-02SC","SRC-LEBL-2026-COMPLEX-ANALYSIS","SRC-LEBL-2026-SCV","SRC-MIT-OCW-2018-18-04","SRC-MIT-OCW-2021-18-102","SRC-MIT-OCW-2016-18-650","SRC-MILNE-2025-GT401","SRC-MIT-OCW-2023-18-706","SRC-MIT-OCW-2020-18-745","SRC-MIT-OCW-2004-18-901"]},
     {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-nc/4.0/","purposeJa":"Axler線形代数・測度積分資料のライセンス条件","sourceIds":["SRC-AXLER-2026-LADR4E","SRC-AXLER-2020-MIRA"]},
-    {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-sa/4.0/","purposeJa":"Lebl実・複素解析資料の選択可能なライセンス条件","sourceIds":["SRC-LEBL-2021-BASIC-ANALYSIS-I","SRC-LEBL-2026-BASIC-ANALYSIS-II","SRC-LEBL-2026-COMPLEX-ANALYSIS"]},
+    {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by-sa/4.0/","purposeJa":"Lebl実・複素・多変数複素解析資料の選択可能なライセンス条件","sourceIds":["SRC-LEBL-2021-BASIC-ANALYSIS-I","SRC-LEBL-2026-BASIC-ANALYSIS-II","SRC-LEBL-2026-COMPLEX-ANALYSIS","SRC-LEBL-2026-SCV"]},
     {"path":"SOURCES.md","url":"https://dlmf.nist.gov/","purposeJa":"NIST DLMF公式ページ","sourceIds":["SRC-NIST-DLMF"]},
     {"path":"SOURCES.md","url":"https://dlmf.nist.gov/about/notices","purposeJa":"NIST DLMF権利表示","sourceIds":["SRC-NIST-DLMF"]},
     {"path":"SOURCES.md","url":"https://docs.github.com/ja/get-started/writing-on-github/working-with-advanced-formatting/writing-mathematical-expressions","purposeJa":"GitHub数式Markdown仕様","sourceIds":["SRC-GITHUB-2026-MATH-MARKDOWN"]},
@@ -3776,6 +3951,29 @@
     {"path":"SOURCES.md","url":"https://www.jstor.org/stable/1968829","purposeJa":"Alaoglu原論文JSTOR公式書誌・提供ページ","sourceIds":["SRC-ALAOGLU-1940-WEAK-TOPOLOGIES"]},
     {"path":"SOURCES.md","url":"https://www.mathnet.ru/eng/sm6155","purposeJa":"Gelfand--Neumark原論文Math-Net.Ru公式書誌・提供ページ","sourceIds":["SRC-GELFAND-NEUMARK-1943-CSTAR"]},
     {"path":"SOURCES.md","url":"https://www.mathnet.ru/php/agreement.phtml?option_lang=eng","purposeJa":"Math-Net.Ru利用条件","sourceIds":["SRC-GELFAND-NEUMARK-1943-CSTAR"]},
+    {"path":"ops/runs/2026-08-13-UNI-020.md","url":"https://github.com/kamoyouhei/mathematics/pull/20","purposeJa":"UNI-020積み重ね型ドラフトプルリクエストの基点","sourceIds":[]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-1-4612-6313-5","purposeJa":"Conway『Functions of One Complex Variable I』第2版DOI","sourceIds":["SRC-CONWAY-1978-FOCV1-2E"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-1-4612-6313-5","purposeJa":"Conway『Functions of One Complex Variable I』第2版出版社公式ページ","sourceIds":["SRC-CONWAY-1978-FOCV1-2E"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-1-4612-5961-9","purposeJa":"Forster『Lectures on Riemann Surfaces』DOI","sourceIds":["SRC-FORSTER-1981-RIEMANN-SURFACES"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-1-4612-5961-9","purposeJa":"Forster『Lectures on Riemann Surfaces』出版社公式ページ","sourceIds":["SRC-FORSTER-1981-RIEMANN-SURFACES"]},
+    {"path":"SOURCES.md","url":"https://www.mathematik.uni-muenchen.de/~forster/books/riem/riemsurf.html","purposeJa":"Forster『Lectures on Riemann Surfaces』著者公式ページ・訂正刷情報","sourceIds":["SRC-FORSTER-1981-RIEMANN-SURFACES"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1017/CBO9780511623776","purposeJa":"Ransford『Potential Theory in the Complex Plane』DOI","sourceIds":["SRC-RANSFORD-1995-POTENTIAL"]},
+    {"path":"SOURCES.md","url":"https://www.cambridge.org/core/books/potential-theory-in-the-complex-plane/FC129402A9C28985C0C554C4416DB4A5","purposeJa":"Ransford『Potential Theory in the Complex Plane』出版社公式ページ","sourceIds":["SRC-RANSFORD-1995-POTENTIAL"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-3-642-52244-4","purposeJa":"Chandrasekharan『Elliptic Functions』DOI","sourceIds":["SRC-CHANDRASEKHARAN-1985-ELLIPTIC"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-3-642-52244-4","purposeJa":"Chandrasekharan『Elliptic Functions』出版社公式ページ","sourceIds":["SRC-CHANDRASEKHARAN-1985-ELLIPTIC"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1017/CBO9780511762543","purposeJa":"Beals--Wong『Special Functions: A Graduate Text』DOI","sourceIds":["SRC-BEALS-WONG-2010-SPECIAL-FUNCTIONS"]},
+    {"path":"SOURCES.md","url":"https://www.cambridge.org/core/books/special-functions/A0E697B24555D5E56B0FDC1CD9101DE1","purposeJa":"Beals--Wong『Special Functions: A Graduate Text』出版社公式ページ","sourceIds":["SRC-BEALS-WONG-2010-SPECIAL-FUNCTIONS"]},
+    {"path":"SOURCES.md","url":"https://www.jirka.org/scv/","purposeJa":"Lebl『Tasty Bits of Several Complex Variables』v4.4著者公式ページ","sourceIds":["SRC-LEBL-2026-SCV"]},
+    {"path":"SOURCES.md","url":"https://www.jirka.org/scv/scv.pdf","purposeJa":"Lebl『Tasty Bits of Several Complex Variables』v4.4公式PDF","sourceIds":["SRC-LEBL-2026-SCV"]},
+    {"path":"SOURCES.md","url":"https://www.jirka.org/scv/errata.html","purposeJa":"Lebl『Tasty Bits of Several Complex Variables』公式訂正表","sourceIds":["SRC-LEBL-2026-SCV"]},
+    {"path":"SOURCES.md","url":"https://www.jirka.org/scv/changes.html","purposeJa":"Lebl『Tasty Bits of Several Complex Variables』公式変更履歴","sourceIds":["SRC-LEBL-2026-SCV"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.24033/asens.580","purposeJa":"Montel “Sur les suites infinies de fonctions” DOI","sourceIds":["SRC-MONTEL-1907-SUITES-FONCTIONS"]},
+    {"path":"SOURCES.md","url":"https://numdam.org/articles/10.24033/asens.580/","purposeJa":"Montel原論文NUMDAM公式書誌・全文ページ","sourceIds":["SRC-MONTEL-1907-SUITES-FONCTIONS"]},
+    {"path":"SOURCES.md","url":"https://www.numdam.org/conditions/","purposeJa":"NUMDAM書誌メタデータ・電子化全文の利用条件","sourceIds":["SRC-MONTEL-1907-SUITES-FONCTIONS"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/BF01448415","purposeJa":"Hartogsの多変数複素解析原論文DOI","sourceIds":["SRC-HARTOGS-1906-SEVERAL-VARIABLES"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/article/10.1007/BF01448415","purposeJa":"Hartogs原論文出版社公式ページ","sourceIds":["SRC-HARTOGS-1906-SEVERAL-VARIABLES"]},
+    {"path":"SOURCES.md","url":"https://eudml.org/doc/158248","purposeJa":"Hartogs原論文EuDML公式書誌ページ","sourceIds":["SRC-HARTOGS-1906-SEVERAL-VARIABLES"]},
+    {"path":"SOURCES.md","url":"https://dlmf.nist.gov/errata/","purposeJa":"NIST DLMF v1.2.7公式訂正情報","sourceIds":["SRC-NIST-DLMF"]},
     {"path":"scripts/validate_rights.ps1","url":"https://\\S+$","purposeJa":"https参照だけを認める検証正規表現のテキスト","sourceIds":[]}
   ],
   "contentVerificationExceptions": {
@@ -3786,8 +3984,8 @@
     ".github/ISSUE_TEMPLATE/content.yml": "77635f44da1d9fbdd3f38d7eee0e4f2139f10860",
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
-    ".gitignore": "c9bc97086a32573e904e366d45d34d65f454aab3",
-    "BACKLOG.md": "9e303f4e0bf6363719bee603cebb205eee608584",
+    ".gitignore": "f3500ff783ead5d674c4448aa1305df1870143b5",
+    "BACKLOG.md": "d7786de4f45c9801f8ef6148d5e1f8b23b550f85",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -3813,7 +4011,7 @@
     "book/15-線形写像と線形代数.md": "23d1376ec1f76d4900951f8bb755aff593c2360d",
     "book/16-群・環・体・加群.md": "b7fef67a21a139a68dc3b3337d3a9d69c45c7cda",
     "book/17-距離・位相・多様体.md": "d9322c7fd1cd3d599bd2dc0337413e85899d3322",
-    "book/18-多変数・複素・関数解析.md": "7f830ba68781dc31d202469dd73767b68384ce96",
+    "book/18-多変数・複素・関数解析.md": "338f5886365281c81cb58305c89dfd97ed791b76",
     "book/19-測度・確率・統計推測.md": "dabbc802172f33f0e0310372327ba838e169c175",
     "book/20-微分方程式・力学系・数値解析.md": "cae0d4816924fef7f6fb436507fdb2c2db6f2d0c",
     "book/21-整数論・組合せ論・グラフ理論.md": "f8c5d42db98c8071207fa70cfc70adcedd38df9a",
@@ -3828,10 +4026,11 @@
     "book/30-滑らかな多様体・微分位相.md": "b516e2c26b17ccd79ca560a73d16af0200176257",
     "book/31-Riemann・シンプレクティック幾何と束.md": "d02c3fad038d3d3c36f48d53babf7f3c2433fc44",
     "book/32-関数解析・作用素論.md": "058f79fc35a3a2adafc703307a20f6f590e0024a",
+    "book/33-複素解析・写像論・多変数.md": "262960899b009bd51e0a7618cdd2221bccd8fef4",
     "book/90-大学数学への地図.md": "18ac4bdd4cf3990b09eaaf5ac7be125a75c482b6",
-    "book/91-現代数学の分野地図.md": "da34e5647c2717cc2fa2bf1a7f1960a00ade8588",
+    "book/91-現代数学の分野地図.md": "e3954d79fa7f7c96a8043723eaf0dbe5cee90555",
     "book/92-研究最前線の読み方.md": "3e7cebc85fb544f90e6b3754c8aa98ca8c086ee6",
-    "book/SUMMARY.md": "67d32f74f1d999e5e7706265b9d93067bf724ab5",
+    "book/SUMMARY.md": "073fecbf3846f8511bb235abe80f0bfe9636e224",
     "book/assets/elem11-inverse-proportion.svg": "2bb433c02638b87e2aebbd601804a194e7daf9a4",
     "book/assets/elem11-temperature-line.svg": "5bd80e502a6a44333b6b8f730f1dca10b2b04385",
     "book/assets/sec002-function-families.svg": "74b4f44a770392839eed2046714831035a2b3275",
@@ -3902,10 +4101,13 @@
     "book/assets/uni019-distribution-sobolev-weak-solution.svg": "7f93fdda438ed45fec02752f0d08e27a99e12f59",
     "book/assets/uni019-operator-spectrum-fredholm.svg": "5ed547bf09eb77a273e1de54b9f40bfa7f0a2034",
     "book/assets/uni019-weak-topology-duality.svg": "1fa721ece41a8ced3a57685382d2d411f22c1302",
-    "book/概念の地図.md": "63c0fad3a9f3b5240d3498f67ce84636a361b3ca",
-    "book/記号と用語.md": "5cc7ff0ab1c477feb1db003d47fa262508076afc",
+    "book/assets/uni020-analytic-continuation.svg": "50b2f3f103718ab07aba3e835874f18208ffbd5f",
+    "book/assets/uni020-conformal-potential.svg": "f052df2f523ffd9ac1b7b5fe3bb64bb0004bae4f",
+    "book/assets/uni020-one-several-variables.svg": "d9c9cdb1fd4adb05d264c391084b7b825035da5d",
+    "book/概念の地図.md": "3f484e42cf8e8145590470477e8900109f554715",
+    "book/記号と用語.md": "10a022964daa8112733836c8b19149a5e905caa6",
     "CONTRIBUTING.md": "d6981efc9cc9afc63d7ffcca2c51dbcdaebd5a26",
-    "COVERAGE.md": "7c1095ce8cb3c85861d69438bc19f8acb438ce3d",
+    "COVERAGE.md": "7a47b16ebea8ee5ccc789084fa30348015e72e86",
     "examples/uni006-bernoulli.ps1": "b1986868eeef6e2816998ce9f54f3b180c1677e6",
     "examples/uni007-ode-methods.ps1": "ca5b57024eeca9b5e883ef2d950b68b7a52a55b3",
     "examples/uni008-discrete-structures.ps1": "9aaaf4fbd18e1323248189ac404c50afe4961db7",
@@ -3920,10 +4122,11 @@
     "examples/uni017-differential-topology.ps1": "d6eadc3e8bf92d0ef85b0778a19329456aa6e125",
     "examples/uni018-geometric-structures.ps1": "f9e2d132322d3b72d5d2bc5d76f2e20228ed26f5",
     "examples/uni019-functional-operator-analysis.ps1": "8d5f502cd859adf6884959deba6e64b3d1f29b46",
+    "examples/uni020-complex-mapping-several-variables.ps1": "6652a1cd8e23fb0a5891da7b0335bedffb178a21",
     "LICENSE.md": "e07a7a6f8641be30614b72f3bbfb3d662e337e32",
-    "metadata/coverage.json": "7de8113f5726d9e1c32b769f941d7416a643dc77",
-    "metadata/dependencies.json": "1536e39e8e18fbe014a9c78b1fa5d01e0cb2ff92",
-    "metadata/notation.json": "4fc3593d634c71788e2e58907ff1783d67f537b1",
+    "metadata/coverage.json": "03d99112a2fd99702fed53407ce18f4686e9f883",
+    "metadata/dependencies.json": "387101967f61abd7ba924dfe4623f386d17314d4",
+    "metadata/notation.json": "d21931b4af3d3e84c7f615af61b954186225f316",
     "ops/DAILY_TASK.md": "a40a5e527def4d7b781c40c44a3c558dd8efa730",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
@@ -3958,15 +4161,16 @@
     "ops/runs/2026-07-19-UNI-017.md": "70fb546651e6a5b1e46b1d0c79cfef33ad00eb58",
     "ops/runs/2026-07-19-UNI-018.md": "5706419a19aa11fdbad9ab68e433afb8bcb5151b",
     "ops/runs/2026-07-25-UNI-019.md": "78ce4e076969396db0f71aee460f9d13b0f1fdb1",
+    "ops/runs/2026-08-13-UNI-020.md": "51de1b007b9c55b0a5032e9445655d297b369584",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
-    "README.md": "336278f840adcfb04e396def1582c7017552cc55",
-    "ROADMAP.md": "88fe79d88825feb0caccfcf5fc2150704103408b",
-    "scripts/validate.ps1": "225af356cc6fc137d16a07486d2332f68f1ff87d",
+    "README.md": "ae09de4e7edc29e0a9267f27fedc6f1835b16af6",
+    "ROADMAP.md": "21e6967238c1a8e354202da27d68fe4d30c7154b",
+    "scripts/validate.ps1": "d7f499cd59fc02dc19e6c48ee6af67cdf1998fd2",
     "scripts/validate_coverage.ps1": "5faa0fa05a959e505e0cb960fc402ae8bdb13999",
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
     "scripts/validate_notation.ps1": "cab6b70f6cd2d6607c6644e3f3ebcd6e3f98b617",
     "scripts/validate_rights.ps1": "36c727d6377ca6f84aa00fed33a94ff729f8f8b7",
-    "SOURCES.md": "d7cf7c1b0a73ba59bfa36807f69affbd9663576e"
+    "SOURCES.md": "523aa0b9a4727fb5b98f8ef77a6082f8bc87ea4e"
   },
   "unresolvedCandidates": []
 }

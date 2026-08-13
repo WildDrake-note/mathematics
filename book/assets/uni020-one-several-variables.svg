@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">一変数複素解析と多変数複素解析で変わる現象</title>
+  <desc id="desc">一変数では非零正則関数の零点が孤立するのに対し、多変数では零点集合が超曲面になり得ること、二重Cauchy積分、Hartogsの正則性と孤立点除去を対比する図。</desc>
+  <defs>
+    <marker id="arrow-several" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#315b7d"/>
+    </marker>
+    <style>
+      .background { fill: #f8f8fc; }
+      .one { fill: #e8f2fb; stroke: #246b91; stroke-width: 3; rx: 18; }
+      .bridge { fill: #ffffff; stroke: #315b7d; stroke-width: 3; rx: 18; }
+      .several { fill: #f1ecf8; stroke: #714393; stroke-width: 3; rx: 18; }
+      .green { fill: #edf8f1; stroke: #287a4b; stroke-width: 3; rx: 18; }
+      .warning { fill: #fff4df; stroke: #b36b00; stroke-width: 3; rx: 18; }
+      .heading { font: 700 30px system-ui, sans-serif; fill: #17324d; }
+      .label { font: 700 23px system-ui, sans-serif; fill: #17324d; }
+      .text { font: 19px system-ui, sans-serif; fill: #263746; }
+      .small { font: 16px system-ui, sans-serif; fill: #3b4f61; }
+      .arrow { stroke: #315b7d; stroke-width: 4; fill: none; marker-end: url(#arrow-several); }
+      .zero { fill: #b33a3a; }
+      .plane { fill: #d8c9ea; fill-opacity: 0.78; stroke: #714393; stroke-width: 3; }
+    </style>
+  </defs>
+  <rect class="background" width="1200" height="720"/>
+  <text class="heading" x="600" y="48" text-anchor="middle">変数が増えると「零点・特異点・正則性」の幾何が変わる</text>
+
+  <rect class="one" x="40" y="85" width="340" height="425"/>
+  <text class="label" x="210" y="125" text-anchor="middle">一変数 z∈ℂ</text>
+  <line x1="90" y1="210" x2="330" y2="210" stroke="#246b91" stroke-width="4"/>
+  <circle class="zero" cx="130" cy="210" r="8"/>
+  <circle class="zero" cx="230" cy="210" r="8"/>
+  <circle class="zero" cx="300" cy="210" r="8"/>
+  <text class="small" x="210" y="251" text-anchor="middle">f≢0 なら零点は孤立</text>
+  <text class="text" x="210" y="302" text-anchor="middle">集積点をもつ零点集合</text>
+  <text class="text" x="210" y="332" text-anchor="middle">⇒ f≡0（連結領域）</text>
+  <text class="text" x="210" y="383" text-anchor="middle">孤立特異点の周りで</text>
+  <text class="text" x="210" y="413" text-anchor="middle">Laurent展開</text>
+  <text class="small" x="210" y="464" text-anchor="middle">円板と円周積分が基本単位</text>
+
+  <rect class="bridge" x="420" y="85" width="360" height="425"/>
+  <text class="label" x="600" y="125" text-anchor="middle">積円板上のCauchy理論</text>
+  <ellipse cx="535" cy="216" rx="73" ry="39" fill="none" stroke="#246b91" stroke-width="4"/>
+  <ellipse cx="665" cy="216" rx="73" ry="39" fill="none" stroke="#714393" stroke-width="4"/>
+  <path class="arrow" d="M565 262 C575 305 625 305 635 262"/>
+  <text class="small" x="600" y="329" text-anchor="middle">二つの円周で順に積分</text>
+  <text class="text" x="600" y="373" text-anchor="middle">a<tspan baseline-shift="sub" font-size="13">pq</tspan>=(2πi)⁻² ∬</text>
+  <text class="text" x="600" y="404" text-anchor="middle">f(ζ,η)/(ζ<tspan baseline-shift="super" font-size="13">p+1</tspan>η<tspan baseline-shift="super" font-size="13">q+1</tspan>) dη dζ</text>
+  <text class="small" x="600" y="452" text-anchor="middle">係数は二重円周積分で回収できる</text>
+  <text class="small" x="600" y="480" text-anchor="middle">ただし一般領域は積円板とは限らない</text>
+
+  <rect class="several" x="820" y="85" width="340" height="425"/>
+  <text class="label" x="990" y="125" text-anchor="middle">多変数 (z₁,z₂)∈ℂ²</text>
+  <path class="plane" d="M875 255 L1000 170 L1105 225 L980 310 Z"/>
+  <circle class="zero" cx="905" cy="235" r="6"/>
+  <circle class="zero" cx="955" cy="222" r="6"/>
+  <circle class="zero" cx="1008" cy="208" r="6"/>
+  <circle class="zero" cx="1060" cy="196" r="6"/>
+  <text class="small" x="990" y="337" text-anchor="middle">f(z₁,z₂)=z₁ の零点は {z₁=0}</text>
+  <text class="text" x="990" y="383" text-anchor="middle">零点は超曲面になり得る</text>
+  <text class="text" x="990" y="420" text-anchor="middle">集積点だけでは恒等的零を</text>
+  <text class="text" x="990" y="450" text-anchor="middle">結論できない</text>
+  <text class="small" x="990" y="485" text-anchor="middle">非空開集合での一致なら一意性を得る</text>
+
+  <rect class="green" x="75" y="550" width="500" height="120"/>
+  <text class="label" x="325" y="589" text-anchor="middle">Hartogs現象</text>
+  <text class="text" x="325" y="625" text-anchor="middle">n≥2：B<tspan baseline-shift="super" font-size="13">n</tspan>∖{0} 上の正則関数は B<tspan baseline-shift="super" font-size="13">n</tspan> へ延長</text>
+  <text class="small" x="325" y="653" text-anchor="middle">各変数ごとの正則性から共同正則性も従う</text>
+
+  <rect class="warning" x="625" y="550" width="500" height="120"/>
+  <text class="label" x="875" y="589" text-anchor="middle">一変数の定理を成分ごとに写さない</text>
+  <text class="text" x="875" y="625" text-anchor="middle">正則領域・擬凸性・∂̄問題が現れる</text>
+  <text class="small" x="875" y="653" text-anchor="middle">領域、次元、連結性を主張ごとに確認する</text>
+</svg>
