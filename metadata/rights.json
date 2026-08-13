@@ -88,6 +88,7 @@
         "ops/runs/2026-08-13-UNI-020.md",
         "ops/runs/2026-08-13-META-003.md",
         "ops/runs/2026-08-14-RES-001.md",
+        "ops/runs/2026-08-14-UNI-021.md",
         "README.md",
         "ROADMAP.md",
         "SOURCES.md"
@@ -1231,6 +1232,49 @@
       "sourceIds": [],
       "provenanceJa": "第33章の独自説明に合わせ、芽・道に沿う解析接続・monodromy、円板の等角写像・Riemann写像・Poisson核・境界値問題、一変数と多変数の零点・Cauchy公式・Hartogs現象の相違を示す円板、領域、曲線、箱、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
       "nextActionJa": "解析接続、周回による値の変化、写像の領域条件、Poisson核、一変数・多変数の相違、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+    },
+    {
+      "id": "BASE-BOOK-APPROXIMATION-NUMERICS-UNI021",
+      "paths": [
+        "book/34-近似理論・数値計算.md"
+      ],
+      "materialTypes": ["book-text", "proofs", "examples", "problems", "answers", "tables", "algorithms", "diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [
+        "SRC-OVALL-2024-NM",
+        "SRC-TREFETHEN-2019-ATAP-EXT",
+        "SRC-NIST-DLMF",
+        "SRC-SAAD-2003-IMSL2",
+        "SRC-BRENNER-SCOTT-2008-MTFEM3",
+        "SRC-LEVEQUE-2002-FVMHP",
+        "SRC-VERFURTH-2013-APEET-FEM"
+      ],
+      "provenanceJa": "近似、補間、求積、誤差解析、数値線形代数、Krylov反復法、有限要素法、有限体積法、事後誤差評価について、出版社・著者・公的機関の公式資料から数学的事実、定義、定理・収束評価の仮定、正規化、版・訂正状態だけを独立照合した。誤差を条件・離散化・代数解法・丸めへ分ける説明順、本文、証明、固定例、反例、比較表、算法、図への導線、独自96問と全96解答を本書用に新規作成し、第三者資料の文章、証明表現、章構成、図、表、数式配置、例題、演習、解答、TeX、コードを複製・翻訳・書換えしていない。",
+      "nextActionJa": "ノルム・重み・正規化、滑らかさ、行列クラス、格子正則性、境界条件、推定量、問題、解答または参照版を変更するときに出典確認と独自性レビューを同期する。"
+    },
+    {
+      "id": "BASE-EXAMPLE-APPROXIMATION-NUMERICS-UNI021",
+      "paths": [
+        "examples/uni021-approximation-numerics.ps1"
+      ],
+      "materialTypes": ["examples", "algorithms", "verification-code"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "補間、求積、有限差分、条件数、直接法・反復法、有限要素法、有限体積法、収束次数と誤差予算を、固定入力と明示した期待値で検算する12件のPowerShellコードとして新規作成した。第三者コード、外部データ、乱数、ネットワーク、ファイル入力、外部パッケージを利用していない。",
+      "nextActionJa": "固定入力、期待値、許容誤差、有限モデルである旨、CHECKまたはSUMMARY条件を変更するときに本文、実行結果、OIDを同期する。"
+    },
+    {
+      "id": "BASE-BOOK-UNI021-ASSETS",
+      "paths": [
+        "book/assets/uni021-error-budget.svg",
+        "book/assets/uni021-interpolation-nodes.svg",
+        "book/assets/uni021-fem-fvm-adaptivity.svg"
+      ],
+      "materialTypes": ["svg-diagrams"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "第34章の独自説明に合わせ、数値計算の誤差予算、等間隔節点とChebyshev節点による補間、有限要素法・有限体積法・適応計算の関係を示す箱、座標、曲線、節点、要素、セル、矢印、数式、ラベル、title、descを新規作成した。外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+      "nextActionJa": "誤差源と停止判定、節点配置と補間誤差、FEM・FVM・適応ループ、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
     },
     {
       "id": "BASE-BOOK-FIELD-MAP",
@@ -2767,6 +2811,76 @@
       "copiedOrTranslatedExpressionFound": false,
       "findingJa": "NISTがサイト上の全資料を所有し、研究・教育目的の限定的な複製と内部配布だけを認める権利表示を確認し、権利留保資料として扱った。定義域、枝、正規化、パラメータ条件、特異点、漸近式の有効セクターを独立照合した。解説文、証明表現、数式配置、表、図、数値表、コード、TeXを複製・翻訳・書換えしていない。DLMFの表現は使用していない。",
       "reviewedAt": "2026-08-13"
+    },
+    {
+      "id": "RESTRICTED-OVALL-NUMERICAL-MATHEMATICS-UNI021-BOOK-34",
+      "filePath": "book/34-近似理論・数値計算.md",
+      "sourceIds": ["SRC-OVALL-2024-NM"],
+      "comparedLocationJa": "Ovall『Numerical Mathematics』Ch.1--4、6--12と、第34章の収束次数・有限精度、求根、補間・最小二乗・直交多項式・スプライン、求積、有限要素法・有限体積法、条件数、直接法、QR・SVD・固有値、CG・GMRES・MINRES・マルチレベル法",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "SIAMの権利留保された市販教科書と著者公式正誤情報から、数学的事実、定義、定理・収束評価の仮定、版、訂正箇所だけを独立照合した。文章、証明表現、章構成、数式配置、図、表、算法記述、例、演習、解答、TeX、コードを複製・翻訳・書換えしていない。資料の表現は使用していない。",
+      "reviewedAt": "2026-08-14"
+    },
+    {
+      "id": "RESTRICTED-TREFETHEN-ATAP-UNI021-BOOK-34",
+      "filePath": "book/34-近似理論・数値計算.md",
+      "sourceIds": ["SRC-TREFETHEN-2019-ATAP-EXT"],
+      "comparedLocationJa": "Trefethen『Approximation Theory and Approximation Practice, Extended Edition』Ch.2--10、13--19と、第34章のChebyshev点・多項式・級数、補間・射影・aliasing・重心補間、Weierstrass近似、滑らかさ・解析性、Gibbs現象、最良近似、Runge現象、Lebesgue定数、直交多項式、Clenshaw--Curtis・Gauss求積",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "SIAMの権利留保された市販教科書と著者公式正誤情報から、数学的事実、定義、ノルム・区間・重み・滑らかさの仮定、版、訂正箇所だけを独立照合した。文章、証明表現、章構成、数式配置、図、表、例、演習、解答、MATLABコード、TeXを複製・翻訳・書換えしていない。資料の表現は使用していない。",
+      "reviewedAt": "2026-08-14"
+    },
+    {
+      "id": "RESTRICTED-NIST-DLMF-UNI021-BOOK-34",
+      "filePath": "book/34-近似理論・数値計算.md",
+      "sourceIds": ["SRC-NIST-DLMF"],
+      "comparedLocationJa": "NIST DLMF v1.2.7 §§3.5、18.2、18.40と、第34章の数値求積、直交多項式の区間・重み・正規化・漸化式・零点、Clenshaw算法、Jacobi行列によるGauss節点と重み",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "NISTの権利表示を確認して権利留保資料として扱い、数学的事実、定義域、重み、正規化、添字、漸化式、零点と求積公式の条件だけを独立照合した。解説文、証明表現、数式配置、表、図、数値表、コード、TeXを複製・翻訳・書換えしていない。DLMFの表現は使用していない。",
+      "reviewedAt": "2026-08-14"
+    },
+    {
+      "id": "RESTRICTED-SAAD-ITERATIVE-METHODS-UNI021-BOOK-34",
+      "filePath": "book/34-近似理論・数値計算.md",
+      "sourceIds": ["SRC-SAAD-2003-IMSL2"],
+      "comparedLocationJa": "Saad『Iterative Methods for Sparse Linear Systems』第2版 Ch.3--6、9--10、13と、第34章の疎行列、定常反復、射影法、Arnoldi・GMRES・Lanczos・CG、前処理、マルチグリッド、行列クラス・残差ノルム・停止判定",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "SIAMの権利留保された市販教科書、著者公式電子版・正誤情報から、数学的事実、算法が必要とする対称性・正定値性、収束評価、前処理、停止条件、版、訂正箇所だけを独立照合した。文章、証明表現、算法記述、数式配置、図、表、例、演習、解答、コード、TeXを複製・翻訳・書換えしていない。資料の表現は使用していない。",
+      "reviewedAt": "2026-08-14"
+    },
+    {
+      "id": "RESTRICTED-BRENNER-SCOTT-FEM-UNI021-BOOK-34",
+      "filePath": "book/34-近似理論・数値計算.md",
+      "sourceIds": ["SRC-BRENNER-SCOTT-2008-MTFEM3"],
+      "comparedLocationJa": "Brenner--Scott『The Mathematical Theory of Finite Element Methods』第3版のBasic Concepts、Sobolev Spaces、変分形式、有限要素空間の構成、Sobolev空間での多項式近似、n次元変分問題、適応格子、variational crimes、混合法と、第34章の弱形式、適合有限要素法、Céa型評価、形状正則性、収束次数、適応計算",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Springerの権利留保された市販教科書から、数学的事実、連続性・強圧性・inf-sup条件、解の正則性、格子の形状正則性、近似誤差と追加誤差源だけを独立照合した。文章、証明表現、章構成、数式配置、図、表、例、演習、解答、TeXを複製・翻訳・書換えしていない。資料の表現は使用していない。",
+      "reviewedAt": "2026-08-14"
+    },
+    {
+      "id": "RESTRICTED-LEVEQUE-FVM-UNI021-BOOK-34",
+      "filePath": "book/34-近似理論・数値計算.md",
+      "sourceIds": ["SRC-LEVEQUE-2002-FVMHP"],
+      "comparedLocationJa": "LeVeque『Finite Volume Methods for Hyperbolic Problems』Ch.1、4、6、8--9、11--12、15以降と、第34章の保存則、セル平均、数値流束、CFL条件、Godunov法、高解像度法、TVD、収束・安定性、弱解・エントロピー条件",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Cambridge University Pressの権利留保された市販教科書と著者公式正誤情報から、数学的事実、保存形、数値流束、CFL・単調性・TVDの条件、弱解・エントロピー条件、版、訂正箇所だけを独立照合した。文章、証明表現、数式配置、図、表、算法記述、例、演習、解答、コード、TeXを複製・翻訳・書換えしていない。資料の表現は使用していない。",
+      "reviewedAt": "2026-08-14"
+    },
+    {
+      "id": "RESTRICTED-VERFURTH-APOSTERIORI-UNI021-BOOK-34",
+      "filePath": "book/34-近似理論・数値計算.md",
+      "sourceIds": ["SRC-VERFURTH-2013-APEET-FEM"],
+      "comparedLocationJa": "Verfürth『A Posteriori Error Estimation Techniques for Finite Element Methods』Ch.1--6と、第34章の残差型・階層型・回復型・平衡型・双対重み付き残差・hyper-circle、信頼性・効率性、data oscillation、適応算法の収束と実装、楕円型・非線形・放物型問題",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "Oxford University Pressの権利留保された専門書から、数学的事実、推定量の種類、信頼性・効率性の向きと仮定、局所・大域量、data oscillation、適応算法の条件だけを独立照合した。文章、証明表現、数式配置、図、表、例、演習、解答、TeXを複製・翻訳・書換えしていない。資料の表現は使用していない。",
+      "reviewedAt": "2026-08-14"
     }
   ],
   "problemSetReview": {
@@ -2812,11 +2926,12 @@
       "book/31-Riemann・シンプレクティック幾何と束.md",
       "book/32-関数解析・作用素論.md",
       "book/33-複素解析・写像論・多変数.md",
+      "book/34-近似理論・数値計算.md",
       "book/90-大学数学への地図.md",
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答、第21章の独自96問と全96解答、第22章の独自96問と全96解答、第23章の独自96問と全96解答、第24章の独自96問と全96解答、第25章の独自96問と全96解答、第26章の独自96問と全96解答、第27章の独自96問と全96解答、第28章の独自96問と全96解答、第29章の独自96問と全96解答、第30章の独自96問と全96解答、第31章の独自96問と全96解答、第32章の独自96問と全96解答、第33章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章の独自96問と全96解答、第15章の独自96問と全96解答、第16章の独自96問と全96解答、第17章の独自96問と全96解答、第18章の独自96問と全96解答、第19章の独自96問と全96解答、第20章の独自96問と全96解答、第21章の独自96問と全96解答、第22章の独自96問と全96解答、第23章の独自96問と全96解答、第24章の独自96問と全96解答、第25章の独自96問と全96解答、第26章の独自96問と全96解答、第27章の独自96問と全96解答、第28章の独自96問と全96解答、第29章の独自96問と全96解答、第30章の独自96問と全96解答、第31章の独自96問と全96解答、第32章の独自96問と全96解答、第33章の独自96問と全96解答、第34章の独自96問と全96解答は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -3646,6 +3761,33 @@
         "provenanceJa": "第33章の独自説明に合わせ、一変数の孤立零点と多変数の超曲面状の零点集合、二重Cauchy積分、個別正則性、Hartogs拡張を対比する座標、領域、零点集合、矢印、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
         "sourceIds": [],
         "nextActionJa": "一変数・多変数の零点の相違、Cauchy積分、個別正則性・Hartogs拡張の次元・連結性の仮定、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni021-error-budget.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第34章の独自説明に合わせ、入力摂動、問題の条件、離散化、代数反復、浮動小数点丸めから報告値へ至る誤差予算と、代数誤差を離散化誤差に見合う所で止める判定を示す箱、矢印、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "誤差源の分解、評価量、停止判定、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni021-interpolation-nodes.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第34章の独自説明に合わせ、区間上の等間隔節点と端点へ密集するChebyshev節点、Runge型関数に対する補間振動、節点配置・Lebesgue定数と誤差の関係を示す座標、曲線、節点、矢印、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "節点配置、補間対象、振動、Lebesgue定数、数式、曲線、ラベル、title、descまたは配色を変更するときに本文と同期する。"
+      },
+      {
+        "path": "book/assets/uni021-fem-fvm-adaptivity.svg",
+        "rightsClass": "original",
+        "currentPublicationAllowed": true,
+        "metadataChecked": true,
+        "provenanceJa": "第34章の独自説明に合わせ、有限要素法のhat基底と局所行列、有限体積法で共有面流束が相殺する保存性、SOLVE--ESTIMATE--MARK--REFINEの適応ループを示す要素、セル、箱、矢印、数式、ラベル、title、descを新規作成した。XML、title、desc、ARIA参照、ID、外部参照、スクリプト要素、埋込メタデータを確認し、外部図版、座標、配置、配色、フォント、素材、第三者メタデータを利用・トレースしていない。",
+        "sourceIds": [],
+        "nextActionJa": "局所組立、数値流束、保存性、適応ループ、数式、矢印、ラベル、title、descまたは配色を変更するときに本文と同期する。"
       }
     ],
     "embeddedDiagrams": [
@@ -4108,6 +4250,35 @@
     {"path":"SOURCES.md","url":"https://mathscinet.ams.org/mathscinet/article?mr=5020798","purposeJa":"GGMT論文のMathSciNet個別書誌レコード","sourceIds":["SRC-MATHSCINET-MR5020798"]},
     {"path":"SOURCES.md","url":"https://www.repository.cam.ac.uk/items/1c0f9e5d-c53e-4e9e-a602-4e6936263b69","purposeJa":"GGMT論文のCambridge機関リポジトリ公式レコード","sourceIds":["SRC-CAMBRIDGE-2026-MARTON-REPOSITORY"]},
     {"path":"SOURCES.md","url":"https://doi.org/10.17863/CAM.132110","purposeJa":"GGMT論文のCambridge機関リポジトリDOI","sourceIds":["SRC-CAMBRIDGE-2026-MARTON-REPOSITORY"]},
+    {"path":"ops/runs/2026-08-14-UNI-021.md","url":"https://github.com/kamoyouhei/mathematics/pull/23","purposeJa":"UNI-021積み重ね型ドラフトプルリクエストの基点","sourceIds":[]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1137/1.9781611978070","purposeJa":"Ovall『Numerical Mathematics』DOI","sourceIds":["SRC-OVALL-2024-NM"]},
+    {"path":"SOURCES.md","url":"https://epubs.siam.org/doi/book/10.1137/1.9781611978070","purposeJa":"Ovall『Numerical Mathematics』出版社公式ページ","sourceIds":["SRC-OVALL-2024-NM"]},
+    {"path":"SOURCES.md","url":"https://epubs.siam.org/doi/pdf/10.1137/1.9781611978070.fm?download=true","purposeJa":"Ovall『Numerical Mathematics』出版社公式前付","sourceIds":["SRC-OVALL-2024-NM"]},
+    {"path":"SOURCES.md","url":"https://sites.google.com/pdx.edu/jeffovall/book","purposeJa":"Ovall『Numerical Mathematics』著者公式補足・正誤情報","sourceIds":["SRC-OVALL-2024-NM"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1137/1.9781611975949","purposeJa":"Trefethen『Approximation Theory and Approximation Practice, Extended Edition』DOI","sourceIds":["SRC-TREFETHEN-2019-ATAP-EXT"]},
+    {"path":"SOURCES.md","url":"https://epubs.siam.org/doi/book/10.1137/1.9781611975949","purposeJa":"Trefethen『Approximation Theory and Approximation Practice, Extended Edition』出版社公式ページ","sourceIds":["SRC-TREFETHEN-2019-ATAP-EXT"]},
+    {"path":"SOURCES.md","url":"https://epubs.siam.org/doi/pdf/10.1137/1.9781611975949.fm?download=true","purposeJa":"Trefethen『Approximation Theory and Approximation Practice, Extended Edition』出版社公式前付","sourceIds":["SRC-TREFETHEN-2019-ATAP-EXT"]},
+    {"path":"SOURCES.md","url":"https://people.maths.ox.ac.uk/trefethen/ATAP/","purposeJa":"Trefethen『Approximation Theory and Approximation Practice』著者公式ページ・正誤情報","sourceIds":["SRC-TREFETHEN-2019-ATAP-EXT"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1137/1.9780898718003","purposeJa":"Saad『Iterative Methods for Sparse Linear Systems』第2版DOI","sourceIds":["SRC-SAAD-2003-IMSL2"]},
+    {"path":"SOURCES.md","url":"https://epubs.siam.org/doi/book/10.1137/1.9780898718003","purposeJa":"Saad『Iterative Methods for Sparse Linear Systems』第2版出版社公式ページ","sourceIds":["SRC-SAAD-2003-IMSL2"]},
+    {"path":"SOURCES.md","url":"https://www-users.cse.umn.edu/~saad/books.html","purposeJa":"Saadの著者公式書籍ページ","sourceIds":["SRC-SAAD-2003-IMSL2"]},
+    {"path":"SOURCES.md","url":"https://www-users.cse.umn.edu/~saad/IterMethBook_2ndEd.pdf","purposeJa":"Saad『Iterative Methods for Sparse Linear Systems』第2版著者公式電子版","sourceIds":["SRC-SAAD-2003-IMSL2"]},
+    {"path":"SOURCES.md","url":"https://www-users.cse.umn.edu/~saad/errata_1.pdf","purposeJa":"Saad『Iterative Methods for Sparse Linear Systems』第2版第1刷向け正誤情報","sourceIds":["SRC-SAAD-2003-IMSL2"]},
+    {"path":"SOURCES.md","url":"https://www-users.cse.umn.edu/~saad/errata_2.pdf","purposeJa":"Saad『Iterative Methods for Sparse Linear Systems』第2版第2刷向け正誤情報","sourceIds":["SRC-SAAD-2003-IMSL2"]},
+    {"path":"SOURCES.md","url":"https://www-users.cse.umn.edu/~saad/errata_Nicholas.pdf","purposeJa":"Saad『Iterative Methods for Sparse Linear Systems』第2版追加正誤情報","sourceIds":["SRC-SAAD-2003-IMSL2"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-0-387-75934-0","purposeJa":"Brenner--Scott『The Mathematical Theory of Finite Element Methods』第3版DOI","sourceIds":["SRC-BRENNER-SCOTT-2008-MTFEM3"]},
+    {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-0-387-75934-0","purposeJa":"Brenner--Scott『The Mathematical Theory of Finite Element Methods』第3版出版社公式ページ","sourceIds":["SRC-BRENNER-SCOTT-2008-MTFEM3"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1017/CBO9780511791253","purposeJa":"LeVeque『Finite Volume Methods for Hyperbolic Problems』DOI","sourceIds":["SRC-LEVEQUE-2002-FVMHP"]},
+    {"path":"SOURCES.md","url":"https://www.cambridge.org/core/books/finite-volume-methods-for-hyperbolic-problems/97D5D1ACB1926DA1D4D52EAD6909E2B9","purposeJa":"LeVeque『Finite Volume Methods for Hyperbolic Problems』出版社公式ページ","sourceIds":["SRC-LEVEQUE-2002-FVMHP"]},
+    {"path":"SOURCES.md","url":"https://assets.cambridge.org/97805218/10876/frontmatter/9780521810876_frontmatter.pdf","purposeJa":"LeVeque『Finite Volume Methods for Hyperbolic Problems』出版社公式前付","sourceIds":["SRC-LEVEQUE-2002-FVMHP"]},
+    {"path":"SOURCES.md","url":"https://depts.washington.edu/clawpack/book2/book.html","purposeJa":"LeVeque『Finite Volume Methods for Hyperbolic Problems』著者公式ページ","sourceIds":["SRC-LEVEQUE-2002-FVMHP"]},
+    {"path":"SOURCES.md","url":"https://depts.washington.edu/clawpack/clawpack-4.3/book2/errata.html","purposeJa":"LeVeque『Finite Volume Methods for Hyperbolic Problems』著者公式正誤情報","sourceIds":["SRC-LEVEQUE-2002-FVMHP"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.1093/acprof:oso/9780199679423.001.0001","purposeJa":"Verfürth『A Posteriori Error Estimation Techniques for Finite Element Methods』DOI","sourceIds":["SRC-VERFURTH-2013-APEET-FEM"]},
+    {"path":"SOURCES.md","url":"https://academic.oup.com/book/1859","purposeJa":"Verfürth『A Posteriori Error Estimation Techniques for Finite Element Methods』出版社公式ページ","sourceIds":["SRC-VERFURTH-2013-APEET-FEM"]},
+    {"path":"SOURCES.md","url":"https://academic.oup.com/book/1859/chapter/141587600","purposeJa":"Verfürth『A Posteriori Error Estimation Techniques for Finite Element Methods』出版社公式権利・版表示","sourceIds":["SRC-VERFURTH-2013-APEET-FEM"]},
+    {"path":"SOURCES.md","url":"https://dlmf.nist.gov/3.5","purposeJa":"NIST DLMF v1.2.7の数値求積公式ページ","sourceIds":["SRC-NIST-DLMF"]},
+    {"path":"SOURCES.md","url":"https://dlmf.nist.gov/18.2","purposeJa":"NIST DLMF v1.2.7の一般直交多項式公式ページ","sourceIds":["SRC-NIST-DLMF"]},
+    {"path":"SOURCES.md","url":"https://dlmf.nist.gov/18.40","purposeJa":"NIST DLMF v1.2.7の直交多項式計算法公式ページ","sourceIds":["SRC-NIST-DLMF"]},
     {"path":"scripts/validate_rights.ps1","url":"https://\\S+$","purposeJa":"https参照だけを認める検証正規表現のテキスト","sourceIds":[]}
   ],
   "contentVerificationExceptions": {
@@ -4119,7 +4290,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "f3500ff783ead5d674c4448aa1305df1870143b5",
-    "BACKLOG.md": "b5bce9d034c25529239c286d559c1e677916eff0",
+    "BACKLOG.md": "69404f39b68fd9a668535dc8a5f52ba188a9b015",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -4139,15 +4310,15 @@
     "book/10C-三角・指数・対数関数.md": "2bfdebb8b1b28d84db1f75b366cca74ea3470dd2",
     "book/10D-ベクトル・行列・離散構造.md": "719e1c8d78ec007d96720ba26de984f12a61efcd",
     "book/11-確率とデータ.md": "1fd6792bea826dbb9361849b3e4ab5d0a4eb0c03",
-    "book/12-極限と微積分.md": "577dea4ce6278a35efc33a12d7a3b4923f949322",
+    "book/12-極限と微積分.md": "81edbb5db46c09ff1e3bc3c42697f8f04e8552af",
     "book/13-構造と空間.md": "6596cacd87d1e6c5ff011a636dbc3f6726c7b8d9",
-    "book/14-実数と一変数解析.md": "2694a6ee06bd865afb5e2d80e77a76a0187b4b3b",
-    "book/15-線形写像と線形代数.md": "23d1376ec1f76d4900951f8bb755aff593c2360d",
+    "book/14-実数と一変数解析.md": "b4812278cd881c36b4c0cdbf04afc66f49583133",
+    "book/15-線形写像と線形代数.md": "29baa54ce00c22c65e1c18debb4c1657222814f0",
     "book/16-群・環・体・加群.md": "b7fef67a21a139a68dc3b3337d3a9d69c45c7cda",
     "book/17-距離・位相・多様体.md": "d9322c7fd1cd3d599bd2dc0337413e85899d3322",
-    "book/18-多変数・複素・関数解析.md": "338f5886365281c81cb58305c89dfd97ed791b76",
+    "book/18-多変数・複素・関数解析.md": "8bb8e33ba0063abf86e384568a88645ae7413fc4",
     "book/19-測度・確率・統計推測.md": "dabbc802172f33f0e0310372327ba838e169c175",
-    "book/20-微分方程式・力学系・数値解析.md": "cae0d4816924fef7f6fb436507fdb2c2db6f2d0c",
+    "book/20-微分方程式・力学系・数値解析.md": "d88e014c7210fd1ce8832c4e17808a8e6d5d94ef",
     "book/21-整数論・組合せ論・グラフ理論.md": "f8c5d42db98c8071207fa70cfc70adcedd38df9a",
     "book/22-微分幾何・代数的位相・代数幾何.md": "4701d2389ce2b282b4168d359779ac6952191e28",
     "book/23-論理・集合論・圏論・計算理論.md": "dc165b22abdeecb3a578ec6f9409f16994a0d03f",
@@ -4159,12 +4330,13 @@
     "book/29-代数的位相・被覆・ホモロジー.md": "54c0578e15dc1f0468987e6d62d8d4179c0e95d9",
     "book/30-滑らかな多様体・微分位相.md": "b516e2c26b17ccd79ca560a73d16af0200176257",
     "book/31-Riemann・シンプレクティック幾何と束.md": "d02c3fad038d3d3c36f48d53babf7f3c2433fc44",
-    "book/32-関数解析・作用素論.md": "058f79fc35a3a2adafc703307a20f6f590e0024a",
-    "book/33-複素解析・写像論・多変数.md": "262960899b009bd51e0a7618cdd2221bccd8fef4",
+    "book/32-関数解析・作用素論.md": "fd9d629f96b18eab0e50605b13e692f85fb53931",
+    "book/33-複素解析・写像論・多変数.md": "cdd6b198d2e825b06d97020e7853fdea7bdb2eb1",
+    "book/34-近似理論・数値計算.md": "3f1639f54b707137baacab6b4eec6151f1476897",
     "book/90-大学数学への地図.md": "18ac4bdd4cf3990b09eaaf5ac7be125a75c482b6",
-    "book/91-現代数学の分野地図.md": "e3954d79fa7f7c96a8043723eaf0dbe5cee90555",
+    "book/91-現代数学の分野地図.md": "d6ec15269273bf6fab4db31b2b0647597b74db25",
     "book/92-研究最前線の読み方.md": "2d308443bd5749a61e384b5d1131cebbe5e2c26c",
-    "book/SUMMARY.md": "073fecbf3846f8511bb235abe80f0bfe9636e224",
+    "book/SUMMARY.md": "11cccf30c30c4ad16167b8a568ccd7e929348150",
     "book/assets/elem11-inverse-proportion.svg": "2bb433c02638b87e2aebbd601804a194e7daf9a4",
     "book/assets/elem11-temperature-line.svg": "5bd80e502a6a44333b6b8f730f1dca10b2b04385",
     "book/assets/sec002-function-families.svg": "74b4f44a770392839eed2046714831035a2b3275",
@@ -4238,10 +4410,13 @@
     "book/assets/uni020-analytic-continuation.svg": "50b2f3f103718ab07aba3e835874f18208ffbd5f",
     "book/assets/uni020-conformal-potential.svg": "f052df2f523ffd9ac1b7b5fe3bb64bb0004bae4f",
     "book/assets/uni020-one-several-variables.svg": "d9c9cdb1fd4adb05d264c391084b7b825035da5d",
-    "book/概念の地図.md": "3f484e42cf8e8145590470477e8900109f554715",
-    "book/記号と用語.md": "10a022964daa8112733836c8b19149a5e905caa6",
+    "book/assets/uni021-error-budget.svg": "ced05b3020ed007ba40cf02af4c05c88776b4c0a",
+    "book/assets/uni021-fem-fvm-adaptivity.svg": "4f311e9a929fb7c7b6b3579adec378f6f4f45583",
+    "book/assets/uni021-interpolation-nodes.svg": "8cd495189ae828972455017c72fb39e85953a3ca",
+    "book/概念の地図.md": "d2d77f0eb2ddc7b2031c91f5b32f005b11d4ead6",
+    "book/記号と用語.md": "d70994a49fe2a8ae54b143db8889bc66676f4f29",
     "CONTRIBUTING.md": "7704de70ebfe781c04870817feddeaf9a0b63ad4",
-    "COVERAGE.md": "6b3bad61894e309055505fdc60b9c13f3daab865",
+    "COVERAGE.md": "4a6c0bfd3b638746e5959e5636f54282c50ea064",
     "examples/uni006-bernoulli.ps1": "b1986868eeef6e2816998ce9f54f3b180c1677e6",
     "examples/uni007-ode-methods.ps1": "ca5b57024eeca9b5e883ef2d950b68b7a52a55b3",
     "examples/uni008-discrete-structures.ps1": "9aaaf4fbd18e1323248189ac404c50afe4961db7",
@@ -4257,14 +4432,16 @@
     "examples/uni018-geometric-structures.ps1": "f9e2d132322d3b72d5d2bc5d76f2e20228ed26f5",
     "examples/uni019-functional-operator-analysis.ps1": "8d5f502cd859adf6884959deba6e64b3d1f29b46",
     "examples/uni020-complex-mapping-several-variables.ps1": "6652a1cd8e23fb0a5891da7b0335bedffb178a21",
+    "examples/uni021-approximation-numerics.ps1": "610e07f03ea5f81c260e07a4ab846d29dc7f4fe6",
     "LICENSE.md": "e07a7a6f8641be30614b72f3bbfb3d662e337e32",
-    "metadata/coverage.json": "a9ee443c56b9d2280b92a3227fb4441bcd1b7519",
+    "metadata/coverage.json": "006c9dcf858e5d70e77f5e86b34ecfae67745ef3",
     "metadata/research-cards.json": "a029de21b80868cc609739a262d1e56681aefd10",
-    "metadata/dependencies.json": "387101967f61abd7ba924dfe4623f386d17314d4",
-    "metadata/notation.json": "d21931b4af3d3e84c7f615af61b954186225f316",
-    "metadata/task-selection.json": "7dc7af2e801cae8ed0bba2571e2d1474144d2bdb",
+    "metadata/dependencies.json": "9cdad67c57eb84cd3f2dac307dadaa4a2e6e6e70",
+    "metadata/notation.json": "30067c00cd415fa52e88eae7e332482a5f2f77fa",
+    "metadata/task-selection.json": "18b7132c0e7467317dfa15fcb693c312d9f272e1",
     "ops/DAILY_TASK.md": "e741e6656a26a8d37d726d002df86498fd4685b8",
     "ops/runs/2026-08-14-RES-001.md": "985b948261ff00144464374bffddd77376f566e2",
+    "ops/runs/2026-08-14-UNI-021.md": "aa46764d16fa6c16da72db0dd31c55ade41a671b",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
     "ops/runs/2026-07-14-SEC-001.md": "2c990cd4f36cb6d3c1f468941d752b930cafdf65",
@@ -4301,9 +4478,9 @@
     "ops/runs/2026-08-13-UNI-020.md": "baaed772d8d4a0630526b5096b8bf7a44d85918b",
     "ops/runs/2026-08-13-META-003.md": "f67f2a10d3074b5d58f5fe5ddfe71d4922932de2",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
-    "README.md": "da661f585a24b04e487fe0a56cfb67e426155145",
+    "README.md": "03490fbbdfb1486c9e0ccf1dbfe1912b70ab91f8",
     "RESEARCH_CARDS.md": "0be7bad2681f4854f956b0727bb6d86eda3ac14f",
-    "ROADMAP.md": "a607f2bbdec32a9553de7f11dfbbda237ab0b7d3",
+    "ROADMAP.md": "c4815d51b079177a49047b25828b6605cf95ae7c",
     "scripts/validate.ps1": "7df717ed3f55b85b35747b69dd664f6164b21868",
     "scripts/validate_coverage.ps1": "a310e1cdea8ea7333f6fe76afc712f1b1a7cc8db",
     "scripts/validate_research_cards.ps1": "261b0300663091762da523f4fdfab6a795bb521c",
@@ -4311,8 +4488,8 @@
     "scripts/validate_notation.ps1": "cab6b70f6cd2d6607c6644e3f3ebcd6e3f98b617",
     "scripts/validate_rights.ps1": "36c727d6377ca6f84aa00fed33a94ff729f8f8b7",
     "scripts/validate_task_selection.ps1": "274f7c63503486d946f68de26e487b6953f33663",
-    "SOURCES.md": "56b0717c5214c1854d29535db0aa465d020a27c5",
-    "TASK_SELECTION.md": "52852b05b2a9d1721d90b0306a68aca27ba1b4f4"
+    "SOURCES.md": "de54c2e56b03a065294f49ca5e16cb1110e6c262",
+    "TASK_SELECTION.md": "b05651e3c88139675983971a65826ed581de0a2e"
   },
   "unresolvedCandidates": []
 }

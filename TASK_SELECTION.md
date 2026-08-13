@@ -10,14 +10,14 @@
 | 項目 | 値 |
 |---|---|
 | タスク総数 | 82 |
-| 候補数 | 31 |
+| 候補数 | 30 |
 | 研究更新対象数 | 1 |
-| 通常枠カウンター | 0 / 3 |
+| 通常枠カウンター | 1 / 3 |
 | 研究負債 | false |
-| 選択 | UNI-021 |
+| 選択 | UNI-022 |
 | レーン | ordinary |
-| 理由 | ordinary-after-research |
-| 原因コード | ordinary-after-research |
+| 理由 | ordinary-slot |
+| 原因コード | ordinary-slot |
 | 期限到来カード | — |
 | 研究対象0件の棚卸し期限 | false |
 
@@ -34,37 +34,36 @@
 
 | 順位 | ID | レーン | P | R | 状態 |
 |---:|---|---|---:|---:|---|
-| 1 | UNI-021 | ordinary | 2 | 399 | ready |
-| 2 | UNI-022 | ordinary | 2 | 399 | ready |
-| 3 | UNI-023 | ordinary | 2 | 399 | ready |
-| 4 | APP-001 | ordinary | 2 | 400 | ready |
-| 5 | UNI-024 | ordinary | 2 | 400 | ready |
-| 6 | UNI-026 | ordinary | 2 | 420 | ready |
-| 7 | UNI-027 | ordinary | 2 | 421 | ready |
-| 8 | UNI-028 | ordinary | 2 | 422 | ready |
-| 9 | UNI-029 | ordinary | 2 | 423 | ready |
-| 10 | UNI-030 | ordinary | 2 | 424 | ready |
-| 11 | UNI-031 | ordinary | 2 | 425 | ready |
-| 12 | UNI-032 | ordinary | 2 | 426 | ready |
-| 13 | UNI-033 | ordinary | 2 | 427 | ready |
-| 14 | UNI-034 | ordinary | 2 | 428 | ready |
-| 15 | UNI-035 | ordinary | 2 | 429 | ready |
-| 16 | UNI-039 | ordinary | 2 | 433 | ready |
-| 17 | UNI-040 | ordinary | 2 | 434 | ready |
-| 18 | UNI-041 | ordinary | 2 | 435 | ready |
-| 19 | UNI-042 | ordinary | 2 | 436 | ready |
-| 20 | UNI-043 | ordinary | 2 | 437 | ready |
-| 21 | UNI-044 | ordinary | 2 | 438 | ready |
-| 22 | UNI-045 | ordinary | 2 | 439 | ready |
-| 23 | UNI-048 | ordinary | 2 | 441 | ready |
-| 24 | UNI-049 | ordinary | 2 | 442 | ready |
-| 25 | UNI-047 | ordinary | 2 | 443 | ready |
-| 26 | RES-010 | research | 3 | 510 | ready |
-| 27 | RES-030 | research | 3 | 530 | ready |
-| 28 | RES-040 | research | 3 | 540 | ready |
-| 29 | RES-050 | research | 3 | 550 | ready |
-| 30 | HIST-001 | ordinary | 3 | 570 | ready |
-| 31 | QA-010 | ordinary | 3 | 580 | ready |
+| 1 | UNI-022 | ordinary | 2 | 399 | ready |
+| 2 | UNI-023 | ordinary | 2 | 399 | ready |
+| 3 | APP-001 | ordinary | 2 | 400 | ready |
+| 4 | UNI-024 | ordinary | 2 | 400 | ready |
+| 5 | UNI-026 | ordinary | 2 | 420 | ready |
+| 6 | UNI-027 | ordinary | 2 | 421 | ready |
+| 7 | UNI-028 | ordinary | 2 | 422 | ready |
+| 8 | UNI-029 | ordinary | 2 | 423 | ready |
+| 9 | UNI-030 | ordinary | 2 | 424 | ready |
+| 10 | UNI-031 | ordinary | 2 | 425 | ready |
+| 11 | UNI-032 | ordinary | 2 | 426 | ready |
+| 12 | UNI-033 | ordinary | 2 | 427 | ready |
+| 13 | UNI-034 | ordinary | 2 | 428 | ready |
+| 14 | UNI-035 | ordinary | 2 | 429 | ready |
+| 15 | UNI-039 | ordinary | 2 | 433 | ready |
+| 16 | UNI-040 | ordinary | 2 | 434 | ready |
+| 17 | UNI-041 | ordinary | 2 | 435 | ready |
+| 18 | UNI-042 | ordinary | 2 | 436 | ready |
+| 19 | UNI-043 | ordinary | 2 | 437 | ready |
+| 20 | UNI-044 | ordinary | 2 | 438 | ready |
+| 21 | UNI-045 | ordinary | 2 | 439 | ready |
+| 22 | UNI-048 | ordinary | 2 | 441 | ready |
+| 23 | UNI-049 | ordinary | 2 | 442 | ready |
+| 24 | UNI-047 | ordinary | 2 | 443 | ready |
+| 25 | RES-010 | research | 3 | 510 | ready |
+| 26 | RES-030 | research | 3 | 530 | ready |
+| 27 | RES-040 | research | 3 | 540 | ready |
+| 28 | RES-050 | research | 3 | 550 | ready |
+| 29 | HIST-001 | ordinary | 3 | 570 | ready |
+| 30 | QA-010 | ordinary | 3 | 580 | ready |
 
 ## 履歴
 
@@ -72,6 +71,7 @@
 |---:|---|---|---|---|---|---|
 | 1 | 2026-08-13 | META-003 | [ops/runs/2026-08-13-META-003.md](ops/runs/2026-08-13-META-003.md) | ordinary | completed | 2026-08-14 |
 | 2 | 2026-08-14 | RES-001 | [ops/runs/2026-08-14-RES-001.md](ops/runs/2026-08-14-RES-001.md) | research | completed | 2026-08-14 |
+| 3 | 2026-08-14 | UNI-021 | [ops/runs/2026-08-14-UNI-021.md](ops/runs/2026-08-14-UNI-021.md) | ordinary | completed | 2026-08-14 |
 
 組込みfixture: 31件、すべて実データと同じ選択関数で検証。
 <!-- END GENERATED TASK SELECTION -->

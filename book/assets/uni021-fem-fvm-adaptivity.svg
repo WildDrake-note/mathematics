@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title-discretization desc-discretization">
+  <title id="title-discretization">有限要素法・有限体積法と適応計算</title>
+  <desc id="desc-discretization">左上は有限要素法で節点に付随するhat基底から局所行列を組み立てる流れ、右上は有限体積法で共有面の同じ流束が隣接セルへ逆符号で入り総量が保存される仕組みを示す。下段は離散問題を解き、事後誤差を評価し、大きな要素を選び、細分化して再び解く適応ループを示す。</desc>
+  <defs>
+    <marker id="arrow-adaptive" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#315b7d"/>
+    </marker>
+    <style>
+      .background { fill: #f8fafc; }
+      .heading { font: 700 31px system-ui, sans-serif; fill: #17324d; }
+      .subheading { font: 700 23px system-ui, sans-serif; fill: #17324d; }
+      .text { font: 18px system-ui, sans-serif; fill: #263746; }
+      .small { font: 16px system-ui, sans-serif; fill: #3a5061; }
+      .fem-panel { fill: #edf8f1; stroke: #287a4b; stroke-width: 3; }
+      .fvm-panel { fill: #e8f2fb; stroke: #246b91; stroke-width: 3; }
+      .loop-panel { fill: #ffffff; stroke: #526b7c; stroke-width: 3; }
+      .node { fill: #287a4b; stroke: #164b2c; stroke-width: 2; }
+      .basis { fill: none; stroke: #287a4b; stroke-width: 4; }
+      .mesh { stroke: #355c47; stroke-width: 3; }
+      .cell-a { fill: #d8ebf8; stroke: #246b91; stroke-width: 3; }
+      .cell-b { fill: #eef5fa; stroke: #246b91; stroke-width: 3; }
+      .flux { stroke: #a23e52; stroke-width: 4; fill: none; marker-end: url(#arrow-adaptive); }
+      .arrow { stroke: #315b7d; stroke-width: 4; fill: none; marker-end: url(#arrow-adaptive); }
+      .solve { fill: #e8f2fb; stroke: #246b91; stroke-width: 3; }
+      .estimate { fill: #fff4df; stroke: #a85f00; stroke-width: 3; }
+      .mark { fill: #fbecef; stroke: #a23e52; stroke-width: 3; }
+      .refine { fill: #edf8f1; stroke: #287a4b; stroke-width: 3; }
+      .warning { fill: #fff4df; stroke: #a85f00; stroke-width: 2.5; }
+    </style>
+  </defs>
+  <rect class="background" width="1200" height="720"/>
+  <text class="heading" x="600" y="48" text-anchor="middle">局所構造を組み立て、誤差を見てmeshを更新する</text>
+
+  <rect class="fem-panel" x="35" y="80" width="545" height="290" rx="18"/>
+  <text class="subheading" x="307" y="120" text-anchor="middle">有限要素法：弱形式と基底</text>
+  <line class="mesh" x1="85" y1="255" x2="520" y2="255"/>
+  <circle class="node" cx="85" cy="255" r="7"/>
+  <circle class="node" cx="194" cy="255" r="7"/>
+  <circle class="node" cx="303" cy="255" r="7"/>
+  <circle class="node" cx="412" cy="255" r="7"/>
+  <circle class="node" cx="520" cy="255" r="7"/>
+  <path class="basis" d="M194 255 L303 155 L412 255"/>
+  <text class="small" x="303" y="147" text-anchor="middle">φᵢ</text>
+  <text class="small" x="85" y="281" text-anchor="middle">x₀</text>
+  <text class="small" x="194" y="281" text-anchor="middle">xᵢ₋₁</text>
+  <text class="small" x="303" y="281" text-anchor="middle">xᵢ</text>
+  <text class="small" x="412" y="281" text-anchor="middle">xᵢ₊₁</text>
+  <text class="small" x="520" y="281" text-anchor="middle">xₙ</text>
+  <text class="text" x="307" y="318" text-anchor="middle">局所積分 → 疎な剛性行列 K</text>
+  <text class="small" x="307" y="345" text-anchor="middle">境界条件・coercivity・mesh正則性を確認</text>
+
+  <rect class="fvm-panel" x="620" y="80" width="545" height="290" rx="18"/>
+  <text class="subheading" x="892" y="120" text-anchor="middle">有限体積法：共有面の流束</text>
+  <rect class="cell-a" x="680" y="170" width="190" height="112"/>
+  <rect class="cell-b" x="870" y="170" width="190" height="112"/>
+  <text class="text" x="775" y="218" text-anchor="middle">セル Cᵢ</text>
+  <text class="small" x="775" y="250" text-anchor="middle">−Fᵢ₊₁⁄₂</text>
+  <text class="text" x="965" y="218" text-anchor="middle">セル Cᵢ₊₁</text>
+  <text class="small" x="965" y="250" text-anchor="middle">+Fᵢ₊₁⁄₂</text>
+  <line x1="870" y1="155" x2="870" y2="299" stroke="#a23e52" stroke-width="5" stroke-dasharray="8 6"/>
+  <path class="flux" d="M815 145 L925 145"/>
+  <text class="small" x="870" y="137" text-anchor="middle">同じ数値流束 Fᵢ₊₁⁄₂</text>
+  <text class="text" x="892" y="320" text-anchor="middle">隣接セルで逆符号 → 内部流束が相殺</text>
+  <text class="small" x="892" y="347" text-anchor="middle">保存性だけでは安定性・精度は保証されない</text>
+
+  <rect class="loop-panel" x="35" y="400" width="1130" height="275" rx="18"/>
+  <text class="subheading" x="600" y="438" text-anchor="middle">事後誤差に基づく適応ループ</text>
+
+  <rect class="solve" x="90" y="485" width="205" height="105" rx="18"/>
+  <text class="subheading" x="192" y="526" text-anchor="middle">SOLVE</text>
+  <text class="small" x="192" y="558" text-anchor="middle">離散問題を解く</text>
+  <path class="arrow" d="M297 537 L365 537"/>
+
+  <rect class="estimate" x="370" y="485" width="205" height="105" rx="18"/>
+  <text class="subheading" x="472" y="526" text-anchor="middle">ESTIMATE</text>
+  <text class="small" x="472" y="558" text-anchor="middle">ηT・jump・残差</text>
+  <path class="arrow" d="M577 537 L645 537"/>
+
+  <rect class="mark" x="650" y="485" width="185" height="105" rx="18"/>
+  <text class="subheading" x="742" y="526" text-anchor="middle">MARK</text>
+  <text class="small" x="742" y="558" text-anchor="middle">大きい要素を選ぶ</text>
+  <path class="arrow" d="M837 537 L905 537"/>
+
+  <rect class="refine" x="910" y="485" width="205" height="105" rx="18"/>
+  <text class="subheading" x="1012" y="526" text-anchor="middle">REFINE</text>
+  <text class="small" x="1012" y="558" text-anchor="middle">適合性を保って細分</text>
+  <path class="arrow" d="M1012 592 C1012 646 192 646 192 594"/>
+
+  <rect class="warning" x="370" y="610" width="465" height="45" rx="12"/>
+  <text class="small" x="602" y="638" text-anchor="middle">ηは真の誤差そのものではない：reliability・efficiency・data oscillationを分ける</text>
+</svg>

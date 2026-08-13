@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title-error-budget desc-error-budget">
+  <title id="title-error-budget">数値計算の誤差予算と停止判定</title>
+  <desc id="desc-error-budget">左から入力データの摂動、問題の条件による増幅、離散化、代数方程式の反復解法、浮動小数点丸めを通って報告値へ至る流れを示す。下段では離散化誤差、代数誤差、丸め誤差を別々に見積もり、代数誤差が離散化誤差の一定割合以下になった所で停止して過剰反復を避ける。</desc>
+  <defs>
+    <marker id="arrow-error-budget" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2f5873"/>
+    </marker>
+    <style>
+      .background { fill: #f8fafc; }
+      .heading { font: 700 31px system-ui, sans-serif; fill: #17324d; }
+      .subheading { font: 700 22px system-ui, sans-serif; fill: #17324d; }
+      .text { font: 18px system-ui, sans-serif; fill: #263746; }
+      .small { font: 16px system-ui, sans-serif; fill: #334b5e; }
+      .input { fill: #e8f2fb; stroke: #246b91; stroke-width: 3; }
+      .condition { fill: #fff4df; stroke: #a85f00; stroke-width: 3; }
+      .discrete { fill: #edf8f1; stroke: #287a4b; stroke-width: 3; }
+      .algebra { fill: #f1ecf8; stroke: #714393; stroke-width: 3; }
+      .rounding { fill: #fbecef; stroke: #a23e52; stroke-width: 3; }
+      .result { fill: #ffffff; stroke: #2f5873; stroke-width: 4; }
+      .arrow { stroke: #2f5873; stroke-width: 4; fill: none; marker-end: url(#arrow-error-budget); }
+      .separator { stroke: #718392; stroke-width: 2; stroke-dasharray: 8 7; }
+      .budget-base { fill: #e3e8ed; stroke: #536776; stroke-width: 2; }
+      .budget-discrete { fill: #69a97e; stroke: #23623d; stroke-width: 2; }
+      .budget-algebra { fill: #9670b1; stroke: #5b3275; stroke-width: 2; }
+      .budget-rounding { fill: #d57a8c; stroke: #873244; stroke-width: 2; }
+      .stop { fill: #fff4df; stroke: #a85f00; stroke-width: 3; }
+    </style>
+  </defs>
+  <rect class="background" width="1200" height="720"/>
+  <text class="heading" x="600" y="48" text-anchor="middle">誤差を一つの数字に潰さず、発生源ごとに追跡する</text>
+
+  <rect class="input" x="35" y="92" width="165" height="150" rx="17"/>
+  <text class="subheading" x="117" y="128" text-anchor="middle">入力・モデル</text>
+  <text class="text" x="117" y="165" text-anchor="middle">データ摂動 δd</text>
+  <text class="small" x="117" y="196" text-anchor="middle">単位・尺度</text>
+  <text class="small" x="117" y="220" text-anchor="middle">境界条件</text>
+
+  <path class="arrow" d="M202 167 L245 167"/>
+  <rect class="condition" x="250" y="92" width="175" height="150" rx="17"/>
+  <text class="subheading" x="337" y="128" text-anchor="middle">問題の条件</text>
+  <text class="text" x="337" y="166" text-anchor="middle">κ・逆作用素</text>
+  <text class="small" x="337" y="198" text-anchor="middle">入力誤差を増幅</text>
+  <text class="small" x="337" y="222" text-anchor="middle">算法とは別の性質</text>
+
+  <path class="arrow" d="M427 167 L470 167"/>
+  <rect class="discrete" x="475" y="92" width="175" height="150" rx="17"/>
+  <text class="subheading" x="562" y="128" text-anchor="middle">離散化</text>
+  <text class="text" x="562" y="166" text-anchor="middle">mesh・次数</text>
+  <text class="small" x="562" y="198" text-anchor="middle">整合性と正則性</text>
+  <text class="small" x="562" y="222" text-anchor="middle">推定量 ηₕ</text>
+
+  <path class="arrow" d="M652 167 L695 167"/>
+  <rect class="algebra" x="700" y="92" width="175" height="150" rx="17"/>
+  <text class="subheading" x="787" y="128" text-anchor="middle">代数解法</text>
+  <text class="text" x="787" y="166" text-anchor="middle">残差 rₖ</text>
+  <text class="small" x="787" y="198" text-anchor="middle">条件数・前処理</text>
+  <text class="small" x="787" y="222" text-anchor="middle">停止判定</text>
+
+  <path class="arrow" d="M877 167 L920 167"/>
+  <rect class="rounding" x="925" y="92" width="150" height="150" rx="17"/>
+  <text class="subheading" x="1000" y="128" text-anchor="middle">丸め</text>
+  <text class="text" x="1000" y="166" text-anchor="middle">単位丸め u</text>
+  <text class="small" x="1000" y="198" text-anchor="middle">桁落ち</text>
+  <text class="small" x="1000" y="222" text-anchor="middle">誤差の下限</text>
+
+  <path class="arrow" d="M1077 167 L1110 167"/>
+  <rect class="result" x="1115" y="112" width="62" height="110" rx="15"/>
+  <text class="subheading" x="1146" y="153" text-anchor="middle">報</text>
+  <text class="subheading" x="1146" y="183" text-anchor="middle">告</text>
+
+  <line class="separator" x1="40" y1="282" x2="1160" y2="282"/>
+  <text class="subheading" x="55" y="326">誤差予算</text>
+  <text class="small" x="55" y="355">同じノルムと尺度で比較する</text>
+
+  <rect class="budget-base" x="260" y="310" width="850" height="72" rx="13"/>
+  <rect class="budget-discrete" x="260" y="310" width="500" height="72" rx="13"/>
+  <rect class="budget-algebra" x="760" y="310" width="210" height="72"/>
+  <rect class="budget-rounding" x="970" y="310" width="140" height="72" rx="13"/>
+  <text class="text" x="510" y="341" text-anchor="middle">離散化 ηₕ</text>
+  <text class="small" x="510" y="366" text-anchor="middle">mesh・近似空間を変えないと減らない</text>
+  <text class="text" x="865" y="341" text-anchor="middle">代数 ηalg</text>
+  <text class="small" x="865" y="366" text-anchor="middle">反復で減らす</text>
+  <text class="text" x="1040" y="341" text-anchor="middle">丸め</text>
+  <text class="small" x="1040" y="366" text-anchor="middle">精度依存</text>
+
+  <rect class="stop" x="260" y="430" width="850" height="105" rx="18"/>
+  <text class="subheading" x="685" y="468" text-anchor="middle">停止例：ηalg ≤ θ ηₕ　（0 &lt; θ &lt; 1）</text>
+  <text class="text" x="685" y="501" text-anchor="middle">代数誤差だけを極端に小さくしても、離散化誤差と丸め誤差は残る</text>
+
+  <path class="arrow" d="M685 537 L685 592"/>
+  <rect class="result" x="390" y="595" width="590" height="82" rx="18"/>
+  <text class="subheading" x="685" y="628" text-anchor="middle">報告：近似値 + 誤差指標 + 停止理由</text>
+  <text class="small" x="685" y="657" text-anchor="middle">残差だけでなく、条件・mesh・精度・反復回数を残す</text>
+</svg>

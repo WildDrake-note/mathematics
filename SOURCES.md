@@ -1800,6 +1800,101 @@ DOI・恒久識別子:
 - 確認した主張・箇所: Ch.I--IIのHamilton系と数値積分法、Ch.IVの第一積分、Ch.VIのシンプレクティック積分、Ch.IXの修正方程式・後方誤差解析について、元のエネルギーの厳密保存とシンプレクティック性、長時間の近保存を区別して確認した。
 - 確認者メモ: 文章、章構成、図、表、数値実験、コード、例題、演習、解答を利用していない。調和振動子の更新式、修正エネルギー、図、計算値は本書用に独立に導出・作成した。
 
+#### SRC-OVALL-2024-NM
+
+- 種別: 大学上級・大学院初年級数値解析教科書、学会出版社刊行書、著者公式正誤情報
+- 書誌情報: Jeffrey S. Ovall, *Numerical Mathematics*, Other Titles in Applied Mathematics 198, Society for Industrial and Applied Mathematics, 2024
+- 版・更新日: 2024年刊、xxiv+604ページ。ISBN 978-1-61197-806-3、eISBN 978-1-61197-807-0。
+- DOI・恒久識別子: https://doi.org/10.1137/1.9781611978070
+- 出版社公式ページ: https://epubs.siam.org/doi/book/10.1137/1.9781611978070
+- 出版社公式前付: https://epubs.siam.org/doi/pdf/10.1137/1.9781611978070.fm?download=true
+- 著者公式補足・正誤情報: https://sites.google.com/pdx.edu/jeffovall/book
+- 確認日: 2026-08-14
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。SIAM公式書誌で著者、刊行年、ISBN、ページ数、章別ページを確認した。著者公式ページに現行の正誤情報があり、p.4の式、p.320の要素名、p.384の等式、pp.421--425の行列、p.443のベクトルの定義域、pp.447--448の式・演習など数式を含む訂正を確認した。正誤情報のページには最終更新日表示がないため確認日を固定し、撤回表示は確認できない。
+- 利用条件: Copyright © 2024 Society for Industrial and Applied Mathematics、All rights reserved。公式前付は書面許諾なしの複製、保存、送信を認めず、掲載プログラムにも無保証を明記する。著者ページで補足コードを取得できることを、書籍本文、図、例、演習またはコードの再利用許諾とはみなさない。
+- 使用箇所: `book/34-近似理論・数値計算.md`、`examples/uni021-approximation-numerics.ps1`、`book/assets/uni021-error-budget.svg`、`book/assets/uni021-interpolation-nodes.svg`、`book/assets/uni021-fem-fvm-adaptivity.svg`、`ops/runs/2026-08-14-UNI-021.md`
+- 確認した主張・箇所: Ch.1（pp.1--44）の収束次数・有限精度、Ch.2（pp.45--89）の区間法、Newton法、割線法、不動点反復と多変数非線形方程式、Ch.3（pp.91--155）のLagrange・重心・Newton・Hermite補間、誤差、最小二乗、直交多項式、スプライン、Ch.4（pp.157--213）の基本求積、Gauss求積、Euler--Maclaurin、Romberg法と多次元積分、Ch.6（pp.285--322）の弱形式と有限要素法、Ch.7（pp.323--376）の二次元Poisson問題に対する有限要素・有限体積法、Ch.8--12（pp.379--578）の条件数、直接法、QR、SVD、固有値、CG、GMRES、MINRES、マルチレベル法を確認した。
+- 確認者メモ: 求根では小さい残差と小さい前進誤差、数値線形代数では問題の条件と算法の安定性、PDEでは離散化誤差と代数解法誤差を分ける。本文、証明表現、数式配置、図、表、算法記述、例、演習、解答、コード、TeXを複製・翻訳・改変利用せず、数学的事実と仮定を独立に照合し、本書の説明、例、図、PowerShell検算を独自に作成する。
+
+#### SRC-TREFETHEN-2019-ATAP-EXT
+
+- 種別: 大学上級・大学院近似理論教科書、学会出版社刊行書、著者公式正誤情報
+- 書誌情報: Lloyd N. Trefethen, *Approximation Theory and Approximation Practice, Extended Edition*, Society for Industrial and Applied Mathematics, 2019
+- 版・更新日: Extended Edition、SIAM書誌上2019年刊、xii+363ページ。公式前付の著作権表示は© 2020、オンライン公開日は2020-08-25であり、書誌年と区別する。ISBN 978-1-61197-593-2、eISBN 978-1-61197-594-9。
+- DOI・恒久識別子: https://doi.org/10.1137/1.9781611975949
+- 出版社公式ページ: https://epubs.siam.org/doi/book/10.1137/1.9781611975949
+- 出版社公式前付: https://epubs.siam.org/doi/pdf/10.1137/1.9781611975949.fm?download=true
+- 著者公式ページ・正誤情報: https://people.maths.ox.ac.uk/trefethen/ATAP/
+- 確認日: 2026-08-14
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。SIAM公式書誌とOxford大学上の著者公式ページを照合した。Extended Editionの現行正誤情報としてpp.114, 142, 168, 185, 226を確認した。著者ページが別掲する2013年初版の正誤情報をExtended Editionへ機械的に適用せず、版を固定する。撤回表示は確認できない。
+- 利用条件: Copyright © 2020 Society for Industrial and Applied Mathematics、All rights reserved。公式前付は書面許諾なしの複製、保存、送信を認めない。公開されるMATLAB・Chebfun関連ファイルの存在を、書籍の文章、図、例、演習またはコードの再利用許諾とはみなさない。
+- 使用箇所: `book/34-近似理論・数値計算.md`、`examples/uni021-approximation-numerics.ps1`、`book/assets/uni021-error-budget.svg`、`book/assets/uni021-interpolation-nodes.svg`、`ops/runs/2026-08-14-UNI-021.md`
+- 確認した主張・箇所: Ch.2--5（pp.7--41）のChebyshev点・多項式・級数、補間と射影、aliasing、重心補間、Ch.6--10（pp.43--82）のWeierstrass近似、滑らかさ・解析性と収束、Gibbs現象、最良近似、Ch.13--16（pp.95--122）の等間隔補間、Runge現象、Lebesgue定数、最良・近最良近似、Ch.17（pp.123--131）の直交多項式、Ch.18（pp.133--142）の多項式の根とcolleague行列、Ch.19（pp.143--153）のClenshaw--Curtis・Gauss求積を確認した。
+- 確認者メモ: 主対象は区間 `[-1,1]` のChebyshev近似、特に解析関数に近い数値算法であるため、任意区間への変数変換、ノルム、重み、滑らかさを明記し、多変数近似や一般の重み付き空間へ無条件に一般化しない。補間、切断級数、直交射影、最良一様近似を区別する。文章、証明表現、図、表、例、演習、解答、MATLABコード、TeXを複製・翻訳・改変利用せず、独立照合だけに使用する。
+
+#### SRC-SAAD-2003-IMSL2
+
+- 種別: 大学院数値線形代数教科書、学会出版社刊行書、著者公式電子版・正誤情報
+- 書誌情報: Yousef Saad, *Iterative Methods for Sparse Linear Systems*, second edition, Society for Industrial and Applied Mathematics, 2003
+- 版・更新日: 第2版、2003年刊、xvii+520ページ。SIAMのオンライン公開日2012年を新版年とは扱わない。ISBN 978-0-89871-534-7、eISBN 978-0-89871-800-3。
+- DOI・恒久識別子: https://doi.org/10.1137/1.9780898718003
+- 出版社公式ページ: https://epubs.siam.org/doi/book/10.1137/1.9780898718003
+- 著者公式ページ: https://www-users.cse.umn.edu/~saad/books.html
+- 著者公式電子版: https://www-users.cse.umn.edu/~saad/IterMethBook_2ndEd.pdf
+- 著者公式正誤情報: https://www-users.cse.umn.edu/~saad/errata_1.pdf 、https://www-users.cse.umn.edu/~saad/errata_2.pdf 、https://www-users.cse.umn.edu/~saad/errata_Nicholas.pdf
+- 確認日: 2026-08-14
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。SIAM公式書誌とUniversity of Minnesota上の著者公式資料を照合した。第1刷向け訂正、第2刷へ送付された訂正、2016-09-27更新の追加訂正、2020--2021年の追加指摘があり、符号、反復式、前処理を含む実質的訂正を確認した。著者公式PDFは本文が同じでも組版とページ付けが印刷版と異なるため、印刷頁だけで訂正位置を対応させない。撤回表示は確認できない。
+- 利用条件: Copyright © 2003 Society for Industrial and Applied Mathematics、All rights reserved。著者公式PDFが公開されていることをオープンライセンスまたは再配布許諾とはみなさず、権利留保資料として扱う。
+- 使用箇所: `book/34-近似理論・数値計算.md`、`examples/uni021-approximation-numerics.ps1`、`book/assets/uni021-error-budget.svg`、`book/assets/uni021-fem-fvm-adaptivity.svg`、`ops/runs/2026-08-14-UNI-021.md`
+- 確認した主張・箇所: Ch.3（pp.73--101）の疎行列、Ch.4--5（pp.103--149）の定常反復と射影法、Ch.6（pp.151--216）のArnoldi、GMRES、Lanczos、CGと収束、Ch.7（pp.217--244）の他のKrylov法、Ch.8（pp.245--260）の正規方程式、Ch.9（pp.261--281）の前処理反復、Ch.10（pp.283--351）の前処理、Ch.13（pp.407--449）のマルチグリッドを確認した。Ch.2（特にpp.60--70）の有限要素・有限体積法は疎行列が生じる背景の補助確認だけに使用する。
+- 確認者メモ: CGの正定値性、MINRESの対称性、GMRESの再始動と記憶量、非正規行列、左右前処理、停止判定に用いる残差ノルムを明記する。小さい残差を小さい解誤差と同一視せず、正規方程式による条件数の平方も区別する。文章、証明表現、算法、図、表、例、演習、解答、コード、TeXを複製・翻訳・改変利用せず、独立照合だけに使用する。
+
+#### SRC-BRENNER-SCOTT-2008-MTFEM3
+
+- 種別: 大学院有限要素法教科書、出版社刊行書
+- 書誌情報: Susanne C. Brenner and L. Ridgway Scott, *The Mathematical Theory of Finite Element Methods*, third edition, Texts in Applied Mathematics 15, Springer New York, 2008
+- 版・更新日: 第3版、Copyright 2008、XVIII+400ページ。ハードカバー刊行日は2007-12-14、eBook刊行日は2007-12-22であり、書誌・著作権年2008と区別する。Hardcover ISBN 978-0-387-75933-3、eBook ISBN 978-0-387-75934-0。
+- DOI・恒久識別子: https://doi.org/10.1007/978-0-387-75934-0
+- 出版社公式ページ: https://link.springer.com/book/10.1007/978-0-387-75934-0
+- 確認日: 2026-08-14
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Springer公式書誌で第3版、著者、刊行情報、目次、章別ページを確認し、第3版が四つの新節を追加したことを確認した。2026-08-14時点で出版社・著者の公式資料から第3版の正誤表、訂正または撤回通知を発見できなかったが、訂正が存在しないとの証明には用いない。
+- 利用条件: Copyright © 2008 Springer-Verlag New York。出版社公式ページに一般的なOpen AccessまたはCreative Commons表示がないため、権利留保資料として扱う。
+- 使用箇所: `book/34-近似理論・数値計算.md`、`examples/uni021-approximation-numerics.ps1`、`book/assets/uni021-error-budget.svg`、`book/assets/uni021-fem-fvm-adaptivity.svg`、`ops/runs/2026-08-14-UNI-021.md`
+- 確認した主張・箇所: Basic Concepts（pp.1--22）、Sobolev Spaces（pp.23--47）、Variational Formulation of Elliptic Boundary Value Problems（pp.49--67）、The Construction of a Finite Element Space（pp.69--92）、Polynomial Approximation Theory in Sobolev Spaces（pp.93--127）、n-Dimensional Variational Problems（pp.129--154）、Adaptive Meshes（pp.241--269）、Variational Crimes（pp.271--309）、Mixed Methods（pp.331--354）について、弱形式、適合性、近似誤差、適応格子と追加誤差源を確認した。
+- 確認者メモ: Céa型評価には連続性・強圧性、混合法にはinf-sup条件、収束率には解の正則性と格子の形状正則性を要することを省略しない。離散化、求積、幾何近似、非適合性、代数解法の誤差を分離する。文章、証明表現、章構成、図、表、例、演習、解答、TeXを複製・翻訳・改変利用せず、数学的事実と仮定の独立照合だけに使用する。
+
+#### SRC-LEVEQUE-2002-FVMHP
+
+- 種別: 大学上級・大学院有限体積法教科書、大学出版局刊行書、著者公式補助・正誤情報
+- 書誌情報: Randall J. LeVeque, *Finite Volume Methods for Hyperbolic Problems*, Cambridge Texts in Applied Mathematics, Cambridge University Press, 2002
+- 版・更新日: 初版、first published 2002。Cambridge Coreのオンライン公開日2012年を新版年とは扱わない。Hardback ISBN 0-521-81087-6、Paperback ISBN 0-521-00924-3。
+- DOI・恒久識別子: https://doi.org/10.1017/CBO9780511791253
+- 出版社公式ページ: https://www.cambridge.org/core/books/finite-volume-methods-for-hyperbolic-problems/97D5D1ACB1926DA1D4D52EAD6909E2B9
+- 出版社公式前付: https://assets.cambridge.org/97805218/10876/frontmatter/9780521810876_frontmatter.pdf
+- 著者公式ページ: https://depts.washington.edu/clawpack/book2/book.html
+- 著者公式正誤情報: https://depts.washington.edu/clawpack/clawpack-4.3/book2/errata.html
+- 確認日: 2026-08-14
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Cambridge University Press公式書誌・前付とUniversity of Washington上の著者公式ページを照合した。正誤情報にはp.21の式(2.24)の符号、p.58の固有ベクトル名、p.66の式(4.8)で末項を `Δx` で割らない訂正、p.78の被積分関数など実質的訂正がある。撤回表示は確認できない。
+- 利用条件: Copyright © 2002 Randall J. LeVeque。公式前付はCambridge University Pressの許諾なしの複製を認めない。CLAWPACK等の補助コードの公開または個別ライセンスを、書籍本文、図、例、演習の再利用許諾へ一般化しない。
+- 使用箇所: `book/34-近似理論・数値計算.md`、`examples/uni021-approximation-numerics.ps1`、`book/assets/uni021-error-budget.svg`、`book/assets/uni021-fem-fvm-adaptivity.svg`、`ops/runs/2026-08-14-UNI-021.md`
+- 確認した主張・箇所: Ch.1（pp.1--10）の保存則と有限体積法、Ch.4（pp.64--85）の整合性・CFL条件・Lax--Friedrichs・Godunov・数値流束・Roe法、Ch.6（pp.100--127）の高解像度法、TVDと制限関数、Ch.8（pp.139--156）の収束・精度・安定性、Ch.9（pp.158--187）の変係数問題、Ch.11--12（pp.203--252）の弱解、エントロピー条件、非線形スカラー保存則とLax--Wendroff定理、Ch.15以降（p.311以降）の非線形双曲型系を確認した。
+- 確認者メモ: 本書の有限体積法は双曲型保存則が中心であり、Ovallの楕円型Poisson問題に対する有限体積法と無条件に同一視しない。未知量をセル平均と点値で区別し、保存形、弱解、エントロピー条件を明記する。CFL条件を一般の十分条件とはせず、高次精度と非振動性の両立条件を確認する。文章、証明表現、数式配置、図、表、例、演習、解答、コード、TeXを複製・翻訳・改変利用せず、独立照合だけに使用する。
+
+#### SRC-VERFURTH-2013-APEET-FEM
+
+- 種別: 大学院有限要素法・事後誤差評価専門書、大学出版局刊行書
+- 書誌情報: Rüdiger Verfürth, *A Posteriori Error Estimation Techniques for Finite Element Methods*, Numerical Mathematics and Scientific Computation, Oxford University Press, 2013
+- 版・更新日: First Edition、First Impression、first published 2013-04-25。Print ISBN 978-0-19-967942-3、online ISBN 978-0-19-175848-5。
+- DOI・恒久識別子: https://doi.org/10.1093/acprof:oso/9780199679423.001.0001
+- 出版社公式ページ: https://academic.oup.com/book/1859
+- 出版社公式権利・版表示: https://academic.oup.com/book/1859/chapter/141587600
+- 確認日: 2026-08-14
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Oxford Academic公式書誌、目次、章別ページと権利ページで著者、版、刊行日、First Impressionを確認した。2026-08-14時点で出版社・著者の公式資料から正誤表、訂正または撤回通知を発見できなかったが、訂正が存在しないとの証明には用いない。
+- 利用条件: Copyright © 2013 Rüdiger Verfürth、All rights reserved。著者の著作者人格権表示があり、Oxford University Pressの許諾なしの複製、保存、送信または流通を認めない。権利留保資料として扱う。
+- 使用箇所: `book/34-近似理論・数値計算.md`、`examples/uni021-approximation-numerics.ps1`、`book/assets/uni021-error-budget.svg`、`book/assets/uni021-fem-fvm-adaptivity.svg`、`ops/runs/2026-08-14-UNI-021.md`
+- 確認した主張・箇所: Ch.1（pp.1--63）の残差型、階層型、回復型、平衡型、双対重み付き残差、hyper-circle、信頼性・効率性と適応算法の収束、Ch.2（pp.64--78）の実装、Ch.3（pp.79--150）の補助結果、Ch.4（pp.151--280）の線形楕円型問題、Ch.5（pp.281--308）の非線形楕円型問題、Ch.6（pp.309--372）の放物型問題と一部の有限体積離散化を確認した。
+- 確認者メモ: 事前評価と事後評価、信頼性と効率性、大域量と局所指標、エネルギーノルムと目標汎関数、データ振動項を区別する。回復型指標を常に保証付き評価とは扱わず、代数解法、求積、丸め、モデル化の誤差が推定量に含まれるかを明記する。文章、証明表現、数式配置、図、表、例、演習、解答、TeXを複製・翻訳・改変利用せず、独立照合だけに使用する。
+
 ### 大学整数論・組合せ論・グラフ理論
 
 #### SRC-STEIN-2017-ENT
@@ -2111,12 +2206,13 @@ DOI・恒久識別子:
 - 公式URL: https://dlmf.nist.gov/
 - 権利表示: https://dlmf.nist.gov/about/notices
 - 訂正情報: https://dlmf.nist.gov/errata/
-- 確認日: 2026-08-13
+- 第34章で確認した公式ページ: https://dlmf.nist.gov/3.5 、https://dlmf.nist.gov/18.2 、https://dlmf.nist.gov/18.40
+- 確認日: 2026-08-14
 - 査読・訂正・撤回状態: 学術誌の個別の査読論文ではない。NIST公式ページでversion 1.2.7とrelease dateを確認し、訂正情報は公式Errataで追跡する。各章が参照する原論文の査読・訂正・撤回状態は個別に確認する。
 - 利用条件: 権利表示は著者が著作権をNISTに譲渡し、サイト上の全資料をNISTが所有すると明記する。認められるのは研究・教育目的の限定的な複製と内部配布であり、商用目的の複製・配布と大量複製・再配布は禁止されている。米国政府サイトであることだけからパブリックドメインと判断せず、権利表示に従う。
-- 使用箇所: `book/33-複素解析・写像論・多変数.md`
-- 確認した主張・箇所: Ch. 2の漸近近似の記法と有効範囲、Ch. 5のガンマ関数、Ch. 10のBessel関数、Ch. 13の合流型超幾何関数、Ch. 15のGauss超幾何関数、Ch. 18の直交多項式、Ch. 20のテータ関数、Ch. 22のJacobi楕円関数、Ch. 23のWeierstrass楕円関数とmodular functionsについて、定義、標準記法、正規化、枝、パラメータ条件、特異点、恒等式、漸近式、参照文献を確認範囲とした。式を参照する場合は式番号とversion 1.2.7を記録し、定義域、枝の選択、パラメータの除外値、例外点、漸近式の有効セクターを省略しない。
-- 確認者メモ: 解説文、証明表現、数式の配列、表、図、数値表、コード、TeXを複製・翻訳・改変利用しない。第33章の説明、導出、例、数式の配列は独立に作成し、DLMFの表現は使用しない。
+- 使用箇所: `book/33-複素解析・写像論・多変数.md`、`book/34-近似理論・数値計算.md`、`examples/uni021-approximation-numerics.ps1`、`book/assets/uni021-interpolation-nodes.svg`、`ops/runs/2026-08-14-UNI-021.md`
+- 確認した主張・箇所: 第33章について、Ch. 2の漸近近似の記法と有効範囲、Ch. 5のガンマ関数、Ch. 10のBessel関数、Ch. 13の合流型超幾何関数、Ch. 15のGauss超幾何関数、Ch. 18の直交多項式、Ch. 20のテータ関数、Ch. 22のJacobi楕円関数、Ch. 23のWeierstrass楕円関数とmodular functionsの定義、標準記法、正規化、枝、パラメータ条件、特異点、恒等式、漸近式、参照文献を確認範囲とした。第34章について、§3.5のNewton--Cotes型公式、台形・Simpson・Romberg法、補間求積とGauss求積、§18.2の直交性を定める区間・測度・重み・標準化、三項漸化式と零点、§18.40の直交多項式・級数・零点・Gauss求積の計算法、漸化式の方向安定性、Clenshaw法、Jacobi行列を確認した。式を参照する場合は式番号とversion 1.2.7を記録し、定義域、枝、区間、重み、正規化、パラメータの除外値、例外点、漸近式の有効セクターを省略しない。
+- 確認者メモ: 解説文、証明表現、数式の配列、表、図、数値表、コード、TeXを複製・翻訳・改変利用しない。第33・34章の説明、導出、例、数式の配列、図、検算コードは独立に作成し、DLMFの外部表現を翻訳して使用しない。明示公式をHorner法で評価することと、安定な漸化式・Clenshaw法を算法として使うことを区別し、記号的に正しい公式だけから数値安定性を推定しない。
 
 #### SRC-DOI-RESOLVER
 
