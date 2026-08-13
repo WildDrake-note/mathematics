@@ -479,7 +479,7 @@
   - 実行記録: [2026-08-13 UNI-020](ops/runs/2026-08-13-UNI-020.md)
   - 完了日: 2026-08-13
   - 完了記録: 第33章で芽と解析接続、monodromy、正規族、写像論、ポテンシャル論、Gamma・Beta関数、楕円関数、多変数正則関数、Hartogs現象、解析集合、擬凸性とbar-partial問題への入口を、仮定と反例から統合した。独自演習96問と全解答、自作SVG図3点、外部依存のないPowerShell検算8件を収録した。
-  - 追跡先: 公開後のドラフトPull Requestを実行記録とともに同期する。
+  - 追跡先: https://github.com/kamoyouhei/mathematics/pull/21
 
 - [ ] [P2][R399][UNI-021] 近似理論・数値計算の汎用基盤を発展させる
   - 状態: ready
