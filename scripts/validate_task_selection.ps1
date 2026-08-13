@@ -157,14 +157,23 @@ function Select-Task {
             $researchDebt = $true; $zeroTargetAuditDue = $true; [void]$reasonCodes.Add('zero-target-audit-due')
         }
     }
+    $dueRechecks = New-Object System.Collections.ArrayList
     foreach ($recheck in @($ResearchRechecks)) {
-        if ([datetime]$recheck.DueOn -le $AsOf) { $researchDebt = $true; [void]$dueCardIds.Add([string]$recheck.CardId) }
+        if ([datetime]$recheck.DueOn -le $AsOf) {
+            $researchDebt = $true
+            [void]$dueCardIds.Add([string]$recheck.CardId)
+            [void]$dueRechecks.Add($recheck)
+        }
     }
-    $dueCardIds = @($dueCardIds | Sort-Object -Unique)
+    $dueRechecks = @($dueRechecks | Sort-Object @{ Expression = { [datetime]$_.DueOn } }, @{ Expression = { [string]$_.CardId } })
+    $dueCardIds = @($dueRechecks | ForEach-Object { [string]$_.CardId } | Select-Object -Unique)
     if ($dueCardIds.Count -gt 0) { [void]$reasonCodes.Add('research-card-due') }
     $emergency = @((Sort-LaneTasks @($candidates | Where-Object { (Get-Lane $_ ([int]$Policy.emergencyPriority) ([string]$Policy.researchIdPattern)) -ceq 'emergency' })))
     $ordinary = @((Sort-LaneTasks @($candidates | Where-Object { (Get-Lane $_ ([int]$Policy.emergencyPriority) ([string]$Policy.researchIdPattern)) -ceq 'ordinary' })))
     $research = @((Sort-LaneTasks @($candidates | Where-Object { (Get-Lane $_ ([int]$Policy.emergencyPriority) ([string]$Policy.researchIdPattern)) -ceq 'research' })))
+    $dueOwnerIds = New-Object 'System.Collections.Generic.HashSet[string]' ([System.StringComparer]::Ordinal)
+    foreach ($recheck in @($dueRechecks)) { [void]$dueOwnerIds.Add([string]$recheck.BacklogId) }
+    $dueOwnerCandidates = @($research | Where-Object { $dueOwnerIds.Contains([string]$_.Id) })
 
     if ($emergency.Count -gt 0) { $selected = $emergency[0]; $lane = 'emergency'; $reason = 'p0-emergency' }
     elseif (-not $ActivationComplete) {
@@ -174,7 +183,11 @@ function Select-Task {
         $lastNonEmergency = @($Events | Where-Object { [string]$_.Lane -cne 'emergency' } | Sort-Object @{ Expression = { [int]$_.Sequence } } | Select-Object -Last 1)
         $ordinaryGuard = $lastNonEmergency.Count -eq 1 -and [string]$lastNonEmergency[0].Lane -ceq 'research'
         if ($ordinaryGuard -and $ordinary.Count -gt 0) { $selected = $ordinary[0]; $lane = 'ordinary'; $reason = 'ordinary-after-research' }
-        elseif ($researchDebt -and $research.Count -gt 0) { $selected = $research[0]; $lane = 'research'; $reason = 'research-debt' }
+        elseif ($dueOwnerCandidates.Count -gt 0) { $selected = $dueOwnerCandidates[0]; $lane = 'research'; $reason = 'research-card-owner-due' }
+        elseif ($researchDebt -and $research.Count -gt 0) {
+            if ($dueCardIds.Count -gt 0) { [void]$reasonCodes.Add('due-card-owner-unavailable'); $debtRetained = $true }
+            $selected = $research[0]; $lane = 'research'; $reason = 'research-debt'
+        }
         elseif ($researchDebt -and $ordinary.Count -gt 0) { $selected = $ordinary[0]; $lane = 'ordinary'; $reason = 'ordinary-fallback-no-research'; $debtRetained = $true }
         elseif ($ordinary.Count -gt 0) { $selected = $ordinary[0]; $lane = 'ordinary'; $reason = 'ordinary-slot' }
         elseif ($research.Count -gt 0) { $selected = $research[0]; $lane = 'research'; $reason = 'research-only-candidate' }
@@ -349,7 +362,7 @@ $backlogPath=Join-Path $root ([string]$manifest.paths.backlog); $coveragePath=Jo
 $backlogText=Read-StrictUtf8Text $backlogPath 'BACKLOG.md'; $coverageText=Read-StrictUtf8Text $coveragePath 'metadata/coverage.json'; Stop-IfErrors
 $tasks=Read-Backlog $backlogText $asOf; $coverage=ConvertFrom-StrictJson $coverageText 'metadata/coverage.json'; Stop-IfErrors
 $taskById=@{}; foreach($task in $tasks){$taskById[$task.Id]=$task}
-$researchTargetCount=@($coverage.mscCoverage | Where-Object {$_.maturity -ceq 'research-update-target'}).Count + @($coverage.educationCoverage | Where-Object {$_.maturity -ceq 'research-update-target'}).Count
+$researchTargetCount=@($coverage.mscCoverage | Where-Object {@($_.researchCardIds).Count -gt 0}).Count + @($coverage.educationCoverage | Where-Object {@($_.researchCardIds).Count -gt 0}).Count
 
 $events=New-Object System.Collections.ArrayList; $expectedSequence=1; $previousSelectedOn=$null; $eventRunPaths=@{}
 foreach($raw in @($manifest.events)){
@@ -417,6 +430,7 @@ foreach($raw in @($manifest.researchRechecks)){
     if([string]$raw.cardId -cnotmatch '^[A-Z][A-Z0-9-]*$'){Add-Error ($context+'.cardIdが正規形式ではありません。')} elseif($seenCards.ContainsKey([string]$raw.cardId)){Add-Error ($context+'.cardIdが重複しています。')}else{$seenCards[[string]$raw.cardId]=$true}
     if(@('fast','field') -cnotcontains [string]$raw.kind){Add-Error ($context+'.kindが不正です。')}
     if([string]$raw.backlogId -cnotmatch '^RES-[0-9]{3}$' -or -not$taskById.ContainsKey([string]$raw.backlogId)){Add-Error ($context+'.backlogIdは実在するRES IDでなければなりません。')}
+    elseif(Test-TaskComplete $taskById[[string]$raw.backlogId] $asOf){Add-Error ($context+'.backlogIdは完了済みタスクを指せません。完了前に未完了の後続RESへ引き継いでください。')}
     $checkedOn=Get-DateValue $raw.checkedOn ($context+'.checkedOn') $false;$dueOn=Get-DateValue $raw.dueOn ($context+'.dueOn') $false
     $limit=if([string]$raw.kind-ceq'fast'){[int]$manifest.policy.fastRecheckDays}else{[int]$manifest.policy.fieldRecheckDays}
     if($null-ne$checkedOn-and$checkedOn-gt$asOf){Add-Error ($context+'.checkedOnが基準日より未来です。')}
@@ -438,10 +452,12 @@ $requiredFixtureIds=@(
     'priority-rank-id-and-permutation-determinism','research-blocked-keeps-debt-and-guard',
     'research-in-progress-precedes-ready','research-missing-falls-back-and-keeps-debt','unknown-history-is-safe-counter-three',
     'zero-target-audit-due-today','zero-target-audit-due-tomorrow','zero-target-without-audit-selects-res001',
+    'due-card-selects-registered-owner','due-card-owner-unavailable-falls-back-and-keeps-debt',
+    'multiple-due-owners-use-lane-order','post-research-guard-precedes-due-owner','p0-precedes-due-owner',
     'current-real-snapshot'
 )
 $fixtureCount=0;$fixtureIds=@{};$syntheticFixtureCount=0;$currentFixtureCount=0
-$knownReasonCodes=@('ordinary-slots-due','zero-target-audit-due','research-card-due','p0-emergency','legacy-order-before-activation','ordinary-after-research','research-debt','ordinary-fallback-no-research','ordinary-slot','research-only-candidate','blocked-audit')
+$knownReasonCodes=@('ordinary-slots-due','zero-target-audit-due','research-card-due','due-card-owner-unavailable','p0-emergency','legacy-order-before-activation','ordinary-after-research','research-card-owner-due','research-debt','ordinary-fallback-no-research','ordinary-slot','research-only-candidate','blocked-audit')
 foreach($fixture in @($manifest.fixtures)){
     $fixtureCount++;$context='fixtures[{0}]' -f ($fixtureCount-1)
     if(-not(Test-Shape $fixture $context @('id','kind','expected') @('asOf','coverageResearchTargetCount','bootstrap','history','tasks','permutationDeterminism','activationComplete','researchRechecks'))){continue}
@@ -518,10 +534,11 @@ foreach($fixture in @($manifest.fixtures)){
             if(-not($rr.cardId-is[string])-or[string]$rr.cardId-cnotmatch'^[A-Z][A-Z0-9-]*$'){Add-Error ($recheckContext+'.cardIdが不正です。')}elseif($fixtureCardIds.ContainsKey([string]$rr.cardId)){Add-Error ($recheckContext+'.cardIdが重複しています。')}else{$fixtureCardIds[[string]$rr.cardId]=$true}
             if(-not($rr.kind-is[string])-or@('fast','field')-cnotcontains[string]$rr.kind){Add-Error ($recheckContext+'.kindが不正です。')}
             if(-not($rr.backlogId-is[string])-or[string]$rr.backlogId-cnotmatch'^RES-[0-9]{3}$'){Add-Error ($recheckContext+'.backlogIdが不正です。')}
+            elseif(-not$fixtureTaskIds.ContainsKey([string]$rr.backlogId)){Add-Error ($recheckContext+'.backlogIdがfixture tasksにありません。')}
             $checked=Get-DateValue $rr.checkedOn ($recheckContext+'.checkedOn') $false;$due=Get-DateValue $rr.dueOn ($recheckContext+'.dueOn') $false
             $limit=if([string]$rr.kind-ceq'fast'){[int]$manifest.policy.fastRecheckDays}else{[int]$manifest.policy.fieldRecheckDays}
             if($null-ne$checked-and$null-ne$due-and$due-ne$checked.AddDays($limit)){Add-Error ($recheckContext+'.dueOnが周期境界と一致しません。')}
-            [void]$fixtureRechecks.Add([pscustomobject]@{CardId=[string]$rr.cardId;DueOn=$due})
+            [void]$fixtureRechecks.Add([pscustomobject]@{CardId=[string]$rr.cardId;Kind=[string]$rr.kind;CheckedOn=$checked;DueOn=$due;BacklogId=[string]$rr.backlogId})
         }
         $active=$true;if((Has-Property $fixture 'activationComplete')){$active=[bool]$fixture.activationComplete}
         $fixtureTarget=[int]$fixture.coverageResearchTargetCount;$result=Select-Task @($fixtureTasks) $fixtureAsOf $fixtureTarget $counter $fixtureZero @($mockEvents) @($fixtureRechecks) $active $manifest.policy
@@ -538,7 +555,7 @@ foreach($fixture in @($manifest.fixtures)){
 }
 $actualFixtureIds=@($fixtureIds.Keys|Sort-Object);$expectedFixtureIds=@($requiredFixtureIds|Sort-Object)
 if(($actualFixtureIds-join',')-cne($expectedFixtureIds-join',')){Add-Error ('fixture ID集合が固定集合と一致しません: expected={0}; actual={1}' -f ($expectedFixtureIds-join','),($actualFixtureIds-join','))}
-if($fixtureCount-ne26-or$syntheticFixtureCount-ne25-or$currentFixtureCount-ne1){Add-Error ('fixture件数はtotal=26, synthetic=25, current=1でなければなりません: total={0}, synthetic={1}, current={2}' -f $fixtureCount,$syntheticFixtureCount,$currentFixtureCount)}
+if($fixtureCount-ne31-or$syntheticFixtureCount-ne30-or$currentFixtureCount-ne1){Add-Error ('fixture件数はtotal=31, synthetic=30, current=1でなければなりません: total={0}, synthetic={1}, current={2}' -f $fixtureCount,$syntheticFixtureCount,$currentFixtureCount)}
 Stop-IfErrors
 
 $selectedLabel=if($null-eq$actual.SelectedId){'none'}else{$actual.SelectedId}
@@ -546,7 +563,7 @@ $generated=New-Object System.Collections.ArrayList
 [void]$generated.Add(('基準日: {0}' -f $manifest.asOf));[void]$generated.Add('');[void]$generated.Add('## 現在の判定');[void]$generated.Add('')
 [void]$generated.Add('| 項目 | 値 |');[void]$generated.Add('|---|---|')
 [void]$generated.Add(('| タスク総数 | {0} |' -f $tasks.Count));[void]$generated.Add(('| 候補数 | {0} |' -f $actual.CandidateCount));[void]$generated.Add(('| 研究更新対象数 | {0} |' -f $researchTargetCount));[void]$generated.Add(('| 通常枠カウンター | {0} / {1} |' -f $ordinaryCounter,$manifest.policy.ordinarySlots));[void]$generated.Add(('| 研究負債 | {0} |' -f ([string]$actual.ResearchDebt).ToLowerInvariant()));[void]$generated.Add(('| 選択 | {0} |' -f $selectedLabel));[void]$generated.Add(('| レーン | {0} |' -f $actual.Lane));[void]$generated.Add(('| 理由 | {0} |' -f $actual.Reason));[void]$generated.Add(('| 原因コード | {0} |' -f (@($actual.ReasonCodes)-join ', ')));[void]$generated.Add(('| 期限到来カード | {0} |' -f $(if(@($actual.DueCardIds).Count-eq0){'—'}else{@($actual.DueCardIds)-join', '})));[void]$generated.Add(('| 研究対象0件の棚卸し期限 | {0} |' -f ([string]$actual.ZeroTargetAuditDue).ToLowerInvariant()));[void]$generated.Add('')
-[void]$generated.Add('## 運用規則');[void]$generated.Add('');[void]$generated.Add(('- 通常タスク{0}枠ごとに研究負債を発生させる。' -f $manifest.policy.ordinarySlots));[void]$generated.Add(('- 研究更新対象0件の監査周期と高速再確認は{0}日、分野再確認は{1}日を上限とする。' -f $manifest.policy.fastRecheckDays,$manifest.policy.fieldRecheckDays));[void]$generated.Add('- P0は緊急レーンとして常に先行し、通常枠カウンターと研究直後ガードを消費しない。');[void]$generated.Add('- 研究実行の直後は、P0を挟んでも通常候補を1枠選ぶ。研究候補がなければ通常へフォールバックし、研究負債を保持する。');[void]$generated.Add('- 各レーン内ではin-progressを先にし、その後P、R、IDの順で比較して一回に1件だけ選ぶ。');[void]$generated.Add('')
+[void]$generated.Add('## 運用規則');[void]$generated.Add('');[void]$generated.Add(('- 通常タスク{0}枠ごとに研究負債を発生させる。' -f $manifest.policy.ordinarySlots));[void]$generated.Add(('- 研究更新対象0件の監査周期と高速再確認は{0}日、分野再確認は{1}日を上限とする。' -f $manifest.policy.fastRecheckDays,$manifest.policy.fieldRecheckDays));[void]$generated.Add('- P0は緊急レーンとして常に先行し、通常枠カウンターと研究直後ガードを消費しない。');[void]$generated.Add('- 研究実行の直後は、P0を挟んでも通常候補を1枠選ぶ。研究候補がなければ通常へフォールバックし、研究負債を保持する。');[void]$generated.Add('- 研究直後の通常枠を守った後、期限到来カードの候補となる担当RESを一般の研究順序より先にする。担当が候補でなければ期限負債を保持する。');[void]$generated.Add('- 各レーン内ではin-progressを先にし、その後P、R、IDの順で比較して一回に1件だけ選ぶ。');[void]$generated.Add('')
 [void]$generated.Add('## 候補（従来比較順）');[void]$generated.Add('');[void]$generated.Add('| 順位 | ID | レーン | P | R | 状態 |');[void]$generated.Add('|---:|---|---|---:|---:|---|')
 $position=1;foreach($id in $actual.CandidateIds){$task=$taskById[$id];$taskLane=Get-Lane $task ([int]$manifest.policy.emergencyPriority) ([string]$manifest.policy.researchIdPattern);[void]$generated.Add(('| {0} | {1} | {2} | {3} | {4:D3} | {5} |' -f $position,$id,$taskLane,$task.Priority,$task.Rank,$task.State));$position++}
 [void]$generated.Add('');[void]$generated.Add('## 履歴');[void]$generated.Add('');[void]$generated.Add('| sequence | 選択日 | ID | 実行記録 | レーン | 結果 | 完了日 |');[void]$generated.Add('|---:|---|---|---|---|---|---|')

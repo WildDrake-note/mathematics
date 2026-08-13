@@ -21,8 +21,8 @@
 
 | 項目 | 件数 |
 |---|---:|
-| 監査対象ファイル | 196 |
-| 自作を既定とするファイル | 196 |
+| 監査対象ファイル | 200 |
+| 自作を既定とするファイル | 200 |
 | 利用許諾済みの埋込区画 | 8 |
 | 適法な引用区画 | 0 |
 | 要確認候補 | 0 |
@@ -31,7 +31,7 @@
 | 追跡バイナリ素材 | 73 |
 | 自作Mermaid図 | 1 |
 | Markdown画像参照 | 73 |
-| 外部URL参照の個別確認 | 430 |
+| 外部URL参照の個別確認 | 448 |
 
 ## 来歴と制限資料の確認
 
@@ -134,6 +134,10 @@
 - RESTRICTED-OPENLOGIC-SET-THEORY-UNI010-BOOK-23: 本文CC BY 4.0、表紙画像CC BY-NC 4.0の公式継続更新資料であることを確認したが、参照と独立照合だけに使用した。集合と真のクラス、公理と公理図式、独立性と偽の区別を照合し、文章、証明表現、章構成、比喩、図、表、例、演習、解答、TeXを複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-OPENLOGIC-SLC-UNI010-BOOK-23: 本文CC BY 4.0、表紙画像CC BY-NC 4.0の公式継続更新資料であることを確認したが、本リポジトリでは許諾された表現も再利用・翻案していない。数学的事実、定義、定理の仮定、適用範囲だけを独立照合し、文章、証明表現、章構成、比喩、図、表、コード、例、演習、解答、TeXを複製・翻訳・書換えしていないため、第23章はoriginalとして扱う。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-RANSFORD-POTENTIAL-UNI020-BOOK-33: Cambridge University Pressの権利留保された市販教科書から、数学的事実、定義、定理の仮定、符号規約、境界正則性、章範囲だけを独立照合した。文章、証明表現、章構成、図、表、例、問題、解答、TeXを複製・翻訳・書換えしていない。資料の表現は使用していない。 / 判定: 第三者表現の複製・翻訳なし。
+- RESTRICTED-RES001-BOOK-92: 対象、全仮定、結論、証明の役割分担、未解決境界、後続研究、書誌・刊行状態だけを照合し、説明順序と日本語表現を独立に構成した。外部資料の文章、証明表現、数式配列、図、表、キーワード、レビュー出力を複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
+- RESTRICTED-RES001-RESEARCH-CARD-LEDGER: 機械可読な独自正本から決定的に生成した日本語台帳であり、外部資料からは事実、数学的主張の内容、状態、位置づけだけを照合した。第三者の文章、証明表現、数式配置、図、表、レビュー出力を複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
+- RESTRICTED-RES001-RESEARCH-CARD-METADATA: 書誌事実、版・査読状態、数学的対象・仮定・結論・限界・証明骨格・後続研究の位置づけだけを照合し、日本語の構造化データとして独自に再構成した。論文、manuscript、データベース、リポジトリの文章、証明表現、数式配列、図、表、レビュー出力を複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
+- RESTRICTED-RES001-RUN-LOG: 調査手順、検索式、採否判断、数学的主張、限界、再確認計画を独自に記録した。第三者資料の文章、証明表現、数式配列、図、表、レビュー本文、検索結果一覧を複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-ROTMAN-GROUPS4-UNI011-BOOK-24: Springerの権利留保資料として、数学的事実、定義、定理の仮定、有限生成・有限表示・有限群の区別、一般の語の問題の非決定可能性だけを独立照合した。第24章の文章、証明表現、章構成、例題、演習、図、表、解答、TeX、コードは独自作成し、複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-ROTMAN-IHA2-UNI012-BOOK-25: Springerの権利留保資料として、Weibelから独立して数学的事実、定義、定理の仮定、鎖・余鎖の次数と符号、左・右導来の向きだけを照合した。文章、証明表現、章構成、例題、演習、解答、図、表、TeXを複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-SCHMUDGEN-UNBOUNDED-UNI019-BOOK-32: Springerの権利留保された市販教科書第1版から、数学的事実、定義、定理の仮定、章範囲だけを独立照合した。2026-07-25時点で未刊の第2版は根拠に用いず、第32章の文章、証明表現、章構成、図、表、例、問題、解答、TeXを複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
@@ -217,7 +221,7 @@
 | [book/33-複素解析・写像論・多変数.md](book/33-複素解析・写像論・多変数.md) | book-text、proofs、examples、problems、answers、tables、algorithms、diagrams、code-fragments | 自作 | SRC-LEBL-2026-COMPLEX-ANALYSIS<br>SRC-CONWAY-1978-FOCV1-2E<br>SRC-FORSTER-1981-RIEMANN-SURFACES<br>SRC-RANSFORD-1995-POTENTIAL<br>SRC-CHANDRASEKHARAN-1985-ELLIPTIC<br>SRC-BEALS-WONG-2010-SPECIAL-FUNCTIONS<br>SRC-LEBL-2026-SCV<br>SRC-MONTEL-1907-SUITES-FONCTIONS<br>SRC-HARTOGS-1906-SEVERAL-VARIABLES<br>SRC-NIST-DLMF |  | Git blob OID確認済み |
 | [book/90-大学数学への地図.md](book/90-大学数学への地図.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
 | [book/91-現代数学の分野地図.md](book/91-現代数学の分野地図.md) | book-text、tables、problems、answers、bibliographic-guidance | 自作 | SRC-MSC-2020 | USE-MSC-BOOK-91 | Git blob OID確認済み |
-| [book/92-研究最前線の読み方.md](book/92-研究最前線の読み方.md) | book-text、tables、problems、answers、bibliographic-guidance | 自作 | SRC-MSC-2020<br>SRC-ZBMATH-OPEN<br>SRC-MATHSCINET<br>SRC-ARXIV-MATH<br>SRC-CROSSREF<br>SRC-DOI-RESOLVER<br>SRC-IMU-ICM-PROCEEDINGS |  | Git blob OID確認済み |
+| [book/92-研究最前線の読み方.md](book/92-研究最前線の読み方.md) | book-text、tables、problems、answers、bibliographic-guidance | 自作 | SRC-MSC-2020<br>SRC-ZBMATH-OPEN<br>SRC-MATHSCINET<br>SRC-ARXIV-MATH<br>SRC-CROSSREF<br>SRC-DOI-RESOLVER<br>SRC-IMU-ICM-PROCEEDINGS<br>SRC-GGMT-2024-MARTON-ARXIV-V2<br>SRC-GGMT-2026-MARTON-BOUNDED-TORSION<br>SRC-NAIR-2026-ADDITIVE-INFORMATION-SURVEY<br>SRC-RAGHAVAN-2026-FREIMAN-RUZSA-V2<br>SRC-MATHSCINET-MR5020798<br>SRC-CAMBRIDGE-2026-MARTON-REPOSITORY |  | Git blob OID確認済み |
 | [book/assets/11-truncated-axis.svg](book/assets/11-truncated-axis.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
 | [book/assets/elem11-inverse-proportion.svg](book/assets/elem11-inverse-proportion.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
 | [book/assets/elem11-temperature-line.svg](book/assets/elem11-temperature-line.svg) | svg-diagrams | 自作 |  |  | Git blob OID確認済み |
@@ -315,6 +319,7 @@
 | [metadata/coverage.json](metadata/coverage.json) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2017-JUNIOR-MATH<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS | USE-MSC-COVERAGE-JSON<br>USE-MEXT-COVERAGE-JSON | Git blob OID確認済み |
 | [metadata/dependencies.json](metadata/dependencies.json) | machine-readable-metadata、validation-code | 自作 |  |  | Git blob OID確認済み |
 | [metadata/notation.json](metadata/notation.json) | generated-reference、machine-readable-metadata、validation-code | 自作 | SRC-BIPM-2026-SI-9-401<br>SRC-GITHUB-2026-MATH-MARKDOWN |  | Git blob OID確認済み |
+| [metadata/research-cards.json](metadata/research-cards.json) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-GGMT-2024-MARTON-ARXIV-V2<br>SRC-GGMT-2026-MARTON-BOUNDED-TORSION<br>SRC-NAIR-2026-ADDITIVE-INFORMATION-SURVEY<br>SRC-RAGHAVAN-2026-FREIMAN-RUZSA-V2<br>SRC-MATHSCINET-MR5020798<br>SRC-CAMBRIDGE-2026-MARTON-REPOSITORY |  | Git blob OID確認済み |
 | [metadata/rights.json](metadata/rights.json) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2026-WEB-TERMS |  | self-registry |
 | [metadata/task-selection.json](metadata/task-selection.json) | generated-ledger、machine-readable-metadata、validation-code | 自作 |  |  | Git blob OID確認済み |
 | [ops/DAILY_TASK.md](ops/DAILY_TASK.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
@@ -354,13 +359,16 @@
 | [ops/runs/2026-07-25-UNI-019.md](ops/runs/2026-07-25-UNI-019.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-08-13-META-003.md](ops/runs/2026-08-13-META-003.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-08-13-UNI-020.md](ops/runs/2026-08-13-UNI-020.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [ops/runs/2026-08-14-RES-001.md](ops/runs/2026-08-14-RES-001.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [README.md](README.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [RESEARCH_CARDS.md](RESEARCH_CARDS.md) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-GGMT-2024-MARTON-ARXIV-V2<br>SRC-GGMT-2026-MARTON-BOUNDED-TORSION<br>SRC-NAIR-2026-ADDITIVE-INFORMATION-SURVEY<br>SRC-RAGHAVAN-2026-FREIMAN-RUZSA-V2<br>SRC-MATHSCINET-MR5020798<br>SRC-CAMBRIDGE-2026-MARTON-REPOSITORY |  | Git blob OID確認済み |
 | [RIGHTS.md](RIGHTS.md) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2026-WEB-TERMS |  | generated-ledger |
 | [ROADMAP.md](ROADMAP.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [scripts/validate.ps1](scripts/validate.ps1) | validation-code | 自作 |  |  | Git blob OID確認済み |
 | [scripts/validate_coverage.ps1](scripts/validate_coverage.ps1) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2017-JUNIOR-MATH<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS | USE-MSC-COVERAGE-VALIDATOR<br>USE-MEXT-COVERAGE-VALIDATOR | Git blob OID確認済み |
 | [scripts/validate_dependencies.ps1](scripts/validate_dependencies.ps1) | machine-readable-metadata、validation-code | 自作 |  |  | Git blob OID確認済み |
 | [scripts/validate_notation.ps1](scripts/validate_notation.ps1) | generated-reference、machine-readable-metadata、validation-code | 自作 | SRC-BIPM-2026-SI-9-401<br>SRC-GITHUB-2026-MATH-MARKDOWN |  | Git blob OID確認済み |
+| [scripts/validate_research_cards.ps1](scripts/validate_research_cards.ps1) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-GGMT-2024-MARTON-ARXIV-V2<br>SRC-GGMT-2026-MARTON-BOUNDED-TORSION<br>SRC-NAIR-2026-ADDITIVE-INFORMATION-SURVEY<br>SRC-RAGHAVAN-2026-FREIMAN-RUZSA-V2<br>SRC-MATHSCINET-MR5020798<br>SRC-CAMBRIDGE-2026-MARTON-REPOSITORY |  | Git blob OID確認済み |
 | [scripts/validate_rights.ps1](scripts/validate_rights.ps1) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
 | [scripts/validate_task_selection.ps1](scripts/validate_task_selection.ps1) | generated-ledger、machine-readable-metadata、validation-code | 自作 |  |  | Git blob OID確認済み |
 | [SOURCES.md](SOURCES.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |

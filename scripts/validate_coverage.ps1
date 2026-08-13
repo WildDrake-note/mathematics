@@ -66,12 +66,11 @@ $expectedEducation = @(
     [pscustomobject]@{ Id = 'SHS-C-3';  Stage = 'upper-secondary';  Label = '数学的な表現の工夫' }
 )
 
-$maturityLevels = @('unstarted', 'overview', 'learnable', 'research-update-target')
+$maturityLevels = @('unstarted', 'overview', 'learnable')
 $maturityLabels = @{
     'unstarted' = '未着手'
     'overview' = '概説'
     'learnable' = '学習可能'
-    'research-update-target' = '研究更新対象'
 }
 $stageLabels = @{
     'elementary' = '小学校'
@@ -355,8 +354,8 @@ $rootRequired = @('schemaVersion', 'ledgerPath', 'lastChecked', 'maturityLevels'
 if (-not (Test-ObjectShape -Object $coverage -Context 'coverage.jsonのルート' -Required $rootRequired)) {
     Stop-IfErrors
 }
-if (-not ($coverage.schemaVersion -is [int]) -or $coverage.schemaVersion -ne 1) {
-    Add-Error ('schemaVersionは整数1でなければなりません: {0}' -f $coverage.schemaVersion)
+if (-not ($coverage.schemaVersion -is [int]) -or $coverage.schemaVersion -ne 2) {
+    Add-Error ('schemaVersionは整数2でなければなりません: {0}' -f $coverage.schemaVersion)
 }
 if (-not ($coverage.ledgerPath -is [string]) -or $coverage.ledgerPath -cne 'COVERAGE.md') {
     Add-Error 'ledgerPathはCOVERAGE.mdでなければなりません。'
@@ -366,7 +365,7 @@ if (-not ($coverage.maturityLevels -is [System.Array])) {
     Add-Error 'maturityLevelsはJSON配列でなければなりません。'
 }
 elseif ($coverage.maturityLevels.Count -ne $maturityLevels.Count) {
-    Add-Error ('maturityLevelsは定義済みの4値でなければなりません: actual={0}' -f $coverage.maturityLevels.Count)
+    Add-Error ('maturityLevelsは定義済みの3値でなければなりません: actual={0}' -f $coverage.maturityLevels.Count)
 }
 else {
     for ($index = 0; $index -lt $maturityLevels.Count; $index++) {
@@ -516,6 +515,22 @@ function Test-CommonCoverageRecord {
         Add-Error ('{0}.lastCheckedがルートの最終確認日より後です: record={1}, root={2}' -f $Context, $Record.lastChecked, $coverage.lastChecked)
     }
 
+    if (-not ($Record.researchCardIds -is [System.Array])) {
+        Add-Error ('{0}.researchCardIdsはJSON配列でなければなりません。' -f $Context)
+    }
+    else {
+        $recordResearchSet = New-Object 'System.Collections.Generic.HashSet[string]' ([System.StringComparer]::Ordinal)
+        foreach ($rawCardId in $Record.researchCardIds) {
+            if (-not ($rawCardId -is [string]) -or $rawCardId -cnotmatch '^RF-[0-9]{2}-[0-9]{3}$') {
+                Add-Error ('{0}.researchCardIdsに不正なIDがあります: {1}' -f $Context, $rawCardId)
+                continue
+            }
+            if (-not $recordResearchSet.Add([string]$rawCardId)) {
+                Add-Error ('{0}.researchCardIdsにIDが重複しています: {1}' -f $Context, $rawCardId)
+            }
+        }
+    }
+
     if (-not ($Record.chapterPaths -is [System.Array])) {
         Add-Error ('{0}.chapterPathsはJSON配列でなければなりません。' -f $Context)
     }
@@ -579,7 +594,6 @@ function Test-CommonCoverageRecord {
             Add-Error ('{0}.backlogIdsには残作業を追跡するIDが一件以上必要です。' -f $Context)
         }
         $recordBacklogSet = New-Object 'System.Collections.Generic.HashSet[string]' ([System.StringComparer]::Ordinal)
-        $hasResearchTask = $false
         foreach ($rawId in $Record.backlogIds) {
             if (-not ($rawId -is [string]) -or $rawId -cnotmatch '^[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)*-\d{3}$') {
                 Add-Error ('{0}.backlogIdsに不正なIDがあります: {1}' -f $Context, $rawId)
@@ -593,17 +607,11 @@ function Test-CommonCoverageRecord {
             if (-not $backlogIdSet.Contains($backlogId)) {
                 Add-Error ('{0}.backlogIdsがBACKLOG.mdに存在しません: {1}' -f $Context, $backlogId)
             }
-            if ($backlogId -cmatch '^RES-\d{3}$') {
-                $hasResearchTask = $true
-            }
-        }
-        if ($maturityIsValid -and $Record.maturity -ceq 'research-update-target' -and -not $hasResearchTask) {
-            Add-Error ('{0}はresearch-update-targetなのでRES-xxxのbacklogIdsが必要です。' -f $Context)
         }
     }
 }
 
-$mscRequired = @('code', 'labelJa', 'maturity', 'chapterPaths', 'backlogIds', 'lastChecked')
+$mscRequired = @('code', 'labelJa', 'maturity', 'chapterPaths', 'backlogIds', 'lastChecked', 'researchCardIds')
 $mscByCode = New-Object 'System.Collections.Generic.Dictionary[string,object]' ([System.StringComparer]::Ordinal)
 $expectedMscSet = New-Object 'System.Collections.Generic.HashSet[string]' ([System.StringComparer]::Ordinal)
 foreach ($code in $expectedMscCodes) {
@@ -652,7 +660,7 @@ if ($coverage.mscCoverage.Count -eq $expectedMscCodes.Count) {
     }
 }
 
-$educationRequired = @('id', 'stage', 'labelJa', 'maturity', 'chapterPaths', 'backlogIds', 'lastChecked')
+$educationRequired = @('id', 'stage', 'labelJa', 'maturity', 'chapterPaths', 'backlogIds', 'lastChecked', 'researchCardIds')
 $educationById = New-Object 'System.Collections.Generic.Dictionary[string,object]' ([System.StringComparer]::Ordinal)
 $expectedEducationById = New-Object 'System.Collections.Generic.Dictionary[string,object]' ([System.StringComparer]::Ordinal)
 foreach ($expected in $expectedEducation) {
@@ -713,15 +721,19 @@ Stop-IfErrors
 
 $mscCounts = @{}
 $educationCounts = @{}
+$mscResearchTargetCount = 0
+$educationResearchTargetCount = 0
 foreach ($level in $maturityLevels) {
     $mscCounts[$level] = 0
     $educationCounts[$level] = 0
 }
 foreach ($record in $coverage.mscCoverage) {
     $mscCounts[[string]$record.maturity]++
+    if (@($record.researchCardIds).Count -gt 0) { $mscResearchTargetCount++ }
 }
 foreach ($record in $coverage.educationCoverage) {
     $educationCounts[[string]$record.maturity]++
+    if (@($record.researchCardIds).Count -gt 0) { $educationResearchTargetCount++ }
 }
 $mscTotal = 0
 $educationTotal = 0
@@ -744,29 +756,31 @@ $generatedLines = New-Object System.Collections.ArrayList
 [void]$generatedLines.Add('')
 [void]$generatedLines.Add('| 軸 | 総数 | 未着手 | 概説 | 学習可能 | 研究更新対象 |')
 [void]$generatedLines.Add('|---|---:|---:|---:|---:|---:|')
-[void]$generatedLines.Add(('| MSC2020 | 63 | {0} | {1} | {2} | {3} |' -f $mscCounts['unstarted'], $mscCounts['overview'], $mscCounts['learnable'], $mscCounts['research-update-target']))
-[void]$generatedLines.Add(('| 初等・中等教育 | 30 | {0} | {1} | {2} | {3} |' -f $educationCounts['unstarted'], $educationCounts['overview'], $educationCounts['learnable'], $educationCounts['research-update-target']))
+[void]$generatedLines.Add(('| MSC2020 | 63 | {0} | {1} | {2} | {3} |' -f $mscCounts['unstarted'], $mscCounts['overview'], $mscCounts['learnable'], $mscResearchTargetCount))
+[void]$generatedLines.Add(('| 初等・中等教育 | 30 | {0} | {1} | {2} | {3} |' -f $educationCounts['unstarted'], $educationCounts['overview'], $educationCounts['learnable'], $educationResearchTargetCount))
 [void]$generatedLines.Add('')
 [void]$generatedLines.Add('## MSC2020大分類（63分類）')
 [void]$generatedLines.Add('')
-[void]$generatedLines.Add('| MSC | 分野 | 成熟度 | 章 | バックログ | 不足・次の作業 | 最終確認日 |')
-[void]$generatedLines.Add('|---|---|---|---|---|---|---|')
+[void]$generatedLines.Add('| MSC | 分野 | 成熟度 | 研究カード | 章 | バックログ | 不足・次の作業 | 最終確認日 |')
+[void]$generatedLines.Add('|---|---|---|---|---|---|---|---|')
 foreach ($record in $coverage.mscCoverage) {
     $chapters = Format-ChapterPaths -Paths $record.chapterPaths
     $backlogIds = Format-BacklogIds -Ids $record.backlogIds
     $gap = if (Test-ObjectProperty -Object $record -Name 'gap') { [string]$record.gap } else { '—' }
-    [void]$generatedLines.Add(('| {0} | {1} | {2} | {3} | {4} | {5} | {6} |' -f $record.code, $record.labelJa, $maturityLabels[[string]$record.maturity], $chapters, $backlogIds, $gap, $record.lastChecked))
+    $researchCards = if (@($record.researchCardIds).Count -eq 0) { '—' } else { @($record.researchCardIds) -join ', ' }
+    [void]$generatedLines.Add(('| {0} | {1} | {2} | {3} | {4} | {5} | {6} | {7} |' -f $record.code, $record.labelJa, $maturityLabels[[string]$record.maturity], $researchCards, $chapters, $backlogIds, $gap, $record.lastChecked))
 }
 [void]$generatedLines.Add('')
 [void]$generatedLines.Add('## 初等・中等教育領域（30領域）')
 [void]$generatedLines.Add('')
-[void]$generatedLines.Add('| ID | 段階 | 領域 | 成熟度 | 章 | バックログ | 不足・次の作業 | 最終確認日 |')
-[void]$generatedLines.Add('|---|---|---|---|---|---|---|---|')
+[void]$generatedLines.Add('| ID | 段階 | 領域 | 成熟度 | 研究カード | 章 | バックログ | 不足・次の作業 | 最終確認日 |')
+[void]$generatedLines.Add('|---|---|---|---|---|---|---|---|---|')
 foreach ($record in $coverage.educationCoverage) {
     $chapters = Format-ChapterPaths -Paths $record.chapterPaths
     $backlogIds = Format-BacklogIds -Ids $record.backlogIds
     $gap = if (Test-ObjectProperty -Object $record -Name 'gap') { [string]$record.gap } else { '—' }
-    [void]$generatedLines.Add(('| {0} | {1} | {2} | {3} | {4} | {5} | {6} | {7} |' -f $record.id, $stageLabels[[string]$record.stage], $record.labelJa, $maturityLabels[[string]$record.maturity], $chapters, $backlogIds, $gap, $record.lastChecked))
+    $researchCards = if (@($record.researchCardIds).Count -eq 0) { '—' } else { @($record.researchCardIds) -join ', ' }
+    [void]$generatedLines.Add(('| {0} | {1} | {2} | {3} | {4} | {5} | {6} | {7} | {8} |' -f $record.id, $stageLabels[[string]$record.stage], $record.labelJa, $maturityLabels[[string]$record.maturity], $researchCards, $chapters, $backlogIds, $gap, $record.lastChecked))
 }
 
 $generatedBody = $generatedLines -join [string][char]10
@@ -868,9 +882,9 @@ else {
 Stop-IfErrors
 
 Write-Host (
-    'カバレッジ検証に成功しました: msc=63 (unstarted={0}, overview={1}, learnable={2}, research-update-target={3}), education=30 (unstarted={4}, overview={5}, learnable={6}, research-update-target={7}), chapters={8}' -f
-    $mscCounts['unstarted'], $mscCounts['overview'], $mscCounts['learnable'], $mscCounts['research-update-target'],
-    $educationCounts['unstarted'], $educationCounts['overview'], $educationCounts['learnable'], $educationCounts['research-update-target'],
+    'カバレッジ検証に成功しました: msc=63 (unstarted={0}, overview={1}, learnable={2}, research-targets={3}), education=30 (unstarted={4}, overview={5}, learnable={6}, research-targets={7}), chapters={8}' -f
+    $mscCounts['unstarted'], $mscCounts['overview'], $mscCounts['learnable'], $mscResearchTargetCount,
+    $educationCounts['unstarted'], $educationCounts['overview'], $educationCounts['learnable'], $educationResearchTargetCount,
     $allChapterPaths.Count
 )
 exit 0

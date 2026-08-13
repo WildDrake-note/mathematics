@@ -87,6 +87,7 @@
         "ops/runs/2026-07-25-UNI-019.md",
         "ops/runs/2026-08-13-UNI-020.md",
         "ops/runs/2026-08-13-META-003.md",
+        "ops/runs/2026-08-14-RES-001.md",
         "README.md",
         "ROADMAP.md",
         "SOURCES.md"
@@ -1258,10 +1259,36 @@
         "SRC-ARXIV-MATH",
         "SRC-CROSSREF",
         "SRC-DOI-RESOLVER",
-        "SRC-IMU-ICM-PROCEEDINGS"
+        "SRC-IMU-ICM-PROCEEDINGS",
+        "SRC-GGMT-2024-MARTON-ARXIV-V2",
+        "SRC-GGMT-2026-MARTON-BOUNDED-TORSION",
+        "SRC-NAIR-2026-ADDITIVE-INFORMATION-SURVEY",
+        "SRC-RAGHAVAN-2026-FREIMAN-RUZSA-V2",
+        "SRC-MATHSCINET-MR5020798",
+        "SRC-CAMBRIDGE-2026-MARTON-REPOSITORY"
       ],
-      "provenanceJa": "サービス名、書誌情報、調査方法などの事実を公式ページで確認し、説明、手順、練習、解答方針は独自作成した。",
-      "nextActionJa": "外部サービスの仕様変更を日付付きで再確認する。"
+      "provenanceJa": "サービス名、書誌情報、調査方法などの事実を公式ページで確認し、説明、手順、練習、解答方針、研究成果の日本語による再構成は独自作成した。研究資料の表現は別の制限資料照合記録で確認する。",
+      "nextActionJa": "外部サービスの仕様変更と研究成果の訂正・撤回・後続研究を日付付きで再確認する。"
+    },
+    {
+      "id": "BASE-RESEARCH-CARDS",
+      "paths": [
+        "RESEARCH_CARDS.md",
+        "metadata/research-cards.json",
+        "scripts/validate_research_cards.ps1"
+      ],
+      "materialTypes": ["generated-ledger", "machine-readable-metadata", "validation-code"],
+      "rightsClass": "original",
+      "sourceIds": [
+        "SRC-GGMT-2024-MARTON-ARXIV-V2",
+        "SRC-GGMT-2026-MARTON-BOUNDED-TORSION",
+        "SRC-NAIR-2026-ADDITIVE-INFORMATION-SURVEY",
+        "SRC-RAGHAVAN-2026-FREIMAN-RUZSA-V2",
+        "SRC-MATHSCINET-MR5020798",
+        "SRC-CAMBRIDGE-2026-MARTON-REPOSITORY"
+      ],
+      "provenanceJa": "研究成果カードの選定、主張・仮定・限界の日本語による再構成、再確認運用、生成台帳、検証ロジックは独自作成した。外部資料の表現は別の制限資料照合記録で確認する。",
+      "nextActionJa": "正本JSON、生成Markdown、検証コードを同期し、各カードの期限に訂正・撤回・後続研究と権利状態を再確認する。"
     },
     {
       "id": "BASE-COVERAGE",
@@ -1503,6 +1530,74 @@
     }
   ],
   "restrictedSourceReviews": [
+    {
+      "id": "RESTRICTED-RES001-RESEARCH-CARD-METADATA",
+      "filePath": "metadata/research-cards.json",
+      "sourceIds": [
+        "SRC-GGMT-2024-MARTON-ARXIV-V2",
+        "SRC-GGMT-2026-MARTON-BOUNDED-TORSION",
+        "SRC-NAIR-2026-ADDITIVE-INFORMATION-SURVEY",
+        "SRC-RAGHAVAN-2026-FREIMAN-RUZSA-V2",
+        "SRC-MATHSCINET-MR5020798",
+        "SRC-CAMBRIDGE-2026-MARTON-REPOSITORY"
+      ],
+      "comparedLocationJa": "GGMT論文のarXiv第2版・Version of RecordのTheorem 1.1、§1.1、§2、Appendices B--C、Nairの2026年manuscriptの序論・§5、Raghavan arXiv第2版のTheorems 1.4・1.6、MathSciNet MR5020798の書誌・主MSC、Cambridge機関リポジトリの版・査読・刊行状態と、研究カード正本の書誌、主張、限界、位置づけ、再確認情報",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "書誌事実、版・査読状態、数学的対象・仮定・結論・限界・証明骨格・後続研究の位置づけだけを照合し、日本語の構造化データとして独自に再構成した。論文、manuscript、データベース、リポジトリの文章、証明表現、数式配列、図、表、レビュー出力を複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-08-14"
+    },
+    {
+      "id": "RESTRICTED-RES001-RESEARCH-CARD-LEDGER",
+      "filePath": "RESEARCH_CARDS.md",
+      "sourceIds": [
+        "SRC-GGMT-2024-MARTON-ARXIV-V2",
+        "SRC-GGMT-2026-MARTON-BOUNDED-TORSION",
+        "SRC-NAIR-2026-ADDITIVE-INFORMATION-SURVEY",
+        "SRC-RAGHAVAN-2026-FREIMAN-RUZSA-V2",
+        "SRC-MATHSCINET-MR5020798",
+        "SRC-CAMBRIDGE-2026-MARTON-REPOSITORY"
+      ],
+      "comparedLocationJa": "GGMT論文のarXiv第2版・Version of RecordのTheorem 1.1、§1.1、§2、Appendices B--C、Nairの2026年manuscriptの序論・§5、Raghavan arXiv第2版のTheorems 1.4・1.6、MathSciNet MR5020798の書誌・主MSC、Cambridge機関リポジトリの版・査読・刊行状態と、生成された研究成果カード台帳",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "機械可読な独自正本から決定的に生成した日本語台帳であり、外部資料からは事実、数学的主張の内容、状態、位置づけだけを照合した。第三者の文章、証明表現、数式配置、図、表、レビュー出力を複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-08-14"
+    },
+    {
+      "id": "RESTRICTED-RES001-BOOK-92",
+      "filePath": "book/92-研究最前線の読み方.md",
+      "sourceIds": [
+        "SRC-GGMT-2024-MARTON-ARXIV-V2",
+        "SRC-GGMT-2026-MARTON-BOUNDED-TORSION",
+        "SRC-NAIR-2026-ADDITIVE-INFORMATION-SURVEY",
+        "SRC-RAGHAVAN-2026-FREIMAN-RUZSA-V2",
+        "SRC-MATHSCINET-MR5020798",
+        "SRC-CAMBRIDGE-2026-MARTON-REPOSITORY"
+      ],
+      "comparedLocationJa": "GGMT論文のarXiv第2版・Version of RecordのTheorem 1.1、§1.1、§2、Appendices B--C、Nairの2026年manuscriptの序論・§5、Raghavan arXiv第2版のTheorems 1.4・1.6、MathSciNet MR5020798の書誌・主MSC、Cambridge機関リポジトリの版・査読・刊行状態と、第92章の実地検証、主張、限界、証明地図、二系統確認",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "対象、全仮定、結論、証明の役割分担、未解決境界、後続研究、書誌・刊行状態だけを照合し、説明順序と日本語表現を独立に構成した。外部資料の文章、証明表現、数式配列、図、表、キーワード、レビュー出力を複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-08-14"
+    },
+    {
+      "id": "RESTRICTED-RES001-RUN-LOG",
+      "filePath": "ops/runs/2026-08-14-RES-001.md",
+      "sourceIds": [
+        "SRC-GGMT-2024-MARTON-ARXIV-V2",
+        "SRC-GGMT-2026-MARTON-BOUNDED-TORSION",
+        "SRC-NAIR-2026-ADDITIVE-INFORMATION-SURVEY",
+        "SRC-RAGHAVAN-2026-FREIMAN-RUZSA-V2",
+        "SRC-MATHSCINET-MR5020798",
+        "SRC-CAMBRIDGE-2026-MARTON-REPOSITORY"
+      ],
+      "comparedLocationJa": "GGMT論文のarXiv第2版・Version of RecordのTheorem 1.1、§1.1、§2、Appendices B--C、Nairの2026年manuscriptの序論・§5、Raghavan arXiv第2版のTheorems 1.4・1.6、MathSciNet MR5020798の書誌・主MSC、Cambridge機関リポジトリの版・査読・刊行状態と、RES-001実行記録の検索、採否、二系統確認、主張、限界",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "調査手順、検索式、採否判断、数学的主張、限界、再確認計画を独自に記録した。第三者資料の文章、証明表現、数式配列、図、表、レビュー本文、検索結果一覧を複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-08-14"
+    },
     {
       "id": "RESTRICTED-JCGM-VIM3-BOOK-04",
       "filePath": "book/04-形と測定.md",
@@ -3993,6 +4088,24 @@
     {"path":"SOURCES.md","url":"https://link.springer.com/article/10.1007/BF01448415","purposeJa":"Hartogs原論文出版社公式ページ","sourceIds":["SRC-HARTOGS-1906-SEVERAL-VARIABLES"]},
     {"path":"SOURCES.md","url":"https://eudml.org/doc/158248","purposeJa":"Hartogs原論文EuDML公式書誌ページ","sourceIds":["SRC-HARTOGS-1906-SEVERAL-VARIABLES"]},
     {"path":"SOURCES.md","url":"https://dlmf.nist.gov/errata/","purposeJa":"NIST DLMF v1.2.7公式訂正情報","sourceIds":["SRC-NIST-DLMF"]},
+    {"path":"ops/runs/2026-08-14-RES-001.md","url":"https://github.com/kamoyouhei/mathematics/pull/22","purposeJa":"RES-001の基点Draft PR","sourceIds":[]},
+    {"path":"SOURCES.md","url":"https://afst.centre-mersenne.org/articles/10.5802/afst.1839/","purposeJa":"GGMT論文Version of Recordの出版社公式ページ","sourceIds":["SRC-GGMT-2026-MARTON-BOUNDED-TORSION"]},
+    {"path":"SOURCES.md","url":"https://afst.centre-mersenne.org/item/10.5802/afst.1839.pdf","purposeJa":"GGMT論文Version of Recordの出版社公式PDF","sourceIds":["SRC-GGMT-2026-MARTON-BOUNDED-TORSION"]},
+    {"path":"SOURCES.md","url":"https://afst.centre-mersenne.org/page/presentation_fr/","purposeJa":"出版社公式の刊行・権利方針","sourceIds":["SRC-GGMT-2026-MARTON-BOUNDED-TORSION"]},
+    {"path":"SOURCES.md","url":"https://arxiv.org/abs/2404.02244v2","purposeJa":"GGMT論文arXiv第2版の公式書誌・版履歴","sourceIds":["SRC-GGMT-2024-MARTON-ARXIV-V2"]},
+    {"path":"SOURCES.md","url":"https://arxiv.org/html/2404.02244v1","purposeJa":"GGMT論文arXiv第1版の公式HTML","sourceIds":["SRC-GGMT-2024-MARTON-ARXIV-V2"]},
+    {"path":"SOURCES.md","url":"https://arxiv.org/html/2404.02244v2","purposeJa":"GGMT論文arXiv第2版の公式HTML","sourceIds":["SRC-GGMT-2024-MARTON-ARXIV-V2"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.48550/arXiv.2404.02244","purposeJa":"GGMT論文arXivレコードのDOI","sourceIds":["SRC-GGMT-2024-MARTON-ARXIV-V2"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.5802/afst.1839","purposeJa":"GGMT論文Version of RecordのDOI","sourceIds":["SRC-GGMT-2026-MARTON-BOUNDED-TORSION","SRC-CAMBRIDGE-2026-MARTON-REPOSITORY"]},
+    {"path":"SOURCES.md","url":"https://creativecommons.org/licenses/by/4.0/","purposeJa":"GGMT論文と機関リポジトリ表示のCC BY 4.0条件","sourceIds":["SRC-GGMT-2024-MARTON-ARXIV-V2","SRC-GGMT-2026-MARTON-BOUNDED-TORSION","SRC-CAMBRIDGE-2026-MARTON-REPOSITORY"]},
+    {"path":"SOURCES.md","url":"https://chandra.ie.cuhk.edu.hk/pub/publications.html","purposeJa":"Nairサーベイの著者公式刊行一覧","sourceIds":["SRC-NAIR-2026-ADDITIVE-INFORMATION-SURVEY"]},
+    {"path":"SOURCES.md","url":"https://chandra.ie.cuhk.edu.hk/pub/papers/comb/survey-IT-AC.pdf","purposeJa":"Nairサーベイの著者公式PDF","sourceIds":["SRC-NAIR-2026-ADDITIVE-INFORMATION-SURVEY"]},
+    {"path":"SOURCES.md","url":"https://arxiv.org/abs/2512.11217v2","purposeJa":"Raghavan論文arXiv第2版の公式書誌・版履歴","sourceIds":["SRC-RAGHAVAN-2026-FREIMAN-RUZSA-V2"]},
+    {"path":"SOURCES.md","url":"https://arxiv.org/html/2512.11217v2","purposeJa":"Raghavan論文arXiv第2版の公式HTML","sourceIds":["SRC-RAGHAVAN-2026-FREIMAN-RUZSA-V2"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.48550/arXiv.2512.11217","purposeJa":"Raghavan論文arXivレコードのDOI","sourceIds":["SRC-RAGHAVAN-2026-FREIMAN-RUZSA-V2"]},
+    {"path":"SOURCES.md","url":"https://mathscinet.ams.org/mathscinet/article?mr=5020798","purposeJa":"GGMT論文のMathSciNet個別書誌レコード","sourceIds":["SRC-MATHSCINET-MR5020798"]},
+    {"path":"SOURCES.md","url":"https://www.repository.cam.ac.uk/items/1c0f9e5d-c53e-4e9e-a602-4e6936263b69","purposeJa":"GGMT論文のCambridge機関リポジトリ公式レコード","sourceIds":["SRC-CAMBRIDGE-2026-MARTON-REPOSITORY"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.17863/CAM.132110","purposeJa":"GGMT論文のCambridge機関リポジトリDOI","sourceIds":["SRC-CAMBRIDGE-2026-MARTON-REPOSITORY"]},
     {"path":"scripts/validate_rights.ps1","url":"https://\\S+$","purposeJa":"https参照だけを認める検証正規表現のテキスト","sourceIds":[]}
   ],
   "contentVerificationExceptions": {
@@ -4004,7 +4117,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "f3500ff783ead5d674c4448aa1305df1870143b5",
-    "BACKLOG.md": "c45224b6790885ac22e416d7c6b8d54b51b6b36d",
+    "BACKLOG.md": "821a29f3da8be6951aecd1804a7428c2abb9c18c",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -4048,7 +4161,7 @@
     "book/33-複素解析・写像論・多変数.md": "262960899b009bd51e0a7618cdd2221bccd8fef4",
     "book/90-大学数学への地図.md": "18ac4bdd4cf3990b09eaaf5ac7be125a75c482b6",
     "book/91-現代数学の分野地図.md": "e3954d79fa7f7c96a8043723eaf0dbe5cee90555",
-    "book/92-研究最前線の読み方.md": "1f0d18b6d5ade1675278524c7d1d7a6408355718",
+    "book/92-研究最前線の読み方.md": "2d308443bd5749a61e384b5d1131cebbe5e2c26c",
     "book/SUMMARY.md": "073fecbf3846f8511bb235abe80f0bfe9636e224",
     "book/assets/elem11-inverse-proportion.svg": "2bb433c02638b87e2aebbd601804a194e7daf9a4",
     "book/assets/elem11-temperature-line.svg": "5bd80e502a6a44333b6b8f730f1dca10b2b04385",
@@ -4126,7 +4239,7 @@
     "book/概念の地図.md": "3f484e42cf8e8145590470477e8900109f554715",
     "book/記号と用語.md": "10a022964daa8112733836c8b19149a5e905caa6",
     "CONTRIBUTING.md": "7704de70ebfe781c04870817feddeaf9a0b63ad4",
-    "COVERAGE.md": "7a47b16ebea8ee5ccc789084fa30348015e72e86",
+    "COVERAGE.md": "6b3bad61894e309055505fdc60b9c13f3daab865",
     "examples/uni006-bernoulli.ps1": "b1986868eeef6e2816998ce9f54f3b180c1677e6",
     "examples/uni007-ode-methods.ps1": "ca5b57024eeca9b5e883ef2d950b68b7a52a55b3",
     "examples/uni008-discrete-structures.ps1": "9aaaf4fbd18e1323248189ac404c50afe4961db7",
@@ -4143,11 +4256,13 @@
     "examples/uni019-functional-operator-analysis.ps1": "8d5f502cd859adf6884959deba6e64b3d1f29b46",
     "examples/uni020-complex-mapping-several-variables.ps1": "6652a1cd8e23fb0a5891da7b0335bedffb178a21",
     "LICENSE.md": "e07a7a6f8641be30614b72f3bbfb3d662e337e32",
-    "metadata/coverage.json": "03d99112a2fd99702fed53407ce18f4686e9f883",
+    "metadata/coverage.json": "a9ee443c56b9d2280b92a3227fb4441bcd1b7519",
+    "metadata/research-cards.json": "a029de21b80868cc609739a262d1e56681aefd10",
     "metadata/dependencies.json": "387101967f61abd7ba924dfe4623f386d17314d4",
     "metadata/notation.json": "d21931b4af3d3e84c7f615af61b954186225f316",
-    "metadata/task-selection.json": "9283a467748feb17031c256895e144008f540670",
-    "ops/DAILY_TASK.md": "a472d4f36d68c3c83686cd65cbe8bde05a9d77ff",
+    "metadata/task-selection.json": "7dc7af2e801cae8ed0bba2571e2d1474144d2bdb",
+    "ops/DAILY_TASK.md": "e741e6656a26a8d37d726d002df86498fd4685b8",
+    "ops/runs/2026-08-14-RES-001.md": "92c1286efc64a6096bbe3f776ef8a7626fcb7bf8",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
     "ops/runs/2026-07-14-SEC-001.md": "2c990cd4f36cb6d3c1f468941d752b930cafdf65",
@@ -4184,16 +4299,18 @@
     "ops/runs/2026-08-13-UNI-020.md": "baaed772d8d4a0630526b5096b8bf7a44d85918b",
     "ops/runs/2026-08-13-META-003.md": "f67f2a10d3074b5d58f5fe5ddfe71d4922932de2",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
-    "README.md": "a89d19de4f8fffec14148f45796e4ccd9f4a61dc",
-    "ROADMAP.md": "f22032d5bb46fe0dce59cb6b61538b0a7c46d833",
-    "scripts/validate.ps1": "160ab05c351414f384de5d2991903c72899e846e",
-    "scripts/validate_coverage.ps1": "5faa0fa05a959e505e0cb960fc402ae8bdb13999",
+    "README.md": "da661f585a24b04e487fe0a56cfb67e426155145",
+    "RESEARCH_CARDS.md": "0be7bad2681f4854f956b0727bb6d86eda3ac14f",
+    "ROADMAP.md": "a607f2bbdec32a9553de7f11dfbbda237ab0b7d3",
+    "scripts/validate.ps1": "7df717ed3f55b85b35747b69dd664f6164b21868",
+    "scripts/validate_coverage.ps1": "a310e1cdea8ea7333f6fe76afc712f1b1a7cc8db",
+    "scripts/validate_research_cards.ps1": "261b0300663091762da523f4fdfab6a795bb521c",
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
     "scripts/validate_notation.ps1": "cab6b70f6cd2d6607c6644e3f3ebcd6e3f98b617",
     "scripts/validate_rights.ps1": "36c727d6377ca6f84aa00fed33a94ff729f8f8b7",
-    "scripts/validate_task_selection.ps1": "3b64d499dffab516db6dd65ebd124ce0f1b3bd48",
-    "SOURCES.md": "523aa0b9a4727fb5b98f8ef77a6082f8bc87ea4e",
-    "TASK_SELECTION.md": "9dedafba8d45e4c3b3c26ab4c9b564036b74283b"
+    "scripts/validate_task_selection.ps1": "274f7c63503486d946f68de26e487b6953f33663",
+    "SOURCES.md": "56b0717c5214c1854d29535db0aa465d020a27c5",
+    "TASK_SELECTION.md": "52852b05b2a9d1721d90b0306a68aca27ba1b4f4"
   },
   "unresolvedCandidates": []
 }

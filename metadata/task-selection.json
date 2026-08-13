@@ -24,7 +24,7 @@
     "machineReadableOutcomeMissingCount": 28,
     "orderRecoverable": false,
     "safeInitialOrdinaryCounter": 3,
-    "zeroTargetAuditedOn": null
+    "zeroTargetAuditedOn": "2026-08-14"
   },
   "events": [
     {
@@ -35,9 +35,20 @@
       "lane": "ordinary",
       "outcome": "completed",
       "completedOn": "2026-08-14"
+    },
+    {
+      "sequence": 2,
+      "selectedOn": "2026-08-14",
+      "taskId": "RES-001",
+      "runPath": "ops/runs/2026-08-14-RES-001.md",
+      "lane": "research",
+      "outcome": "completed",
+      "completedOn": "2026-08-14"
     }
   ],
-  "researchRechecks": [],
+  "researchRechecks": [
+    {"cardId":"RF-11-001","kind":"fast","checkedOn":"2026-08-14","dueOn":"2026-11-12","backlogId":"RES-010"}
+  ],
   "fixtures": [
     {
       "id": "counter-two-selects-ordinary",
@@ -169,7 +180,7 @@
         {"id":"UNI-900","priority":2,"rank":400,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
         {"id":"RES-900","priority":3,"rank":500,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false}
       ],
-      "expected": {"selectedId":"RES-900","lane":"research","researchDebt":true,"ordinaryCounter":0,"researchTargetCount":0,"debtRetained":false,"candidateIds":["UNI-900","RES-900"],"reasonCodes":["research-card-due","research-debt"],"dueCardIds":["FIELD-900"],"zeroTargetAuditDue":false}
+      "expected": {"selectedId":"RES-900","lane":"research","researchDebt":true,"ordinaryCounter":0,"researchTargetCount":0,"debtRetained":false,"candidateIds":["UNI-900","RES-900"],"reasonCodes":["research-card-due","research-card-owner-due"],"dueCardIds":["FIELD-900"],"zeroTargetAuditDue":false}
     },
     {
       "id": "field-recheck-due-tomorrow",
@@ -294,7 +305,7 @@
         {"id":"UNI-900","priority":2,"rank":400,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
         {"id":"RES-900","priority":3,"rank":500,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false}
       ],
-      "expected": {"selectedId":"RES-900","lane":"research","researchDebt":true,"ordinaryCounter":0,"researchTargetCount":1,"debtRetained":false,"candidateIds":["UNI-900","RES-900"],"reasonCodes":["research-card-due","research-debt"],"dueCardIds":["FAST-900"],"zeroTargetAuditDue":false}
+      "expected": {"selectedId":"RES-900","lane":"research","researchDebt":true,"ordinaryCounter":0,"researchTargetCount":1,"debtRetained":false,"candidateIds":["UNI-900","RES-900"],"reasonCodes":["research-card-due","research-card-owner-due"],"dueCardIds":["FAST-900"],"zeroTargetAuditDue":false}
     },
     {
       "id": "fast-recheck-due-tomorrow",
@@ -385,7 +396,81 @@
     {
       "id": "current-real-snapshot",
       "kind": "current",
-      "expected": {"selectedId":"RES-001","lane":"research","researchDebt":true,"ordinaryCounter":3,"researchTargetCount":0,"debtRetained":false,"candidateIds":["UNI-021","UNI-022","UNI-023","APP-001","UNI-024","UNI-026","UNI-027","UNI-028","UNI-029","UNI-030","UNI-031","UNI-032","UNI-033","UNI-034","UNI-035","UNI-039","UNI-040","UNI-041","UNI-042","UNI-043","UNI-044","UNI-045","UNI-048","UNI-049","UNI-047","RES-001","HIST-001","QA-010"],"reasonCodes":["ordinary-slots-due","zero-target-audit-due","research-debt"],"dueCardIds":[],"zeroTargetAuditDue":true}
+      "expected": {"selectedId":"UNI-021","lane":"ordinary","researchDebt":false,"ordinaryCounter":0,"researchTargetCount":1,"debtRetained":false,"candidateIds":["UNI-021","UNI-022","UNI-023","APP-001","UNI-024","UNI-026","UNI-027","UNI-028","UNI-029","UNI-030","UNI-031","UNI-032","UNI-033","UNI-034","UNI-035","UNI-039","UNI-040","UNI-041","UNI-042","UNI-043","UNI-044","UNI-045","UNI-048","UNI-049","UNI-047","RES-010","RES-030","RES-040","RES-050","HIST-001","QA-010"],"reasonCodes":["ordinary-after-research"],"dueCardIds":[],"zeroTargetAuditDue":false}
+    },
+    {
+      "id": "due-card-selects-registered-owner",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 1,
+      "bootstrap": {"ordinaryCounter":0,"zeroTargetAuditedOn":"2026-08-13"},
+      "history": [],
+      "researchRechecks": [{"cardId":"FAST-950","kind":"fast","checkedOn":"2026-05-15","dueOn":"2026-08-13","backlogId":"RES-950"}],
+      "tasks": [
+        {"id":"UNI-900","priority":2,"rank":400,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"RES-900","priority":3,"rank":500,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"RES-950","priority":3,"rank":550,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"RES-950","lane":"research","researchDebt":true,"ordinaryCounter":0,"researchTargetCount":1,"debtRetained":false,"candidateIds":["UNI-900","RES-900","RES-950"],"reasonCodes":["research-card-due","research-card-owner-due"],"dueCardIds":["FAST-950"],"zeroTargetAuditDue":false}
+    },
+    {
+      "id": "due-card-owner-unavailable-falls-back-and-keeps-debt",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 1,
+      "bootstrap": {"ordinaryCounter":0,"zeroTargetAuditedOn":"2026-08-13"},
+      "history": [],
+      "researchRechecks": [{"cardId":"FAST-950","kind":"fast","checkedOn":"2026-05-15","dueOn":"2026-08-13","backlogId":"RES-950"}],
+      "tasks": [
+        {"id":"RES-900","priority":3,"rank":500,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"RES-950","priority":3,"rank":550,"checked":false,"state":"blocked","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"RES-900","lane":"research","researchDebt":true,"ordinaryCounter":0,"researchTargetCount":1,"debtRetained":true,"candidateIds":["RES-900"],"reasonCodes":["research-card-due","due-card-owner-unavailable","research-debt"],"dueCardIds":["FAST-950"],"zeroTargetAuditDue":false}
+    },
+    {
+      "id": "multiple-due-owners-use-lane-order",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 2,
+      "bootstrap": {"ordinaryCounter":0,"zeroTargetAuditedOn":"2026-08-13"},
+      "history": [],
+      "researchRechecks": [
+        {"cardId":"FAST-950","kind":"fast","checkedOn":"2026-05-15","dueOn":"2026-08-13","backlogId":"RES-950"},
+        {"cardId":"FAST-960","kind":"fast","checkedOn":"2026-05-15","dueOn":"2026-08-13","backlogId":"RES-960"}
+      ],
+      "tasks": [
+        {"id":"RES-950","priority":3,"rank":500,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"RES-960","priority":3,"rank":550,"checked":false,"state":"in-progress","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"RES-960","lane":"research","researchDebt":true,"ordinaryCounter":0,"researchTargetCount":2,"debtRetained":false,"candidateIds":["RES-960","RES-950"],"reasonCodes":["research-card-due","research-card-owner-due"],"dueCardIds":["FAST-950","FAST-960"],"zeroTargetAuditDue":false}
+    },
+    {
+      "id": "post-research-guard-precedes-due-owner",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 1,
+      "bootstrap": {"ordinaryCounter":0,"zeroTargetAuditedOn":"2026-08-13"},
+      "history": [{"taskId":"RES-899","lane":"research","outcome":"completed","completedOn":"2026-08-12"}],
+      "researchRechecks": [{"cardId":"FAST-950","kind":"fast","checkedOn":"2026-05-15","dueOn":"2026-08-13","backlogId":"RES-950"}],
+      "tasks": [
+        {"id":"UNI-900","priority":2,"rank":400,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"RES-950","priority":3,"rank":550,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"UNI-900","lane":"ordinary","researchDebt":true,"ordinaryCounter":0,"researchTargetCount":1,"debtRetained":false,"candidateIds":["UNI-900","RES-950"],"reasonCodes":["research-card-due","ordinary-after-research"],"dueCardIds":["FAST-950"],"zeroTargetAuditDue":false}
+    },
+    {
+      "id": "p0-precedes-due-owner",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 1,
+      "bootstrap": {"ordinaryCounter":0,"zeroTargetAuditedOn":"2026-08-13"},
+      "history": [],
+      "researchRechecks": [{"cardId":"FAST-950","kind":"fast","checkedOn":"2026-05-15","dueOn":"2026-08-13","backlogId":"RES-950"}],
+      "tasks": [
+        {"id":"SEC-900","priority":0,"rank":10,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"RES-950","priority":3,"rank":550,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"SEC-900","lane":"emergency","researchDebt":true,"ordinaryCounter":0,"researchTargetCount":1,"debtRetained":false,"candidateIds":["SEC-900","RES-950"],"reasonCodes":["research-card-due","p0-emergency"],"dueCardIds":["FAST-950"],"zeroTargetAuditDue":false}
     }
   ]
 }

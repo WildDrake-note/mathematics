@@ -605,6 +605,25 @@ elseif (Test-Path -LiteralPath $coverageValidator -PathType Leaf) {
     }
 }
 
+$researchCardsManifest = Join-Path $root 'metadata\research-cards.json'
+$researchCardsValidator = Join-Path $root 'scripts\validate_research_cards.ps1'
+$researchCardsLedger = Join-Path $root 'RESEARCH_CARDS.md'
+if (-not (Test-Path -LiteralPath $researchCardsManifest -PathType Leaf)) {
+    Add-Finding -Severity ERROR -Code 'RESEARCH_CARDS_MANIFEST_MISSING' -Path 'metadata/research-cards.json' -Message '研究カードと調査プロトコルの機械可読な正本がありません。'
+}
+if (-not (Test-Path -LiteralPath $researchCardsValidator -PathType Leaf)) {
+    Add-Finding -Severity ERROR -Code 'RESEARCH_CARDS_VALIDATOR_MISSING' -Path 'scripts/validate_research_cards.ps1' -Message '研究カードの専用検証スクリプトがありません。'
+}
+if (-not (Test-Path -LiteralPath $researchCardsLedger -PathType Leaf)) {
+    Add-Finding -Severity ERROR -Code 'RESEARCH_CARDS_LEDGER_MISSING' -Path 'RESEARCH_CARDS.md' -Message '人間向け研究カード台帳がありません。'
+}
+if (Test-Path -LiteralPath $researchCardsValidator -PathType Leaf) {
+    & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $researchCardsValidator
+    if ($LASTEXITCODE -ne 0) {
+        Add-Finding -Severity ERROR -Code 'RESEARCH_CARDS_LEDGER' -Path 'metadata/research-cards.json' -Message '研究カード・検索試行・資料・カバレッジ・再確認一覧・生成台帳の整合性検証に失敗しました。直前の詳細を確認してください。'
+    }
+}
+
 $taskSelectionManifest = Join-Path $root 'metadata\task-selection.json'
 $taskSelectionValidator = Join-Path $root 'scripts\validate_task_selection.ps1'
 $taskSelectionLedger = Join-Path $root 'TASK_SELECTION.md'

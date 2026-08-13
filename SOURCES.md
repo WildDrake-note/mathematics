@@ -2,7 +2,7 @@
 
 このファイルは、本文の数学的主張を追跡可能にし、教育課程と研究動向を継続的に更新するための基準です。リンクが存在すること、検索上位に出ること、広く読まれていることだけでは、主張の正しさや複製許可の根拠になりません。
 
-最終確認日: 2026-08-13
+最終確認日: 2026-08-14
 
 各リポジトリファイル、問題、図、引用候補、第三者ライセンス区画の公開可否は [RIGHTS.md](RIGHTS.md) に記録します。この資料台帳は主張の根拠、権利台帳は素材の利用可否を扱い、相互に参照します。
 
@@ -1925,6 +1925,100 @@ DOI・恒久識別子:
 - 使用箇所: `book/21-整数論・組合せ論・グラフ理論.md`、`ops/runs/2026-07-18-UNI-008.md`
 - 確認した主張・箇所: Ch.1--5の正確率による存在証明、期待値の線形性、alteration、第二モーメント法、Lovász局所補題、Ch.7とApp. Aの集中不等式、Ch.9--11のquasirandomness、ランダムグラフ、Erdős--Rényi相転移、Ch.16の条件付き確率法による乱択解除を確認対象とした。公式抜粋でCh.1の非構成的存在と効率的構成の区別を直接確認した。
 - 確認者メモ: 正確率による存在証明、乱択算法、高確率保証、決定的多項式時間算法を区別し、確率空間、独立性、漸近範囲、計算モデルを明示する。文章、証明表現、図、表、例題、演習、解答を複製せず、証明と計算例を独立に作成する。
+
+### 研究成果カード RES-001
+
+#### SRC-GGMT-2024-MARTON-ARXIV-V2
+
+- 種別: 著者投稿プレプリント、版履歴
+- 書誌情報: W. T. Gowers, Ben Green, Freddie Manners, Terence Tao, *Marton's Conjecture in abelian groups with bounded torsion*, arXiv:2404.02244v2 [math.NT], 33 pages, 2024
+- 版・更新日: v1は2024-04-02投稿、v2は2024-05-20改訂。主分類はmath.NT、副分類はmath.CO。arXivのコメントは、v2がv1の読者から指摘された軽微な問題を修正した版であると明示する。
+- arXiv識別子・DOI: arXiv:2404.02244v2、https://doi.org/10.48550/arXiv.2404.02244
+- 公式URL: https://arxiv.org/abs/2404.02244v2
+- v1全文: https://arxiv.org/html/2404.02244v1
+- v2全文: https://arxiv.org/html/2404.02244v2
+- 確認日: 2026-08-14
+- 査読・訂正・撤回状態: v2はプレプリントであり、arXiv掲載を査読済みとは扱わない。2026-08-14時点のarXiv履歴ではv2が最新版で、撤回表示は確認しなかった。査読済みVersion of Recordは `SRC-GGMT-2026-MARTON-BOUNDED-TORSION` として分離する。
+- v1からv2への確認済み修正: Appendix Bの確率下界にあった `K^{-O(m^3)}|H|` を `K^{-O(m^3)}/|H|` に修正した。Appendix Cでは補空間を取る対象を `0\times H_0` から `0\times H_1` へ、線形写像の定義域を `M_0:H_1\to\mathbf F_p^n` から `M_0:H_0\to\mathbf F_p^n` へ修正した。さらに、`\mathbf F_2^n` の特殊例に対するLiaoの指数改善を脚注と文献へ追加した。これらは主定理1.1の結論変更ではない。
+- 利用条件: arXiv v2は [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)（CC BY 4.0）。翻案する場合は著者、題名、版、公式URL、ライセンスを表示し、変更を明示する。本リポジトリのMIT Licenseへ再許諾したように表示しない。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-08-14-RES-001.md`
+- 確認した主張・箇所: arXivの書誌、版番号、投稿・改訂日、分類、ライセンス、v1とv2の差分を確認した。数学的主張の確定には査読済みVersion of Recordを優先し、この資料はプレプリント段階の版履歴と修正過程の記録に用いる。
+- 確認者メモ: abstract、本文、証明表現、数式配列を転載しない。v1の修正済み表現を現行の主張として使用せず、数式と説明はv2およびVersion of Recordに照らして独自に再構成する。
+
+#### SRC-GGMT-2026-MARTON-BOUNDED-TORSION
+
+- 種別: 査読済み研究論文、出版社Version of Record
+- 書誌情報: W. Timothy Gowers, Ben J. Green, Freddie Manners, Terence Tao, “Marton’s conjecture in abelian groups with bounded torsion,” *Annales de la Faculté des sciences de Toulouse : Mathématiques*, Série 6, volume 35 (2026), no. 1, pp. 1--33
+- DOI: https://doi.org/10.5802/afst.1839
+- 出版社公式ページ: https://afst.centre-mersenne.org/articles/10.5802/afst.1839/
+- Version of Record PDF: https://afst.centre-mersenne.org/item/10.5802/afst.1839.pdf
+- 受理・公開履歴: received 2024-05-21、accepted 2025-02-03、published online 2026-01-13
+- 査読方針: https://afst.centre-mersenne.org/page/presentation_fr/
+- 確認日: 2026-08-14
+- 査読・訂正・撤回状態: 出版社の受理・公開履歴と、投稿を一名以上の専門家へ送り報告を得る査読方針を確認した。2026-08-14時点で出版社ページ、DOI、arXiv履歴に本論文のcorrigendum、erratum、撤回表示を確認しなかった。これは同日までの確認結果であり、将来の訂正がないことを保証しない。次回確認期限は2026-11-12とする。
+- 利用条件: Version of Recordは [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)（CC BY 4.0）で、出版社は著者が制限のない著作権・出版権を保持すると表示する。翻訳・翻案には適切な帰属、ライセンスへのリンク、変更表示が必要である。論文の表現を転載せず、日本語の説明、証明骨格、例は独立に構成する。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-08-14-RES-001.md`
+- 確認した主張・箇所: Theorem 1.1で、`mg=0` を満たすアーベル群、有限非空集合 `A`、`|A+A|\le K|A|` を仮定し、`|H|\le|A|` の部分群の高々 `(2K)^{O(m^3)}` 個の剰余類による被覆と `H\subseteq \ell A-\ell A`、`\ell\ll(2+m\log K)^{O(m^3\log m)}` を確認した。§1.1で漸近記号の定数が絶対定数であること、§2でmultidistance、Propositions 2.2--2.4と減少反復、Appendix Bでentropy形式から被覆定理への移行、Appendix Cで奇標数の `U^3` 逆定理への系を確認した。
+- 限界・未解決範囲: `m` は最小指数である必要はないが、有界指数はこの定理の仮定であり、同じ部分群被覆型の結論を一般のtorsion-free群へ自動的に拡張できない。`m` を固定したときに `K` について多項式であり、`m` 依存の改善余地がある。`H\subseteq2A-2A` と `|H|\ge K^{-O_m(1)}|A|` を同時に得るpolynomial Bogolyubov conjectureは、論文が明記する未解決範囲である。本論文は効率的構成算法を与える定理でもない。
+- メタデータ注意: 出版社ページとPDFのMSC表示 `10X99, 14A12, 11L05` のうち前二者はMSC2020に存在せず、仏語キーワードにも本文と無関係な表示がある。分類はこの欄から転記せず、`SRC-MATHSCINET-MR5020798` と `SRC-MSC-2020` を併用し、主分類11B30だけを確定値として扱う。
+- 確認者メモ: abstractだけでは省略される `H\subseteq\ell A-\ell A` も本文Theorem 1.1から記録する。「完全解決」はbounded-torsion版のMarton予想という範囲を付け、全アーベル群に対する主張へ広げない。Appendix B p.30の `x_0\in\mathbf F_p^n` は一般の群 `G` 上の同段落では型が合わず、文脈上 `x_0\in G` と読むべき本文上の不整合として記録するが、主定理の結論へ影響する正式訂正とは扱わない。Appendix Cが参照する旧結果の一般形に関する脚注は、有限体ベクトル空間では部分群が補空間を持つため当該適用に支障がないという限定込みで扱う。
+
+#### SRC-NAIR-2026-ADDITIVE-INFORMATION-SURVEY
+
+- 種別: 著者公式サイト掲載の非査読manuscript、独立した研究史的位置づけ資料
+- 書誌情報: Chandra Nair, *Inequalities in Additive Combinatorics and Information Theory: A Short Survey of the Translation Programme*, manuscript, February 2026, 13 pages
+- 著者公式刊行一覧: https://chandra.ie.cuhk.edu.hk/pub/publications.html
+- 著者公式PDF: https://chandra.ie.cuhk.edu.hk/pub/papers/comb/survey-IT-AC.pdf
+- 確認日: 2026-08-14
+- 査読・訂正・撤回状態: 著者公式刊行一覧は本資料を“Manuscript, February 2026”として掲載する。査読済み刊行版は確認していないため、非査読資料として扱う。GGMT論文とは著者群が異なるが、定理の独立証明または査読の代替ではない。
+- 利用条件: 著者公式ページとPDFに、本文を再利用できるCC等の明示的なオープンライセンスを確認しなかった。権利留保資料として、必要最小限の書誌参照と独自の要約だけに用い、本文、数式配列、図表、外部表現を転載・翻訳しない。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-08-14-RES-001.md`
+- 確認した主張・箇所: 序論と§5で、`\mathbf F_2^n` におけるMarton予想の解決、そのbounded-torsionアーベル群への拡張、entropy的汎関数が果たす役割を研究史上の重要な成果として位置付けることを確認した。この位置づけだけに使用し、主定理の仮定、定数、査読・刊行状態、正しさの根拠には使用しない。
+- 確認者メモ: manuscript自身が専門範囲について断りを置き、bounded-torsion論文を2024年のarXiv版として引用する。§5.2の一様分布に対する `H(X+X')=\log|A+A|` は一般には等号でなく `H(X+X')\le\log|A+A|` なので、技術的な主張・証明の照合には使わない。2026年Version of Recordの書誌確認には `SRC-GGMT-2026-MARTON-BOUNDED-TORSION` を用いる。
+
+#### SRC-RAGHAVAN-2026-FREIMAN-RUZSA-V2
+
+- 種別: 著者投稿プレプリント、後続の定量的改善候補
+- 書誌情報: Rushil Raghavan, *Improved Bounds for the Freiman-Ruzsa Theorem*, arXiv:2512.11217v2 [math.NT], 2026
+- 版・更新日: v1は2025-12-12投稿、v2は2026-02-26改訂。主分類はmath.NT、副分類はmath.CO。版を `arXiv:2512.11217v2` に固定する。
+- arXiv識別子・DOI: arXiv:2512.11217v2、https://doi.org/10.48550/arXiv.2512.11217
+- 公式URL: https://arxiv.org/abs/2512.11217v2
+- v2全文: https://arxiv.org/html/2512.11217v2
+- 確認日: 2026-08-14
+- 査読・訂正・撤回状態: arXivプレプリントであり、査読済み刊行版は確認していない。2026-08-14時点の版履歴ではv2が最新版で、撤回表示を確認しなかった。
+- 利用条件: 今回の確認では当該版の再利用ライセンスを台帳へ確定できなかったため、権利留保資料として扱う。本リポジトリでは書誌事実と独自の要約だけに用い、本文、証明表現、数式配列、図表を転載・翻訳しない。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-08-14-RES-001.md`
+- 確認した主張・箇所: §1のTheorems 1.4と1.6、および両者の比較を確認した。一般のアーベル群で凸コセット進行による被覆を与え、有界指数の場合のGGMTの部分群被覆と結論形式は異なるが、v2では `m^3` が `\log\log K` より十分大きい範囲で被覆数の定量評価を改善すると著者が述べる。v1にあった追加の `\log\log\log K` 因子はv2で除かれている。
+- 採否・限界: 検索期間内の重要な後続ヒットとして採用カードの定量的位置づけを更新する。ただし非査読であり、部分群と凸コセット進行という構造対象も異なるため、GGMT正式版を置き換える確定成果にはせず、再確認対象として保留する。
+- 確認者メモ: 「改善」は比較する結論形式とパラメータ領域を付けて記し、bounded-torsion版の主定理が誤りになった、または一般のPolynomial Freiman--Ruzsa予想が解決したとは書かない。
+
+#### SRC-MATHSCINET-MR5020798
+
+- 種別: 個別論文に結び付く数学文献データベース書誌レコード
+- 書誌情報: Mathematical Reviews, MR5020798, Gowers, W. Timothy; Green, Ben J.; Manners, Freddie; Tao, Terence, “Marton's conjecture in abelian groups with bounded torsion,” *Ann. Fac. Sci. Toulouse Math. (6)* 35 (2026), no. 1, 1--33
+- MRレコードURL: https://mathscinet.ams.org/mathscinet/article?mr=5020798
+- サービス公式URL: https://mathscinet.ams.org/mathscinet/
+- 利用条件URL: https://mathscinet.ams.org/mathscinet/2006/mathscinet/help/mathscinet_terms_of_use.html?version=2
+- 確認日: 2026-08-14
+- 状態・用途: 出版年、掲載誌、巻号、頁、MR番号と、主MSC2020が11B30であることの独立した書誌照合に限って用いる。表示される副分類11L05、14K05は主題との対応が不自然であり、出版社の無効なMSC表示もあるため、本書の副分類として確定しない。レビュー本文は使用しない。
+- 利用条件: MathSciNetの利用条件は、検索出力の複製・保存を個人的な学術利用の範囲に限定し、第三者配布、大量取得、自動検索等を制限する。本リポジトリにはレビュー本文や検索結果一覧を転載せず、必要最小限の書誌事実、MR番号、主MSCを出典付きで記録する。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-08-14-RES-001.md`
+- 既存IDとの区別: `SRC-MATHSCINET` はサービス全体の機能と利用条件を示す一般レコードである。本IDはMR5020798という一件の書誌、確認日、使用箇所、確認した主MSCを固定して研究成果カードから追跡できるようにする個別レコードであり、用途が異なるため別IDとする。
+- 確認者メモ: MathSciNetレコードだけで数学的正しさや訂正・撤回の不存在を確定せず、Version of Record、arXiv履歴、出版社の訂正表示と照合する。MSC名の説明には `SRC-MSC-2020` を用いる。
+
+#### SRC-CAMBRIDGE-2026-MARTON-REPOSITORY
+
+- 種別: 著者所属機関リポジトリの刊行状態・版補強レコード
+- 書誌情報: University of Cambridge Repository, W. Timothy Gowers, Ben J. Green, Freddie Manners, Terence Tao, “Marton’s conjecture in abelian groups with bounded torsion”
+- リポジトリ公式URL: https://www.repository.cam.ac.uk/items/1c0f9e5d-c53e-4e9e-a602-4e6936263b69
+- リポジトリDOI: https://doi.org/10.17863/CAM.132110
+- 出版社DOI: https://doi.org/10.5802/afst.1839
+- 確認日: 2026-08-14
+- 査読・刊行状態: レコードは“Published version”および“Peer-reviewed”と表示し、出版社版とaccepted versionのファイル、出版社DOIを結び付ける。レコードのType欄には“Preprint”も表示されるため、これを媒体分類上の不整合として記録し、最終的な刊行情報は出版社Version of Recordを優先する。
+- 利用条件: リポジトリレコードはAttribution 4.0 Internationalと表示する。利用時は対象ファイルごとの表示も確認し、著者、題名、版、公式URL、CC BY 4.0、変更内容を示す。リポジトリの状態表示を、別資料の再利用許諾へ一般化しない。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-08-14-RES-001.md`
+- 確認した主張・箇所: 査読済み・刊行済みという状態、accepted versionとpublished versionの区別、出版社DOIとの対応を補強確認した。主定理、仮定、証明、MSCの根拠には用いず、`SRC-GGMT-2026-MARTON-BOUNDED-TORSION` を優先する。
+- 確認者メモ: 機関リポジトリは出版社から独立した数学的検証ではなく、版と刊行状態を補助的に照合する第三の経路である。ページの抄録・キーワード等の外部表現を転載しない。
 
 ### 分野分類と文献探索
 

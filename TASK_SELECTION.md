@@ -10,16 +10,16 @@
 | 項目 | 値 |
 |---|---|
 | タスク総数 | 82 |
-| 候補数 | 28 |
-| 研究更新対象数 | 0 |
-| 通常枠カウンター | 3 / 3 |
-| 研究負債 | true |
-| 選択 | RES-001 |
-| レーン | research |
-| 理由 | research-debt |
-| 原因コード | ordinary-slots-due, zero-target-audit-due, research-debt |
+| 候補数 | 31 |
+| 研究更新対象数 | 1 |
+| 通常枠カウンター | 0 / 3 |
+| 研究負債 | false |
+| 選択 | UNI-021 |
+| レーン | ordinary |
+| 理由 | ordinary-after-research |
+| 原因コード | ordinary-after-research |
 | 期限到来カード | — |
-| 研究対象0件の棚卸し期限 | true |
+| 研究対象0件の棚卸し期限 | false |
 
 ## 運用規則
 
@@ -27,6 +27,7 @@
 - 研究更新対象0件の監査周期と高速再確認は90日、分野再確認は365日を上限とする。
 - P0は緊急レーンとして常に先行し、通常枠カウンターと研究直後ガードを消費しない。
 - 研究実行の直後は、P0を挟んでも通常候補を1枠選ぶ。研究候補がなければ通常へフォールバックし、研究負債を保持する。
+- 研究直後の通常枠を守った後、期限到来カードの候補となる担当RESを一般の研究順序より先にする。担当が候補でなければ期限負債を保持する。
 - 各レーン内ではin-progressを先にし、その後P、R、IDの順で比較して一回に1件だけ選ぶ。
 
 ## 候補（従来比較順）
@@ -58,15 +59,19 @@
 | 23 | UNI-048 | ordinary | 2 | 441 | ready |
 | 24 | UNI-049 | ordinary | 2 | 442 | ready |
 | 25 | UNI-047 | ordinary | 2 | 443 | ready |
-| 26 | RES-001 | research | 3 | 500 | ready |
-| 27 | HIST-001 | ordinary | 3 | 570 | ready |
-| 28 | QA-010 | ordinary | 3 | 580 | ready |
+| 26 | RES-010 | research | 3 | 510 | ready |
+| 27 | RES-030 | research | 3 | 530 | ready |
+| 28 | RES-040 | research | 3 | 540 | ready |
+| 29 | RES-050 | research | 3 | 550 | ready |
+| 30 | HIST-001 | ordinary | 3 | 570 | ready |
+| 31 | QA-010 | ordinary | 3 | 580 | ready |
 
 ## 履歴
 
 | sequence | 選択日 | ID | 実行記録 | レーン | 結果 | 完了日 |
 |---:|---|---|---|---|---|---|
 | 1 | 2026-08-13 | META-003 | [ops/runs/2026-08-13-META-003.md](ops/runs/2026-08-13-META-003.md) | ordinary | completed | 2026-08-14 |
+| 2 | 2026-08-14 | RES-001 | [ops/runs/2026-08-14-RES-001.md](ops/runs/2026-08-14-RES-001.md) | research | completed | 2026-08-14 |
 
-組込みfixture: 26件、すべて実データと同じ選択関数で検証。
+組込みfixture: 31件、すべて実データと同じ選択関数で検証。
 <!-- END GENERATED TASK SELECTION -->
