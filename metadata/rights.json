@@ -4435,6 +4435,8 @@
     {"path":"SOURCES.md","url":"https://dlmf.nist.gov/25.10","purposeJa":"NIST DLMF v1.2.7のRiemannゼータ関数の零点ページ","sourceIds":["SRC-NIST-DLMF"]},
     {"path":"SOURCES.md","url":"https://dlmf.nist.gov/25.15","purposeJa":"NIST DLMF v1.2.7のDirichlet L関数ページ","sourceIds":["SRC-NIST-DLMF"]},
     {"path":"ops/runs/2026-08-14-UNI-022.md","url":"https://github.com/kamoyouhei/mathematics/pull/24","purposeJa":"UNI-022積み重ね型ドラフトプルリクエストの基点","sourceIds":[]},
+    {"path":"BACKLOG.md","url":"https://github.com/kamoyouhei/mathematics/pull/25","purposeJa":"UNI-022ドラフトプルリクエスト追跡先","sourceIds":[]},
+    {"path":"ops/runs/2026-08-14-UNI-022.md","url":"https://github.com/kamoyouhei/mathematics/pull/25","purposeJa":"UNI-022ドラフトプルリクエスト","sourceIds":[]},
     {"path":"scripts/validate_rights.ps1","url":"https://\\S+$","purposeJa":"https参照だけを認める検証正規表現のテキスト","sourceIds":[]}
   ],
   "contentVerificationExceptions": {
@@ -4446,7 +4448,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "f3500ff783ead5d674c4448aa1305df1870143b5",
-    "BACKLOG.md": "d415778cccb44ead4bab8c34c179e646ff78438e",
+    "BACKLOG.md": "337bdcfbf802afd0f258e368068824d87b875738",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -4603,7 +4605,7 @@
     "ops/DAILY_TASK.md": "e741e6656a26a8d37d726d002df86498fd4685b8",
     "ops/runs/2026-08-14-RES-001.md": "985b948261ff00144464374bffddd77376f566e2",
     "ops/runs/2026-08-14-UNI-021.md": "264a2443c0f6bee766cd5b74fddde33fde1fa308",
-    "ops/runs/2026-08-14-UNI-022.md": "22ea015e069da282117e5fc201944c5a84189118",
+    "ops/runs/2026-08-14-UNI-022.md": "e6392bab8fd383c7acf0bb230db4ad49ef891f75",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
     "ops/runs/2026-07-14-SEC-001.md": "2c990cd4f36cb6d3c1f468941d752b930cafdf65",
