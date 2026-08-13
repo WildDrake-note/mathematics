@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-08-14",
+  "activationTaskId": "META-003",
+  "trackingStartedOn": "2026-08-13",
+  "paths": {
+    "backlog": "BACKLOG.md",
+    "coverage": "metadata/coverage.json",
+    "ledger": "TASK_SELECTION.md"
+  },
+  "policy": {
+    "ordinarySlots": 3,
+    "fastRecheckDays": 90,
+    "fieldRecheckDays": 365,
+    "zeroTargetAuditDays": 90,
+    "emergencyPriority": 0,
+    "researchIdPattern": "^RES-[0-9]{3}$",
+    "candidateStates": ["ready", "in-progress"]
+  },
+  "legacyHistory": {
+    "runCount": 35,
+    "ordinaryRunCount": 35,
+    "researchRunCount": 0,
+    "machineReadableOutcomeMissingCount": 28,
+    "orderRecoverable": false,
+    "safeInitialOrdinaryCounter": 3,
+    "zeroTargetAuditedOn": null
+  },
+  "events": [
+    {
+      "sequence": 1,
+      "selectedOn": "2026-08-13",
+      "taskId": "META-003",
+      "runPath": "ops/runs/2026-08-13-META-003.md",
+      "lane": "ordinary",
+      "outcome": "completed",
+      "completedOn": "2026-08-14"
+    }
+  ],
+  "researchRechecks": [],
+  "fixtures": [
+    {
+      "id": "counter-two-selects-ordinary",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 0,
+      "bootstrap": {"ordinaryCounter": 2, "zeroTargetAuditedOn": "2026-08-13"},
+      "history": [],
+      "tasks": [
+        {"id":"RES-900","priority":3,"rank":500,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"UNI-900","priority":2,"rank":400,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"UNI-900","lane":"ordinary","researchDebt":false,"ordinaryCounter":2,"researchTargetCount":0,"debtRetained":false,"candidateIds":["UNI-900","RES-900"]}
+    },
+    {
+      "id": "counter-three-selects-research",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 0,
+      "bootstrap": {"ordinaryCounter": 3, "zeroTargetAuditedOn": "2026-08-13"},
+      "history": [],
+      "tasks": [
+        {"id":"UNI-900","priority":2,"rank":400,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"RES-900","priority":3,"rank":500,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"RES-900","lane":"research","researchDebt":true,"ordinaryCounter":3,"researchTargetCount":0,"debtRetained":false,"candidateIds":["UNI-900","RES-900"],"reasonCodes":["ordinary-slots-due","research-debt"],"dueCardIds":[],"zeroTargetAuditDue":false}
+    },
+    {
+      "id": "p0-overrides-research-debt",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 1,
+      "bootstrap": {"ordinaryCounter": 3, "zeroTargetAuditedOn": "2026-08-13"},
+      "history": [],
+      "tasks": [
+        {"id":"RES-900","priority":3,"rank":500,"checked":false,"state":"in-progress","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"QA-900","priority":0,"rank":900,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"QA-900","lane":"emergency","researchDebt":true,"ordinaryCounter":3,"researchTargetCount":1,"debtRetained":false,"candidateIds":["RES-900","QA-900"],"reasonCodes":["ordinary-slots-due","p0-emergency"],"dueCardIds":[],"zeroTargetAuditDue":false}
+    },
+    {
+      "id": "zero-target-without-audit-selects-res001",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 0,
+      "bootstrap": {"ordinaryCounter":0,"zeroTargetAuditedOn":null},
+      "history": [],
+      "tasks": [
+        {"id":"UNI-900","priority":2,"rank":399,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"RES-001","priority":3,"rank":500,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"RES-001","lane":"research","researchDebt":true,"ordinaryCounter":0,"researchTargetCount":0,"debtRetained":false,"candidateIds":["UNI-900","RES-001"],"reasonCodes":["zero-target-audit-due","research-debt"],"dueCardIds":[],"zeroTargetAuditDue":true}
+    },
+    {
+      "id": "research-missing-falls-back-and-keeps-debt",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 0,
+      "bootstrap": {"ordinaryCounter":3,"zeroTargetAuditedOn":"2026-08-13"},
+      "history": [],
+      "tasks": [
+        {"id":"UNI-900","priority":2,"rank":400,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"UNI-900","lane":"ordinary","researchDebt":true,"ordinaryCounter":3,"researchTargetCount":0,"debtRetained":true,"candidateIds":["UNI-900"]}
+    },
+    {
+      "id": "incomplete-dependency-is-closed",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 0,
+      "bootstrap": {"ordinaryCounter":0,"zeroTargetAuditedOn":"2026-08-13"},
+      "history": [],
+      "tasks": [
+        {"id":"DEP-900","priority":2,"rank":100,"checked":false,"state":"blocked","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"UNI-900","priority":1,"rank":100,"checked":false,"state":"ready","dependencies":["DEP-900"],"completionDate":null,"completionRecord":false},
+        {"id":"QA-900","priority":2,"rank":900,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"QA-900","lane":"ordinary","researchDebt":false,"ordinaryCounter":0,"researchTargetCount":0,"debtRetained":false,"candidateIds":["QA-900"]}
+    },
+    {
+      "id": "future-completion-does-not-open-dependency",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 0,
+      "bootstrap": {"ordinaryCounter":0,"zeroTargetAuditedOn":"2026-08-13"},
+      "history": [],
+      "tasks": [
+        {"id":"DEP-900","priority":2,"rank":100,"checked":true,"state":"done","dependencies":[],"completionDate":"2026-08-14","completionRecord":true},
+        {"id":"UNI-900","priority":1,"rank":100,"checked":false,"state":"ready","dependencies":["DEP-900"],"completionDate":null,"completionRecord":false},
+        {"id":"QA-900","priority":2,"rank":900,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"QA-900","lane":"ordinary","researchDebt":false,"ordinaryCounter":0,"researchTargetCount":0,"debtRetained":false,"candidateIds":["QA-900"]}
+    },
+    {
+      "id": "zero-target-audit-due-today",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 0,
+      "bootstrap": {"ordinaryCounter":0,"zeroTargetAuditedOn":"2026-05-15"},
+      "history": [],
+      "tasks": [
+        {"id":"UNI-900","priority":2,"rank":400,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"RES-900","priority":3,"rank":500,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"RES-900","lane":"research","researchDebt":true,"ordinaryCounter":0,"researchTargetCount":0,"debtRetained":false,"candidateIds":["UNI-900","RES-900"],"reasonCodes":["zero-target-audit-due","research-debt"],"dueCardIds":[],"zeroTargetAuditDue":true}
+    },
+    {
+      "id": "zero-target-audit-due-tomorrow",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 0,
+      "bootstrap": {"ordinaryCounter":0,"zeroTargetAuditedOn":"2026-05-16"},
+      "history": [],
+      "tasks": [
+        {"id":"UNI-900","priority":2,"rank":400,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"RES-900","priority":3,"rank":500,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"UNI-900","lane":"ordinary","researchDebt":false,"ordinaryCounter":0,"researchTargetCount":0,"debtRetained":false,"candidateIds":["UNI-900","RES-900"],"reasonCodes":["ordinary-slot"],"dueCardIds":[],"zeroTargetAuditDue":false}
+    },
+    {
+      "id": "field-recheck-due-today",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 0,
+      "bootstrap": {"ordinaryCounter":0,"zeroTargetAuditedOn":"2026-08-13"},
+      "researchRechecks": [{"cardId":"FIELD-900","kind":"field","checkedOn":"2025-08-13","dueOn":"2026-08-13","backlogId":"RES-900"}],
+      "history": [],
+      "tasks": [
+        {"id":"UNI-900","priority":2,"rank":400,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"RES-900","priority":3,"rank":500,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"RES-900","lane":"research","researchDebt":true,"ordinaryCounter":0,"researchTargetCount":0,"debtRetained":false,"candidateIds":["UNI-900","RES-900"],"reasonCodes":["research-card-due","research-debt"],"dueCardIds":["FIELD-900"],"zeroTargetAuditDue":false}
+    },
+    {
+      "id": "field-recheck-due-tomorrow",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 0,
+      "bootstrap": {"ordinaryCounter":0,"zeroTargetAuditedOn":"2026-08-13"},
+      "researchRechecks": [{"cardId":"FIELD-900","kind":"field","checkedOn":"2025-08-14","dueOn":"2026-08-14","backlogId":"RES-900"}],
+      "history": [],
+      "tasks": [
+        {"id":"UNI-900","priority":2,"rank":400,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"RES-900","priority":3,"rank":500,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"UNI-900","lane":"ordinary","researchDebt":false,"ordinaryCounter":0,"researchTargetCount":0,"debtRetained":false,"candidateIds":["UNI-900","RES-900"],"reasonCodes":["ordinary-slot"],"dueCardIds":[],"zeroTargetAuditDue":false}
+    },
+    {
+      "id": "post-research-forces-one-ordinary-slot",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 1,
+      "bootstrap": {"ordinaryCounter":3,"zeroTargetAuditedOn":"2026-08-13"},
+      "history": [
+        {"taskId":"RES-899","lane":"research","completedOn":"2026-08-13"}
+      ],
+      "tasks": [
+        {"id":"UNI-900","priority":2,"rank":400,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"RES-900","priority":3,"rank":500,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"UNI-900","lane":"ordinary","researchDebt":false,"ordinaryCounter":0,"researchTargetCount":1,"debtRetained":false,"candidateIds":["UNI-900","RES-900"]}
+    },
+    {
+      "id": "unknown-history-is-safe-counter-three",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 0,
+      "bootstrap": {"ordinaryCounter":0,"zeroTargetAuditedOn":"2026-08-13"},
+      "history": [
+        {"taskId":"LEGACY-900","lane":"unknown","completedOn":"2026-08-13"}
+      ],
+      "tasks": [
+        {"id":"UNI-900","priority":2,"rank":400,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"RES-900","priority":3,"rank":500,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"RES-900","lane":"research","researchDebt":true,"ordinaryCounter":3,"researchTargetCount":0,"debtRetained":false,"candidateIds":["UNI-900","RES-900"]}
+    },
+    {
+      "id": "priority-rank-id-and-permutation-determinism",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 0,
+      "bootstrap": {"ordinaryCounter":0,"zeroTargetAuditedOn":"2026-08-13"},
+      "history": [],
+      "permutationDeterminism": true,
+      "tasks": [
+        {"id":"ZZZ-900","priority":1,"rank":999,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"UNI-900","priority":2,"rank":100,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"AAA-900","priority":1,"rank":999,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"AAA-900","lane":"ordinary","researchDebt":false,"ordinaryCounter":0,"researchTargetCount":0,"debtRetained":false,"candidateIds":["AAA-900","ZZZ-900","UNI-900"]}
+    },
+    {
+      "id": "ordinary-in-progress-precedes-ready",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 0,
+      "bootstrap": {"ordinaryCounter":0,"zeroTargetAuditedOn":"2026-08-13"},
+      "history": [],
+      "tasks": [
+        {"id":"AAA-900","priority":1,"rank":100,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"UNI-900","priority":2,"rank":900,"checked":false,"state":"in-progress","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"UNI-900","lane":"ordinary","researchDebt":false,"ordinaryCounter":0,"researchTargetCount":0,"debtRetained":false,"candidateIds":["UNI-900","AAA-900"]}
+    },
+    {
+      "id": "research-in-progress-precedes-ready",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 0,
+      "bootstrap": {"ordinaryCounter":3,"zeroTargetAuditedOn":"2026-08-13"},
+      "history": [],
+      "tasks": [
+        {"id":"RES-001","priority":1,"rank":100,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"RES-900","priority":3,"rank":900,"checked":false,"state":"in-progress","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"RES-900","lane":"research","researchDebt":true,"ordinaryCounter":3,"researchTargetCount":0,"debtRetained":false,"candidateIds":["RES-900","RES-001"]}
+    },
+    {
+      "id": "positive-coverage-target-waits-for-slot-or-due-date",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 1,
+      "bootstrap": {"ordinaryCounter":0,"zeroTargetAuditedOn":"2026-08-13"},
+      "history": [],
+      "tasks": [
+        {"id":"UNI-900","priority":2,"rank":400,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"RES-900","priority":3,"rank":500,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"UNI-900","lane":"ordinary","researchDebt":false,"ordinaryCounter":0,"researchTargetCount":1,"debtRetained":false,"candidateIds":["UNI-900","RES-900"]}
+    },
+    {
+      "id": "completed-dependency-without-date-is-legacy-compatible",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 0,
+      "bootstrap": {"ordinaryCounter":0,"zeroTargetAuditedOn":"2026-08-13"},
+      "history": [],
+      "tasks": [
+        {"id":"DEP-900","priority":2,"rank":100,"checked":true,"state":"done","dependencies":[],"completionDate":null,"completionRecord":true},
+        {"id":"UNI-900","priority":2,"rank":400,"checked":false,"state":"ready","dependencies":["DEP-900"],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"UNI-900","lane":"ordinary","researchDebt":false,"ordinaryCounter":0,"researchTargetCount":0,"debtRetained":false,"candidateIds":["UNI-900"]}
+    },
+    {
+      "id": "fast-recheck-due-today",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 1,
+      "bootstrap": {"ordinaryCounter":0,"zeroTargetAuditedOn":"2026-08-13"},
+      "history": [],
+      "researchRechecks": [{"cardId":"FAST-900","kind":"fast","checkedOn":"2026-05-15","dueOn":"2026-08-13","backlogId":"RES-900"}],
+      "tasks": [
+        {"id":"UNI-900","priority":2,"rank":400,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"RES-900","priority":3,"rank":500,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"RES-900","lane":"research","researchDebt":true,"ordinaryCounter":0,"researchTargetCount":1,"debtRetained":false,"candidateIds":["UNI-900","RES-900"],"reasonCodes":["research-card-due","research-debt"],"dueCardIds":["FAST-900"],"zeroTargetAuditDue":false}
+    },
+    {
+      "id": "fast-recheck-due-tomorrow",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 1,
+      "bootstrap": {"ordinaryCounter":0,"zeroTargetAuditedOn":"2026-08-13"},
+      "history": [],
+      "researchRechecks": [{"cardId":"FAST-900","kind":"fast","checkedOn":"2026-05-16","dueOn":"2026-08-14","backlogId":"RES-900"}],
+      "tasks": [
+        {"id":"UNI-900","priority":2,"rank":400,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"RES-900","priority":3,"rank":500,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"UNI-900","lane":"ordinary","researchDebt":false,"ordinaryCounter":0,"researchTargetCount":1,"debtRetained":false,"candidateIds":["UNI-900","RES-900"],"reasonCodes":["ordinary-slot"],"dueCardIds":[],"zeroTargetAuditDue":false}
+    },
+    {
+      "id": "activation-not-complete-uses-legacy-order",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 0,
+      "bootstrap": {"ordinaryCounter":3,"zeroTargetAuditedOn":null},
+      "history": [],
+      "activationComplete": false,
+      "tasks": [
+        {"id":"RES-001","priority":3,"rank":500,"checked":false,"state":"in-progress","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"META-003","priority":2,"rank":399,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"RES-001","lane":"research","researchDebt":true,"ordinaryCounter":3,"researchTargetCount":0,"debtRetained":false,"candidateIds":["RES-001","META-003"],"reason":"legacy-order-before-activation"}
+    },
+    {
+      "id": "no-candidate-requests-blocked-audit",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 0,
+      "bootstrap": {"ordinaryCounter":3,"zeroTargetAuditedOn":null},
+      "history": [],
+      "tasks": [
+        {"id":"UNI-900","priority":2,"rank":400,"checked":false,"state":"blocked","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":null,"lane":"none","researchDebt":true,"ordinaryCounter":3,"researchTargetCount":0,"debtRetained":false,"candidateIds":[],"reason":"blocked-audit"}
+    },
+    {
+      "id": "emergency-does-not-consume-post-research-guard",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 0,
+      "bootstrap": {"ordinaryCounter":3,"zeroTargetAuditedOn":"2026-08-13"},
+      "history": [
+        {"taskId":"RES-899","lane":"research","outcome":"completed","completedOn":"2026-08-12"},
+        {"taskId":"QA-899","lane":"emergency","outcome":"completed","completedOn":"2026-08-13"}
+      ],
+      "tasks": [
+        {"id":"UNI-900","priority":2,"rank":400,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"RES-900","priority":3,"rank":500,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"UNI-900","lane":"ordinary","researchDebt":false,"ordinaryCounter":0,"researchTargetCount":0,"debtRetained":false,"candidateIds":["UNI-900","RES-900"],"reason":"ordinary-after-research"}
+    },
+    {
+      "id": "research-blocked-keeps-debt-and-guard",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 0,
+      "bootstrap": {"ordinaryCounter":3,"zeroTargetAuditedOn":"2026-08-13"},
+      "history": [
+        {"taskId":"RES-899","lane":"research","outcome":"blocked","completedOn":null}
+      ],
+      "tasks": [
+        {"id":"UNI-900","priority":2,"rank":400,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"RES-900","priority":3,"rank":500,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"UNI-900","lane":"ordinary","researchDebt":true,"ordinaryCounter":3,"researchTargetCount":0,"debtRetained":false,"candidateIds":["UNI-900","RES-900"],"reason":"ordinary-after-research"}
+    },
+    {
+      "id": "ordinary-failed-still-consumes-slot",
+      "kind": "synthetic",
+      "asOf": "2026-08-13",
+      "coverageResearchTargetCount": 0,
+      "bootstrap": {"ordinaryCounter":2,"zeroTargetAuditedOn":"2026-08-13"},
+      "history": [
+        {"taskId":"UNI-899","lane":"ordinary","outcome":"failed","completedOn":null}
+      ],
+      "tasks": [
+        {"id":"UNI-900","priority":2,"rank":400,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false},
+        {"id":"RES-900","priority":3,"rank":500,"checked":false,"state":"ready","dependencies":[],"completionDate":null,"completionRecord":false}
+      ],
+      "expected": {"selectedId":"RES-900","lane":"research","researchDebt":true,"ordinaryCounter":3,"researchTargetCount":0,"debtRetained":false,"candidateIds":["UNI-900","RES-900"]}
+    },
+    {
+      "id": "current-real-snapshot",
+      "kind": "current",
+      "expected": {"selectedId":"RES-001","lane":"research","researchDebt":true,"ordinaryCounter":3,"researchTargetCount":0,"debtRetained":false,"candidateIds":["UNI-021","UNI-022","UNI-023","APP-001","UNI-024","UNI-026","UNI-027","UNI-028","UNI-029","UNI-030","UNI-031","UNI-032","UNI-033","UNI-034","UNI-035","UNI-039","UNI-040","UNI-041","UNI-042","UNI-043","UNI-044","UNI-045","UNI-048","UNI-049","UNI-047","RES-001","HIST-001","QA-010"],"reasonCodes":["ordinary-slots-due","zero-target-audit-due","research-debt"],"dueCardIds":[],"zeroTargetAuditDue":true}
+    }
+  ]
+}

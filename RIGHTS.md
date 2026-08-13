@@ -9,7 +9,7 @@
 要確認素材の本体はGitへ追加しません。調査中にローカル保存が必要な場合は、追跡対象外の quarantine/ に隔離し、台帳またはIssueにはURL、理由、必要な次作業だけを残します。
 
 <!-- BEGIN GENERATED RIGHTS -->
-最終監査日: 2026-08-13
+最終監査日: 2026-08-14
 
 ## 判定
 
@@ -21,8 +21,8 @@
 
 | 項目 | 件数 |
 |---|---:|
-| 監査対象ファイル | 192 |
-| 自作を既定とするファイル | 192 |
+| 監査対象ファイル | 196 |
+| 自作を既定とするファイル | 196 |
 | 利用許諾済みの埋込区画 | 8 |
 | 適法な引用区画 | 0 |
 | 要確認候補 | 0 |
@@ -31,7 +31,7 @@
 | 追跡バイナリ素材 | 73 |
 | 自作Mermaid図 | 1 |
 | Markdown画像参照 | 73 |
-| 外部URL参照の個別確認 | 427 |
+| 外部URL参照の個別確認 | 428 |
 
 ## 来歴と制限資料の確認
 
@@ -316,6 +316,7 @@
 | [metadata/dependencies.json](metadata/dependencies.json) | machine-readable-metadata、validation-code | 自作 |  |  | Git blob OID確認済み |
 | [metadata/notation.json](metadata/notation.json) | generated-reference、machine-readable-metadata、validation-code | 自作 | SRC-BIPM-2026-SI-9-401<br>SRC-GITHUB-2026-MATH-MARKDOWN |  | Git blob OID確認済み |
 | [metadata/rights.json](metadata/rights.json) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2026-WEB-TERMS |  | self-registry |
+| [metadata/task-selection.json](metadata/task-selection.json) | generated-ledger、machine-readable-metadata、validation-code | 自作 |  |  | Git blob OID確認済み |
 | [ops/DAILY_TASK.md](ops/DAILY_TASK.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-13-ELEM-010.md](ops/runs/2026-07-13-ELEM-010.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-13-ELEM-011.md](ops/runs/2026-07-13-ELEM-011.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
@@ -351,6 +352,7 @@
 | [ops/runs/2026-07-19-UNI-017.md](ops/runs/2026-07-19-UNI-017.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-19-UNI-018.md](ops/runs/2026-07-19-UNI-018.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-25-UNI-019.md](ops/runs/2026-07-25-UNI-019.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [ops/runs/2026-08-13-META-003.md](ops/runs/2026-08-13-META-003.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-08-13-UNI-020.md](ops/runs/2026-08-13-UNI-020.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [README.md](README.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [RIGHTS.md](RIGHTS.md) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2026-WEB-TERMS |  | generated-ledger |
@@ -360,7 +362,9 @@
 | [scripts/validate_dependencies.ps1](scripts/validate_dependencies.ps1) | machine-readable-metadata、validation-code | 自作 |  |  | Git blob OID確認済み |
 | [scripts/validate_notation.ps1](scripts/validate_notation.ps1) | generated-reference、machine-readable-metadata、validation-code | 自作 | SRC-BIPM-2026-SI-9-401<br>SRC-GITHUB-2026-MATH-MARKDOWN |  | Git blob OID確認済み |
 | [scripts/validate_rights.ps1](scripts/validate_rights.ps1) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2026-WEB-TERMS |  | Git blob OID確認済み |
+| [scripts/validate_task_selection.ps1](scripts/validate_task_selection.ps1) | generated-ledger、machine-readable-metadata、validation-code | 自作 |  |  | Git blob OID確認済み |
 | [SOURCES.md](SOURCES.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [TASK_SELECTION.md](TASK_SELECTION.md) | generated-ledger、machine-readable-metadata、validation-code | 自作 |  |  | Git blob OID確認済み |
 
 ## 第三者素材の許諾・引用区画
 

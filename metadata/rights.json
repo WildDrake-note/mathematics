@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "ledgerPath": "RIGHTS.md",
-  "lastChecked": "2026-08-13",
+  "lastChecked": "2026-08-14",
   "publication": {
     "allTrackedFilesPublic": true,
     "unresolvedTrackedPolicy": "forbid",
@@ -86,6 +86,7 @@
         "ops/runs/2026-07-19-UNI-018.md",
         "ops/runs/2026-07-25-UNI-019.md",
         "ops/runs/2026-08-13-UNI-020.md",
+        "ops/runs/2026-08-13-META-003.md",
         "README.md",
         "ROADMAP.md",
         "SOURCES.md"
@@ -1317,6 +1318,19 @@
       "sourceIds": [],
       "provenanceJa": "本リポジトリのMarkdown・プライバシー・台帳検証用に新規作成した。",
       "nextActionJa": "検査対象が増えたときに回帰テストを追加する。"
+    },
+    {
+      "id": "BASE-TASK-SELECTION",
+      "paths": [
+        "TASK_SELECTION.md",
+        "metadata/task-selection.json",
+        "scripts/validate_task_selection.ps1"
+      ],
+      "materialTypes": ["generated-ledger", "machine-readable-metadata", "validation-code"],
+      "rightsClass": "original",
+      "sourceIds": [],
+      "provenanceJa": "本プロジェクトの作業を通常執筆と研究更新の双方から決定的に選び、履歴・期限・例外を検証するために新規作成した。",
+      "nextActionJa": "選択規則または履歴形式を変更するときは境界例、生成台帳、運用文書を同時に更新する。"
     },
     {
       "id": "BASE-RIGHTS-AUDIT",
@@ -3954,6 +3968,7 @@
     {"path":"ops/runs/2026-08-13-UNI-020.md","url":"https://github.com/kamoyouhei/mathematics/pull/20","purposeJa":"UNI-020積み重ね型ドラフトプルリクエストの基点","sourceIds":[]},
     {"path":"BACKLOG.md","url":"https://github.com/kamoyouhei/mathematics/pull/21","purposeJa":"UNI-020ドラフトプルリクエスト追跡先","sourceIds":[]},
     {"path":"ops/runs/2026-08-13-UNI-020.md","url":"https://github.com/kamoyouhei/mathematics/pull/21","purposeJa":"UNI-020ドラフトプルリクエスト","sourceIds":[]},
+    {"path":"ops/runs/2026-08-13-META-003.md","url":"https://github.com/kamoyouhei/mathematics/pull/21","purposeJa":"META-003積み重ね型ドラフトプルリクエストの基点","sourceIds":[]},
     {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-1-4612-6313-5","purposeJa":"Conway『Functions of One Complex Variable I』第2版DOI","sourceIds":["SRC-CONWAY-1978-FOCV1-2E"]},
     {"path":"SOURCES.md","url":"https://link.springer.com/book/10.1007/978-1-4612-6313-5","purposeJa":"Conway『Functions of One Complex Variable I』第2版出版社公式ページ","sourceIds":["SRC-CONWAY-1978-FOCV1-2E"]},
     {"path":"SOURCES.md","url":"https://doi.org/10.1007/978-1-4612-5961-9","purposeJa":"Forster『Lectures on Riemann Surfaces』DOI","sourceIds":["SRC-FORSTER-1981-RIEMANN-SURFACES"]},
@@ -3987,7 +4002,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "f3500ff783ead5d674c4448aa1305df1870143b5",
-    "BACKLOG.md": "5bbb52070f740cb535b19b0e9f2dc506db29a7e2",
+    "BACKLOG.md": "7c836935a3fbfe9ccf42820a871fd2c132106428",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -4031,7 +4046,7 @@
     "book/33-複素解析・写像論・多変数.md": "262960899b009bd51e0a7618cdd2221bccd8fef4",
     "book/90-大学数学への地図.md": "18ac4bdd4cf3990b09eaaf5ac7be125a75c482b6",
     "book/91-現代数学の分野地図.md": "e3954d79fa7f7c96a8043723eaf0dbe5cee90555",
-    "book/92-研究最前線の読み方.md": "3e7cebc85fb544f90e6b3754c8aa98ca8c086ee6",
+    "book/92-研究最前線の読み方.md": "1f0d18b6d5ade1675278524c7d1d7a6408355718",
     "book/SUMMARY.md": "073fecbf3846f8511bb235abe80f0bfe9636e224",
     "book/assets/elem11-inverse-proportion.svg": "2bb433c02638b87e2aebbd601804a194e7daf9a4",
     "book/assets/elem11-temperature-line.svg": "5bd80e502a6a44333b6b8f730f1dca10b2b04385",
@@ -4108,7 +4123,7 @@
     "book/assets/uni020-one-several-variables.svg": "d9c9cdb1fd4adb05d264c391084b7b825035da5d",
     "book/概念の地図.md": "3f484e42cf8e8145590470477e8900109f554715",
     "book/記号と用語.md": "10a022964daa8112733836c8b19149a5e905caa6",
-    "CONTRIBUTING.md": "d6981efc9cc9afc63d7ffcca2c51dbcdaebd5a26",
+    "CONTRIBUTING.md": "7704de70ebfe781c04870817feddeaf9a0b63ad4",
     "COVERAGE.md": "7a47b16ebea8ee5ccc789084fa30348015e72e86",
     "examples/uni006-bernoulli.ps1": "b1986868eeef6e2816998ce9f54f3b180c1677e6",
     "examples/uni007-ode-methods.ps1": "ca5b57024eeca9b5e883ef2d950b68b7a52a55b3",
@@ -4129,7 +4144,8 @@
     "metadata/coverage.json": "03d99112a2fd99702fed53407ce18f4686e9f883",
     "metadata/dependencies.json": "387101967f61abd7ba924dfe4623f386d17314d4",
     "metadata/notation.json": "d21931b4af3d3e84c7f615af61b954186225f316",
-    "ops/DAILY_TASK.md": "a40a5e527def4d7b781c40c44a3c558dd8efa730",
+    "metadata/task-selection.json": "9283a467748feb17031c256895e144008f540670",
+    "ops/DAILY_TASK.md": "a472d4f36d68c3c83686cd65cbe8bde05a9d77ff",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
     "ops/runs/2026-07-14-SEC-001.md": "2c990cd4f36cb6d3c1f468941d752b930cafdf65",
@@ -4164,15 +4180,18 @@
     "ops/runs/2026-07-19-UNI-018.md": "5706419a19aa11fdbad9ab68e433afb8bcb5151b",
     "ops/runs/2026-07-25-UNI-019.md": "78ce4e076969396db0f71aee460f9d13b0f1fdb1",
     "ops/runs/2026-08-13-UNI-020.md": "baaed772d8d4a0630526b5096b8bf7a44d85918b",
+    "ops/runs/2026-08-13-META-003.md": "2cd500e4ef9fce38cf098f02c6ca22488b69438e",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
-    "README.md": "ae09de4e7edc29e0a9267f27fedc6f1835b16af6",
-    "ROADMAP.md": "21e6967238c1a8e354202da27d68fe4d30c7154b",
-    "scripts/validate.ps1": "d7f499cd59fc02dc19e6c48ee6af67cdf1998fd2",
+    "README.md": "a89d19de4f8fffec14148f45796e4ccd9f4a61dc",
+    "ROADMAP.md": "f22032d5bb46fe0dce59cb6b61538b0a7c46d833",
+    "scripts/validate.ps1": "160ab05c351414f384de5d2991903c72899e846e",
     "scripts/validate_coverage.ps1": "5faa0fa05a959e505e0cb960fc402ae8bdb13999",
     "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
     "scripts/validate_notation.ps1": "cab6b70f6cd2d6607c6644e3f3ebcd6e3f98b617",
     "scripts/validate_rights.ps1": "36c727d6377ca6f84aa00fed33a94ff729f8f8b7",
-    "SOURCES.md": "523aa0b9a4727fb5b98f8ef77a6082f8bc87ea4e"
+    "scripts/validate_task_selection.ps1": "3b64d499dffab516db6dd65ebd124ce0f1b3bd48",
+    "SOURCES.md": "523aa0b9a4727fb5b98f8ef77a6082f8bc87ea4e",
+    "TASK_SELECTION.md": "9dedafba8d45e4c3b3c26ab4c9b564036b74283b"
   },
   "unresolvedCandidates": []
 }

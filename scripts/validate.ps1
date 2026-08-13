@@ -605,6 +605,25 @@ elseif (Test-Path -LiteralPath $coverageValidator -PathType Leaf) {
     }
 }
 
+$taskSelectionManifest = Join-Path $root 'metadata\task-selection.json'
+$taskSelectionValidator = Join-Path $root 'scripts\validate_task_selection.ps1'
+$taskSelectionLedger = Join-Path $root 'TASK_SELECTION.md'
+if (-not (Test-Path -LiteralPath $taskSelectionManifest -PathType Leaf)) {
+    Add-Finding -Severity ERROR -Code 'TASK_SELECTION_MANIFEST_MISSING' -Path 'metadata/task-selection.json' -Message 'タスク選択規則の機械可読な正本がありません。'
+}
+if (-not (Test-Path -LiteralPath $taskSelectionValidator -PathType Leaf)) {
+    Add-Finding -Severity ERROR -Code 'TASK_SELECTION_VALIDATOR_MISSING' -Path 'scripts/validate_task_selection.ps1' -Message 'タスク選択規則の専用検証スクリプトがありません。'
+}
+if (-not (Test-Path -LiteralPath $taskSelectionLedger -PathType Leaf)) {
+    Add-Finding -Severity ERROR -Code 'TASK_SELECTION_LEDGER_MISSING' -Path 'TASK_SELECTION.md' -Message '人間向けタスク選択台帳がありません。'
+}
+if (Test-Path -LiteralPath $taskSelectionValidator -PathType Leaf) {
+    & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $taskSelectionValidator
+    if ($LASTEXITCODE -ne 0) {
+        Add-Finding -Severity ERROR -Code 'TASK_SELECTION_LEDGER' -Path 'metadata/task-selection.json' -Message 'バックログ・選択履歴・研究更新周期・検証例・人間向け台帳の整合性検証に失敗しました。直前の詳細を確認してください。'
+    }
+}
+
 $rightsManifest = Join-Path $root 'metadata\rights.json'
 $rightsValidator = Join-Path $root 'scripts\validate_rights.ps1'
 $rightsLedger = Join-Path $root 'RIGHTS.md'
