@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title-uni022-number-field-lattice desc-uni022-number-field-lattice">
+  <title id="title-uni022-number-field-lattice">数体の整数環とイデアルをMinkowski格子として見る</title>
+  <desc id="desc-uni022-number-field-lattice">左側に数体、整数環、非零イデアルの包含を示し、中央に実埋め込みと複素埋め込みからなるMinkowski空間を示す。右側では整数環の格子と有限指数のイデアル部分格子、基本領域、イデアルnorm、類群への流れを示す。</desc>
+  <defs>
+    <marker id="arrow-uni022-number-field-lattice" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#315c73"/>
+    </marker>
+    <pattern id="grid-uni022-number-field-lattice" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0 L0 0 0 42" fill="none" stroke="#c9d8e1" stroke-width="1"/>
+    </pattern>
+    <style>
+      .bg { fill: #f8fbfc; }
+      .title { font: 700 31px system-ui, 'Yu Gothic', sans-serif; fill: #17364a; }
+      .section { font: 700 22px system-ui, 'Yu Gothic', sans-serif; fill: #17364a; }
+      .text { font: 18px system-ui, 'Yu Gothic', sans-serif; fill: #263e4d; }
+      .small { font: 16px system-ui, 'Yu Gothic', sans-serif; fill: #3e5664; }
+      .formula { font: 19px 'Cambria Math', 'Times New Roman', serif; fill: #17364a; }
+      .field { fill: #e8f2f8; stroke: #2a6f91; stroke-width: 3; }
+      .ring { fill: #edf7ed; stroke: #34784d; stroke-width: 3; }
+      .ideal { fill: #fff2db; stroke: #a46112; stroke-width: 3; }
+      .space { fill: #ffffff; stroke: #456779; stroke-width: 3; }
+      .note { fill: #f3edf8; stroke: #78549a; stroke-width: 3; }
+      .arrow { fill: none; stroke: #315c73; stroke-width: 3; marker-end: url(#arrow-uni022-number-field-lattice); }
+      .axis { stroke: #617b89; stroke-width: 2; }
+      .lattice { fill: #2a6f91; }
+      .sub-lattice { fill: #b76419; stroke: #713a0a; stroke-width: 1; }
+      .cell { fill: #f6c36b; fill-opacity: 0.32; stroke: #b76419; stroke-width: 3; }
+      .divider { stroke: #a8bbc5; stroke-width: 2; stroke-dasharray: 8 7; }
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="720"/>
+  <text class="title" x="600" y="48" text-anchor="middle">数体の算術を、元から格子とイデアルへ持ち上げる</text>
+
+  <text class="section" x="55" y="91">1　代数的な包含</text>
+  <rect class="field" x="50" y="112" width="270" height="116" rx="18"/>
+  <text class="section" x="185" y="151" text-anchor="middle">数体 K</text>
+  <text class="formula" x="185" y="184" text-anchor="middle">[K : Q] = n &lt; ∞</text>
+  <text class="small" x="185" y="211" text-anchor="middle">有限次拡大という仮定</text>
+
+  <path class="arrow" d="M185 231 L185 270"/>
+  <rect class="ring" x="50" y="276" width="270" height="116" rx="18"/>
+  <text class="section" x="185" y="315" text-anchor="middle">整数環 O_K</text>
+  <text class="text" x="185" y="347" text-anchor="middle">代数的整数の全体</text>
+  <text class="small" x="185" y="375" text-anchor="middle">階数 n の自由 Z 加群</text>
+
+  <path class="arrow" d="M185 395 L185 434"/>
+  <rect class="ideal" x="50" y="440" width="270" height="116" rx="18"/>
+  <text class="section" x="185" y="478" text-anchor="middle">非零イデアル a</text>
+  <text class="formula" x="185" y="511" text-anchor="middle">a ⊆ O_K</text>
+  <text class="small" x="185" y="539" text-anchor="middle">同じ階数・有限指数</text>
+
+  <rect class="note" x="50" y="594" width="270" height="82" rx="16"/>
+  <text class="text" x="185" y="625" text-anchor="middle">元の分解が壊れても</text>
+  <text class="text" x="185" y="653" text-anchor="middle">イデアル分解は一意</text>
+
+  <line class="divider" x1="350" y1="88" x2="350" y2="680"/>
+  <text class="section" x="382" y="91">2　Minkowski埋め込み</text>
+  <rect class="space" x="375" y="112" width="330" height="444" rx="20"/>
+  <text class="formula" x="540" y="149" text-anchor="middle">σ : K → R<tspan baseline-shift="super" font-size="13">r₁</tspan> × C<tspan baseline-shift="super" font-size="13">r₂</tspan></text>
+  <text class="formula" x="540" y="180" text-anchor="middle">n = r₁ + 2r₂</text>
+  <line class="axis" x1="411" y1="466" x2="672" y2="466"/>
+  <line class="axis" x1="431" y1="516" x2="431" y2="214"/>
+  <path class="arrow" d="M660 466 L681 466"/>
+  <path class="arrow" d="M431 226 L431 202"/>
+  <text class="small" x="665" y="493" text-anchor="end">実座標</text>
+  <text class="small" x="443" y="225">複素座標の実・虚部</text>
+  <g aria-hidden="true">
+    <circle class="lattice" cx="431" cy="466" r="5"/><circle class="lattice" cx="487" cy="466" r="5"/><circle class="lattice" cx="543" cy="466" r="5"/><circle class="lattice" cx="599" cy="466" r="5"/><circle class="lattice" cx="655" cy="466" r="5"/>
+    <circle class="lattice" cx="449" cy="414" r="5"/><circle class="lattice" cx="505" cy="414" r="5"/><circle class="lattice" cx="561" cy="414" r="5"/><circle class="lattice" cx="617" cy="414" r="5"/>
+    <circle class="lattice" cx="467" cy="362" r="5"/><circle class="lattice" cx="523" cy="362" r="5"/><circle class="lattice" cx="579" cy="362" r="5"/><circle class="lattice" cx="635" cy="362" r="5"/>
+    <circle class="lattice" cx="429" cy="310" r="5"/><circle class="lattice" cx="485" cy="310" r="5"/><circle class="lattice" cx="541" cy="310" r="5"/><circle class="lattice" cx="597" cy="310" r="5"/><circle class="lattice" cx="653" cy="310" r="5"/>
+    <circle class="lattice" cx="447" cy="258" r="5"/><circle class="lattice" cx="503" cy="258" r="5"/><circle class="lattice" cx="559" cy="258" r="5"/><circle class="lattice" cx="615" cy="258" r="5"/>
+  </g>
+  <path class="cell" d="M487 466 L543 466 L561 414 L505 414 Z"/>
+  <text class="small" x="535" y="447" text-anchor="middle">基本領域</text>
+  <text class="text" x="540" y="526" text-anchor="middle">O_K の像はfull lattice</text>
+
+  <rect class="note" x="375" y="594" width="330" height="82" rx="16"/>
+  <text class="text" x="540" y="625" text-anchor="middle">複素埋め込みは共役対で数え</text>
+  <text class="text" x="540" y="653" text-anchor="middle">一対が実2次元を占める</text>
+
+  <line class="divider" x1="730" y1="88" x2="730" y2="680"/>
+  <text class="section" x="760" y="91">3　指数・norm・類</text>
+  <rect class="space" x="755" y="112" width="395" height="444" rx="20"/>
+  <rect x="778" y="137" width="349" height="285" fill="url(#grid-uni022-number-field-lattice)" stroke="#9eb2bd" stroke-width="2"/>
+  <g aria-hidden="true">
+    <circle class="lattice" cx="799" cy="158" r="4"/><circle class="lattice" cx="841" cy="158" r="4"/><circle class="lattice" cx="883" cy="158" r="4"/><circle class="lattice" cx="925" cy="158" r="4"/><circle class="lattice" cx="967" cy="158" r="4"/><circle class="lattice" cx="1009" cy="158" r="4"/><circle class="lattice" cx="1051" cy="158" r="4"/><circle class="lattice" cx="1093" cy="158" r="4"/>
+    <circle class="lattice" cx="799" cy="200" r="4"/><circle class="sub-lattice" cx="883" cy="200" r="7"/><circle class="lattice" cx="967" cy="200" r="4"/><circle class="sub-lattice" cx="1051" cy="200" r="7"/>
+    <circle class="lattice" cx="799" cy="242" r="4"/><circle class="lattice" cx="841" cy="242" r="4"/><circle class="lattice" cx="883" cy="242" r="4"/><circle class="lattice" cx="925" cy="242" r="4"/><circle class="lattice" cx="967" cy="242" r="4"/><circle class="lattice" cx="1009" cy="242" r="4"/><circle class="lattice" cx="1051" cy="242" r="4"/><circle class="lattice" cx="1093" cy="242" r="4"/>
+    <circle class="sub-lattice" cx="799" cy="284" r="7"/><circle class="lattice" cx="883" cy="284" r="4"/><circle class="sub-lattice" cx="967" cy="284" r="7"/><circle class="lattice" cx="1051" cy="284" r="4"/>
+    <circle class="lattice" cx="799" cy="326" r="4"/><circle class="lattice" cx="841" cy="326" r="4"/><circle class="lattice" cx="883" cy="326" r="4"/><circle class="lattice" cx="925" cy="326" r="4"/><circle class="lattice" cx="967" cy="326" r="4"/><circle class="lattice" cx="1009" cy="326" r="4"/><circle class="lattice" cx="1051" cy="326" r="4"/><circle class="lattice" cx="1093" cy="326" r="4"/>
+    <circle class="lattice" cx="799" cy="368" r="4"/><circle class="sub-lattice" cx="883" cy="368" r="7"/><circle class="lattice" cx="967" cy="368" r="4"/><circle class="sub-lattice" cx="1051" cy="368" r="7"/>
+    <path class="cell" d="M799 284 L883 200 L967 284 L883 368 Z"/>
+  </g>
+  <text class="small" x="952" y="445" text-anchor="middle">青：O_K　橙：a の部分格子</text>
+  <text class="formula" x="952" y="480" text-anchor="middle">N(a) = |O_K / a|</text>
+  <path class="arrow" d="M952 492 L952 522"/>
+  <text class="text" x="952" y="548" text-anchor="middle">有限指数を数論的不変量へ</text>
+
+  <rect class="note" x="755" y="594" width="395" height="82" rx="16"/>
+  <text class="text" x="952" y="625" text-anchor="middle">Minkowski bound → 有限個の候補</text>
+  <text class="text" x="952" y="653" text-anchor="middle">→ 類群の有限性（明示した仮定の下で）</text>
+</svg>

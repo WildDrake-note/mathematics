@@ -1897,6 +1897,92 @@ DOI・恒久識別子:
 
 ### 大学整数論・組合せ論・グラフ理論
 
+#### SRC-MILNE-2020-ANT308
+
+- 種別: 大学院代数的整数論講義ノート、著者公式固定版・正誤表
+- 書誌情報: J. S. Milne, *Algebraic Number Theory*, version 3.08, 166 pp., 2020
+- 版・更新日: v3.08、2020-07-19。著者公式ページはこれをcurrent versionとし、v2.01からv3.08までの版履歴とページ数を掲示する。
+- DOI・恒久識別子: DOIなし。資料IDは書名、v3.08、版日、著者公式URLで固定する。
+- 著者公式入口: https://www.jmilne.org/math/CourseNotes/ant.html
+- 著者公式PDF: https://www.jmilne.org/math/CourseNotes/ANT.pdf
+- 著者公式正誤表: https://www.jmilne.org/math/CourseNotes/errata.html
+- 確認日: 2026-08-14
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。著者公式入口、166ページのv3.08 PDF、版履歴、公式正誤表を照合した。正誤表にはExercise 2-7の解答、Example 5.14、p.128の非分岐拡大の合成に関する論証、Remark 7.17の離散性、Theorem 7.50の証明、p.158の因子について未反映の訂正・補足があるため、該当箇所ではPDF単独でなく正誤表を併用する。撤回表示は確認されない。
+- 利用条件: Copyright © 1996--2020 J. S. Milne。PDFは、著作権者の明示的許可なしに認める範囲を「非商用の個人的利用のための紙のコピー1部」と記す。CC等のオープンライセンスではなく、オンライン公開を翻訳・改変・再配布の許諾とはみなさず、権利留保資料として扱う。
+- 使用箇所: `book/35-代数的・解析的整数論.md`、`examples/uni022-number-theory.ps1`、`book/assets/uni022-number-field-lattice.svg`、`book/assets/uni022-local-global.svg`、`ops/runs/2026-08-14-UNI-022.md`
+- 確認した主張・箇所: Ch.1（pp.14--24）の局所化・Noether環・中国剰余定理、Ch.2（pp.25--45）の整元、整数環、ノルム・トレース・判別式、Ch.3（pp.46--67）のDVR、Dedekind整域、非零イデアルの一意分解、イデアル類群、離散付値、素イデアル分解、Ch.4（pp.68--84）のイデアルノルム、格子、幾何数論と類数有限性、Ch.5（pp.85--94）のDirichlet単数定理、基本単数、レギュレータ、Ch.7（pp.105--134）の絶対値、同値、Ostrowskiの定理、完備化、Newtonの補題、局所体、Ch.8（pp.135--152）の正規化絶対値、積公式、分解群・Frobeniusを確認した。
+- 確認者メモ: 整数環を任意の単項生成部分環 `Z[alpha]` と同一視せず、Dedekind--Kummer型の素イデアル分解には指数条件を付ける。元の一意分解と非零分数イデアルの一意分解、主イデアルと非主イデアル、付値とそれが定める絶対値を区別する。Minkowski埋込みでは複素座標をそのまま取るか `sqrt(2)` 倍するかで共体積の定数が変わるため、章内で一つの規約を固定する。文章、証明表現、章構成、図、表、例題、演習、解答、TeXを複製・翻訳・改変利用せず、数学的事実と仮定の独立照合だけに用いる。
+
+#### SRC-MIT-OCW-2021-18785-NT1
+
+- 種別: 大学院数論講義、大学公式OpenCourseWare、講師作成統合講義ノート
+- 書誌情報: Andrew V. Sutherland, *18.785 Number Theory I*, Fall 2021, Massachusetts Institute of Technology OpenCourseWare
+- 版・更新日: 2021年秋学期の28講。各講のPDFと、それらをまとめた297 PDFページの公式Open Textbookを参照版として固定する。
+- DOI・恒久識別子: DOIなし。MIT科目番号18.785、Fall 2021、公式コースURLで識別する。
+- 公式シラバス: https://ocw.mit.edu/courses/18-785-number-theory-i-fall-2021/pages/syllabus/
+- 公式講義ノート一覧: https://ocw.mit.edu/courses/18-785-number-theory-i-fall-2021/pages/lecture-notes/
+- 公式統合講義ノート: https://ocw.mit.edu/courses/18-785-number-theory-i-fall-2021/mit18_785f21_full_lec.pdf
+- MIT OCW利用条件・ライセンス表示: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
+- ライセンス本文: https://creativecommons.org/licenses/by-nc-sa/4.0/
+- 確認日: 2026-08-14
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。MIT OCW公式シラバス、講義ノート一覧、297ページの統合ノートで講師、学期、講番号、講題を照合した。コース固有の独立した正誤表は公式ページで確認できなかったため、誤りがないとの根拠にはせず、各講の日付を固定し他資料と独立照合する。講義ノートには問題集へ証明を委ねる命題もあるので、完全証明の単独根拠にはしない。
+- 利用条件: MIT OpenCourseWareのコースページはCC BY-NC-SA 4.0を表示する。表示・非営利・継承条件をMIT Licenseだけの本書へ持ち込まないため、内容の複製・翻案はせず、数学的事実、規約、仮定の参照・照合だけに用いる。第三者資料への外部リンクには各資料固有の条件が適用される。
+- 使用箇所: `book/35-代数的・解析的整数論.md`、`examples/uni022-number-theory.ps1`、`book/assets/uni022-number-field-lattice.svg`、`book/assets/uni022-euler-product.svg`、`book/assets/uni022-local-global.svg`、`ops/runs/2026-08-14-UNI-022.md`
+- 確認した主張・箇所: Lecture 1--3の絶対値・離散付値・局所化・Dedekind整域・イデアル分解、Lecture 4--7のノルム・トレース・判別式・イデアルノルム・Dedekind--Kummer・Frobenius、Lecture 8--12の完備体・付値環・Henselの補題・局所体・分岐・different、Lecture 13の大域体と積公式、Lecture 14の幾何数論とMinkowski、Lecture 15のDirichlet単数定理、Lecture 16のRiemannゼータ関数と素数定理、Lecture 17の関数等式、Lecture 18のDirichlet $L$ 関数と算術級数中の素数、Lecture 19のDedekindゼータ関数と解析的類数公式を確認した。
+- 確認者メモ: Lecture 1冒頭の「複素平面全体へのanalytic continuation」と直後の $s=1$ の極は、Lecture 16--17で示される「$s=1$ に単純極を持つ有理型接続」として読む。数体と関数体、Archimedes素点と非Archimedes素点、加法的付値と乗法的絶対値、正規化前後を混同しない。PNT、Dirichletの算術級数定理、Chebotarev密度定理を結論の強さと必要な解析入力ごとに分ける。文章、証明表現、図、表、例題、演習、問題解答、TeXを複製・翻訳・改変利用しない。
+
+#### SRC-APOSTOL-1976-IANT
+
+- 種別: 学部解析的整数論教科書、出版社刊行書、所属機関公式書誌
+- 書誌情報: Tom M. Apostol, *Introduction to Analytic Number Theory*, Undergraduate Texts in Mathematics, Springer New York, 1976
+- 版・更新日: 第1版、Copyright 1976、xii+340ページ。ハードカバーは1976-05-11、ソフトカバーは2010-12-01、eBookは2013-06-29刊で、Springerは全てEdition Number 1として掲示する。
+- DOI: https://doi.org/10.1007/978-1-4757-5579-4
+- 恒久識別子: eISBN 978-1-4757-5579-4、hardcover ISBN 978-0-387-90163-3
+- 出版社公式ページ: https://link.springer.com/book/10.1007/978-1-4757-5579-4
+- Caltech公式書誌: https://authors.library.caltech.edu/records/f4bx5-f6f64
+- 確認日: 2026-08-14
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Springer公式書誌・章別目次とCaltechAUTHORSの著者公式書誌で著者、版、刊行年、ページ、DOIを照合した。SpringerとCaltechの公式ページには独立した正誤表、訂正または撤回通知を確認できなかったが、訂正が存在しないとの証明には用いない。
+- 利用条件: Copyright © 1976 Springer Science+Business Media New York。Springer公式ページは購入・購読型の権利留保資料として提供し、CC等のオープンライセンスを表示しない。閲覧可能な章別情報を、本文、証明、図、表、演習、解答の翻訳・改変・再配布許諾とはみなさない。
+- 使用箇所: `book/35-代数的・解析的整数論.md`、`examples/uni022-number-theory.ps1`、`book/assets/uni022-euler-product.svg`、`ops/runs/2026-08-14-UNI-022.md`
+- 確認した主張・箇所: Ch.2（pp.13--23）の算術基本定理、Ch.3（pp.24--51）の算術関数・Dirichlet積、Ch.4（pp.52--73）の平均次数、Ch.5（pp.74--105）の初等的な素数分布、Ch.7（pp.129--145）の有限Abel群と指標、Ch.8（pp.146--156）の算術級数中の素数、Ch.9（pp.157--177）の周期的算術関数とGauss和、Ch.12（pp.224--248）のDirichlet級数とEuler積、Ch.13（pp.249--277）の $\zeta(s)$ と $L(s,\chi)$、Ch.14（pp.278--303）の素数定理の解析的証明を確認した。出版社目次はfront matterを項目1として数えるため、本書本文の章番号と出版社ウェブの列挙番号を混同しない。
+- 確認者メモ: Dirichlet級数の積・並べ替え・Euler積は絶対収束する半平面で正当化し、解析接続後の恒等式と級数表示を同一視しない。主指標と非主指標、原始指標と誘導指標、法と導手、$L(s,\chi)$ の極・零点を区別する。PNTの $\pi(x)$、$\vartheta(x)$、$\psi(x)$ の各形を相互移行するときは部分和法と誤差評価を明記する。文章、証明表現、章構成、図、表、例題、演習、解答、TeXを複製・翻訳・改変利用しない。
+
+#### SRC-MONTGOMERY-VAUGHAN-2006-MNT1
+
+- 種別: 解析的整数論専門教科書、出版社刊行書、出版社公式正誤表
+- 書誌情報: Hugh L. Montgomery, Robert C. Vaughan, *Multiplicative Number Theory I: Classical Theory*, Cambridge Studies in Advanced Mathematics 97, Cambridge University Press
+- 版・更新日: 第1版。Cambridge Coreはprint publicationを2006-11-16、online publicationを2010-02-26とし、本文はxviii+552ページ。出版社の現行copyright sheetはFirst published 2007、Copyright © Cambridge University Press 2007と表示するため、年表示の差をDOIとISBNで固定する。
+- DOI: https://doi.org/10.1017/CBO9780511618314
+- 恒久識別子: online ISBN 978-0-511-61831-4、hardback ISBN 978-0-521-84903-6
+- 出版社公式ページ・章別目次: https://www.cambridge.org/core/books/multiplicative-number-theory-i/4E45519B26115AEEA4839C6C38206ACD/listing
+- 出版社公式copyright sheet: https://assets.cambridge.org/97805218/49036/copyright/9780521849036_copyright_info.pdf
+- 著者公式案内: https://websites.umich.edu/~hlm/mnt1.html
+- 著者公式正誤表（2016-01-28最終更新）: https://websites.umich.edu/~hlm/mnt1err.pdf
+- 出版社公式正誤表（2026年刊第2巻pp.451--454）: https://www.cambridge.org/core/books/abs/multiplicative-number-theory-ii/errata-for-volume-1/3983ED3824A3DAB885FF64DF07DB4C36
+- 確認日: 2026-08-14
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Cambridge Core公式書誌、章別ページ、公式copyright sheet、著者公式案内で著者、巻、刊行日、ISBN、DOI、ページを照合した。著者公式正誤表は2016-01-28最終更新であり、2026-04-02オンライン刊の第2巻にも第1巻の正誤表がpp.451--454として収録される。解析的整数論に関係する第1巻pp.122、126、131、133、346、348、369、374、409、423、438、442--445等にも訂正があるため、該当ページでは現行の正誤表を適用する。撤回表示は確認されない。
+- 利用条件: Copyright © Cambridge University Press。出版社公式copyright sheetは法定例外・集団許諾を除き、書面による許可なしの複製を認めない権利留保資料とする。購入・購読、公式抜粋、正誤表へのアクセスを本文、証明、図、表、演習の翻訳・改変・再配布許諾とはみなさない。
+- 使用箇所: `book/35-代数的・解析的整数論.md`、`examples/uni022-number-theory.ps1`、`book/assets/uni022-euler-product.svg`、`ops/runs/2026-08-14-UNI-022.md`
+- 確認した主張・箇所: Ch.1（pp.1--34）のDirichlet級数、生成関数、Abel部分和、Ch.4（pp.108--136）の算術級数中の素数への第一段階、Ch.5（pp.137--167）の逆Mellin変換と総和法、Ch.6（pp.168--198）の零点のない領域と素数定理、Ch.8（pp.244--281）のPNT同値形・初等的証明・Wiener--Ikehara型Tauber定理、Ch.9（pp.282--325）の原始指標とGauss和、Ch.10（pp.326--357）のゼータ関数・ $L$ 関数の解析接続と関数等式、Ch.11（pp.358--396）の算術級数中の素数、Ch.12（pp.397--418）の明示公式を確認した。
+- 確認者メモ: 漸近式の主項、無条件誤差、零点なし領域から得る誤差、RH・GRHを仮定する誤差を別に表示する。固定法に対する算術級数中のPNTと法について一様な評価を混同せず、例外零点を無断で排除しない。第1巻だけで数値・式・定理番号を確定せず、2026年の公式正誤表を必ず併用する。文章、証明表現、数式配置、図、表、例題、演習、解答、TeXを複製・翻訳・改変利用しない。
+
+#### SRC-COHEN-2007-NT1
+
+- 種別: 大学院数論・Diophantine方程式教科書、出版社刊行書、著者公式正誤表
+- 書誌情報: Henri Cohen, *Number Theory, Volume I: Tools and Diophantine Equations*, Graduate Texts in Mathematics 239, Springer New York, 2007
+- 版・更新日: 第1版、Copyright 2007、xxiii+650ページ。ハードカバーは2007-05-23、eBookは2008-10-10、ソフトカバーは2010-11-25刊。著者公式ページは2007-05-25刊と記すため、媒体ごとの日付を区別する。公式正誤表は2008-11-30最終更新。
+- DOI: https://doi.org/10.1007/978-0-387-49923-9
+- 恒久識別子: eISBN 978-0-387-49923-9、hardcover ISBN 978-0-387-49922-2
+- 出版社公式ページ: https://link.springer.com/book/10.1007/978-0-387-49923-9
+- 著者公式紹介・目次: https://www.math.u-bordeaux.fr/~hecohen/DEABOOK.html
+- 著者公式正誤表: https://www.math.u-bordeaux.fr/~hecohen/deabookerrata.pdf
+- 確認日: 2026-08-14
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Springer公式書誌・章別目次、著者公式紹介、20ページの著者公式正誤・変更・追補一覧を照合した。正誤表はVolume Iについて、p.95の誤ったExercise 17の置換、p.179の式、p.210の付値評価、p.242、pp.268--269、p.280のExercise 30削除、pp.360--361など、使用範囲内の訂正を含むため、参照時に必ず適用する。撤回表示は確認されない。
+- 利用条件: Copyright © 2007 Springer-Verlag New York。出版社は購入・購読型で提供し、著者公式ページもCC等のオープンライセンスを掲示しない。公式の紹介、目次、正誤表公開を本文、証明、図、表、演習、解答の翻訳・改変・再配布許諾とはみなさず、権利留保資料として扱う。
+- 使用箇所: `book/35-代数的・解析的整数論.md`、`examples/uni022-number-theory.ps1`、`book/assets/uni022-number-field-lattice.svg`、`book/assets/uni022-local-global.svg`、`ops/runs/2026-08-14-UNI-022.md`
+- 確認した主張・箇所: Ch.1（pp.1--8）のDiophantine方程式への導入、Ch.2（pp.11--100）のAbel群・格子・有限体、Ch.3（pp.101--182）の数体、整数環、イデアル、類群、単数群、Ch.4（pp.183--283）の $p$ 進体とHensel持ち上げ、Ch.5（pp.285--332）の二次形式と局所大域原理、Ch.6（pp.335--464）の具体的Diophantine方程式、Ch.7（pp.465--516）の楕円曲線、Ch.8（pp.517--614）の楕円曲線上のDiophantine問題を確認した。
+- 確認者メモ: 整数解、有理解、数体上の解を区別し、合同式や全ての完備化での局所可解性を一般の大域可解性の十分条件にしない。Hasse--Minkowskiは二次形式の適切な形で述べ、高次方程式へ一般化しない。楕円曲線のMordell--Weil定理は有理点群の有限生成性であって有限性ではない。高さを用いる有限性ではNorthcott型の次数有界条件を落とさず、有限探索の結果だけで全解を主張しない。文章、証明表現、章構成、図、表、例題、演習、解答、算法、TeXを複製・翻訳・改変利用しない。
+
 #### SRC-STEIN-2017-ENT
 
 - 種別: 初等・計算数論教科書、出版社刊行書、著者公式改訂電子版
@@ -2206,13 +2292,13 @@ DOI・恒久識別子:
 - 公式URL: https://dlmf.nist.gov/
 - 権利表示: https://dlmf.nist.gov/about/notices
 - 訂正情報: https://dlmf.nist.gov/errata/
-- 第34章で確認した公式ページ: https://dlmf.nist.gov/3.5 、https://dlmf.nist.gov/18.2 、https://dlmf.nist.gov/18.40
+- 章別に確認した公式ページ: 第34章 https://dlmf.nist.gov/3.5 、https://dlmf.nist.gov/18.2 、https://dlmf.nist.gov/18.40 、第35章 https://dlmf.nist.gov/25 、https://dlmf.nist.gov/25.2 、https://dlmf.nist.gov/25.10 、https://dlmf.nist.gov/25.15
 - 確認日: 2026-08-14
 - 査読・訂正・撤回状態: 学術誌の個別の査読論文ではない。NIST公式ページでversion 1.2.7とrelease dateを確認し、訂正情報は公式Errataで追跡する。各章が参照する原論文の査読・訂正・撤回状態は個別に確認する。
 - 利用条件: 権利表示は著者が著作権をNISTに譲渡し、サイト上の全資料をNISTが所有すると明記する。認められるのは研究・教育目的の限定的な複製と内部配布であり、商用目的の複製・配布と大量複製・再配布は禁止されている。米国政府サイトであることだけからパブリックドメインと判断せず、権利表示に従う。
-- 使用箇所: `book/33-複素解析・写像論・多変数.md`、`book/34-近似理論・数値計算.md`、`examples/uni021-approximation-numerics.ps1`、`book/assets/uni021-interpolation-nodes.svg`、`ops/runs/2026-08-14-UNI-021.md`
-- 確認した主張・箇所: 第33章について、Ch. 2の漸近近似の記法と有効範囲、Ch. 5のガンマ関数、Ch. 10のBessel関数、Ch. 13の合流型超幾何関数、Ch. 15のGauss超幾何関数、Ch. 18の直交多項式、Ch. 20のテータ関数、Ch. 22のJacobi楕円関数、Ch. 23のWeierstrass楕円関数とmodular functionsの定義、標準記法、正規化、枝、パラメータ条件、特異点、恒等式、漸近式、参照文献を確認範囲とした。第34章について、§3.5のNewton--Cotes型公式、台形・Simpson・Romberg法、補間求積とGauss求積、§18.2の直交性を定める区間・測度・重み・標準化、三項漸化式と零点、§18.40の直交多項式・級数・零点・Gauss求積の計算法、漸化式の方向安定性、Clenshaw法、Jacobi行列を確認した。式を参照する場合は式番号とversion 1.2.7を記録し、定義域、枝、区間、重み、正規化、パラメータの除外値、例外点、漸近式の有効セクターを省略しない。
-- 確認者メモ: 解説文、証明表現、数式の配列、表、図、数値表、コード、TeXを複製・翻訳・改変利用しない。第33・34章の説明、導出、例、数式の配列、図、検算コードは独立に作成し、DLMFの外部表現を翻訳して使用しない。明示公式をHorner法で評価することと、安定な漸化式・Clenshaw法を算法として使うことを区別し、記号的に正しい公式だけから数値安定性を推定しない。
+- 使用箇所: `book/33-複素解析・写像論・多変数.md`、`book/34-近似理論・数値計算.md`、`book/35-代数的・解析的整数論.md`、`examples/uni021-approximation-numerics.ps1`、`examples/uni022-number-theory.ps1`、`book/assets/uni021-interpolation-nodes.svg`、`book/assets/uni022-euler-product.svg`、`ops/runs/2026-08-14-UNI-021.md`、`ops/runs/2026-08-14-UNI-022.md`
+- 確認した主張・箇所: 第33章について、Ch. 2の漸近近似の記法と有効範囲、Ch. 5のガンマ関数、Ch. 10のBessel関数、Ch. 13の合流型超幾何関数、Ch. 15のGauss超幾何関数、Ch. 18の直交多項式、Ch. 20のテータ関数、Ch. 22のJacobi楕円関数、Ch. 23のWeierstrass楕円関数とmodular functionsの定義、標準記法、正規化、枝、パラメータ条件、特異点、恒等式、漸近式、参照文献を確認範囲とした。第34章について、§3.5のNewton--Cotes型公式、台形・Simpson・Romberg法、補間求積とGauss求積、§18.2の直交性を定める区間・測度・重み・標準化、三項漸化式と零点、§18.40の直交多項式・級数・零点・Gauss求積の計算法、漸化式の方向安定性、Clenshaw法、Jacobi行列を確認した。第35章について、Ch.25、特に§25.2のRiemannゼータ関数のDirichlet級数・Euler積・解析接続、§25.10の零点、§25.15のDirichlet $L$ 関数について、定義域、極、零点、関数等式、指標の条件、標準記法を確認した。Ch.25は素数定理の証明資料ではなく、特殊関数としての定義・規約・恒等式の照合に限る。式を参照する場合は式番号とversion 1.2.7を記録し、定義域、枝、区間、重み、正規化、パラメータの除外値、例外点、漸近式の有効セクターを省略しない。
+- 確認者メモ: 解説文、証明表現、数式の配列、表、図、数値表、コード、TeXを複製・翻訳・改変利用しない。第33--35章の説明、導出、例、数式の配列、図、検算コードは独立に作成し、DLMFの外部表現を翻訳して使用しない。明示公式をHorner法で評価することと、安定な漸化式・Clenshaw法を算法として使うことを区別し、記号的に正しい公式だけから数値安定性を推定しない。Ch.25には公式Errataへの導線があり、version 1.2.3以前にもChapter 25の式・有効範囲・参照文献の訂正があるため、過去版の式を現行版へ無条件に移さない。
 
 #### SRC-DOI-RESOLVER
 

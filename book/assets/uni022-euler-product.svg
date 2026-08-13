@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title-uni022-euler-product desc-uni022-euler-product">
+  <title id="title-uni022-euler-product">Dirichlet級数とEuler積を絶対収束域で結ぶ</title>
+  <desc id="desc-uni022-euler-product">自然数の一意素因数分解がDirichlet級数の各項を素数冪の選択へ分け、実部が1より大きい絶対収束域でゼータ関数のEuler積を正当化する流れを示す。級数の収束域と解析接続された関数の領域は別であることも示す。</desc>
+  <defs>
+    <marker id="arrow-uni022-euler-product" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#315c73"/>
+    </marker>
+    <style>
+      .bg { fill: #f8fbfc; }
+      .title { font: 700 31px system-ui, 'Yu Gothic', sans-serif; fill: #17364a; }
+      .section { font: 700 22px system-ui, 'Yu Gothic', sans-serif; fill: #17364a; }
+      .text { font: 18px system-ui, 'Yu Gothic', sans-serif; fill: #263e4d; }
+      .small { font: 16px system-ui, 'Yu Gothic', sans-serif; fill: #3e5664; }
+      .formula { font: 20px 'Cambria Math', 'Times New Roman', serif; fill: #17364a; }
+      .series { fill: #e8f2f8; stroke: #2a6f91; stroke-width: 3; }
+      .factor { fill: #edf7ed; stroke: #34784d; stroke-width: 3; }
+      .product { fill: #fff2db; stroke: #a46112; stroke-width: 3; }
+      .warning { fill: #faecef; stroke: #a4485c; stroke-width: 3; }
+      .continuation { fill: #f3edf8; stroke: #78549a; stroke-width: 3; }
+      .arrow { fill: none; stroke: #315c73; stroke-width: 4; marker-end: url(#arrow-uni022-euler-product); }
+      .axis { stroke: #5e7785; stroke-width: 3; }
+      .dash { stroke: #78549a; stroke-width: 3; stroke-dasharray: 9 7; }
+      .halfplane { fill: #dcefe2; }
+      .critical { fill: #fff1cf; }
+      .outside { fill: #f4e6ea; }
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="720"/>
+  <text class="title" x="600" y="48" text-anchor="middle">一意素因数分解 ＋ 絶対収束 ＝ Euler積</text>
+
+  <rect class="series" x="45" y="98" width="280" height="176" rx="19"/>
+  <text class="section" x="185" y="137" text-anchor="middle">自然数側</text>
+  <text class="formula" x="185" y="179" text-anchor="middle">ζ(s) = Σ<tspan baseline-shift="sub" font-size="14">n≥1</tspan> n<tspan baseline-shift="super" font-size="14">−s</tspan></text>
+  <text class="text" x="185" y="218" text-anchor="middle">1, 2, 3, 4, 5, 6, …</text>
+  <text class="small" x="185" y="249" text-anchor="middle">全ての正整数を一度ずつ</text>
+
+  <path class="arrow" d="M328 186 L403 186"/>
+  <rect class="factor" x="410" y="98" width="330" height="176" rx="19"/>
+  <text class="section" x="575" y="137" text-anchor="middle">素因数分解</text>
+  <text class="formula" x="575" y="177" text-anchor="middle">n = ∏<tspan baseline-shift="sub" font-size="14">p</tspan> p<tspan baseline-shift="super" font-size="14">vₚ(n)</tspan></text>
+  <text class="text" x="575" y="217" text-anchor="middle">各素数冪を独立に選ぶ</text>
+  <text class="small" x="575" y="249" text-anchor="middle">存在と一意性の両方が必要</text>
+
+  <path class="arrow" d="M743 186 L818 186"/>
+  <rect class="product" x="825" y="98" width="330" height="176" rx="19"/>
+  <text class="section" x="990" y="137" text-anchor="middle">素数側</text>
+  <text class="formula" x="990" y="179" text-anchor="middle">∏<tspan baseline-shift="sub" font-size="14">p</tspan> (1 − p<tspan baseline-shift="super" font-size="14">−s</tspan>)<tspan baseline-shift="super" font-size="14">−1</tspan></text>
+  <text class="text" x="990" y="217" text-anchor="middle">1 + p<tspan baseline-shift="super" font-size="13">−s</tspan> + p<tspan baseline-shift="super" font-size="13">−2s</tspan> + …</text>
+  <text class="small" x="990" y="249" text-anchor="middle">primeごとの幾何級数</text>
+
+  <rect class="warning" x="250" y="310" width="700" height="91" rx="18"/>
+  <text class="section" x="600" y="347" text-anchor="middle">並べ替えを正当化する門</text>
+  <text class="formula" x="600" y="379" text-anchor="middle">Re(s) &gt; 1　⇒　Σ n<tspan baseline-shift="super" font-size="14">−Re(s)</tspan> &lt; ∞</text>
+
+  <path class="arrow" d="M600 404 L600 448"/>
+  <text class="section" x="55" y="471">複素平面上の三つの境界</text>
+  <rect class="outside" x="55" y="494" width="300" height="146"/>
+  <rect class="critical" x="355" y="494" width="300" height="146"/>
+  <rect class="halfplane" x="655" y="494" width="490" height="146"/>
+  <line class="axis" x1="55" y1="640" x2="1145" y2="640"/>
+  <line class="dash" x1="355" y1="485" x2="355" y2="660"/>
+  <line class="dash" x1="655" y1="485" x2="655" y2="660"/>
+  <text class="formula" x="355" y="682" text-anchor="middle">Re(s)=0</text>
+  <text class="formula" x="655" y="682" text-anchor="middle">Re(s)=1</text>
+  <text class="section" x="900" y="533" text-anchor="middle">絶対収束</text>
+  <text class="text" x="900" y="568" text-anchor="middle">級数とEuler積を</text>
+  <text class="text" x="900" y="596" text-anchor="middle">項別に操作できる</text>
+  <text class="section" x="505" y="533" text-anchor="middle">臨界帯</text>
+  <text class="small" x="505" y="568" text-anchor="middle">解析接続されたζを扱う</text>
+  <text class="small" x="505" y="596" text-anchor="middle">元の級数収束とは別</text>
+  <text class="section" x="205" y="533" text-anchor="middle">解析接続</text>
+  <text class="small" x="205" y="568" text-anchor="middle">s=1 の極を除き延長</text>
+  <text class="small" x="205" y="596" text-anchor="middle">「級数が収束」とは言わない</text>
+</svg>
