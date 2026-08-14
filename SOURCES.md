@@ -2029,12 +2029,12 @@ DOI・恒久識別子:
 - 著者公式原稿: https://math.mit.edu/~rstan/ec/ec1.pdf
 - 著者公式正誤表: https://math.mit.edu/~rstan/ec/errata_2ed.pdf
 - 出版社公式ページ: https://www.cambridge.org/core/books/enumerative-combinatorics/3155CDE1D973D49F873BDE2EAF8D7651
-- 確認日: 2026-07-18
-- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Cambridge公式書誌と章別目次で版、刊行日、ISBN、DOI、ページ数を照合し、著者公式入口で刊行経緯と正誤表の版日を確認した。定理を参照するときは出版社版の番号と最新正誤表を併用する。
+- 確認日: 2026-08-14
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Cambridge公式書誌・前付と著者公式目次で版、刊行日、ISBN、DOI、ページ数、Ch.4 §4.7の所在を照合し、著者公式入口で刊行経緯と正誤表の版日を確認した。著者公式正誤表は2025-08-17版であり、§4.7に関係するpp.503--506、511、513、522の訂正も参照する。
 - 利用条件: Cambridge公式ページはデジタル版を有料アクセスとして提供し、著者公式原稿にもCC等のオープンライセンス表示を確認できない。原稿が著者サイトで閲覧できることを、出版本文・演習・解答の翻訳、改変、再配布許諾とはみなさず、権利留保資料として扱う。
-- 使用箇所: `book/21-整数論・組合せ論・グラフ理論.md`、`ops/runs/2026-07-18-UNI-008.md`
-- 確認した主張・箇所: Ch.1の基本計数、集合・多重集合、置換統計、十二通りの道、q類似、Ch.2の包除原理と制限付き置換、Ch.3 §§3.1--3.10の半順序、束、incidence algebra、Möbius反転、Ch.4 §§4.1--4.7の有理母関数、準多項式、線形斉次ディオファントス方程式、transfer-matrix法を確認した。
-- 確認者メモ: 数え上げの閉形式、漸化式、母関数、算法、漸近式を別の回答形式として区別した。定義文、証明表現、表、図、例題、演習、解答を複製せず、定理の条件を正誤表込みで照合して独自の説明・証明・演習を作成する。
+- 使用箇所: `book/21-整数論・組合せ論・グラフ理論.md`、`book/36-マトロイド・発展的組合せ論・グラフ算法.md`、`examples/uni023-matroid-combinatorics.ps1`、`ops/runs/2026-07-18-UNI-008.md`、`ops/runs/2026-08-14-UNI-023.md`
+- 確認した主張・箇所: Ch.1の基本計数、集合・多重集合、置換統計、十二通りの道、q類似、Ch.2の包除原理と制限付き置換、Ch.3 §§3.1--3.10の半順序、束、incidence algebra、Möbius反転、Ch.4 §§4.1--4.6の有理母関数、準多項式、線形斉次ディオファントス方程式に加え、Ch.4 §4.7「The Transfer-Matrix Method」（pp.500--522）の有限有向グラフ上のwalk、隣接行列の冪、重み付き遷移と有理母関数を確認した。
+- 確認者メモ: transfer-matrix法では、行列の行・列の向き、始状態・終状態、長さ0のwalk、重みの係数環を明示する。数え上げの閉形式、漸化式、母関数、算法、漸近式を別の回答形式として区別する。定義文、証明表現、表、図、例題、演習、解答を複製せず、定理の条件を正誤表込みで照合して独自の説明・証明・演習を作成する。
 
 #### SRC-STANLEY-2023-EC2-2E
 
@@ -2048,12 +2048,13 @@ DOI・恒久識別子:
 - 著者公式正誤表: https://math.mit.edu/~rstan/ec/ec2supp3.pdf
 - 出版社公式ページ: https://www.cambridge.org/core/books/enumerative-combinatorics/360F1EEA6B91AE359EE489AC4145EF49
 - 出版社公式第5章ページ: https://www.cambridge.org/core/books/enumerative-combinatorics/trees-and-the-composition-of-generating-functions/4D1B4234F8D02F44A0B0D53C6BCE5470
-- 確認日: 2026-07-18
-- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Cambridge公式書誌で著者、版、刊行日、ISBN、DOI、ページ数を照合し、著者公式入口・目次で第5章第6節「Oriented trees and the Matrix-Tree Theorem」と継続訂正への導線を確認した。参照時には最新版正誤表を再確認する。
+- 出版社公式第6章ページ: https://www.cambridge.org/core/product/identifier/9781009262538%23C2/type/BOOK_PART
+- 確認日: 2026-08-14
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Cambridge公式書誌・章ページで著者、版、刊行日、ISBN、DOI、ページ数を照合し、著者公式入口・目次で第5章第6節「Oriented trees and the Matrix-Tree Theorem」、第6章「Algebraic, D-finite, and Noncommutative Generating Functions」、第7章「Symmetric Functions」と継続訂正への導線を確認した。著者公式正誤表は2026-06-17版であり、参照時には最新版を再確認する。
 - 利用条件: Cambridge公式ページはデジタル版を有料アクセスとして提供し、著者公式ページにも本書本文のCC等のオープンライセンス表示を確認できない。公式目次と限定的なpreviewの公開を、本文、証明、図、演習、解答の翻訳・改変・再配布許諾とはみなさず、権利留保資料として扱う。
-- 使用箇所: `book/21-整数論・組合せ論・グラフ理論.md`、`ops/runs/2026-07-18-UNI-008.md`
-- 確認した主張・箇所: Ch.5 §§5.1--5.6の指数公式、木の列挙、Cayleyの木公式、Lagrange反転、向き付き木、Laplacian余因子によるMatrix-Tree定理を確認した。Laplacianの核と連結成分数の関係は、本章で二次形式を直接計算して証明する。
-- 確認者メモ: CayleyグラフとCayleyの木公式を区別する。行列木定理の対象が無向か有向か、重み付きか、どの行・列を除くかを明記する。文章、証明表現、図、表、例題、演習、解答を複製せず、定義・証明・計算例を独立に作成する。
+- 使用箇所: `book/21-整数論・組合せ論・グラフ理論.md`、`book/36-マトロイド・発展的組合せ論・グラフ算法.md`、`examples/uni023-matroid-combinatorics.ps1`、`ops/runs/2026-07-18-UNI-008.md`、`ops/runs/2026-08-14-UNI-023.md`
+- 確認した主張・箇所: Ch.5 §§5.1--5.6の指数公式、木の列挙、Cayleyの木公式、Lagrange反転、向き付き木、Laplacian余因子によるMatrix-Tree定理に加え、Ch.6 §§6.1--6.7（第2版pp.174--317）、特に§6.4のD-finite級、P-recursive列との対応、代数的級との関係および和・積・代数的代入等の閉包性を確認した。Ch.7 §§7.1--7.24（第2版pp.318--686）と付録（pp.687--724）では対称関数、Schur関数、Young tableaux、Robinson--Schensted--Knuth対応、群作用との接続を確認した。Laplacianの核と連結成分数の関係は、本文で二次形式を直接計算して証明する。
+- 確認者メモ: CayleyグラフとCayleyの木公式を区別する。行列木定理の対象が無向か有向か、重み付きか、どの行・列を除くかを明記する。D-finiteとP-recursiveの対応は係数体・標数と通常母関数の前提を明示し、D-finite級が一般の合成で閉じるとはしない。対称関数は係数環と次数ごとの形式的な意味を明示し、解析的収束を暗黙に仮定しない。文章、証明表現、図、表、例題、演習、解答を複製せず、定義・証明・計算例を独立に作成する。
 
 #### SRC-DIESTEL-2025-GT6
 
@@ -2067,12 +2068,12 @@ DOI・恒久識別子:
 - 著者公式閲覧版: https://diestel-graph-theory.com/basic.html
 - 著者公式訂正表: https://diestel-graph-theory.com/GrTh6_corrections.pdf
 - 出版社公式ページ: https://link.springer.com/book/10.1007/978-3-662-70107-2
-- 確認日: 2026-07-18
+- 確認日: 2026-08-14
 - 査読・訂正・撤回状態: 学術誌の査読論文ではない。Springer公式書誌で最新版、版、刊行日、ISBN、DOI、章別ページを照合し、著者公式入口で目次、無料閲覧版、報告済み訂正への導線を確認した。参照時には継続更新される訂正表を再確認する。
 - 利用条件: SpringerはCopyright © Reinhard Diestel, under licence for the print edition 2025と表示する。著者公式サイトの無料版はオンライン閲覧用previewであり、完全版PDFは個人購入型、演習等の授業用配布は別のcourse licenceとして案内される。無料閲覧をオープンライセンスや再配布許諾とはみなさない。
-- 使用箇所: `book/21-整数論・組合せ論・グラフ理論.md`、`ops/runs/2026-07-18-UNI-008.md`
-- 確認した主張・箇所: Ch.1の次数、道・閉路、連結性、木、二部グラフ、minor、Ch.2のmatching、covering、packing、Ch.3のMenger定理、Ch.4--6の平面性、彩色、ネットワーク流、Ch.7の極値グラフ理論、Ch.9のRamsey理論、Ch.11のランダムグラフを確認した。Ch.12のtree-widthとgraph minorは後続専門経路として位置付けた。
-- 確認者メモ: 単純グラフ、有向グラフ、多重グラフの対象範囲と、有限・無限グラフの仮定を明記する。文章、証明表現、図、表、例題、演習、ヒントを複製せず、グラフ図は頂点配置を含めて独自に作成する。
+- 使用箇所: `book/21-整数論・組合せ論・グラフ理論.md`、`book/36-マトロイド・発展的組合せ論・グラフ算法.md`、`examples/uni023-matroid-combinatorics.ps1`、`ops/runs/2026-07-18-UNI-008.md`、`ops/runs/2026-08-14-UNI-023.md`
+- 確認した主張・箇所: Ch.1の次数、道・閉路、連結性、木、二部グラフ、minor、Ch.2のmatching、covering、packing、Ch.3のMenger定理、Ch.4--6の平面性、彩色、ネットワーク流、Ch.7の極値グラフ理論、Ch.9のRamsey理論、Ch.11のランダムグラフに加え、Ch.12のtree-decomposition、tree-widthとgraph minorへの接続を確認した。
+- 確認者メモ: tree-decompositionの幅は最大bagサイズそのものではなく「最大bagサイズから1を引いた値」である。単純グラフ、有向グラフ、多重グラフの対象範囲と、有限・無限グラフの仮定を明記する。文章、証明表現、図、表、例題、演習、ヒントを複製せず、グラフ図は頂点配置を含めて独自に作成する。
 
 #### SRC-ERICKSON-2019-ALGORITHMS
 
@@ -2100,12 +2101,148 @@ DOI・恒久識別子:
 - 出版社公式ページ: https://www.wiley-vch.de/en/areas-interest/mathematics-statistics/mathematics-16ma/discrete-mathematics-16ma9/the-probabilistic-method-978-1-119-06195-3
 - 出版社公式第1章抜粋: https://catalogimages.wiley.com/images/db/pdf/9781119061953.excerpt.pdf
 - 著者公式講義案内: https://www.tau.ac.il/~nogaa/combinatorics.html
-- 確認日: 2026-07-18
+- 確認日: 2026-08-14
 - 査読・訂正・撤回状態: 学術誌の査読論文ではない。Wiley公式書誌で著者、版、刊行時期、ISBN、ページ数、改訂内容を照合し、出版社公式抜粋で版、Copyright表示、Ch.1の定義と適用範囲を確認した。著者公式講義案内で主要手法の範囲を独立に照合した。
 - 利用条件: Copyright © 2016 John Wiley & Sons, Inc. 出版社公式抜粋はCopyrighted Materialと表示し、一般的なオープンライセンスを示さない。購入・閲覧可能であることや公式抜粋の公開を、本文、証明、図、演習の再利用許諾とはみなさず、権利留保資料として扱う。
-- 使用箇所: `book/21-整数論・組合せ論・グラフ理論.md`、`ops/runs/2026-07-18-UNI-008.md`
+- 使用箇所: `book/21-整数論・組合せ論・グラフ理論.md`、`book/36-マトロイド・発展的組合せ論・グラフ算法.md`、`examples/uni023-matroid-combinatorics.ps1`、`ops/runs/2026-07-18-UNI-008.md`、`ops/runs/2026-08-14-UNI-023.md`
 - 確認した主張・箇所: Ch.1--5の正確率による存在証明、期待値の線形性、alteration、第二モーメント法、Lovász局所補題、Ch.7とApp. Aの集中不等式、Ch.9--11のquasirandomness、ランダムグラフ、Erdős--Rényi相転移、Ch.16の条件付き確率法による乱択解除を確認対象とした。公式抜粋でCh.1の非構成的存在と効率的構成の区別を直接確認した。
 - 確認者メモ: 正確率による存在証明、乱択算法、高確率保証、決定的多項式時間算法を区別し、確率空間、独立性、漸近範囲、計算モデルを明示する。文章、証明表現、図、表、例題、演習、解答を複製せず、証明と計算例を独立に作成する。
+
+#### SRC-OXLEY-2011-MATROID2
+
+- 種別: マトロイド理論専門教科書、出版社刊行書、著者公式正誤表
+- 書誌情報: James Oxley, *Matroid Theory*, second edition, Oxford Graduate Texts in Mathematics 21, Oxford University Press, 2011
+- 版・更新日: 第2版、2011-02-17刊。印刷ISBN 978-0-19-856694-6、オンラインISBN 978-0-19-177490-4。
+- DOI: https://doi.org/10.1093/acprof:oso/9780198566946.001.0001
+- 出版社公式ページ: https://academic.oup.com/book/34846
+- 著者公式入口: https://www.math.lsu.edu/~oxley/
+- 著者公式正誤表: https://www.math.lsu.edu/~oxley/errata2edMarch2020.pdf
+- 出版社公式第1章ページ: https://academic.oup.com/book/34846/chapter/297838072
+- 出版社公式第3章ページ: https://academic.oup.com/book/34846/chapter/297839586
+- 出版社公式第5章ページ: https://academic.oup.com/book/34846/chapter/297840199
+- 確認日: 2026-08-14
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Oxford Academicの書誌・章別ページと著者公式正誤表で版、刊行日、ISBN、DOI、章名、ページ範囲を照合した。正誤表は2020-03-20版であり、第2刷で修正済みと記された項目と刷を問わず確認すべき項目が混在するため、手元の刷が不明なら全項目を照合する。
+- 利用条件: Copyright © James Oxley 2011。Oxford Academicはall rights reservedとし、法令上認められる場合を除く複製には許諾が必要と表示する。公式章概要と著者公開の正誤表を、本文、証明、図、演習、解答の翻訳・改変・再配布許諾とはみなさない。
+- 使用箇所: `book/36-マトロイド・発展的組合せ論・グラフ算法.md`、`examples/uni023-matroid-combinatorics.ps1`、`ops/runs/2026-08-14-UNI-023.md`
+- 確認した主張・箇所: Ch.1 §§1.1--1.8（pp.7--63）の独立集合・基・回路、§1.3の階数、§1.4の閉包、§1.7のflatの束、§1.8の貪欲法、Ch.2（pp.64--99）の双対を確認した。削除・縮約とminorはCh.3 §§3.1--3.3（pp.100--117）、graphic/cographic matroidはCh.5 §§5.1--5.4（pp.135--157）をlocatorとする。Tutte多項式のrank-nullityによる定義と特性多項式の部分集合和・flatの束による定義に必要な階数・flatの基礎はCh.1 §§1.3、1.7、削除・縮約漸化式の基礎はCh.3、グラフへの特殊化の基礎はCh.5に照合する。さらにCh.6（pp.158--250）の表現可能マトロイド、Ch.11（pp.404--456）の劣モジュラ関数とマトロイド和を確認した。Ch.14（pp.525--582）は研究課題の歴史的な入口としてのみ使い、2026年現在の解決状況は別の査読済み一次論文で再確認する。
+- 確認者メモ: Oxford Academic公式目次にはTutte多項式・特性多項式を題名とする独立章がないため、多項式そのものの発展定理を本書へ帰属させない。本書は階数、flatの束、削除・縮約、graphic/cographic対応という定義上の基礎に限定して参照し、特性多項式とその対数凹性は `SRC-AHK-2018-HODGE-CG` の明示箇所でも照合する。正誤表のうちpp.22、40--41、92、322、410、432、434は今回の定義・図・不等式・マトロイド和に関係するため特に照合する。階数関数の正規化・単調性・整数値性と劣モジュラ性をまとめて確認し、一般の劣モジュラ関数をマトロイド階数関数と同一視しない。文章、証明表現、図、例題、演習、解答、TeXを転載・翻訳・改変せず、外部表現から独立して説明・証明・計算例を作成する。
+
+#### SRC-SCHRIJVER-2003-CO
+
+- 種別: 組合せ最適化・多面体論専門書、出版社刊行書、著者公式目次・正誤表
+- 書誌情報: Alexander Schrijver, *Combinatorial Optimization: Polyhedra and Efficiency*, Algorithms and Combinatorics 24, Springer-Verlag Berlin Heidelberg, 2003
+- 版・更新日: 第1版、Copyright 2003、全3巻、CIV+1879ページ。ハードカバーISBN 978-3-540-44389-6、出版社表示の刊行日は2002-12-10であるため、著作権年・書誌年と発売日を区別する。
+- DOI・恒久識別子: 出版社公式ページに本書全体のDOI表示を確認できないため記録しない。ISBNと公式URLで版を固定する。
+- 出版社公式ページ: https://link.springer.com/book/9783540443896
+- 著者公式入口: https://homepages.cwi.nl/~lex/co/
+- 著者公式目次・前付: https://homepages.cwi.nl/~lex/files/book.pdf
+- 著者公式正誤表: https://homepages.cwi.nl/~lex/co/corr.pdf
+- 確認日: 2026-08-14
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Springer公式書誌と著者公式の前付・目次で版、巻構成、ページ数、ISBNを照合した。著者公式正誤表は2017-06-05版である。`book.pdf` は34ページの前付・全巻目次であって本文全文ではない。
+- 利用条件: Copyright © Springer-Verlag Berlin Heidelberg 2003。出版社・著者公式ページにCC等のオープンライセンス表示を確認できない。目次・前付・正誤表が著者サイトで閲覧できることを、本文、証明、図、表、算法、演習の再利用許諾とはみなさず、権利留保資料として扱う。
+- 使用箇所: `book/36-マトロイド・発展的組合せ論・グラフ算法.md`、`examples/uni023-matroid-combinatorics.ps1`、`ops/runs/2026-08-14-UNI-023.md`
+- 確認した主張・箇所: Part IVのCh.39（pp.651--687）のマトロイド、Ch.40（pp.688--699）の貪欲法と独立集合多面体、Ch.41（pp.700--724）のマトロイド交叉、Ch.42（pp.725--744）のマトロイド和、Ch.43（pp.745--765）のマトロイドmatching、Ch.44（pp.766--786）の劣モジュラ関数・polymatroid、Ch.45（pp.787--795）の劣モジュラ関数最小化を確認した。本書の序文が近似・乱択・並列算法を中心範囲から除くことも確認し、その領域の典拠には用いない。
+- 確認者メモ: 正誤表のうちpp.653、668、673、707、733--734、738、740、758、775、779、784は今回の範囲に入るため適用する。独立性oracle、多面体記述、線形表現など入力モデルを区別し、存在定理から多項式時間実装を自動的に結論しない。文章、証明表現、図、表、算法、例題、演習、解答を転載・翻訳・改変せず、外部表現から独立して説明・証明・擬似コードを作成する。
+
+#### SRC-FUJISHIGE-2005-SFO2
+
+- 種別: 劣モジュラ関数・離散最適化専門書、出版社刊行書、著者公式目次・訂正ページ
+- 書誌情報: Satoru Fujishige, *Submodular Functions and Optimization*, second edition, Annals of Discrete Mathematics 58, Elsevier, 2005
+- 版・更新日: 第2版、xiv+395ページ。出版社商品ページは2005-07-26と2005-09-15の2つの刊行関連日を表示するため、いずれか一方へ推測で統一しない。ISBN 978-0-444-52086-9（ISBN-10 0-444-52086-4）。
+- 出版社公式ページ: https://shop.elsevier.com/books/submodular-functions-and-optimization/fujishige/978-0-444-52086-9
+- 著者公式入口: https://www.kurims.kyoto-u.ac.jp/~fujishig/
+- 著者公式目次: https://www.kurims.kyoto-u.ac.jp/~fujishig/Book1a.html
+- 著者公式訂正・差替えページ: https://www.kurims.kyoto-u.ac.jp/~fujishig/BookFujishige-correction.pdf
+- 確認日: 2026-08-14
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Elsevier公式書誌と著者公式目次で版、シリーズ、ISBN、章節、ページ範囲を照合した。著者公式PDFは22ページの訂正済み差替えページで、文書内に版日・更新日表示を確認できないため、「2026-08-14閲覧時の版」として扱い、参照時に再確認する。
+- 利用条件: Elsevierの権利留保資料であり、出版社商品ページにも著者公式の目次・訂正PDFにもCC等のオープンライセンス表示を確認できない。訂正ページの公開を本文や数式組版、証明、図、算法の翻訳・改変・再配布許諾とはみなさない。
+- 使用箇所: `book/36-マトロイド・発展的組合せ論・グラフ算法.md`、`examples/uni023-matroid-combinatorics.ps1`、`ops/runs/2026-08-14-UNI-023.md`
+- 確認した主張・箇所: Ch.II（pp.21--126）のマトロイド、劣モジュラ系、基多面体と貪欲算法、Ch.III（pp.127--198）の交叉・フロー型構造・マトロイド最適化、Ch.IV（pp.199--252）のLovász拡張と最適化、Ch.VI（pp.287--314）の劣モジュラ関数最小化、Ch.VII（pp.315--364）の離散凸解析への接続を確認した。
+- 確認者メモ: 訂正・差替えPDFのpp.98、104、107、131、145、154、161、171、182、184、211、213は今回の範囲に入るため照合する。Lovász拡張の凸性とmultilinear extensionを混同せず、最小化と制約付き最大化、値oracleと明示入力の計算量を分ける。文章、証明表現、図、算法、例題、演習、解答、TeXを転載・翻訳・改変せず、外部表現から独立して説明・証明・計算例を作成する。
+
+#### SRC-CYGAN-ETAL-2015-PA
+
+- 種別: パラメータ化算法・グラフ分解専門教科書、出版社刊行書、著者公式電子版・正誤表
+- 書誌情報: Marek Cygan, Fedor V. Fomin, Łukasz Kowalik, Daniel Lokshtanov, Dániel Marx, Marcin Pilipczuk, Michał Pilipczuk, Saket Saurabh, *Parameterized Algorithms*, Springer Cham, 2015
+- 版・更新日: 第1版、Copyright 2015、XVII+613ページ。eBookは2015-07-20、ハードカバーは2015-08-03、後発softcoverは2016-10-29刊。eISBN 978-3-319-21275-3、ハードカバーISBN 978-3-319-21274-6、softcover ISBN 978-3-319-35702-7。
+- DOI: https://doi.org/10.1007/978-3-319-21275-3
+- 出版社公式ページ: https://link.springer.com/book/10.1007/978-3-319-21275-3
+- 著者公式入口・電子版利用条件: https://parameterized-algorithms.mimuw.edu.pl/
+- 著者公式正誤表: https://parameterized-algorithms.mimuw.edu.pl/errata.pdf
+- 確認日: 2026-08-14
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Springer公式書誌と著者公式入口で版、刊行日、ISBN、DOI、ページ数、章別ページを照合した。公式正誤表は文書内に版日・更新日表示を確認できないため、「2026-08-14閲覧時の版」として扱い、参照時に再確認する。
+- 利用条件: Copyright © Springer International Publishing Switzerland 2015。著者公式入口は電子版をpersonal use onlyとして提供し、一般的なオープンライセンスを示さない。閲覧・個人利用の許可を、本文、証明、図、表、擬似コード、演習の翻訳・改変・再配布許諾とはみなさない。
+- 使用箇所: `book/36-マトロイド・発展的組合せ論・グラフ算法.md`、`examples/uni023-matroid-combinatorics.ps1`、`ops/runs/2026-08-14-UNI-023.md`
+- 確認した主張・箇所: Ch.5（pp.99--127）の乱択手法、Ch.7（pp.151--244）のtreewidth、Ch.8（pp.247--284）のcut・separator、Ch.10（pp.321--355）の代数的手法、Ch.11（pp.357--375）のtree-decomposition上の高速動的計画法、Ch.12（pp.377--418）のマトロイド、Ch.13以降（pp.421--555）のパラメータ化計算量の下界を確認した。
+- 確認者メモ: 正誤表のうちp.223の上界、p.225の記法、p.231のrank-width不等式 `rw(G) <= tw(G)+1`、p.240の入れ替わったhint、およびp.256以降のcut関連訂正を適用する。幅をbagサイズと取り違えず、分解が入力として与えられる場合と求める場合、FPT実行時間のparameter依存部と入力サイズ依存部を分ける。文章、証明表現、図、表、擬似コード、演習、解答を転載・翻訳・改変せず、外部表現から独立して説明・証明・実装を作成する。
+
+#### SRC-WILLIAMSON-SHMOYS-2011-DAA
+
+- 種別: 近似算法専門教科書、出版社刊行書、著者公式電子版
+- 書誌情報: David P. Williamson, David B. Shmoys, *The Design of Approximation Algorithms*, Cambridge University Press, 2011
+- 版・更新日: 第1版。印刷版は2011-04-26、オンライン版は2012-06-05刊。出版社版518ページ、著者公式電子版500 PDFページ。eISBN 978-0-511-92173-5、印刷ISBN 978-0-521-19527-0。
+- DOI: https://doi.org/10.1017/CBO9780511921735
+- 出版社公式ページ: https://www.cambridge.org/core/books/design-of-approximation-algorithms/88E0AEAEFF2382681A103EEA572B83C6
+- 著者公式入口: https://www.designofapproxalgs.com/
+- 著者公式電子版: https://www.designofapproxalgs.com/book.pdf
+- 確認日: 2026-08-14
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Cambridge公式書誌と著者公式電子版で著者、刊行日、ISBN、DOI、章節、ページ範囲を照合した。公式入口はerrataへの言及を含むが、2026-08-14時点で版日を持つ独立した正誤表ファイルを確認できなかったため、精密引用前に公式入口を再確認する。
+- 利用条件: Copyright © David P. Williamson and David B. Shmoys 2011。著者公式電子版はall rights reservedとし、利用者1人につき個人利用の1部のみを認め、その他の利用にはCambridge University Pressの許諾が必要と表示する。電子版の公開を、本文、証明、図、表、擬似コード、演習の翻訳・改変・再配布許諾とはみなさない。
+- 使用箇所: `book/36-マトロイド・発展的組合せ論・グラフ算法.md`、`examples/uni023-matroid-combinatorics.ps1`、`ops/runs/2026-08-14-UNI-023.md`
+- 確認した主張・箇所: Ch.1（pp.3--26）の近似算法の定義、Ch.2（pp.27--56）の貪欲法・局所探索、Ch.3（pp.57--72）の動的計画法、Ch.4（pp.73--98）の決定的LP丸め、Ch.5（pp.99--136）の乱択丸め、Ch.6（pp.137--156）のSDP丸め、Ch.7（pp.157--192）の主双対法、Ch.8（pp.193--228）のcut・metric、Ch.9--15（pp.231--408）の発展形、Ch.16（pp.409--452）の近似困難性を確認した。Ch.17（pp.453--458）の未解決問題は2011年時点の歴史資料としてのみ扱う。
+- 確認者メモ: 最小化と最大化で近似比の向きが変わること、最適値0・負値では乗法比がそのまま使えないこと、期待値保証と高確率保証、実行可能性と目的値保証を分ける。文章、証明表現、図、表、擬似コード、例題、演習、解答を転載・翻訳・改変せず、外部表現から独立して説明・証明・実装を作成する。
+
+#### SRC-FLAJOLET-SEDGEWICK-2009-AC
+
+- 種別: 解析的組合せ論専門教科書、出版社刊行書、著者公式全文・正誤表
+- 書誌情報: Philippe Flajolet, Robert Sedgewick, *Analytic Combinatorics*, Cambridge University Press, 2009
+- 版・更新日: 初版。印刷版は2009-01-15、オンライン版は2011-04-11刊、出版社版826ページ。著者公式PDFは組版内部に2008-10-03の日付を持つが、Copyrightと参照版は2009年刊行版に固定する。
+- DOI: https://doi.org/10.1017/CBO9780511801655
+- 恒久識別子: オンラインISBN 978-0-511-80165-5、ハードカバーISBN 978-0-521-89806-5
+- 出版社公式ページ: https://www.cambridge.org/core/books/analytic-combinatorics/7E37474C43E9B95C90BEDE082CF28708
+- 著者公式入口: https://ac.cs.princeton.edu/home/
+- 著者公式全文: https://ac.cs.princeton.edu/home/AC.pdf
+- 著者公式正誤表: https://ac.cs.princeton.edu/errata
+- 確認日: 2026-08-14
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Cambridge公式書誌・章ページ、著者公式入口、全文、正誤表で著者、刊行日、ISBN、DOI、章名、ページ範囲を照合した。公式正誤表は2022-05-31最終更新表示であり、Ch.VIに関係するpp.384、390--391、393、403、407--408、415、424の訂正を参照する。
+- 利用条件: Copyright © Philippe Flajolet and Robert Sedgewick 2009。Cambridge公式前付はin copyrightとし、法令・集合的ライセンス上の例外を除く複製には書面の許諾が必要と表示する。著者公式入口・正誤表もall rights reservedと表示する。全文を無償閲覧できることをオープンライセンスや転載・翻訳・改変・再配布許諾とはみなさない。
+- 使用箇所: `book/36-マトロイド・発展的組合せ論・グラフ算法.md`、`ops/runs/2026-08-14-UNI-023.md`
+- 確認した主張・箇所: Ch.VI「Singularity Analysis of Generating Functions」（pp.375--438、[章DOI](https://doi.org/10.1017/CBO9780511801655.008)）の§§VI.1--VI.5、Theorem VI.1、Theorem VI.3、Corollary VI.1で、標準関数尺度、Delta-domainでの解析性、特異点近傍の漸近形から係数漸近形へ移すtransfer theoremを確認した。
+- 確認者メモ: transfer theoremは「特異点の形を形式的に読むだけ」の規則ではない。支配的特異点、解析接続する領域、Delta-analyticity、複数の同一絶対値特異点、尺度変換 `z/rho`、Gamma関数の極を除く条件を明記する。文章、証明表現、比喩、図、表、例題、演習、解答、TeXを転載・翻訳・改変せず、外部表現から独立して説明・証明・計算例を作成する。
+
+#### SRC-AHK-2018-HODGE-CG
+
+- 種別: マトロイド・代数的組合せ論の査読済み一次研究論文、出版社Version of Record、固定arXiv版
+- 書誌情報: Karim Adiprasito, June Huh, Eric Katz, “Hodge theory for combinatorial geometries,” *Annals of Mathematics*, second series, 188(2), 2018, pp.381--452
+- 版・更新日: Version of Recordは2018年9月号。公式履歴は2015-12-29受領、2018-03-22改訂、2018-04-30受理、2018-08-16オンライン公開。arXivはv1が2015-11-09、固定参照版v2が2018-05-01のminor revision、63ページである。
+- DOI・識別子: [Version of Record DOI](https://doi.org/10.4007/annals.2018.188.2.1)、MR 3862944、arXiv:1511.02888v2、[arXiv DOI](https://doi.org/10.48550/arXiv.1511.02888)
+- Annals公式論文ページ: https://annals.math.princeton.edu/2018/188-2/p01
+- Annals公式Version of Record PDF: https://annals.math.princeton.edu/wp-content/uploads/annals-v188-n2-p01-p.pdf
+- arXiv固定版: https://arxiv.org/abs/1511.02888v2
+- arXiv固定版PDF: https://arxiv.org/pdf/1511.02888v2
+- Annals公式著作権案内: https://annals.math.princeton.edu/submission-guidelines
+- 確認日: 2026-08-14
+- 査読・訂正・撤回状態: *Annals of Mathematics* の査読済みVersion of Recordを主典拠とする。公式論文ページで書誌、DOI、受領・改訂・受理・公開日を確認し、arXiv公式履歴でv2が最新版であることを確認した。2026-08-14時点でAnnals公式論文ページに訂正・撤回表示を確認しなかった。arXiv版はVersion of Recordと同一物とはみなさず、版を `1511.02888v2` に固定する。
+- 利用条件: Version of RecordはCopyright © 2018 Department of Mathematics, Princeton University。Annals公式案内はCC BYを付せる場合でもaccepted versionに限り、Annals刊行版には適用されないと明記する。arXiv v2の表示ライセンスはarXivへの非独占的頒布許諾であり、第三者への一般的な翻案・再配布許諾ではない。いずれも本リポジトリへ取り込めるオープンライセンスとは扱わず、転載・翻訳・改変をしない。
+- 使用箇所: `book/36-マトロイド・発展的組合せ論・グラフ算法.md`、`ops/runs/2026-08-14-UNI-023.md`
+- 確認した主張・箇所: Abstractと§1のConjectures 1.1--1.2・Theorem 1.4、§8のTheorem 8.8、§9のProposition 9.8・Theorem 9.9を確認した。任意のマトロイドに付随するChow環についてHard Lefschetz theoremとHodge--Riemann relationsを確立し、その帰結としてreduced characteristic polynomialとcharacteristic polynomialの係数絶対値列、および独立集合数列の対数凹性を得る流れを参照する。
+- 確認者メモ: 符号交代する特性多項式の「係数」と係数絶対値列を区別し、対数凹性からunimodalityを導く際の非負性を明示する。realizable matroidだけの結果ではなく任意のマトロイドに対する結果だが、基礎環、loopless化、reduced polynomialなど各定理の前提を省略しない。文章、証明表現、定義の配列、図、TeXを転載・翻訳・改変せず、外部表現から独立して導入と有限例を作成する。
+
+#### SRC-CCPV-2011-SUBMOD-MATROID
+
+- 種別: 劣モジュラ最大化・近似算法の査読済み一次研究論文、出版社Version of Record、著者公式掲載PDF
+- 書誌情報: Gruia Calinescu, Chandra Chekuri, Martin Pál, Jan Vondrák, “Maximizing a Monotone Submodular Function Subject to a Matroid Constraint,” *SIAM Journal on Computing* 40(6), 2011, pp.1740--1766
+- 版・更新日: Version of Record。2008-09-02投稿、2009-10-15改訂稿受理、2011-12-22オンライン公開。SIAM公式ページはVolume 40, Issue 6をJanuary 2011と表示するため、巻年2011とオンライン公開日を区別する。
+- DOI・恒久識別子: [Version of Record DOI](https://doi.org/10.1137/080733991)、オンラインISSN 1095-7111
+- SIAM公式論文ページ: https://epubs.siam.org/doi/10.1137/080733991
+- 著者公式論文一覧: https://chekuri.cs.illinois.edu/pub.html
+- 著者公式掲載Version of Record PDF: https://chekuri.cs.illinois.edu/papers/submod_max_sicomp.pdf
+- 確認日: 2026-08-14
+- 査読・訂正・撤回状態: *SIAM Journal on Computing* の査読済みVersion of Recordを主典拠とする。SIAM公式ページと論文冒頭で著者、巻号、頁、DOI、投稿・受理・公開日を照合した。著者公式一覧は、このjournal versionがIPCO 2007論文とSTOC 2008論文の成果を統合したものと説明する。2026-08-14時点でSIAM公式論文ページに訂正・撤回表示を確認しなかった。
+- 利用条件: Copyright © 2011 Society for Industrial and Applied Mathematics。Version of Record PDFはunauthorized reproduction prohibitedと表示し、著者公式一覧も刊行論文の著作権が各出版社へ移転済みと説明する。著者サイトでPDFを閲覧できることをCC等の一般的な転載・翻訳・改変・再配布許諾とはみなさない。
+- 使用箇所: `book/36-マトロイド・発展的組合せ論・グラフ算法.md`、`ops/runs/2026-08-14-UNI-023.md`
+- 確認した主張・箇所: Theorem 1.1（p.1742）、§2.1（pp.1744--1746）のmultilinear extension、§2.3（pp.1747--1748）のcontinuous greedy process、§2.4（pp.1748--1749）と§3.2（pp.1752--1754）のpipage rounding、§3.1およびAppendix Aの離散化・標本化誤差解析を確認した。`f:2^X -> R_+` が正規化された非負・単調劣モジュラ関数で値oracleにより与えられ、単一のマトロイドがmembership oracleにより与えられるとき、乱択算法が期待値で `1-1/e` 近似を与える。
+- 確認者メモ: `F(x)=E[f(R_x)]` で各要素を独立に選ぶmultilinear extensionとLovász extensionを混同しない。保証は期待値であり、非単調関数、負値、複数マトロイド交叉へそのまま一般化しない。連続過程、有限精度の離散化、値oracleの標本推定、pipage rounding後の実行可能集合を分けて説明する。文章、証明表現、図、表、擬似コード、TeXを転載・翻訳・改変せず、外部表現から独立して説明・証明・小規模実装を作成する。
 
 ### 研究成果カード RES-001
 

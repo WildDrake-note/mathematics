@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title-uni023-matroid-independence desc-uni023-matroid-independence">
+  <title id="title-uni023-matroid-independence">独立集合から基・回路・rankへ</title>
+  <desc id="desc-uni023-matroid-independence">一様マトロイドU2,4を例に、空集合からsingleton、2元基へ至る遺伝性と増大公理、基へ元を加えたときの回路、rankと閉包の関係を三つのパネルで示す。</desc>
+  <defs>
+    <marker id="arrow-uni023-matroid-independence" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#315c73"/>
+    </marker>
+    <style>
+      .bg { fill: #f8fbfc; }
+      .title { font: 700 31px system-ui, 'Yu Gothic', sans-serif; fill: #17364a; }
+      .section { font: 700 22px system-ui, 'Yu Gothic', sans-serif; fill: #17364a; }
+      .text { font: 18px system-ui, 'Yu Gothic', sans-serif; fill: #263e4d; }
+      .small { font: 16px system-ui, 'Yu Gothic', sans-serif; fill: #405966; }
+      .formula { font: 20px 'Cambria Math', 'Times New Roman', serif; fill: #17364a; }
+      .panel { fill: #ffffff; stroke: #9eb7c4; stroke-width: 2.5; }
+      .ground { fill: #e8f2f8; stroke: #2a6f91; stroke-width: 3; }
+      .independent { fill: #edf7ed; stroke: #34784d; stroke-width: 2.5; }
+      .basis { fill: #fff2db; stroke: #a46112; stroke-width: 3; }
+      .circuit { fill: #faecef; stroke: #a4485c; stroke-width: 3; }
+      .closure { fill: #f3edf8; stroke: #78549a; stroke-width: 3; }
+      .element { fill: #ffffff; stroke: #2a6f91; stroke-width: 2.5; }
+      .chosen { fill: #f6c36b; stroke: #8b500d; stroke-width: 2.5; }
+      .dependent { fill: #e99aaa; stroke: #8b3348; stroke-width: 2.5; }
+      .arrow { fill: none; stroke: #315c73; stroke-width: 3; marker-end: url(#arrow-uni023-matroid-independence); }
+      .thin-arrow { fill: none; stroke: #678696; stroke-width: 2; marker-end: url(#arrow-uni023-matroid-independence); }
+      .dash { fill: none; stroke: #78549a; stroke-width: 2.5; stroke-dasharray: 7 6; }
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="720"/>
+  <text class="title" x="600" y="48" text-anchor="middle">独立集合の公理から、交換できる構造を取り出す</text>
+
+  <rect class="panel" x="35" y="80" width="330" height="590" rx="20"/>
+  <text class="section" x="200" y="118" text-anchor="middle">1　有限例 U₂,₄</text>
+  <ellipse class="ground" cx="200" cy="252" rx="130" ry="102"/>
+  <circle class="element" cx="145" cy="207" r="26"/>
+  <circle class="element" cx="255" cy="207" r="26"/>
+  <circle class="element" cx="145" cy="296" r="26"/>
+  <circle class="element" cx="255" cy="296" r="26"/>
+  <text class="formula" x="145" y="214" text-anchor="middle">1</text>
+  <text class="formula" x="255" y="214" text-anchor="middle">2</text>
+  <text class="formula" x="145" y="303" text-anchor="middle">3</text>
+  <text class="formula" x="255" y="303" text-anchor="middle">4</text>
+  <text class="text" x="200" y="385" text-anchor="middle">2個までは独立</text>
+  <text class="formula" x="200" y="419" text-anchor="middle">r(X) = min(|X|, 2)</text>
+  <rect class="independent" x="67" y="454" width="266" height="73" rx="15"/>
+  <text class="text" x="200" y="483" text-anchor="middle">独立集合 11個</text>
+  <text class="small" x="200" y="510" text-anchor="middle">大きさ 0, 1, 2 の全て</text>
+  <rect class="basis" x="67" y="548" width="122" height="83" rx="15"/>
+  <text class="text" x="128" y="579" text-anchor="middle">基 6個</text>
+  <text class="formula" x="128" y="609" text-anchor="middle">|B|=2</text>
+  <rect class="circuit" x="211" y="548" width="122" height="83" rx="15"/>
+  <text class="text" x="272" y="579" text-anchor="middle">回路 4個</text>
+  <text class="formula" x="272" y="609" text-anchor="middle">|C|=3</text>
+
+  <rect class="panel" x="393" y="80" width="374" height="590" rx="20"/>
+  <text class="section" x="580" y="118" text-anchor="middle">2　遺伝性と増大公理</text>
+  <rect class="basis" x="477" y="155" width="206" height="67" rx="16"/>
+  <text class="formula" x="580" y="196" text-anchor="middle">{1, 2}</text>
+  <text class="small" x="705" y="194">基</text>
+  <path class="thin-arrow" d="M528 229 L475 286"/>
+  <path class="thin-arrow" d="M632 229 L685 286"/>
+  <rect class="independent" x="421" y="292" width="126" height="62" rx="14"/>
+  <rect class="independent" x="613" y="292" width="126" height="62" rx="14"/>
+  <text class="formula" x="484" y="331" text-anchor="middle">{1}</text>
+  <text class="formula" x="676" y="331" text-anchor="middle">{2}</text>
+  <path class="thin-arrow" d="M484 361 L557 418"/>
+  <path class="thin-arrow" d="M676 361 L603 418"/>
+  <rect class="independent" x="513" y="425" width="134" height="58" rx="14"/>
+  <text class="formula" x="580" y="462" text-anchor="middle">∅</text>
+  <text class="small" x="580" y="513" text-anchor="middle">部分集合へ下りても独立</text>
+  <path class="arrow" d="M453 577 C493 535 516 535 548 570"/>
+  <rect class="independent" x="414" y="570" width="122" height="60" rx="14"/>
+  <rect class="basis" x="623" y="570" width="122" height="60" rx="14"/>
+  <text class="formula" x="475" y="608" text-anchor="middle">I={3}</text>
+  <text class="formula" x="684" y="608" text-anchor="middle">J={1,2}</text>
+  <text class="small" x="580" y="553" text-anchor="middle">|I| &lt; |J| なら J\I から追加できる</text>
+
+  <rect class="panel" x="795" y="80" width="370" height="590" rx="20"/>
+  <text class="section" x="980" y="118" text-anchor="middle">3　基・回路・閉包</text>
+  <rect class="basis" x="838" y="153" width="175" height="74" rx="16"/>
+  <circle class="chosen" cx="882" cy="190" r="22"/>
+  <circle class="chosen" cx="956" cy="190" r="22"/>
+  <text class="formula" x="882" y="197" text-anchor="middle">1</text>
+  <text class="formula" x="956" y="197" text-anchor="middle">2</text>
+  <text class="small" x="1031" y="195">B</text>
+  <path class="arrow" d="M925 235 L925 283"/>
+  <text class="small" x="942" y="263">+ e</text>
+  <rect class="circuit" x="838" y="291" width="282" height="86" rx="16"/>
+  <circle class="chosen" cx="882" cy="334" r="22"/>
+  <circle class="chosen" cx="956" cy="334" r="22"/>
+  <circle class="dependent" cx="1030" cy="334" r="22"/>
+  <text class="formula" x="882" y="341" text-anchor="middle">1</text>
+  <text class="formula" x="956" y="341" text-anchor="middle">2</text>
+  <text class="formula" x="1030" y="341" text-anchor="middle">3</text>
+  <text class="small" x="1085" y="340">C(e,B)</text>
+  <path class="arrow" d="M980 385 C980 421 920 428 920 463"/>
+  <text class="small" x="1000" y="420">− f</text>
+  <rect class="basis" x="838" y="469" width="175" height="74" rx="16"/>
+  <circle class="chosen" cx="882" cy="506" r="22"/>
+  <circle class="chosen" cx="956" cy="506" r="22"/>
+  <text class="formula" x="882" y="513" text-anchor="middle">1</text>
+  <text class="formula" x="956" y="513" text-anchor="middle">3</text>
+  <text class="small" x="1030" y="511">交換後も基</text>
+  <rect class="closure" x="825" y="571" width="310" height="65" rx="16"/>
+  <text class="formula" x="980" y="598" text-anchor="middle">e ∈ cl(X) ⇔ r(X+e)=r(X)</text>
+  <text class="small" x="980" y="623" text-anchor="middle">rankを増やさない元をまとめる</text>
+</svg>

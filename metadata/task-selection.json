@@ -62,6 +62,15 @@
       "lane": "ordinary",
       "outcome": "completed",
       "completedOn": "2026-08-14"
+    },
+    {
+      "sequence": 5,
+      "selectedOn": "2026-08-14",
+      "taskId": "UNI-023",
+      "runPath": "ops/runs/2026-08-14-UNI-023.md",
+      "lane": "ordinary",
+      "outcome": "completed",
+      "completedOn": "2026-08-14"
     }
   ],
   "researchRechecks": [
@@ -414,7 +423,7 @@
     {
       "id": "current-real-snapshot",
       "kind": "current",
-      "expected": {"selectedId":"UNI-023","lane":"ordinary","researchDebt":false,"ordinaryCounter":2,"researchTargetCount":1,"debtRetained":false,"candidateIds":["UNI-023","APP-001","UNI-024","UNI-026","UNI-027","UNI-028","UNI-029","UNI-030","UNI-031","UNI-032","UNI-033","UNI-034","UNI-035","UNI-039","UNI-040","UNI-041","UNI-042","UNI-043","UNI-044","UNI-045","UNI-048","UNI-049","UNI-047","RES-010","RES-030","RES-040","RES-050","HIST-001","QA-010"],"reasonCodes":["ordinary-slot"],"dueCardIds":[],"zeroTargetAuditDue":false}
+      "expected": {"selectedId":"RES-010","lane":"research","researchDebt":true,"ordinaryCounter":3,"researchTargetCount":1,"debtRetained":false,"candidateIds":["APP-001","UNI-024","UNI-026","UNI-027","UNI-028","UNI-029","UNI-030","UNI-031","UNI-032","UNI-033","UNI-034","UNI-035","UNI-039","UNI-040","UNI-041","UNI-042","UNI-043","UNI-044","UNI-045","UNI-048","UNI-049","UNI-047","RES-010","RES-030","RES-040","RES-050","HIST-001","QA-010"],"reasonCodes":["ordinary-slots-due","research-debt"],"dueCardIds":[],"zeroTargetAuditDue":false}
     },
     {
       "id": "due-card-selects-registered-owner",
