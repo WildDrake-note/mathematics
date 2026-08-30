@@ -3,7 +3,7 @@
 この台帳の生成範囲は `metadata/task-selection.json`、`BACKLOG.md`、`metadata/coverage.json` を正本とします。手作業で表を変更せず、正本を更新してから専用検証器を実行してください。
 
 <!-- BEGIN GENERATED TASK SELECTION -->
-基準日: 2026-08-14
+基準日: 2026-08-30
 
 ## 現在の判定
 
@@ -14,10 +14,10 @@
 | 研究更新対象数 | 1 |
 | 通常枠カウンター | 3 / 3 |
 | 研究負債 | true |
-| 選択 | RES-010 |
-| レーン | research |
-| 理由 | research-debt |
-| 原因コード | ordinary-slots-due, research-debt |
+| 選択 | APP-001 |
+| レーン | ordinary |
+| 理由 | ordinary-after-research |
+| 原因コード | ordinary-slots-due, ordinary-after-research |
 | 期限到来カード | — |
 | 研究対象0件の棚卸し期限 | false |
 
@@ -34,29 +34,29 @@
 
 | 順位 | ID | レーン | P | R | 状態 |
 |---:|---|---|---:|---:|---|
-| 1 | APP-001 | ordinary | 2 | 400 | ready |
-| 2 | UNI-024 | ordinary | 2 | 400 | ready |
-| 3 | UNI-026 | ordinary | 2 | 420 | ready |
-| 4 | UNI-027 | ordinary | 2 | 421 | ready |
-| 5 | UNI-028 | ordinary | 2 | 422 | ready |
-| 6 | UNI-029 | ordinary | 2 | 423 | ready |
-| 7 | UNI-030 | ordinary | 2 | 424 | ready |
-| 8 | UNI-031 | ordinary | 2 | 425 | ready |
-| 9 | UNI-032 | ordinary | 2 | 426 | ready |
-| 10 | UNI-033 | ordinary | 2 | 427 | ready |
-| 11 | UNI-034 | ordinary | 2 | 428 | ready |
-| 12 | UNI-035 | ordinary | 2 | 429 | ready |
-| 13 | UNI-039 | ordinary | 2 | 433 | ready |
-| 14 | UNI-040 | ordinary | 2 | 434 | ready |
-| 15 | UNI-041 | ordinary | 2 | 435 | ready |
-| 16 | UNI-042 | ordinary | 2 | 436 | ready |
-| 17 | UNI-043 | ordinary | 2 | 437 | ready |
-| 18 | UNI-044 | ordinary | 2 | 438 | ready |
-| 19 | UNI-045 | ordinary | 2 | 439 | ready |
-| 20 | UNI-048 | ordinary | 2 | 441 | ready |
-| 21 | UNI-049 | ordinary | 2 | 442 | ready |
-| 22 | UNI-047 | ordinary | 2 | 443 | ready |
-| 23 | RES-010 | research | 3 | 510 | ready |
+| 1 | RES-010 | research | 3 | 510 | in-progress |
+| 2 | APP-001 | ordinary | 2 | 400 | ready |
+| 3 | UNI-024 | ordinary | 2 | 400 | ready |
+| 4 | UNI-026 | ordinary | 2 | 420 | ready |
+| 5 | UNI-027 | ordinary | 2 | 421 | ready |
+| 6 | UNI-028 | ordinary | 2 | 422 | ready |
+| 7 | UNI-029 | ordinary | 2 | 423 | ready |
+| 8 | UNI-030 | ordinary | 2 | 424 | ready |
+| 9 | UNI-031 | ordinary | 2 | 425 | ready |
+| 10 | UNI-032 | ordinary | 2 | 426 | ready |
+| 11 | UNI-033 | ordinary | 2 | 427 | ready |
+| 12 | UNI-034 | ordinary | 2 | 428 | ready |
+| 13 | UNI-035 | ordinary | 2 | 429 | ready |
+| 14 | UNI-039 | ordinary | 2 | 433 | ready |
+| 15 | UNI-040 | ordinary | 2 | 434 | ready |
+| 16 | UNI-041 | ordinary | 2 | 435 | ready |
+| 17 | UNI-042 | ordinary | 2 | 436 | ready |
+| 18 | UNI-043 | ordinary | 2 | 437 | ready |
+| 19 | UNI-044 | ordinary | 2 | 438 | ready |
+| 20 | UNI-045 | ordinary | 2 | 439 | ready |
+| 21 | UNI-048 | ordinary | 2 | 441 | ready |
+| 22 | UNI-049 | ordinary | 2 | 442 | ready |
+| 23 | UNI-047 | ordinary | 2 | 443 | ready |
 | 24 | RES-030 | research | 3 | 530 | ready |
 | 25 | RES-040 | research | 3 | 540 | ready |
 | 26 | RES-050 | research | 3 | 550 | ready |
@@ -72,6 +72,7 @@
 | 3 | 2026-08-14 | UNI-021 | [ops/runs/2026-08-14-UNI-021.md](ops/runs/2026-08-14-UNI-021.md) | ordinary | completed | 2026-08-14 |
 | 4 | 2026-08-14 | UNI-022 | [ops/runs/2026-08-14-UNI-022.md](ops/runs/2026-08-14-UNI-022.md) | ordinary | completed | 2026-08-14 |
 | 5 | 2026-08-14 | UNI-023 | [ops/runs/2026-08-14-UNI-023.md](ops/runs/2026-08-14-UNI-023.md) | ordinary | completed | 2026-08-14 |
+| 6 | 2026-08-30 | RES-010 | [ops/runs/2026-08-30-RES-010.md](ops/runs/2026-08-30-RES-010.md) | research | partial | — |
 
 組込みfixture: 31件、すべて実データと同じ選択関数で検証。
 <!-- END GENERATED TASK SELECTION -->

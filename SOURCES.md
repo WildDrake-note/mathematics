@@ -2338,6 +2338,77 @@ DOI・恒久識別子:
 - 確認した主張・箇所: 査読済み・刊行済みという状態、accepted versionとpublished versionの区別、出版社DOIとの対応を補強確認した。主定理、仮定、証明、MSCの根拠には用いず、`SRC-GGMT-2026-MARTON-BOUNDED-TORSION` を優先する。
 - 確認者メモ: 機関リポジトリは出版社から独立した数学的検証ではなく、版と刊行状態を補助的に照合する第三の経路である。ページの抄録・キーワード等の外部表現を転載しない。
 
+### 研究成果カード RES-010
+
+#### SRC-GUTH-MAYNARD-2026-DIRICHLET-LARGE-VALUES
+
+- 種別: 査読済み研究論文、出版社Version of Record
+- 書誌情報: Larry Guth, James Maynard, “New large value estimates for Dirichlet polynomials,” *Annals of Mathematics*, volume 203 (2026), issue 2, pp. 623--675
+- DOI: https://doi.org/10.4007/annals.2026.203.2.6
+- 出版社公式ページ: https://annals.math.princeton.edu/2026/203-2/p06
+- 受理・公開履歴: received 2024-07-08、revised 2025-03-29、accepted 2025-04-16、published online 2026-03-01
+- 分類: MSC2020 Primary `11M26`、Secondary `11N05`
+- 確認日: 2026-08-30
+- 査読・訂正・撤回状態: Annalsの巻号、頁、受理・公開履歴を確認し、査読済みVersion of Recordとして扱う。同日までに出版社ページ、DOI、arXiv履歴、正確な題名を用いた検索で主定理を無効にする訂正・撤回・反例を確認しなかった。これは不存在の証明ではない。
+- 利用条件: 出版社ページに本論文を一般的に翻訳・改変・再配布できるCC表示を確認しなかったため、権利留保資料として扱う。書誌、分類、刊行状態、要旨が示す数学的事実だけを照合し、文章、証明表現、図、表、数式配置を転載・翻訳しない。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-08-30-RES-010.md`
+- 確認した主張・箇所: 正式ページの要旨で零点密度指数 `30/13` と短区間指数 `17/30`、書誌、MSC、公開履歴を確認した。定理の全仮定と証明骨格は固定したarXiv第2版 `SRC-GUTH-MAYNARD-2026-ARXIV-V2` から再構成する。
+- 確認者メモ: `17/30+o(1)` という要旨上の省略を端点達成と解釈せず、本文では固定した `epsilon>0` を置くCorollary 1.3の範囲を書く。短区間の素数定理とprime-gap記録を混同しない。
+
+#### SRC-GUTH-MAYNARD-2026-ARXIV-V2
+
+- 種別: 著者投稿プレプリント、刊行後改訂の固定版、一次本文
+- 書誌情報: Larry Guth, James Maynard, *New large value estimates for Dirichlet polynomials*, arXiv:2405.20552v2 [math.NT], 2026
+- 版・更新日: v1は2024-05-31投稿、v2は2026-04-07改訂。版を `arXiv:2405.20552v2` に固定する。
+- 公式URL: https://arxiv.org/abs/2405.20552v2
+- HTML全文: https://arxiv.org/html/2405.20552v2
+- arXiv識別子DOI: https://doi.org/10.48550/arXiv.2405.20552
+- 確認日: 2026-08-30
+- 査読・訂正・撤回状態: arXivそのものを査読の根拠には使わず、査読済み正式版は `SRC-GUTH-MAYNARD-2026-DIRICHLET-LARGE-VALUES` として分離する。v2は正式版公開後の現行版であり、序論の優越性に関する表現をv1より限定している。これは主定理の撤回ではなく、比較範囲の精密化として記録する。
+- 利用条件: arXiv v2のHTMLは [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)（CC BY 4.0）を表示する。翻案時は著者、題名、固定版、公式URL、ライセンス、変更を示す。本リポジトリのMIT Licenseへ原論文を再許諾したように表示しない。本書では表現を転載せず、数学的事実を独自の日本語と説明順で再構成する。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-08-30-RES-010.md`
+- 確認した主張・箇所: Theorems 1.1、1.2、Corollaries 1.3、1.4、§1.1、§2、§§11--13を確認した。係数の一様有界性、1-separated条件、大値点数の三項評価、零点密度評価、固定した `epsilon>0` の短区間、誤差項、証明の役割分担、l2制約だけでは未解決という限界を記録した。
+- 確認者メモ: 新評価が従来評価より強い範囲を全パラメータへ一般化しない。RH、Lindelöf予想、Density Hypothesis、Montgomeryの大値予想、17/30端点を解決したとは書かない。
+
+#### SRC-STARICHKOVA-2025-SHORT-INTERVALS
+
+- 種別: 査読誌掲載の博士論文概要、独立した研究史的位置づけ資料
+- 書誌情報: Valeriia Starichkova, “The distribution of prime numbers in short intervals,” *Bulletin of the Australian Mathematical Society* 111 (2025), issue 1, pp. 174--176
+- DOI: https://doi.org/10.1017/S0004972724000996
+- 出版社公式ページ: https://www.cambridge.org/core/journals/bulletin-of-the-australian-mathematical-society/article/distribution-of-prime-numbers-in-short-intervals/FE2F95D867A7D21675048D6814C26E39
+- 公開日・種別: published online 2024-11-25、Cambridge CoreのTypeはPhD Abstract
+- 確認日: 2026-08-30
+- 査読・訂正・撤回状態: 査読誌に掲載された著者群の異なる博士論文概要として用いる。Guth--Maynard論文の独立証明、正式版の代替、現在最良であることの永久保証とは扱わない。
+- 利用条件: Cambridge Core上の本文を再配布できる一般的なCC許諾を確認しなかったため権利留保資料として扱う。必要最小限の書誌事実と独自の位置づけ要約だけを用い、文章、数式、図表を転載・翻訳しない。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-08-30-RES-010.md`
+- 確認した主張・箇所: 古典的零点密度法の説明で、Guth--Maynardによる係数 `12/5` から `30/13` への改善と、`17/30<theta<1` の短区間における素数定理への帰結を研究史上の重要な更新として位置づける箇所を確認した。
+- 確認者メモ: 「50年以上ぶり」はHuxleyの一様係数を更新したという限定付きの位置づけにのみ使う。定理の仮定、誤差項、正しさは一次資料から確認する。
+
+#### SRC-CHEN-GUPTA-LI-2026-CHARACTER-LARGE-VALUES-V2
+
+- 種別: 著者投稿プレプリント、後続の方法拡張候補
+- 書誌情報: Bin Chen, Vishal Gupta, Yung Chi Li, *Large Value Estimates for Dirichlet Polynomials with Characters and Zero Density of Dirichlet L-Functions*, arXiv:2507.08296v2 [math.NT], 2026
+- 版・更新日: v1は2025-07-11投稿、v2は2026-07-27改訂。v2では三著者の共同成果となり、版を `arXiv:2507.08296v2` に固定する。
+- 公式URL: https://arxiv.org/abs/2507.08296v2
+- arXiv識別子DOI: https://doi.org/10.48550/arXiv.2507.08296
+- 確認日: 2026-08-30
+- 査読・訂正・撤回状態: arXivプレプリントであり、査読済み刊行版を確認していない。Guth--Maynard法を指標付きDirichlet多項式へ適用する後続研究として記録し、元論文の独立証明や確定した一般化とは扱わない。
+- 利用条件: 今回の確認では固定版を翻訳・改変・再配布できるCC等の許諾を確定しなかったため、権利留保資料として扱う。書誌、版履歴、要旨上の事実だけを独自に要約し、本文、証明表現、数式配置、図表を転載・翻訳しない。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-08-30-RES-010.md`
+- 確認した主張・箇所: v2の要旨、コメント、分類から、Guth--Maynard法の適用、Dirichlet L関数族の零点密度指数 `7/3`、v1からの著者・内容更新を確認した。別カード候補としてdeferし、RF-11-002の主張根拠には使わない。
+- 確認者メモ: 指標なしのRiemannゼータ関数と指標付きL関数族を混同しない。未査読のため「確立した拡張」と断定しない。
+
+#### SRC-MARDI-2026-GUTH-MAYNARD
+
+- 種別: 数学研究データの知識グラフ書誌レコード
+- 書誌情報: MaRDI Portal, *New large value estimates for Dirichlet polynomials*
+- 公式URL: https://portal.mardi4nfdi.de/wiki/New_large_value_estimates_for_Dirichlet_polynomials
+- 確認日: 2026-08-30
+- 状態・用途: 題名、著者、DOI、掲載誌、MSCに結び付く一件のメタデータを出版社正式ページと照合する検索経路に限って使う。数学的主張の正しさや査読状態の独立確認には用いない。
+- 利用条件: ウェブ表示の再利用条件を本調査で確定しなかったため、権利留保資料として扱い、必要最小限の書誌事実だけを参照する。ページの説明文、データ出力、表示構成を転載しない。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`ops/runs/2026-08-30-RES-010.md`
+- 確認者メモ: 知識グラフ上の同一論文レコードであって独立証明ではない。書誌が食い違う場合はAnnals正式ページとDOIを優先する。
+
 ### 分野分類と文献探索
 
 #### SRC-MSC-2020

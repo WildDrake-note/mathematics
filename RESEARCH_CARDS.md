@@ -5,29 +5,31 @@
 研究成果カードは、査読済み版とプレプリントを区別し、一次資料とは別の著者群による位置づけ資料を確認する。否定的検索は指定した検索範囲と確認日の記録であり、誤り・撤回・反例が存在しないことの証明ではない。
 
 <!-- BEGIN GENERATED RESEARCH CARDS -->
-基準日: 2026-08-14
+基準日: 2026-08-30
 
 ## 集計
 
 | 項目 | 件数 |
 |---|---:|
 | MSC検索プロファイル | 63 |
-| 検索実行 | 1 |
-| 研究カード | 1 |
-| 検証済み | 1 |
-| 短周期 / 分野周期 | 1 / 0 |
+| 検索実行 | 2 |
+| 研究カード | 2 |
+| 検証済み | 2 |
+| 短周期 / 分野周期 | 2 / 0 |
 
 ## 研究カード
 
 | ID | MSC | 状態 | 公開状態 | 定理の仮定 | 主張 | 独立した位置づけ | 次回確認 | 次の担当 |
 |---|---|---|---|---|---|---|---|---|
 | RF-11-001 | 11B30 | 検証済み | 正式版 / 査読済み | m >= 2<br>Gはアーベル群でmG=0<br>Aは有限かつ空でない<br>\|A+A\| <= K\|A\| | Aは、位数が\|A\|以下のある部分群Hの高々(2K)^{O(m^3)}個の剰余類で被覆できる。さらにHはell A-ell Aに含まれ、ellは(2+m log K)^{O(m^3 log m)}で上から評価される。 | SRC-NAIR-2026-ADDITIVE-INFORMATION-SURVEY<br>SRC-RAGHAVAN-2026-FREIMAN-RUZSA-V2 | 2026-11-12（短周期） | RES-010 |
+| RF-11-002 | 11M26 | 検証済み | 正式版 / 査読済み | すべてのnで\|b_n\| <= 1<br>t_rは[0,T]内にあり互いの距離が1以上<br>各rで\|sum_{n=N}^{2N} b_n n^{it_r}\| >= V<br>零点密度では1/2 <= sigma <= 1<br>短区間の系では固定したepsilon>0かつx^{17/30+epsilon} <= y <= x^{0.99} | 大値点数は R <= T^{o(1)}(N^2 V^{-2}+N^{18/5}V^{-4}+T N^{12/5}V^{-4}) を満たす。1/2<=sigma<=1で、これから N(sigma,T) <= T^{15(1-sigma)/(3+5sigma)+o(1)} を得て、Inghamの評価と組み合わせると N(sigma,T) <= T^{30(1-sigma)/13+o(1)} となる。さらに所定のyについて pi(x+y)-pi(x)=y/log x+O_epsilon(y exp(-(log x)^{1/4})) を得る。 | SRC-STARICHKOVA-2025-SHORT-INTERVALS<br>SRC-CHEN-GUPTA-LI-2026-CHARACTER-LARGE-VALUES-V2 | 2026-11-28（短周期） | RES-010 |
 
 ## 分類上の注意
 
 | カード | 採用したMSC | メタデータ上の注意 |
 |---|---|---|
 | RF-11-001 | 11B30 | MathSciNetは副分類11L05、14K05も表示するが、論文内容との整合を要再確認とした。出版社ページにはMSC2020に存在しないコードと無関係なキーワードも見つかったため、いずれも採用分類として転記しない。 |
+| RF-11-002 | 11M26, 11N05 | Annals正式ページのPrimary 2020は11M26、Secondaryは11N05である。研究カバレッジは本台帳の主分類だけをMSC大分類11へ投影する。 |
 
 MSC小分類は現在、書式と大分類の存在だけを機械検証する。MSC2020の小分類完全一覧との照合は今後の拡張事項である。
 
@@ -56,6 +58,30 @@ MSC小分類は現在、書式と大分類の存在だけを機械検証する�
 |---|---|---|---|
 | `10.5802/afst.1839` | 採用 | version-of-record-fixed, primary-claim-reconstructed, independent-positioning-confirmed, integrity-search-clear | 版・査読状態・主定理の範囲・独立した位置づけ・否定的検索・再確認期限をそろえ、結果カードRF-11-001へ採用した。 |
 | `arXiv:2512.11217v2` | 保留 | non-peer-reviewed, later-general-group-improvement, distinct-structure-target, monitor-next-version | 一般アーベル群での後続改善として重要だが未査読であり、RF-11-001の主結果とは対象構造も異なるため、独立カードへの採用をRES-010で再検討する。 |
+
+### SR-2026-08-30-RF-11-002
+
+- カード: `RF-11-002`
+- 調査期間: 2024-05-01 から 2026-08-30
+- MSC: 11M26, 11N05
+
+| 検索ID | 経路 | 提供元 | 実行した式 | 結果数 | 確認数 |
+|---|---|---|---|---:|---:|
+| Q-GM-ARXIV-ID | プレプリント | SRC-ARXIV-MATH | `id:2405.20552v2` | 1 | 1 |
+| Q-GM-PUBLISHER-DOI | 刊行状態 | SRC-GUTH-MAYNARD-2026-DIRICHLET-LARGE-VALUES | `10.4007/annals.2026.203.2.6` | 1 | 1 |
+| Q-GM-MARDI-DOI | 文献索引 | SRC-MARDI-2026-GUTH-MAYNARD | `New large value estimates for Dirichlet polynomials` | 1 | 1 |
+| Q-GM-INDEPENDENT-POSITIONING | 後続文献 | SRC-STARICHKOVA-2025-SHORT-INTERVALS | `Guth Maynard 30/13 17/30 primes short intervals` | 未記録 | 1 |
+| Q-GM-CHARACTER-FOLLOWUP | 後続文献 | SRC-CHEN-GUPTA-LI-2026-CHARACTER-LARGE-VALUES-V2 | `id:2507.08296v2` | 1 | 1 |
+
+| 否定的検索ID | 結果 | 関連件数 | 確認したhit（影響・解決） | 適用範囲の注意 |
+|---|---|---:|---|---|
+| NQ-GM-IDENTIFIER-INTEGRITY | 関連情報あり | 1 | `NH-GM-ARXIV-V2-POSITIONING-PRECISION`: 主張を無効にしない / 解決済み — 主定理の数式や系を撤回する変更ではなく、優越性を全範囲へ広げないための位置づけの精密化である。本文とカードは現行v2の限定を採用する。 | v2の位置づけ精密化を非 adverse hitとして記録した。主定理を無効にする訂正・撤回・反例は記録した範囲で確認しなかったが、不存在の証明ではない。 |
+| NQ-GM-CLAIM-FRONTIER | 関連情報あり | 1 | `NH-GM-CHARACTER-EXTENSION-V2`: 主張を無効にしない / 解決済み — Riemannゼータ関数に対する元の定理を否定する資料ではなく、対象を変えた後続拡張として分離し、独立カード候補としてdeferした。 | 指標付き拡張のv2を非 adverse hitとして記録した。未査読のため元論文の正しさや一般化の確定根拠には使わない。 |
+
+| 候補 | 採否 | 理由コード | 記録 |
+|---|---|---|---|
+| `10.4007/annals.2026.203.2.6` | 採用 | version-of-record-fixed, primary-claim-reconstructed, independent-positioning-confirmed, integrity-search-clear | 査読済み正式版、固定したarXiv v2本文、独立した位置づけ、後続探索、否定検索、再確認期限をそろえ、RF-11-002へ採用した。 |
+| `arXiv:2507.08296v2` | 保留 | non-peer-reviewed, method-extension, distinct-l-function-family, monitor-next-version | Guth--Maynard法の指標付きL関数への後続展開として重要だが未査読であり、対象と結論も異なるため、別カード候補として再確認する。 |
 
 ## MSC検索プロファイル
 
