@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 610" role="img" aria-labelledby="title desc">
+  <title id="title">最適化保証を分けて読むための地図</title>
+  <desc id="desc">存在、実行可能性、停留、局所最適、大域最適、算法の停止、収束率、計算量を別の問いとして並べ、凸性や強凸性などの仮定がどの保証を結ぶかを示す。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="610" fill="#ffffff"/>
+  <text x="600" y="42" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="700" fill="#0f172a">「解けた」を八つの別の問いへ分ける</text>
+
+  <g font-family="sans-serif" text-anchor="middle">
+    <rect x="50" y="95" width="240" height="92" rx="16" fill="#e0f2fe" stroke="#0284c7" stroke-width="3"/>
+    <text x="170" y="131" font-size="21" font-weight="700" fill="#075985">1　最小値は存在するか</text>
+    <text x="170" y="161" font-size="16" fill="#075985">compact性・強圧性</text>
+
+    <rect x="340" y="95" width="240" height="92" rx="16" fill="#e0f2fe" stroke="#0284c7" stroke-width="3"/>
+    <text x="460" y="131" font-size="21" font-weight="700" fill="#075985">2　実行可能か</text>
+    <text x="460" y="161" font-size="16" fill="#075985">制約残差・証明書</text>
+
+    <rect x="630" y="95" width="240" height="92" rx="16" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+    <text x="750" y="131" font-size="21" font-weight="700" fill="#5b21b6">3　停留したか</text>
+    <text x="750" y="161" font-size="16" fill="#5b21b6">勾配・KKT残差</text>
+
+    <rect x="920" y="95" width="240" height="92" rx="16" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+    <text x="1040" y="131" font-size="21" font-weight="700" fill="#5b21b6">4　局所最適か</text>
+    <text x="1040" y="161" font-size="16" fill="#5b21b6">二次条件・近傍</text>
+
+    <rect x="50" y="280" width="240" height="92" rx="16" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+    <text x="170" y="316" font-size="21" font-weight="700" fill="#166534">5　大域最適か</text>
+    <text x="170" y="346" font-size="16" fill="#166534">凸性・双対境界</text>
+
+    <rect x="340" y="280" width="240" height="92" rx="16" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+    <text x="460" y="316" font-size="21" font-weight="700" fill="#92400e">6　算法が停止したか</text>
+    <text x="460" y="346" font-size="16" fill="#92400e">閾値・反復数・時間</text>
+
+    <rect x="630" y="280" width="240" height="92" rx="16" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+    <text x="750" y="316" font-size="21" font-weight="700" fill="#92400e">7　どの速さで近づくか</text>
+    <text x="750" y="346" font-size="16" fill="#92400e">滑らかさ・強凸性</text>
+
+    <rect x="920" y="280" width="240" height="92" rx="16" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/>
+    <text x="1040" y="316" font-size="21" font-weight="700" fill="#991b1b">8　資源内で計算できるか</text>
+    <text x="1040" y="346" font-size="16" fill="#991b1b">入力表現・時間・記憶</text>
+  </g>
+
+  <g fill="none" stroke="#334155" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M290 141 H328"/>
+    <path d="M580 141 H618"/>
+    <path d="M870 141 H908"/>
+    <path d="M1040 187 V225 Q1040 245 1020 245 H190 Q170 245 170 268"/>
+  </g>
+
+  <rect x="65" y="445" width="1070" height="105" rx="18" fill="#f8fafc" stroke="#64748b" stroke-width="3"/>
+  <text x="600" y="481" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#0f172a">仮定が橋になる</text>
+  <text x="600" y="514" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#334155">凸性：停留点 → 大域最小　　強凸性：残差 → 誤差上界　　双対実行可能解：最適値の下界</text>
+  <text x="600" y="541" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#334155">仮定を確認しなければ、停止・局所候補・有限例を大域保証へ読み替えられない</text>
+  <text x="600" y="590" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#475569">整数問題では incumbent と global bound、連続問題では residual と gap を区別する</text>
+</svg>

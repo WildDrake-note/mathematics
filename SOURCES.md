@@ -2,7 +2,7 @@
 
 このファイルは、本文の数学的主張を追跡可能にし、教育課程と研究動向を継続的に更新するための基準です。リンクが存在すること、検索上位に出ること、広く読まれていることだけでは、主張の正しさや複製許可の根拠になりません。
 
-最終確認日: 2026-08-14
+最終確認日: 2026-08-30
 
 各リポジトリファイル、問題、図、引用候補、第三者ライセンス区画の公開可否は [RIGHTS.md](RIGHTS.md) に記録します。この資料台帳は主張の根拠、権利台帳は素材の利用可否を扱い、相互に参照します。
 
@@ -2137,12 +2137,13 @@ DOI・恒久識別子:
 - 著者公式入口: https://homepages.cwi.nl/~lex/co/
 - 著者公式目次・前付: https://homepages.cwi.nl/~lex/files/book.pdf
 - 著者公式正誤表: https://homepages.cwi.nl/~lex/co/corr.pdf
-- 確認日: 2026-08-14
+- 確認日: 2026-08-30
 - 査読・訂正・撤回状態: 学術誌の査読論文ではない。Springer公式書誌と著者公式の前付・目次で版、巻構成、ページ数、ISBNを照合した。著者公式正誤表は2017-06-05版である。`book.pdf` は34ページの前付・全巻目次であって本文全文ではない。
 - 利用条件: Copyright © Springer-Verlag Berlin Heidelberg 2003。出版社・著者公式ページにCC等のオープンライセンス表示を確認できない。目次・前付・正誤表が著者サイトで閲覧できることを、本文、証明、図、表、算法、演習の再利用許諾とはみなさず、権利留保資料として扱う。
-- 使用箇所: `book/36-マトロイド・発展的組合せ論・グラフ算法.md`、`examples/uni023-matroid-combinatorics.ps1`、`ops/runs/2026-08-14-UNI-023.md`
-- 確認した主張・箇所: Part IVのCh.39（pp.651--687）のマトロイド、Ch.40（pp.688--699）の貪欲法と独立集合多面体、Ch.41（pp.700--724）のマトロイド交叉、Ch.42（pp.725--744）のマトロイド和、Ch.43（pp.745--765）のマトロイドmatching、Ch.44（pp.766--786）の劣モジュラ関数・polymatroid、Ch.45（pp.787--795）の劣モジュラ関数最小化を確認した。本書の序文が近似・乱択・並列算法を中心範囲から除くことも確認し、その領域の典拠には用いない。
-- 確認者メモ: 正誤表のうちpp.653、668、673、707、733--734、738、740、758、775、779、784は今回の範囲に入るため適用する。独立性oracle、多面体記述、線形表現など入力モデルを区別し、存在定理から多項式時間実装を自動的に結論しない。文章、証明表現、図、表、算法、例題、演習、解答を転載・翻訳・改変せず、外部表現から独立して説明・証明・擬似コードを作成する。
+- 使用箇所: `book/36-マトロイド・発展的組合せ論・グラフ算法.md`、`book/37-最適化・情報・数理モデル.md`、`examples/uni023-matroid-combinatorics.ps1`、`ops/runs/2026-08-14-UNI-023.md`、`ops/runs/2026-08-30-APP-001.md`
+- 確認した主張・箇所: 序文と著者公式目次により、Ch.5「Preliminaries on polyhedra and linear and integer programming」（pp.59--84）の凸性、多面体、Farkasの補題、線形計画、双対、整数線形計画、整数多面体、完全unimodular行列、total dual integrality、integer hullの射程を確認した。Part IVはCh.39（pp.651--687）のマトロイド、Ch.40（pp.688--699）の貪欲法と独立集合多面体、Ch.41（pp.700--724）のマトロイド交叉、Ch.42（pp.725--744）のマトロイド和、Ch.43（pp.745--765）のマトロイドmatching、Ch.44（pp.766--786）の劣モジュラ関数・polymatroid、Ch.45（pp.787--795）の劣モジュラ関数最小化を確認した。本書の序文が近似・乱択・並列算法を中心範囲から除くことも確認し、その領域の典拠には用いない。
+- 限界: 著者公式 `book.pdf` は前付と目次であり、Ch.5の定理文や証明本文を公開するものではない。APP-001では有限次元LP/IPと完全unimodularityの入口の射程確認に限り、一般の混合整数計画、solver実装、計算困難性、近似保証までをこの一冊で根拠付けない。
+- 確認者メモ: 正誤表のうちCh.5の該当項目と、pp.653、668、673、707、733--734、738、740、758、775、779、784の訂正を参照時に適用する。独立性oracle、多面体記述、線形表現など入力modelを区別し、存在定理から多項式時間実装を自動的に結論しない。文章、証明表現、図、表、算法、例題、演習、解答を転載・翻訳・改変せず、外部表現から独立して説明・証明・擬似コードを作成する。
 
 #### SRC-FUJISHIGE-2005-SFO2
 
@@ -2243,6 +2244,298 @@ DOI・恒久識別子:
 - 使用箇所: `book/36-マトロイド・発展的組合せ論・グラフ算法.md`、`ops/runs/2026-08-14-UNI-023.md`
 - 確認した主張・箇所: Theorem 1.1（p.1742）、§2.1（pp.1744--1746）のmultilinear extension、§2.3（pp.1747--1748）のcontinuous greedy process、§2.4（pp.1748--1749）と§3.2（pp.1752--1754）のpipage rounding、§3.1およびAppendix Aの離散化・標本化誤差解析を確認した。`f:2^X -> R_+` が正規化された非負・単調劣モジュラ関数で値oracleにより与えられ、単一のマトロイドがmembership oracleにより与えられるとき、乱択算法が期待値で `1-1/e` 近似を与える。
 - 確認者メモ: `F(x)=E[f(R_x)]` で各要素を独立に選ぶmultilinear extensionとLovász extensionを混同しない。保証は期待値であり、非単調関数、負値、複数マトロイド交叉へそのまま一般化しない。連続過程、有限精度の離散化、値oracleの標本推定、pipage rounding後の実行可能集合を分けて説明する。文章、証明表現、図、表、擬似コード、TeXを転載・翻訳・改変せず、外部表現から独立して説明・証明・小規模実装を作成する。
+
+### 応用数学・最適化・情報・数理モデル APP-001
+
+本節の資料は、確立した定義、定理の仮定、modelの射程、標準の状態を独立に照合するために用います。資料の文章、説明順、証明表現、数式組版、図、表、code、例題、演習、解答を複製・翻訳・改変せず、`book/37-最適化・情報・数理モデル.md` の本文と教材は外部表現から独立して新規作成します。
+
+#### SRC-BOYD-VANDENBERGHE-2004-CONVEX
+
+- 種別: 凸最適化の専門教科書、出版社刊行書、著者公式電子版・正誤表
+- 書誌情報: Stephen Boyd and Lieven Vandenberghe, *Convex Optimization*, Cambridge University Press, 2004
+- 版・更新日: 第1版、Cambridge公式catalogの刊行日は2004-03-25、ハードカバーISBN 978-0-521-83378-3、電子版ISBN 978-0-511-80444-1。著者公式PDFは第7刷訂正版（2009）と表示する。
+- DOI: https://doi.org/10.1017/CBO9780511804441
+- 出版社公式ページ: https://www.cambridge.org/highereducation/books/convex-optimization/17D2FAA54F641A2F62C7CCD01DFA97C4
+- 著者公式入口・電子版: https://web.stanford.edu/~boyd/cvxbook/
+- 著者公式正誤表: https://web.stanford.edu/~boyd/cvxbook/cvxbook_errata.html
+- 確認日: 2026-08-30
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Cambridge公式書誌、著者公式電子版、著者維持の正誤表で版と訂正を照合した。正誤表は第2、3、6、7刷で修正済みの項目と後続の未刷込み項目を分けているため、参照する刷に応じて適用する。撤回に相当する表示は確認しなかった。
+- 利用条件: Copyright © Cambridge University Press 2004。著者ページは出版社の許諾によるweb公開と明記し、CC等の再利用ライセンスは示さない。公開PDFを複製・翻訳・改変・再配布できるとは解釈せず、数学的事実の照合だけに用いる。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`の「最適化問題は四つの部品に分ける」から「双対問題は最適値の証明書を作る」まで、`ops/runs/2026-08-30-APP-001.md`
+- 確認した主張・箇所: Ch.2--5の凸集合、凸関数、凸最適化問題、Lagrange双対、Slater条件とKKT条件、Ch.9--11の無制約法、Newton法、等式制約法の定義・仮定・保証の射程を照合した。正誤表のうちp.88の下限値と達成の区別、p.119の凸性仮定、pp.249--250の双対関数と最適値関数、p.530のHessian記号を特に確認した。
+- 限界: 主な射程は有限次元の凸最適化であり、非凸問題の大域最適性、無限次元変分問題、非滑らかな最適化、特定solverの数値的成功をこの資料だけから結論しない。
+- 確認者メモ: 不等式制約の向き、実行可能性、強双対が成り立つ仮定、KKTの必要性と十分性を分け、凸でない問題へ保証を拡張しない。
+
+#### SRC-ASTROM-MURRAY-2008-FEEDBACK
+
+- 種別: feedback制御の専門教科書、出版社刊行書、大学公式repository公開版
+- 書誌情報: Karl J. Åström and Richard M. Murray, *Feedback Systems: An Introduction for Scientists and Engineers*, Princeton University Press, 2008
+- 版・更新日: 第1版、2008-01-30公開、ISBN 978-0-691-13576-2。CaltechAUTHORSの当該recordは2019-10-03更新と表示するが、本書の版は2008年初版に固定する。
+- 恒久識別子: CaltechBOOK:2008.003
+- 大学公式repository: https://authors.library.caltech.edu/records/yzs24-xsx88
+- 著者公式補助ページ: https://fbswiki.org/
+- 確認日: 2026-08-30
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。CaltechAUTHORSで書誌、章別PDF、出版社、ISBNを照合し、著者wikiが現在は第2版と章別訂正を維持することを確認した。APP-001の根拠は2008年初版に固定し、第2版の変更を暗黙に混ぜない。撤回表示は確認しなかった。
+- 利用条件: Copyright © 2008 Princeton University Press。CaltechAUTHORSは「reprinted with permission」と表示し、著者wikiも出版社がweb公開を認めたとするが、CC等の一般的な再利用許諾ではない。文章、図、例、code、演習を複製・翻訳・改変しない。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`の「線形制御では状態・入力・観測を行列で結ぶ」から「LQRは性能と入力費用を二次形式で比べる」まで、`ops/runs/2026-08-30-APP-001.md`
+- 確認した主張・箇所: Ch.2のstate-space modeling、Ch.4の安定性とLyapunov解析、Ch.5の線形系、Ch.6のreachability、state feedback、stabilization、Ch.7のobservabilityと状態推定、Ch.12のmodel不確実性とrobustnessの射程を照合した。
+- 限界: 入門書の射程であり、非線形・分布・確率・PDE制御、system identification、安全重視系の認証を網羅しない。可制御性が物理actuatorの実現可能性を保証するとは読まない。
+- 確認者メモ: 連続時間と離散時間、reachabilityとcontrollabilityの用語範囲、内部安定性と入出力性能、公称modelとrobustnessを区別する。
+
+#### SRC-MIT-OCW-2008-16-323-OPTIMAL-CONTROL
+
+- 種別: 大学公式大学院講義資料、最適化・最適制御
+- 書誌情報: Jonathan P. How, *16.323 Principles of Optimal Control*, Massachusetts Institute of Technology, MIT OpenCourseWare, Spring 2008
+- 版・更新日: Spring 2008開講版。course page、lecture notes一覧、download packageを2026-08-30に照合した。
+- 公式URL: https://ocw.mit.edu/courses/16-323-principles-of-optimal-control-spring-2008/
+- 公式講義ノート一覧: https://ocw.mit.edu/courses/16-323-principles-of-optimal-control-spring-2008/pages/lecture-notes/
+- MIT OCW利用条件: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
+- 確認日: 2026-08-30
+- 査読・訂正・撤回状態: 査読論文ではなく、MITの過去の講義資料である。講義ノート一覧とdownload packageの対応を確認した。個別の包括的正誤表、撤回表示は確認しなかったため、定理の最終根拠をこの講義資料一つだけに置かない。
+- 利用条件: MIT OpenCourseWareの現行条件はCC BY-NC-SA 4.0。本repositoryのMIT Licenseは商用利用を制限せず、CC BY-NC-SAのNonCommercial・ShareAlike条件と同じではない。そのためOCWの文章、図、数式展開、例、演習、codeを複製・翻訳・改変せず、事実と定理の仮定の独立照合に限定する。MITの名称・logoを推薦表示に用いない。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`の「変分法は関数を変数にする」「最適制御は動力学を守りながら関数を選ぶ」「LQRは性能と入力費用を二次形式で比べる」、`ops/runs/2026-08-30-APP-001.md`
+- 確認した主張・箇所: Lecture 1--2の非線形・制約付き最適化、Lecture 3--4の動的計画法、離散・連続LQR、HJB方程式、Lecture 5--6の変分法と最適制御、Lecture 8--10の最適制御解の性質・制約・singular arcの射程を確認した。
+- 限界: 講義ノートは学期教材であり、無限次元変分法や一般の存在・正則性理論を網羅しない。Pontryaginの最大原理、HJB方程式、Riccati方程式を用いるときは各仮定と解の意味を別途示す。
+- 確認者メモ: 本章はEuler--Lagrange方程式と線形二次制御の入口に限り、講義資料の図、MATLAB code、課題を使用しない。
+
+#### SRC-SHANNON-1948-COMMUNICATION
+
+- 種別: 査読誌掲載論文、情報理論の一次資料
+- 書誌情報: Claude E. Shannon, “A Mathematical Theory of Communication,” *The Bell System Technical Journal*, vol. 27, no. 3, pp.379--423, July 1948; no. 4, pp.623--656, October 1948
+- 版・更新日: 1948年の2分冊掲載版。Wileyは第1部のVersion of Recordを2013-07-29にonline化と表示する。Nokia Bell Labsの保存ページと照合した。
+- DOI（第1部）: https://doi.org/10.1002/j.1538-7305.1948.tb01338.x
+- DOI（第2部）: https://doi.org/10.1002/j.1538-7305.1948.tb00917.x
+- Nokia Bell Labs公式保存ページ: https://www.nokia.com/bell-labs/publications-and-media/publications/a-mathematical-theory-of-communication/
+- 確認日: 2026-08-30
+- 査読・訂正・撤回状態: *The Bell System Technical Journal*掲載論文。WileyのVersion of Record書誌と2つのDOI、Nokia Bell Labsの一次資料保存ページを照合した。確認日時点で訂正・撤回表示は確認しなかった。後世の再版や教科書の記法を原論文の記法と混同しない。
+- 利用条件: 原論文は権利留保資料であり、WileyとNokiaの公開ページにCC等の再利用ライセンスを確認できない。公開閲覧を翻訳・改変・再配布許可とみなさず、定義、定理の仮定、歴史的書誌の照合に限定する。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`の「情報量は確率分布に対して定義する」から「通信路容量は入力分布も最適化する」まで、`ops/runs/2026-08-30-APP-001.md`
+- 確認した主張・箇所: pp.379--423の離散情報源、entropy、平均code長、雑音のない符号化の主張と、pp.623--656を含む雑音つき通信路、相互情報量、通信路容量、連続情報の射程を確認した。原論文は通信の工学的問題でsemanticな意味を理論の対象から切り分けるため、entropyを文章の意味や価値の量と同一視しない。
+- 限界: 符号化定理は指定された情報源・通信路modelと漸近的なblock化の下の主張である。有限block長、delay、計算量、model mismatch、network、量子通信にそのまま拡張しない。
+- 確認者メモ: 原論文の存在証明を実用codeの実装法と同一視せず、対数の底、一記号あたりか一秒あたりか、離散か連続かを明記する。
+
+#### SRC-COVER-THOMAS-2006-EIT2
+
+- 種別: 情報理論の標準的専門教科書、出版社刊行書
+- 書誌情報: Thomas M. Cover and Joy A. Thomas, *Elements of Information Theory*, second edition, Wiley-Interscience, 2006
+- 版・更新日: 第2版、Copyright 2006。Wiley Online Booksは電子版のfirst publishedを2005-04-07と表示するため、オンライン公開日と書誌年を区別する。印刷ISBN 978-0-471-24195-9、online ISBN 978-0-471-74882-3。
+- DOI: https://doi.org/10.1002/047174882X
+- 出版社公式ページ・目次: https://onlinelibrary.wiley.com/doi/book/10.1002/047174882X
+- 確認日: 2026-08-30
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Wiley公式書誌で著者、版、ISBN、DOI、章名とページ範囲を照合した。出版社ページ上で本書全体の包括的正誤表または撤回表示は確認しなかった。
+- 利用条件: Copyright © 2006 John Wiley & Sons, Inc. All rights reserved。章本文は権利留保資料であり、出版社ページには各章のpermission requestが示される。本書の文章、数式展開、図、例、問題、解答を使用しない。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`の「情報量は確率分布に対して定義する」から「通信路容量は入力分布も最適化する」まで、`ops/runs/2026-08-30-APP-001.md`
+- 確認した主張・箇所: Ch.2（pp.13--55）のentropy、relative entropy、mutual information、Ch.5（pp.103--158）のdata compression、Ch.7（pp.183--241）のchannel capacity、Ch.8（pp.243--259）のdifferential entropy、Ch.10（pp.301--346）のrate-distortion theoryを確認した。離散entropyと連続変数のdifferential entropyを区別し、後者は座標変換で値が変わることを章本文の注意に反映した。
+- 限界: 専門書の定理は情報源・通信路・歪み度の仮定に依存する。形式的なentropy計算からデータの意味、privacy、安全性、実装の適合性を結論しない。
+- 確認者メモ: 定理番号を後続で付ける際は第2版に固定し、初版の章番号と混同しない。等号成立条件、対数の底、確率0の項の約束を明記する。
+
+#### SRC-RSA-1978-PUBLIC-KEY
+
+- 種別: 査読誌掲載論文、公開鍵暗号の一次資料、著者公式公開PDF
+- 書誌情報: Ronald L. Rivest, Adi Shamir, and Leonard M. Adleman, “A Method for Obtaining Digital Signatures and Public-Key Cryptosystems,” *Communications of the ACM*, vol. 21, no. 2, pp.120--126, February 1978
+- 版・更新日: 1978年雑誌掲載版。著者Ronald L. Rivestの公式業績一覧と保存PDFで書誌を照合した。
+- DOI: https://doi.org/10.1145/359340.359342
+- ACM公式論文ページ: https://dl.acm.org/doi/10.1145/359340.359342
+- 著者公式業績一覧: https://people.csail.mit.edu/rivest/pubs.html
+- 著者公式保存PDF: https://people.csail.mit.edu/rivest/pubs/pubs/RSA78.pdf
+- 確認日: 2026-08-30
+- 査読・訂正・撤回状態: *Communications of the ACM*掲載論文。ACM DOI書誌、著者公式一覧、著者公式PDFを照合した。確認日時点で撤回表示は確認しなかったが、1978年論文の安全性記述を現代のsecurity definitionや実装指針の代用にしない。
+- 利用条件: ACMの権利留保論文。著者サイトのPDF公開を一般的な複製・翻訳・改変・再配布許諾とみなさない。本文、図、例、証明表現、擬似codeを使用しない。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`の「RSAの合同式は実用schemeの一部にすぎない」、`ops/runs/2026-08-30-APP-001.md`
+- 確認した主張・箇所: pp.120--126のn=pq、公開指数と秘密指数、modular exponentiationによる暗号化・復号とdigital signatureの初期構想、Euler型の合同式に基づく正当性の核心を確認した。
+- 限界: textbook RSAの数学的な可逆性は現代的な安全性を保証しない。padding、選択暗号文攻撃、side channel、鍵生成、鍵サイズ、protocol、標準適合性は後続の安全性定義と現行標準で別途確認する。
+- 確認者メモ: 「大きな合成数の素因数分解が困難」と「特定のRSA schemeが指定した攻撃modelで安全」を分ける。実装を推奨する資料としては用いない。
+
+#### SRC-BONEH-SHOUP-2023-APPLIED-CRYPTO-06
+
+- 種別: 著者公式公開の暗号理論教科書draft
+- 書誌情報: Dan Boneh and Victor Shoup, *A Graduate Course in Applied Cryptography*, version 0.6, January 2023
+- 版・更新日: version 0.6、2023-01-14掲載。version 0.5以下と分け、引用箇所は0.6の章構成に固定する。
+- 著者公式入口: https://crypto.stanford.edu/~dabo/cryptobook/
+- 固定版PDF: https://crypto.stanford.edu/~dabo/cryptobook/BonehShoup_0_6.pdf
+- 確認日: 2026-08-30
+- 査読・訂正・撤回状態: 著者はversion 0.6を「mostly complete」で一部に未完成箇所があるdraftと表示し、引用・参考文献も未整備と注意する。査読済み出版社版としては扱わず、独立した一次資料・標準と併用する。包括的な正誤表と撤回表示は確認しなかった。
+- 利用条件: 無料で閲覧できるが、公式入口とversion 0.6 PDFにCC等の再利用ライセンスを確認できない。free accessを権利放棄とみなさず、権利留保資料として、定義・定理・攻撃modelの事実照合だけに用いる。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`の「暗号では正しく復号できることと安全性を分ける」から「RSAの合同式は実用schemeの一部にすぎない」まで、`ops/runs/2026-08-30-APP-001.md`
+- 確認した主張・箇所: Ch.2--3のencryptionとone-time pad、perfect secrecyの定義、Ch.10--13のpublic-key tools、public-key encryption、chosen-ciphertext security、digital signatures、Ch.16--17の数論的仮定への攻撃と格子に基づくpost-quantum cryptographyの射程を確認した。
+- 限界: draftであり、version 0.6自身が参考文献の未整備を明記する。標準適合実装、現在のparameter選択、運用上の鍵管理、side-channel対策の最終典拠には用いない。
+- 確認者メモ: 数学的な正当性、形式化されたsecurity game、安全性帰着、実装・運用の安全を別層として記述する。
+
+#### SRC-NIST-2024-PQC-STANDARDS
+
+- 種別: 公的暗号標準、公的projectページ、訂正情報
+- 書誌情報: National Institute of Standards and Technology, *FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard*; *FIPS 204: Module-Lattice-Based Digital Signature Standard*; *FIPS 205: Stateless Hash-Based Digital Signature Standard*, August 13, 2024
+- 版・更新日: 3規格とも2024-08-13最終版。PQC projectページは2026-08-05更新。FIPS 203に2025-11-17、FIPS 204に2026-07-31のplanning noteがあり、将来版で修正する問題・軽微な問題の候補一覧へ誘導している。
+- DOI（FIPS 203）: https://doi.org/10.6028/NIST.FIPS.203
+- DOI（FIPS 204）: https://doi.org/10.6028/NIST.FIPS.204
+- DOI（FIPS 205）: https://doi.org/10.6028/NIST.FIPS.205
+- NIST PQC project: https://csrc.nist.gov/Projects/post-quantum-cryptography
+- FIPS 203公式ページ: https://csrc.nist.gov/pubs/fips/203/final
+- FIPS 204公式ページ: https://csrc.nist.gov/pubs/fips/204/final
+- FIPS 205公式ページ: https://csrc.nist.gov/pubs/fips/205/final
+- 確認日: 2026-08-30
+- 査読・訂正・撤回状態: 3規格は最終FIPSとして公開済み。FIPS 203とFIPS 204は公式ページが「Errata (potential updates)」と将来の更新・改訂予定を表示しているため、訂正候補のない固定文書とは扱わない。FIPS 205には同日時点で同様のplanning noteを確認しなかった。いずれも撤回表示はない。
+- 利用条件: NIST公式の米国政府著作物である。公有とされる本文と、規格内の第三者権利、商標、米国外の権利を区別し、個別のnoticeを優先する。本章は規格の表現、表、数式、擬似code、test vectorを複製せず、名称、公開日、状態と機能の事実を独立に説明する。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`の「標準は確認日を持つ」、`ops/runs/2026-08-30-APP-001.md`
+- 確認した主張・箇所: FIPS 203がML-KEMとその3 parameter set、FIPS 204がML-DSA、FIPS 205がSLH-DSAを規定すること、それぞれkey encapsulationとdigital signatureの標準であること、3規格の公開日と現行の訂正情報への公式導線を確認した。
+- 限界: FIPS掲載は個別の実装、protocol、鍵管理、乱数生成、side-channel対策が安全であることを自動的に保証しない。「量子耐性と信じられる」と無条件の安全証明を同一視せず、標準更新とcryptanalysisを継続監視する。
+- 確認者メモ: 少なくともFIPS 203と204に未反映の訂正候補があるため、実装やparameterを本書に記載する前にDOIページ、errata spreadsheet、PQC FAQを再確認する。
+
+#### SRC-MIT-OCW-2015-18-354J-CONTINUUM
+
+- 種別: 大学公式大学院講義資料、非線形力学・連続体model
+- 書誌情報: Jörn Dunkel, *18.354J / 1.062J / 12.207J Nonlinear Dynamics II: Continuum Systems*, Massachusetts Institute of Technology, MIT OpenCourseWare, Spring 2015
+- 版・更新日: Spring 2015開講版。course description、syllabus、resources一覧を2026-08-30に照合した。
+- 公式URL: https://ocw.mit.edu/courses/18-354j-nonlinear-dynamics-ii-continuum-systems-spring-2015/
+- 公式資料一覧: https://ocw.mit.edu/courses/18-354j-nonlinear-dynamics-ii-continuum-systems-spring-2015/resources/
+- MIT OCW利用条件: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
+- 確認日: 2026-08-30
+- 査読・訂正・撤回状態: 査読論文ではなく、MITの過去の講義資料である。course pageと資料一覧で担当者、開講年、扱う主題を照合した。個別資料を網羅する正誤表または撤回表示は確認しなかったため、厳密な定理の最終根拠にはしない。
+- 利用条件: MIT OpenCourseWareの現行条件はCC BY-NC-SA 4.0。NonCommercial・ShareAlikeを含むため、本repositoryのMIT Licenseの下へOCW資料を複製・翻訳・翻案して組み込まない。第三者素材には別条件があり得るので、文章、数式展開、図、表、例、演習、codeを使わず、事実と仮定の照合だけに用いる。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`の「数理物理は保存則・構成則・条件を組み合わせる」「固体と流体では構成則が対象を分ける」、`ops/runs/2026-08-30-APP-001.md`
+- 確認した主張・箇所: course descriptionとresources一覧で、連続体仮説、拡散、次元解析、変分法、弾性、流体のEuler方程式、安定性、pattern形成が一つの連続体modeling課程で扱われることを確認した。本章では、局所保存則だけでは系が閉じず、対象に応じた構成則と初期・境界条件が必要になるというmodel構造の照合に用いた。
+- 限界: 学期講義は連続体力学の完全な公理化、全ての物質model、PDEの一般的な存在・一意性・正則性理論を網羅しない。連続体近似と構成則の妥当性は尺度、物質、状態、実験範囲に依存する。
+- 確認者メモ: 固体と流体を方程式名だけで分類せず、保存則、kinematics、構成則、条件、観測量を分離する。OCW固有の図や例を再構成しない。
+
+#### SRC-MIT-OCW-2005-6-013-EM
+
+- 種別: 大学公式学部講義資料、古典電磁気学・工学応用
+- 書誌情報: David H. Staelin, Erich P. Ippen, and Markus Zahn, *6.013 / ESD.013J Electromagnetics and Applications*, Massachusetts Institute of Technology, MIT OpenCourseWare, Fall 2005
+- 版・更新日: Fall 2005開講版。course descriptionとlecture notes一覧を2026-08-30に照合した。
+- 公式URL: https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-fall-2005/
+- 公式講義ノート一覧: https://ocw.mit.edu/courses/6-013-electromagnetics-and-applications-fall-2005/resources/lecture-notes/
+- MIT OCW利用条件: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
+- 確認日: 2026-08-30
+- 査読・訂正・撤回状態: 査読論文ではなく、MITの過去の講義資料である。course pageとlecture notes一覧で担当者、開講年、各講義の主題を照合した。個別資料を網羅する正誤表または撤回表示は確認しなかった。
+- 利用条件: MIT OpenCourseWareの現行条件はCC BY-NC-SA 4.0。本repositoryのMIT Licenseとは条件が異なるため、OCWの文章、数式展開、図、表、例、演習、codeを複製・翻訳・翻案しない。資料ごとの第三者表示を優先し、本章では数学的・物理的事実の独立照合だけに用いる。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`の「電磁気と光学では場と物質応答を分ける」、`ops/runs/2026-08-30-APP-001.md`
+- 確認した主張・箇所: Lecture 3の微分形Maxwell方程式、Lectures 6--7の誘電分極、伝導、磁化と構成関係、Lecture 8の波、Lectures 16--17の力・energyの主題を確認した。本章では、場の方程式、物質応答、source、初期・境界条件を別部品として記述することを照合した。
+- 限界: 主な射程は巨視的な古典電磁気である。量子電磁力学、一般の分散・非線形・異方性媒質、微視的物質model、全ての相対論的状況をこの講義資料だけで扱わない。
+- 確認者メモ: Maxwell方程式だけで媒質中の問題が閉じるとは書かず、単位系、符号規約、構成関係、境界条件を明記する。
+
+#### SRC-MIT-OCW-2016-8-04-QUANTUM
+
+- 種別: 大学公式学部講義資料、入門量子力学
+- 書誌情報: Barton Zwiebach, *8.04 Quantum Physics I*, Massachusetts Institute of Technology, MIT OpenCourseWare, Spring 2016
+- 版・更新日: Spring 2016開講版。course description、syllabus、lecture notes一覧を2026-08-30に照合した。
+- 公式URL: https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/
+- 公式講義ノート一覧: https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/pages/lecture-notes/
+- MIT OCW利用条件: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
+- 確認日: 2026-08-30
+- 査読・訂正・撤回状態: 査読論文ではなく、MITの過去の講義資料である。course pageと講義ノート一覧で担当者、開講年、範囲を照合した。個別資料を網羅する正誤表または撤回表示は確認しなかったため、作用素の厳密な定義域などは既存の解析・作用素資料でも照合する。
+- 利用条件: MIT OpenCourseWareの現行条件はCC BY-NC-SA 4.0。NonCommercial・ShareAlikeを含む資料をMIT License本文へ複製・翻訳・翻案せず、文章、図、数式展開、例、演習、解答を使わない。第三者素材の表示がある場合はその条件を優先する。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`の「量子論では状態、観測量、測定を分ける」、`ops/runs/2026-08-30-APP-001.md`
+- 確認した主張・箇所: course descriptionとlecture notesで、量子論の実験的基礎、wave mechanics、一次元・三次元のSchrödinger方程式、wave functionの確率解釈、観測量を表すoperatorが入門範囲に含まれることを確認した。本章では状態、時間発展、観測量、測定確率を同一の対象として混同しないために用いた。
+- 限界: 非相対論的な入門量子力学が中心であり、量子場理論、多体系、開放系、量子情報、測定問題の全解釈、非有界作用素の完全な函数解析を網羅しない。
+- 確認者メモ: 「自己共役operator」を有限行列の対称性だけで済ませず、無限次元では定義域が結論に関わることを注意する。確率解釈を古典的な未知量の確率と無条件に同一視しない。
+
+#### SRC-MIT-OCW-2013-8-333-STATMECH
+
+- 種別: 大学公式大学院講義資料、統計力学
+- 書誌情報: Mehran Kardar, *8.333 Statistical Mechanics I: Statistical Mechanics of Particles*, Massachusetts Institute of Technology, MIT OpenCourseWare, Fall 2013
+- 版・更新日: Fall 2013開講版。course description、syllabus、lecture notes一覧を2026-08-30に照合した。
+- 公式URL: https://ocw.mit.edu/courses/8-333-statistical-mechanics-i-statistical-mechanics-of-particles-fall-2013/
+- 公式講義ノート一覧: https://ocw.mit.edu/courses/8-333-statistical-mechanics-i-statistical-mechanics-of-particles-fall-2013/pages/lecture-notes/
+- MIT OCW利用条件: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
+- 確認日: 2026-08-30
+- 査読・訂正・撤回状態: 査読論文ではなく、MITの過去の講義資料である。course page、syllabus、lecture notesで担当者、開講年、主題を照合した。個別資料を網羅する正誤表または撤回表示は確認しなかった。
+- 利用条件: MIT OpenCourseWareの現行条件はCC BY-NC-SA 4.0。本repositoryのMIT Licenseと同じではないため、OCWの文章、数式展開、図、表、例題、演習、解答を複製・翻訳・翻案しない。第三者素材の権利表示を優先し、事実と前提の照合だけに用いる。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`の「熱力学と統計力学は記述の尺度が違う」、`ops/runs/2026-08-30-APP-001.md`
+- 確認した主張・箇所: course description、syllabus、lecture notesで、熱力学、確率、kinetic theory、古典・量子統計、ensemble、partition function、巨視的状態量との関係が扱われることを確認した。本章では微視的状態と巨視的変数、ensemble、期待値、熱力学的関係の層を区別するために用いた。
+- 限界: 平衡状態にある粒子系の統計力学が中心であり、一般の非平衡系、相転移の全理論、有限系の補正、ergodicityの成立、実験系へのmodel適合をこの資料だけから結論しない。
+- 確認者メモ: ensembleの選択、熱力学極限、相互作用の仮定を省略せず、partition functionを任意の非平衡modelへ形式的に移さない。
+
+#### SRC-MIT-OCW-2020-8-962-GR
+
+- 種別: 大学公式大学院講義資料、一般相対論
+- 書誌情報: Scott A. Hughes, *8.962 General Relativity*, Massachusetts Institute of Technology, MIT OpenCourseWare, Spring 2020
+- 版・更新日: Spring 2020開講版。course description、lecture videos、course guideを2026-08-30に照合した。
+- 公式URL: https://ocw.mit.edu/courses/8-962-general-relativity-spring-2020/
+- 公式course guide: https://ocw.mit.edu/courses/8-962-general-relativity-spring-2020/743631236d2866f6ba129f06110d8b1a_MIT8_962S20_guide.pdf
+- MIT OCW利用条件: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
+- 確認日: 2026-08-30
+- 査読・訂正・撤回状態: 査読論文ではなく、MITの過去の講義資料である。course pageとcourse guideで担当者、開講年、講義範囲、記法を照合した。個別資料を網羅する正誤表または撤回表示は確認しなかった。
+- 利用条件: MIT OpenCourseWareの現行条件はCC BY-NC-SA 4.0。MIT Licenseとは条件が異なるため、動画、transcript、guideの文章、図、数式展開、例、演習を複製・翻訳・翻案しない。第三者素材の表示を優先し、数学的・物理的事実の独立照合だけに用いる。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`の「相対論では計量が時空の測り方を定める」、`ops/runs/2026-08-30-APP-001.md`
+- 確認した主張・箇所: course descriptionで微分幾何、実験的検証、black hole、cosmologyの範囲を、course guideで計量、曲率、Bianchi恒等式、Einstein tensorとEinstein方程式の関係を確認した。本章では計量が時空の間隔を定め、曲率と物質・energyの関係を方程式として記述するという入口の照合に限定した。
+- 限界: 古典的一般相対論の講義であり、量子重力、全ての特異点・大域構造、数値相対論、観測宇宙論のdata解析を網羅しない。計量signature、曲率、単位系の規約により表示式の符号や係数が変わり得る。
+- 確認者メモ: 幾何学的恒等式と物理的場の方程式を区別し、局所座標の成分表示を座標不変な主張と混同しない。
+
+#### SRC-MIT-OCW-2010-18-03-SIR
+
+- 種別: 大学公式学部講義補助資料、常微分方程式・感染症model
+- 書誌情報: Massachusetts Institute of Technology, *18.03 Differential Equations: Supplementary Notes*, MIT OpenCourseWare, Spring 2010, section “The SIR Model for Spread of Disease”
+- 版・更新日: Spring 2010開講版の補助ノート。course pageと固定PDFを2026-08-30に照合した。
+- 公式course URL: https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/
+- 公式補助ノートPDF: https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/5bd84a2e02dece25f25b5e0606b30392_MIT18_03S10_sup.pdf
+- MIT OCW利用条件: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
+- 確認日: 2026-08-30
+- 査読・訂正・撤回状態: 査読論文ではなく、MITの過去の講義補助資料である。course pageとPDFの書誌・頁を照合した。個別資料を網羅する正誤表または撤回表示は確認しなかったため、疫学的推定や公衆衛生判断の根拠にはしない。
+- 利用条件: MIT OpenCourseWareの現行条件はCC BY-NC-SA 4.0。NonCommercial・ShareAlike条件を含む資料をMIT License本文へ複製・翻訳・翻案しない。文章、数式組版、図、例、演習を使わず、modelの変数、方程式、仮定、閾値の意味だけを独立に照合する。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`の「SIR modelでは閾値の対象集団を固定する」、`ops/runs/2026-08-30-APP-001.md`
+- 確認した主張・箇所: 補助ノートpp.138--142で、susceptible、infected/contagious、removedの3区分、閉鎖集団での割合の和、`s'=-βsc`、`c'=βsc-γc`、感染者割合の初期増加を決める閾値の議論を確認した。本章では初期susceptible割合を含む実効的な増加条件と、全員がsusceptibleという追加仮定の下の基本的な比を区別するために用いた。
+- 限界: 閉鎖・一様混合・決定論的・定parameterの単純modelであり、人口動態、接触network、潜伏期、年齢構造、空間、確率性、報告bias、介入、parameter推定を含まない。実在の流行の予測値や医療助言には用いない。
+- 確認者メモ: `β/γ` だけを文脈なしに「閾値」と呼ばず、状態変数の正規化、初期susceptible割合、時間単位、parameterの意味を明記する。
+
+#### SRC-MURRAY-2002-MATH-BIO-I3
+
+- 種別: 数理生物学の専門教科書、出版社刊行書
+- 書誌情報: J. D. Murray, *Mathematical Biology: I. An Introduction*, third edition, Interdisciplinary Applied Mathematics, vol. 17, Springer, New York, 2002
+- 版・更新日: 第3版、2002年、XXIII + 551 pages。hardcover ISBN 978-0-387-95223-9、eBook ISBN 978-0-387-22437-4。Springer公式ページは2002-06-19刊行と表示する。
+- DOI: https://doi.org/10.1007/b98868
+- 出版社公式ページ: https://link.springer.com/book/10.1007/b98868
+- 確認日: 2026-08-30
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Springer公式ページで著者、版、series、頁数、ISBN、DOI、章構成を照合した。公式ページ上で本版全体の包括的正誤表または撤回表示は確認しなかった。
+- 利用条件: Copyright © J. D. Murray 2002。Springerの権利留保資料であり、本文閲覧可能性をCC等の複製・翻訳・改変・再配布許諾とみなさない。文章、数式展開、図、table、model例、演習を使わず、定義、仮定、model分類の事実照合だけに用いる。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`の「数理生物では個体から集団への粗視化を宣言する」から「空間、pattern、揺らぎを追加すると別のmodelになる」まで、`ops/runs/2026-08-30-APP-001.md`
+- 確認した主張・箇所: Ch.1の連続時間個体群model、Ch.3の相互作用する種、Ch.10の感染症の力学、Ch.11のreaction--diffusion・chemotaxis・非局所機構、Ch.12のoscillatorが生成するwave、Ch.13の生物学的waveの章題と射程を確認した。本章ではlogistic成長、捕食者・被食者、SIR、反応拡散が、それぞれ異なる粗視化・相互作用・空間仮定を持つmodel群であることの照合に用いた。
+- 限界: 教科書modelは機構を調べるための理想化であり、特定の生物系に対するparameter妥当性、識別可能性、予測精度、実験検証を自動的に与えない。2002年以後の疫学、genomics、single-cell data、計算統計の成果は別資料が要る。
+- 確認者メモ: 生物学的名称から方程式を一意に決めず、状態、単位、相互作用、保存・出生死亡、観測model、検証dataを個別に書く。
+
+#### SRC-OSBORNE-2004-IGT
+
+- 種別: game理論の専門教科書、出版社刊行書、著者公式補助ページ
+- 書誌情報: Martin J. Osborne, *An Introduction to Game Theory*, Oxford University Press, 2004
+- 版・更新日: Oxford University Press版、書誌年2004、ISBN 978-0-19-512895-6。著者公式ページは刊行をAugust 2003と記録するため、release時期と書誌年を区別する。印刷ごとの訂正一覧を2026-08-30に確認した。
+- 著者公式入口: https://www.economics.utoronto.ca/osborne/igt/
+- 著者公式目次: https://www.economics.utoronto.ca/osborne/igt/toc.html
+- 確認日: 2026-08-30
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。著者公式ページで題名、出版社、刊行時期、ISBN、章構成と印刷ごとのcorrectionsを照合した。使用する印刷に該当する訂正を適用する。撤回に相当する表示は確認しなかった。
+- 利用条件: Copyright © Oxford University Press。著者ページの一部sample chapterは出版社のpermissionによる公開であり、一般的なCCライセンスではない。本文、数式展開、図、game例、演習、解答を複製・翻訳・改変せず、定義と定理の仮定の照合だけに用いる。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`の「Nash均衡は一方的変更への安定性である」およびzero-sum gameのminimaxに関する記述、`ops/runs/2026-08-30-APP-001.md`
+- 確認した主張・箇所: Ch.2のNash equilibrium、Ch.4のmixed-strategy equilibrium、Ch.11のstrictly competitive gameとmaxminimizationの章構成・仮定を確認した。本章ではNash均衡を各playerが他者のstrategyを固定したとき一方的変更で利得を増やせないstrategy profileとして扱い、finite zero-sum gameのminimaxと一般のNash概念を区別した。
+- 限界: 均衡の存在は均衡選択、一意性、効率、公平性、学習過程による到達、現実の行動予測を含意しない。有限gameでのmixed equilibriumの主張を無限strategy集合や不連続利得へ仮定なしに拡張しない。
+- 確認者メモ: maximin、minimax、Nash equilibriumの量化順序と符号規約を明記し、協力gameや進化gameの概念を同じ定義として扱わない。
+
+#### SRC-OSBORNE-RUBINSTEIN-2023-MICRO2
+
+- 種別: 数理的microeconomicsの専門教科書、出版社公式open-access版
+- 書誌情報: Martin J. Osborne and Ariel Rubinstein, *Models in Microeconomic Theory: Expanded Second Edition (He)*, Open Book Publishers, 2023
+- 版・更新日: expanded second edition、2023-06-26刊、xvii + 362 pages。paperback ISBN 978-1-80511-124-5、hardback ISBN 978-1-80511-125-2、PDF ISBN 978-1-80511-126-9。
+- DOI: https://doi.org/10.11647/OBP.0362
+- 出版社公式ページ: https://www.openbookpublishers.com/books/10.11647/obp.0362
+- 確認日: 2026-08-30
+- 査読・訂正・撤回状態: 学術誌の査読論文ではない。Open Book Publishers公式ページで著者、版、刊行日、頁数、ISBN、DOI、目次、licenseを照合した。公式ページ上で本版の撤回表示は確認しなかった。将来の版・訂正を混ぜず2023年expanded second editionに固定する。
+- 利用条件: 公式電子版はCC BY-NC-ND 4.0。NonCommercialとNoDerivativesを含み、本repositoryのMIT Licenseとは条件が異なるため、文章、数式展開、図、表、model例、演習を複製・翻訳・翻案しない。事実、定義、仮定、章の射程の独立照合だけに用いる。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`の「数理経済では選好、技術、制度を仮定として書く」「Nash均衡は一方的変更への安定性である」、`ops/runs/2026-08-30-APP-001.md`
+- 確認した主張・箇所: Ch.1--3のpreferences、utility、uncertainty、Ch.4--6のconsumer・producer、Ch.9--14のmarket・exchange・equilibrium、Ch.15--16のstrategic gameとextensive gameの章構成を確認した。本章では選好からutility表現へ進む条件、予算・技術・制度を外生的仮定として明示する必要、gameの均衡と市場均衡を別概念として扱うことを照合した。
+- 限界: 抽象modelの教科書であり、均衡の存在から一意性、安定性、厚生上の望ましさ、政策効果、制度の現実妥当性、計量的適合を結論しない。一般均衡の厳密な存在定理は一次論文でも確認する。
+- 確認者メモ: utilityの数値を基数的幸福量とみなさず、選好表現の条件と変換不変性を明記する。NoDerivatives資料の日本語翻訳を本文へ取り込まない。
+
+#### SRC-ARROW-DEBREU-1954-COMPETITIVE-EQUILIBRIUM
+
+- 種別: 査読誌掲載論文、競争均衡存在の一次資料
+- 書誌情報: Kenneth J. Arrow and Gerard Debreu, “Existence of an Equilibrium for a Competitive Economy,” *Econometrica*, vol. 22, no. 3, pp.265--290, July 1954
+- 版・更新日: 1954年雑誌掲載版。DOIとJSTORのVersion of Record書誌を2026-08-30に照合した。
+- DOI: https://doi.org/10.2307/1907353
+- 公式journal保存ページ: https://www.jstor.org/stable/1907353
+- 確認日: 2026-08-30
+- 査読・訂正・撤回状態: *Econometrica*掲載の査読論文。DOI/JSTOR書誌で著者、題名、巻号、頁、刊行月を照合した。確認日時点で当該recordに訂正・撤回表示を確認しなかった。
+- 利用条件: Econometric Societyの刊行物として権利留保され、JSTORでの閲覧可能性はCC等の複製・翻訳・改変・再配布許諾を意味しない。文章、定理表現、証明、数式組版を使わず、歴史的書誌、仮定、結論の事実照合だけに用いる。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`の「数理経済では選好、技術、制度を仮定として書く」における競争均衡存在の注意、`ops/runs/2026-08-30-APP-001.md`
+- 確認した主張・箇所: 論文全体の有限個の商品・消費者・生産者を置く枠組みと、選好・消費集合・生産集合等に課す連続性、凸性、閉性その他の明示的条件の下で競争均衡の存在を示す主張を確認した。本章では、価格と需給の方程式を書くだけでは存在が従わず、条件を列挙する必要があるという点に限定して用いた。
+- 限界: 原論文の複数の条件とcaseを単一の曖昧な「凸性仮定」へ縮約しない。存在は均衡の一意性、安定性、計算可能性、公平性、現実の市場制度への適合を含意しない。
+- 確認者メモ: 後世の一般均衡定理の標準形や記法を1954年原論文そのものの表現として帰属させない。引用が必要な場合は仮定番号と頁を再確認する。
 
 ### 研究成果カード RES-001
 

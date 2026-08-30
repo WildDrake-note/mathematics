@@ -14,10 +14,10 @@
 | 研究更新対象数 | 1 |
 | 通常枠カウンター | 3 / 3 |
 | 研究負債 | true |
-| 選択 | APP-001 |
-| レーン | ordinary |
-| 理由 | ordinary-after-research |
-| 原因コード | ordinary-slots-due, ordinary-after-research |
+| 選択 | RES-010 |
+| レーン | research |
+| 理由 | research-debt |
+| 原因コード | ordinary-slots-due, research-debt |
 | 期限到来カード | — |
 | 研究対象0件の棚卸し期限 | false |
 
@@ -34,8 +34,8 @@
 
 | 順位 | ID | レーン | P | R | 状態 |
 |---:|---|---|---:|---:|---|
-| 1 | RES-010 | research | 3 | 510 | in-progress |
-| 2 | APP-001 | ordinary | 2 | 400 | ready |
+| 1 | APP-001 | ordinary | 2 | 400 | in-progress |
+| 2 | RES-010 | research | 3 | 510 | in-progress |
 | 3 | UNI-024 | ordinary | 2 | 400 | ready |
 | 4 | UNI-026 | ordinary | 2 | 420 | ready |
 | 5 | UNI-027 | ordinary | 2 | 421 | ready |
@@ -73,6 +73,7 @@
 | 4 | 2026-08-14 | UNI-022 | [ops/runs/2026-08-14-UNI-022.md](ops/runs/2026-08-14-UNI-022.md) | ordinary | completed | 2026-08-14 |
 | 5 | 2026-08-14 | UNI-023 | [ops/runs/2026-08-14-UNI-023.md](ops/runs/2026-08-14-UNI-023.md) | ordinary | completed | 2026-08-14 |
 | 6 | 2026-08-30 | RES-010 | [ops/runs/2026-08-30-RES-010.md](ops/runs/2026-08-30-RES-010.md) | research | partial | — |
+| 7 | 2026-08-30 | APP-001 | [ops/runs/2026-08-30-APP-001.md](ops/runs/2026-08-30-APP-001.md) | ordinary | partial | — |
 
 組込みfixture: 31件、すべて実データと同じ選択関数で検証。
 <!-- END GENERATED TASK SELECTION -->

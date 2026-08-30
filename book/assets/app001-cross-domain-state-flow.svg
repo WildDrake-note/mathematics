@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">応用分野に共通する状態と観測の流れ</title>
+  <desc id="desc">物理、生物、経済の各分野で、外生入力と制御が状態方程式に入り、観測モデルを経てデータになり、予測誤差が仮定とパラメータの改訂へ戻る共通構造。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#334155"/>
+    </marker>
+    <marker id="return-arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="650" fill="#ffffff"/>
+  <text x="600" y="42" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="700" fill="#0f172a">分野が変わっても、状態・入力・観測を分ける</text>
+
+  <g font-family="sans-serif" text-anchor="middle">
+    <rect x="40" y="100" width="190" height="105" rx="16" fill="#e0f2fe" stroke="#0284c7" stroke-width="3"/>
+    <text x="135" y="138" font-size="21" font-weight="700" fill="#075985">外生入力</text>
+    <text x="135" y="169" font-size="16" fill="#075985">天候・需要・攪乱</text>
+
+    <rect x="40" y="245" width="190" height="105" rx="16" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+    <text x="135" y="283" font-size="21" font-weight="700" fill="#92400e">制御・制度</text>
+    <text x="135" y="314" font-size="16" fill="#92400e">操作・介入・価格</text>
+
+    <rect x="315" y="150" width="240" height="145" rx="18" fill="#ede9fe" stroke="#7c3aed" stroke-width="4"/>
+    <text x="435" y="192" font-size="22" font-weight="700" fill="#5b21b6">状態方程式</text>
+    <text x="435" y="226" font-size="17" fill="#5b21b6">保存則・反応・選択</text>
+    <text x="435" y="256" font-size="17" fill="#5b21b6">＋ 構成則・パラメータ</text>
+
+    <rect x="640" y="150" width="220" height="145" rx="18" fill="#dcfce7" stroke="#16a34a" stroke-width="4"/>
+    <text x="750" y="192" font-size="22" font-weight="700" fill="#166534">観測モデル</text>
+    <text x="750" y="226" font-size="17" fill="#166534">測定・集計・欠測</text>
+    <text x="750" y="256" font-size="17" fill="#166534">＋ 観測誤差</text>
+
+    <rect x="945" y="150" width="210" height="145" rx="18" fill="#f1f5f9" stroke="#475569" stroke-width="4"/>
+    <text x="1050" y="192" font-size="22" font-weight="700" fill="#0f172a">データ・予測</text>
+    <text x="1050" y="226" font-size="17" fill="#334155">未使用期間で比較</text>
+    <text x="1050" y="256" font-size="17" fill="#334155">誤差と不確実性</text>
+  </g>
+
+  <g fill="none" stroke="#334155" stroke-width="4" marker-end="url(#arrow)">
+    <path d="M230 150 H275 Q295 150 315 180"/>
+    <path d="M230 298 H275 Q295 298 315 268"/>
+    <path d="M555 222 H628"/>
+    <path d="M860 222 H933"/>
+  </g>
+
+  <path d="M1050 295 V355 Q1050 385 1020 385 H520 Q475 385 475 340 V307" fill="none" stroke="#b91c1c" stroke-width="5" stroke-dasharray="12 8" marker-end="url(#return-arrow)"/>
+  <text x="765" y="374" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#991b1b">予測の外れを、仮定・パラメータ・観測設計の改訂へ戻す</text>
+
+  <g font-family="sans-serif">
+    <rect x="50" y="455" width="340" height="125" rx="16" fill="#eff6ff" stroke="#3b82f6" stroke-width="3"/>
+    <text x="75" y="490" font-size="21" font-weight="700" fill="#1e40af">物理</text>
+    <text x="75" y="522" font-size="17" fill="#1e3a8a">状態：場・位置・運動量</text>
+    <text x="75" y="550" font-size="17" fill="#1e3a8a">観測：sensor・spectrum・境界flux</text>
+
+    <rect x="430" y="455" width="340" height="125" rx="16" fill="#f0fdf4" stroke="#22c55e" stroke-width="3"/>
+    <text x="455" y="490" font-size="21" font-weight="700" fill="#166534">生物</text>
+    <text x="455" y="522" font-size="17" fill="#14532d">状態：個体数・感染割合・濃度</text>
+    <text x="455" y="550" font-size="17" fill="#14532d">観測：標本・届出・画像・欠測</text>
+
+    <rect x="810" y="455" width="340" height="125" rx="16" fill="#fff7ed" stroke="#f97316" stroke-width="3"/>
+    <text x="835" y="490" font-size="21" font-weight="700" fill="#9a3412">経済</text>
+    <text x="835" y="522" font-size="17" fill="#7c2d12">状態：資源・保有・期待・価格</text>
+    <text x="835" y="550" font-size="17" fill="#7c2d12">観測：取引・調査・制度下の選択</text>
+  </g>
+
+  <text x="600" y="625" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#475569">同じ矢印でも、妥当な構成則・介入・測定手順は各分野の専門知識で決める</text>
+</svg>

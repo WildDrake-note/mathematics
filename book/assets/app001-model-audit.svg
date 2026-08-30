@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">数理モデルの監査循環</title>
+  <desc id="desc">現実の問いから量とデータ、仮定つきモデル、解析と計算、検証可能な予測、未使用データでの検証へ進み、反証やずれをモデル改訂へ戻す流れ。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#334155"/>
+    </marker>
+    <marker id="return-arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#b91c1c"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="520" fill="#ffffff"/>
+  <text x="600" y="42" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="700" fill="#0f172a">数理モデルは「作って終わり」ではなく、検証して戻る</text>
+
+  <g font-family="sans-serif" text-anchor="middle">
+    <rect x="40" y="110" width="175" height="120" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+    <text x="128" y="155" font-size="22" font-weight="700" fill="#1e3a8a">現実の問い</text>
+    <text x="128" y="188" font-size="17" fill="#1e3a8a">誰が・何を・いつ</text>
+
+    <rect x="275" y="110" width="175" height="120" rx="18" fill="#e0f2fe" stroke="#0284c7" stroke-width="3"/>
+    <text x="363" y="151" font-size="22" font-weight="700" fill="#075985">量・単位・データ</text>
+    <text x="363" y="184" font-size="17" fill="#075985">測定・欠測・尺度</text>
+
+    <rect x="510" y="110" width="175" height="120" rx="18" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+    <text x="598" y="151" font-size="22" font-weight="700" fill="#5b21b6">仮定つきモデル</text>
+    <text x="598" y="184" font-size="17" fill="#5b21b6">状態・制約・雑音</text>
+
+    <rect x="745" y="110" width="175" height="120" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+    <text x="833" y="151" font-size="22" font-weight="700" fill="#92400e">解析・計算</text>
+    <text x="833" y="184" font-size="17" fill="#92400e">誤差・停止・保証</text>
+
+    <rect x="980" y="110" width="175" height="120" rx="18" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+    <text x="1068" y="151" font-size="22" font-weight="700" fill="#166534">検証可能な予測</text>
+    <text x="1068" y="184" font-size="17" fill="#166534">対象・時点・許容幅</text>
+  </g>
+
+  <g fill="none" stroke="#334155" stroke-width="4" marker-end="url(#arrow)">
+    <path d="M215 170 H263"/>
+    <path d="M450 170 H498"/>
+    <path d="M685 170 H733"/>
+    <path d="M920 170 H968"/>
+  </g>
+
+  <rect x="805" y="320" width="350" height="110" rx="18" fill="#f1f5f9" stroke="#475569" stroke-width="3"/>
+  <text x="980" y="360" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#0f172a">未使用データ・現場で検証</text>
+  <text x="980" y="395" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#334155">適合だけでなく、外れ方を記録する</text>
+  <path d="M1068 230 V275 Q1068 305 1038 305 H995 V310" fill="none" stroke="#334155" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <path d="M805 375 H660 Q600 375 600 425 Q600 470 540 470 H128 Q80 470 80 422 V244" fill="none" stroke="#b91c1c" stroke-width="5" stroke-dasharray="12 8" marker-end="url(#return-arrow)"/>
+  <text x="470" y="450" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="700" fill="#991b1b">反証・ずれ・新しい制約を、問いとモデルの改訂へ戻す</text>
+
+  <text x="600" y="505" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#475569">数学的に解けたこと　≠　計算が停止したこと　≠　現実について妥当なこと</text>
+</svg>
