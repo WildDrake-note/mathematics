@@ -96,6 +96,7 @@
       "ops/runs/2026-09-05-RES-010.md",
       "ops/runs/2026-09-05-RES-010-2.md",
       "ops/runs/2026-09-05-APP-001.md",
+      "ops/runs/2026-09-05-APP-001-2.md",
       "README.md",
         "ROADMAP.md",
         "SOURCES.md"
@@ -1406,19 +1407,20 @@
         "SRC-OSBORNE-RUBINSTEIN-2023-MICRO2",
         "SRC-ARROW-DEBREU-1954-COMPETITIVE-EQUILIBRIUM"
       ],
-      "provenanceJa": "数理modelの監査、滑らかな算法、劣微分・法錐・凸共役・近接写像・近接勾配・有限次元TVを含む非滑らかな凸最適化、線形・整数・変分最適化、最適制御とfeedback、情報理論、暗号、数理物理、数理生物、数理経済について、著者・大学・出版社・標準機関・学術誌の公式資料から数学的事実、定義、定理の仮定、標準の状態、版だけを独立照合した。単位、仮定、校正、検証、保証、限界を一つの監査手順で往復する説明順、本文、証明、固定例、反例、表、算法、独自108問と全108解答を本書用に新規作成した。第三者資料の文章、証明表現、章構成、図、表、擬似code、例題、演習、解答、TeX、programを複製・翻訳・書換えしていない。",
+      "provenanceJa": "数理modelの監査、滑らかな算法、劣微分・法錐・凸共役・近接写像・近接勾配・FISTA・有限次元TVを含む非滑らかな凸最適化、線形・整数・変分最適化、最適制御とfeedback、情報理論、暗号、数理物理、数理生物、数理経済について、著者・大学・出版社・標準機関・学術誌の公式資料から数学的事実、定義、定理の仮定、標準の状態、版だけを独立照合した。単位、仮定、校正、検証、保証、限界を一つの監査手順で往復する説明順、本文、証明、固定例、反例、表、算法、独自120問と全120解答を本書用に新規作成した。第三者資料の文章、証明表現、章構成、図、表、擬似code、例題、演習、解答、TeX、programを複製・翻訳・書換えしていない。",
       "nextActionJa": "対象、単位、識別性、最適性・安定性・情報量・安全性・均衡の仮定、標準状態、問題、解答または参照版を変更するときに出典確認と独自性レビューを同期する。"
     },
     {
       "id": "BASE-EXAMPLE-APPLIED-MODELS-APP001",
       "paths": [
         "examples/app001-applied-models.ps1",
-        "examples/app001-nonsmooth-convex.ps1"
+        "examples/app001-nonsmooth-convex.ps1",
+        "examples/app001-fista.ps1"
       ],
       "materialTypes": ["examples", "algorithms", "verification-code"],
       "rightsClass": "original",
       "sourceIds": [],
-      "provenanceJa": "単位変換、凸二次最適化、KKT証明書、線形計画、可制御性・可観測性、Lyapunov安定性、entropy、KL divergence、通信路容量、one-time pad、RSA toy計算、保存則、logistic・SIR model、割引現在価値の既存17件に、soft-thresholding、区間射影、scalar LASSO、近接勾配mapping、目的値単調性、二点TV、大step反例の新規8件を加えた合計25件のPowerShell codeとして新規作成した。第三者code、外部data、乱数、network、file入力、外部packageを利用していない。",
+      "provenanceJa": "単位変換、凸二次最適化、KKT証明書、線形計画、可制御性・可観測性、Lyapunov安定性、entropy、KL divergence、通信路容量、one-time pad、RSA toy計算、保存則、logistic・SIR model、割引現在価値、soft-thresholding、区間射影、scalar LASSO、近接勾配mapping、目的値単調性、二点TV、大step反例の既存25件に、FISTA係数、二次元複合問題でのISTAとの固定回数比較、rate上界、非単調性の新規4件を加えた合計29件のPowerShell codeとして新規作成した。第三者code、外部data、乱数、network、file入力、外部packageを利用していない。",
       "nextActionJa": "固定入力、期待値、許容誤差、CHECKまたはSUMMARY条件を変更するときに本文、実行結果、OIDを同期する。"
     },
     {
@@ -3350,13 +3352,13 @@
       "reviewedAt": "2026-09-05"
     },
     {
-      "id": "RESTRICTED-BECK-TEBOULLE-ISTA-APP001-BOOK-37",
+      "id": "RESTRICTED-BECK-TEBOULLE-FISTA-APP001-BOOK-37",
       "filePath": "book/37-最適化・情報・数理モデル.md",
       "sourceIds": ["SRC-BECK-TEBOULLE-2009-FISTA"],
-      "comparedLocationJa": "Beck--Teboulle論文の複合凸問題、Lipschitz勾配、ISTAのstep選択とO(1/k)目的gap保証、および第37章の非加速近接勾配法とtelescoping証明",
+      "comparedLocationJa": "Beck--Teboulle論文の有限値連続な非滑らか凸項、Lipschitz勾配、固定stepのISTA・FISTA更新、加速係数、O(1/k)・O(1/k^2)目的gap保証と、第37章のproper・下半連続な設定、独立した一step・energy導出、二次元反例、演習・解答",
       "rightsClass": "original",
       "copiedOrTranslatedExpressionFound": false,
-      "findingJa": "SIAM公式Version of Record書誌と権利留保を確認した。ISTAの定理の仮定とrateだけを照合し、FISTAの算法記述や数値実験を本文へ持ち込まず、文章、証明表現、式の順序、擬似code、図、表、画像を複製・翻訳・書換えしていない。",
+      "findingJa": "SIAM公式Version of Record書誌と権利留保を確認した。ISTA・FISTAの仮定、更新、定数、量化という数学的事実だけを照合した。本文の記号、説明順、原論文より広い設定への一step不等式とenergy導出、二次元の数値、問題、解答、PowerShell codeを独自に構成し、第三者の文章、証明表現、式の順序、算法枠、擬似code、図、表、画像、数値実験を複製・翻訳・書換えしていない。",
       "reviewedAt": "2026-09-05"
     },
     {
@@ -3580,6 +3582,16 @@
       "reviewedAt": "2026-09-05"
     },
     {
+      "id": "RESTRICTED-APP001-FISTA-RUN-LOG",
+      "filePath": "ops/runs/2026-09-05-APP-001-2.md",
+      "sourceIds": ["SRC-BECK-TEBOULLE-2009-FISTA"],
+      "comparedLocationJa": "Beck--Teboulle論文の正式書誌、権利、複合凸仮定、固定stepのISTA・FISTA更新と目的gap保証、およびAPP-001実行記録の選択理由、独立導出、教材設計、固定反例、監査、検証、残作業",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "調査、原子範囲の選択、数学的主張、原論文との差、教材設計、固定検算、独立監査、残作業を独自に要約した。第三者資料の文章、証明表現、数式配列、算法枠、図、表、擬似code、source code、数値実験、例題、演習、解答、review本文を複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-09-05"
+    },
+    {
       "id": "RESTRICTED-RES010-RF-11-003-METADATA",
       "filePath": "metadata/research-cards.json",
       "sourceIds": ["SRC-ALPOGE-BHARGAVA-HO-SHNIDMAN-2026-RANK-STABILITY", "SRC-KOYMANS-PAGANO-2026-H10-ADDITIVE-COMBINATORICS", "SRC-KOYMANS-PAGANO-2025-H10-ARXIV-V3", "SRC-GARCIA-FRITZ-PASTEN-VIDAUX-2025-H10Q-EFFECTIVITY"],
@@ -3711,7 +3723,7 @@
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章から第36章までの各専門章の独自96問と全96解答、第37章の独自108問と全108解答、第92章の各実地検証にある独自7問と解答方針は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章から第36章までの各専門章の独自96問と全96解答、第37章の独自120問と全120解答、第92章の各実地検証にある独自7問と解答方針は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -5312,6 +5324,7 @@
     {"path":"ops/runs/2026-09-05-RES-010-2.md","url":"https://github.com/kamoyouhei/mathematics/pull/30","purposeJa":"RES-010第2増分の積み重ね基点Draft PR","sourceIds":[]},
     {"path":"BACKLOG.md","url":"https://github.com/kamoyouhei/mathematics/pull/31","purposeJa":"RES-010第2増分のDraft PR追跡先","sourceIds":[]},
     {"path":"ops/runs/2026-09-05-RES-010-2.md","url":"https://github.com/kamoyouhei/mathematics/pull/31","purposeJa":"RES-010第2増分のDraft PR","sourceIds":[]},
+    {"path":"ops/runs/2026-09-05-APP-001-2.md","url":"https://github.com/kamoyouhei/mathematics/pull/31","purposeJa":"APP-001 FISTA増分の積み重ね基点Draft PR","sourceIds":[]},
     {"path":"scripts/validate_rights.ps1","url":"https://\\S+$","purposeJa":"https参照だけを認める検証正規表現のテキスト","sourceIds":[]}
   ],
   "contentVerificationExceptions": {
@@ -5323,7 +5336,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "f3500ff783ead5d674c4448aa1305df1870143b5",
-    "BACKLOG.md": "cb1ba132cb465df0f6aab73c36d35b48f998617c",
+    "BACKLOG.md": "930ddea054b00452a10bce9a1a0da800fc58f75b",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -5368,9 +5381,9 @@
     "book/34-近似理論・数値計算.md": "3f1639f54b707137baacab6b4eec6151f1476897",
     "book/35-代数的・解析的整数論.md": "b5e3a218eabd11adce666924867803f817f490a4",
     "book/36-マトロイド・発展的組合せ論・グラフ算法.md": "527d598c6993b5b2ecbc9c6e1efef484d90fd6fb",
-    "book/37-最適化・情報・数理モデル.md": "cd6348e8779908e87231a8fd078db981cea9131d",
+    "book/37-最適化・情報・数理モデル.md": "5417a972cff3891ae34564da1bcce7abae64abb5",
     "book/90-大学数学への地図.md": "021c2ff1b41c7c099647da55c88c347262dd64d3",
-    "book/91-現代数学の分野地図.md": "08d5de189fc02e868608d34095f181f8f5148183",
+    "book/91-現代数学の分野地図.md": "ffc36540e3708fac8e34d4ac38e3fd17c0ef6e3d",
     "book/92-研究最前線の読み方.md": "63f4f05e825d938e72e7a6f0a0323daea5b73146",
     "book/SUMMARY.md": "b0eee67137d07b9039e6ec21c48ae5adf611926c",
     "book/assets/app001-cross-domain-state-flow.svg": "7052a6acd6dfca8157bd89330b0f24745cf18bb2",
@@ -5458,11 +5471,12 @@
     "book/assets/uni023-graph-decomposition.svg": "03b5497d76f1d0e8ad4dc31c6fa269bf5f4f62c6",
     "book/assets/uni023-matroid-independence.svg": "5695fb75df4a741974fa93b04e1456b4a3f806bf",
     "book/assets/uni023-submodular-optimization.svg": "391554ff3e5ea9314bbe2a35b6c4786fdacde9fd",
-    "book/概念の地図.md": "dba02f3b37e850c9f0193466920ebb7e899c4764",
-    "book/記号と用語.md": "c1f6f944c06d845ec61d61408e1975b858840f8d",
+    "book/概念の地図.md": "6ad81c4506f1fed1863bea460359b02d647058f3",
+    "book/記号と用語.md": "0f31b1c5bfb314a9aebed4e78bd11a973485596f",
     "CONTRIBUTING.md": "7704de70ebfe781c04870817feddeaf9a0b63ad4",
-    "COVERAGE.md": "ee55479340b246212d747e84ec700ee42af1fb99",
+    "COVERAGE.md": "1574d16ac7a669d6b663fca94d059fc750ac6b4f",
     "examples/app001-applied-models.ps1": "9835d2c84d1c0cbee8d35179290e43f7e4bad40a",
+    "examples/app001-fista.ps1": "88f825199f3d74ff27e36dece9515e7a7d1d4f73",
     "examples/app001-nonsmooth-convex.ps1": "8414210f6ddbad44fe661d13fadad001e2497cf6",
     "examples/uni006-bernoulli.ps1": "b1986868eeef6e2816998ce9f54f3b180c1677e6",
     "examples/uni007-ode-methods.ps1": "ca5b57024eeca9b5e883ef2d950b68b7a52a55b3",
@@ -5483,11 +5497,11 @@
     "examples/uni022-number-theory.ps1": "47ddb165de90ef66fdd2c78c0e9aabf0b3367dc1",
     "examples/uni023-matroid-combinatorics.ps1": "2a0b1ed7dd8ec4e5fd411205190986bf22e86d2e",
     "LICENSE.md": "e07a7a6f8641be30614b72f3bbfb3d662e337e32",
-    "metadata/coverage.json": "87ce7cf3159d3ef636a6aca83271969e6bfef489",
+    "metadata/coverage.json": "f2b42b224a5a19ef25e97a8dc166acf85de87ae8",
     "metadata/research-cards.json": "0082f42c804b1dfacbac1e7bc726e3d49dc8e198",
     "metadata/dependencies.json": "c80b19488c5750f21029767de53f1b9780408ae3",
-    "metadata/notation.json": "c1333b6e8ad2ea3c1c2c1040e5cecb6892e604be",
-    "metadata/task-selection.json": "cb82536ea5a1a4efaa3316d8e2232f63ab8b5a6d",
+    "metadata/notation.json": "d40af221768055c35f8333d5d6b12650126a2e3b",
+    "metadata/task-selection.json": "a2b5171362d0a29157308dfa6700820fddd9fe6c",
     "ops/DAILY_TASK.md": "e741e6656a26a8d37d726d002df86498fd4685b8",
     "ops/runs/2026-08-14-RES-001.md": "985b948261ff00144464374bffddd77376f566e2",
     "ops/runs/2026-08-14-UNI-021.md": "264a2443c0f6bee766cd5b74fddde33fde1fa308",
@@ -5498,6 +5512,7 @@
     "ops/runs/2026-09-05-RES-010.md": "f3446db84145e4fb623ef1962c2d35907eb555da",
     "ops/runs/2026-09-05-RES-010-2.md": "66d6e396518a82314cf439a81afff0c41e9ba0d4",
     "ops/runs/2026-09-05-APP-001.md": "3274e76ae6375d98c6ad05e0f3c9b518702289f0",
+    "ops/runs/2026-09-05-APP-001-2.md": "e5e45ea84fa02a1e5417c5d90456fad21ea908bf",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
     "ops/runs/2026-07-14-SEC-001.md": "2c990cd4f36cb6d3c1f468941d752b930cafdf65",
@@ -5534,9 +5549,9 @@
     "ops/runs/2026-08-13-UNI-020.md": "baaed772d8d4a0630526b5096b8bf7a44d85918b",
     "ops/runs/2026-08-13-META-003.md": "f67f2a10d3074b5d58f5fe5ddfe71d4922932de2",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
-    "README.md": "2b6a50d289d2f05e6ae6cfeaecc83693206983cc",
+    "README.md": "875b1097a075c53ee4de0342b9657fdb3a1f2628",
     "RESEARCH_CARDS.md": "4c59dd476aa9fc41d9a6f5dfcdd02e26a600d0b3",
-    "ROADMAP.md": "9d7f192b8d6f7aefdd2c29850aafc53ce1aa25f8",
+    "ROADMAP.md": "c176a9957f41a2616e3703a1f7c2ca022f45a415",
     "scripts/validate.ps1": "7df717ed3f55b85b35747b69dd664f6164b21868",
     "scripts/validate_coverage.ps1": "a310e1cdea8ea7333f6fe76afc712f1b1a7cc8db",
     "scripts/validate_research_cards.ps1": "261b0300663091762da523f4fdfab6a795bb521c",
@@ -5544,8 +5559,8 @@
     "scripts/validate_notation.ps1": "cab6b70f6cd2d6607c6644e3f3ebcd6e3f98b617",
     "scripts/validate_rights.ps1": "36c727d6377ca6f84aa00fed33a94ff729f8f8b7",
     "scripts/validate_task_selection.ps1": "7edf45a662966e0ab6e8a2a34b4676cb19a680ae",
-    "SOURCES.md": "5904f2e2e93decc3ae6f14a28734f007916b3b64",
-    "TASK_SELECTION.md": "9e169bf12e7e8135593f962422cc7217b6aba72a"
+    "SOURCES.md": "df767f67d71dc49ed8d24a74ef788e52d7a47824",
+    "TASK_SELECTION.md": "344c9fe642dec06423fb43cb2b262a06824167e5"
   },
   "unresolvedCandidates": []
 }
