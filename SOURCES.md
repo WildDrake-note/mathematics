@@ -2702,6 +2702,62 @@ DOI・恒久識別子:
 - 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`ops/runs/2026-08-30-RES-010.md`
 - 確認者メモ: 知識グラフ上の同一論文レコードであって独立証明ではない。書誌が食い違う場合はAnnals正式ページとDOIを優先する。
 
+#### SRC-ALPOGE-BHARGAVA-HO-SHNIDMAN-2026-RANK-STABILITY
+
+- 種別: 査読済み研究論文、出版社Version of Record、open access一次本文
+- 書誌情報: Levent Alpöge, Manjul Bhargava, Wei Ho, Ari Shnidman, *Rank stability in quadratic extensions and Hilbert’s tenth problem for the ring of integers of a number field*, Inventiones mathematicae 243 (2026), pp. 1129--1139
+- DOI: https://doi.org/10.1007/s00222-025-01392-3
+- 出版社公式ページ・全文: https://link.springer.com/article/10.1007/s00222-025-01392-3
+- 受理・公開履歴: received 2025-01-31、accepted 2025-11-14、publishedおよびVersion of Record 2025-12-01、issue date March 2026
+- 確認日: 2026-09-05
+- 査読・訂正・撤回状態: Springerの巻頁、受理・公開履歴、全文、Theorem 1.1、Corollary 1.2を確認し、査読済みVersion of Recordとして扱う。同日までに出版社ページ、DOI、正確な題名を用いた検索で主結果を無効にする訂正・撤回・反例を確認しなかった。これは不存在の証明ではない。
+- 利用条件: Version of Recordは [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)（CC BY 4.0）。翻案する場合は著者、題名、正式版、公式URL、ライセンス、変更を表示する。本書では数学的事実を独自の日本語と説明順で再構成し、論文の文章、証明表現、図、表、数式配置を転載・翻訳しない。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-05-RES-010.md`
+- 確認した主張・箇所: Introduction、Theorem 1.1、Corollary 1.2、§§2--4を確認した。任意の数体の二次拡大における正の階数安定性、任意の数体の整数環上でのZのDiophantine性とHilbert第10問題の否定的解答、無限で有限生成なZ代数への帰結を確認した。証明地図では、奇素数ellと原始ell乗根、Jacobian・Selmer群、pがellを割らずF(sqrt(n))/Fでinertまたはramifiedとなるsilent prime、Sigma-unitかつ有限集合Sで局所ell乗元となるtwist因子の条件を記録した。
+- 確認者メモ: 有理数体QはZ代数として有限生成ではないためH10(Q)を解決したとは書かない。決定不能を、全ての個別方程式が解けないことや単なる計算困難性と混同しない。
+
+#### SRC-KOYMANS-PAGANO-2026-H10-ADDITIVE-COMBINATORICS
+
+- 種別: 査読済み研究論文、独立したVersion of Record
+- 書誌情報: Peter Koymans, Carlo Pagano, *Hilbert’s tenth problem via additive combinatorics*, Journal of the American Mathematical Society, electronically published 2026-08-10
+- DOI: https://doi.org/10.1090/jams/1081
+- AMS公式ページ: https://www.ams.org/journals/jams/0000-000-00/S0894-0347-2026-01081-8/
+- 分類: MSC2020 Primary `11G05`, `03D35`, `03D25`, `11D99`
+- 確認日: 2026-09-05
+- 査読・訂正・撤回状態: AMSは査読済みJAMS論文として電子公開日、DOI、MSC、要旨を表示する。巻号・頁は確認日時点の公式表示で未割当てのため推測しない。AMS正式記録、固定arXiv第3版、正確な題名・識別子による検索で主結果を無効にする訂正・撤回・反例を確認しなかった。これは不存在の証明ではない。
+- 利用条件: AMSの論文本文を一般的に翻訳・改変・再配布できるCC等の許諾を確認しなかったため、権利留保資料として扱う。必要最小限の書誌事実、数学的主張、方法上の位置づけだけを独自に要約し、文章、証明表現、図、表、数式配置を転載・翻訳しない。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-05-RES-010.md`
+- 確認した主張・箇所: Theorems 1.1、1.2、2.4、§2と証明構造を確認した。無限で有限生成なZ上の環に対するHilbert第10問題の否定的解答、任意の数体KでZがO_K上Diophantineとなる結論、基礎数体上で全2-torsion点が有理な楕円曲線・2-descent・加法的組合せ論を使う階数安定化を、別著者群による独立な無条件証明として記録した。Theorem 2.4自体はL=K(i)かつKが少なくとも32実素点をもつ場合であり、一般結論は§2の還元を経る。
+- 確認者メモ: Alpöge--Bhargava--Ho--Shnidmanの証明と結論の主要部分は一致するが、証明対象とSelmer群の構成は異なる。二論文を相互の逐語的な正しさ検証とは扱わない。
+
+#### SRC-KOYMANS-PAGANO-2025-H10-ARXIV-V3
+
+- 種別: 著者投稿プレプリント、独立証明の固定第3版
+- 書誌情報: Peter Koymans, Carlo Pagano, *Hilbert’s tenth problem via additive combinatorics*, arXiv:2412.01768v3 [math.NT, math.LO], 2025
+- 版・更新日: v1は2024-12-02、v2は2025-04-22、v3は2025-11-24。版を `arXiv:2412.01768v3` に固定する。
+- 公式URL: https://arxiv.org/abs/2412.01768v3
+- HTML全文: https://arxiv.org/html/2412.01768v3
+- arXiv識別子DOI: https://doi.org/10.48550/arXiv.2412.01768
+- 確認日: 2026-09-05
+- 査読・訂正・撤回状態: arXiv自体を査読の根拠には使わず、査読済み正式版を `SRC-KOYMANS-PAGANO-2026-H10-ADDITIVE-COMBINATORICS` として分離する。v3の版履歴と本文を方法比較に使い、正式版との逐字同一性は主張しない。
+- 利用条件: arXivページは投稿者がarXivへ永続的・非独占的な配布許諾を与えたと表示し、第三者による翻訳・改変・再配布の一般許諾ではない。権利留保資料として、書誌、版履歴、数学的事実だけを独自に要約し、本文表現、証明、図、表、数式配置を転載・翻訳しない。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-05-RES-010.md`
+- 確認した主張・箇所: 要旨、Theorems 1.1、1.2、2.4、§2、証明概略、版履歴を確認した。基礎数体上で全2-torsion点が有理な楕円曲線の2-descent、polynomial twist上のtautologicalな有理点、素元の線形patternを制御する加法的組合せ論の役割を、第一経路と区別して記録した。Theorem 2.4自体はL=K(i)かつKが少なくとも32実素点をもつ場合で、一般結論は§2の還元を経る。
+- 確認者メモ: v3の固定は再現可能性のためであり、JAMS正式版の代替ではない。将来の版更新、正式版との差、訂正表示を継続確認する。
+
+#### SRC-GARCIA-FRITZ-PASTEN-VIDAUX-2025-H10Q-EFFECTIVITY
+
+- 種別: 査読済み研究論文、未解決境界の独立確認資料
+- 書誌情報: Natalia Garcia-Fritz, Hector Pasten, Xavier Vidaux, *Effectivity for existence of rational points is undecidable*, Journal of Number Theory 276 (2025), pp. 81--97
+- DOI: https://doi.org/10.1016/j.jnt.2025.01.023
+- 出版社公式ページ: https://www.sciencedirect.com/science/article/pii/S0022314X25001180
+- 公開情報: 2025年11月号、Volume 276、pp. 81--97
+- 確認日: 2026-09-05
+- 査読・用途: 出版社の査読済み正式記録と要旨・序論を確認した。通常の有理数体上Hilbert第10問題が主要未解決問題として残ることを、RF-11-003の射程外境界の確認に限って使う。同論文が解決するのは高さ比較条件を加えた正の存在理論であり、通常の `H10(Q)` そのものではない。
+- 利用条件: 出版社本文を翻訳・改変・再配布できるCC等の一般許諾を確認しなかったため、権利留保資料として扱う。必要最小限の書誌事実、要旨上の未解決状態、問題設定の違いだけを独自に要約し、文章、証明表現、数式配置、図、表を転載・翻訳しない。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-05-RES-010.md`
+- 確認者メモ: 高さ比較条件付きの決定不能性を、通常の `H10(Q)` の解決と混同しない。時点付きの未解決境界を支える補助資料であり、二つの主証明の確認経路には数えない。
+
 ### 分野分類と文献探索
 
 #### SRC-MSC-2020

@@ -3,7 +3,7 @@
 この台帳の生成範囲は `metadata/task-selection.json`、`BACKLOG.md`、`metadata/coverage.json` を正本とします。手作業で表を変更せず、正本を更新してから専用検証器を実行してください。
 
 <!-- BEGIN GENERATED TASK SELECTION -->
-基準日: 2026-08-30
+基準日: 2026-09-05
 
 ## 現在の判定
 
@@ -14,10 +14,10 @@
 | 研究更新対象数 | 1 |
 | 通常枠カウンター | 3 / 3 |
 | 研究負債 | true |
-| 選択 | RES-010 |
-| レーン | research |
-| 理由 | research-debt |
-| 原因コード | ordinary-slots-due, research-debt |
+| 選択 | APP-001 |
+| レーン | ordinary |
+| 理由 | ordinary-after-research |
+| 原因コード | ordinary-slots-due, ordinary-after-research |
 | 期限到来カード | — |
 | 研究対象0件の棚卸し期限 | false |
 
@@ -74,6 +74,7 @@
 | 5 | 2026-08-14 | UNI-023 | [ops/runs/2026-08-14-UNI-023.md](ops/runs/2026-08-14-UNI-023.md) | ordinary | completed | 2026-08-14 |
 | 6 | 2026-08-30 | RES-010 | [ops/runs/2026-08-30-RES-010.md](ops/runs/2026-08-30-RES-010.md) | research | partial | — |
 | 7 | 2026-08-30 | APP-001 | [ops/runs/2026-08-30-APP-001.md](ops/runs/2026-08-30-APP-001.md) | ordinary | partial | — |
+| 8 | 2026-09-05 | RES-010 | [ops/runs/2026-09-05-RES-010.md](ops/runs/2026-09-05-RES-010.md) | research | partial | — |
 
 組込みfixture: 31件、すべて実データと同じ選択関数で検証。
 <!-- END GENERATED TASK SELECTION -->
