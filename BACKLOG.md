@@ -694,7 +694,7 @@
   - 実行記録: [2026-08-30 APP-001](ops/runs/2026-08-30-APP-001.md)、[2026-09-05 APP-001](ops/runs/2026-09-05-APP-001.md)
   - 部分進捗: 第37章のモデル監査と各応用入口に加え、凸性・強凸性を算法より先に定義し、proper・下半連続な拡張実数値凸関数、劣勾配・劣微分、指示関数・法錐、凸共役とFenchel--Young等号、近接写像・soft-thresholding、近接勾配法の停止mappingと $O(1/k)$ 保証、有限次元の一次元TV雑音除去を接続した。ROF原論文の制約形と後続の罰則形、正則化係数の逆向きの規約、contrast低下・staircasing・非単射forward mapの限界を分けた。独自演習は108問と全解答、固定入力だけを使う検算は25項目になった。第19章の未定義だった劣勾配から定義節への参照も追加した。
   - 残作業: 非凸非滑らか最適化と加速・分割法、確率・robust・分散・半正定値・全域最適化、待ち行列・在庫・scheduleを原子的な増分で整備する。非線形・確率・分散・PDE制御、filtering・system identification、network・有限block長・量子情報、暗号security reduction・protocol・格子暗号、物理・生物・経済・二次元画像の各専門章と実data検証を順次整備する。時点依存の標準と研究成果は対応する研究カードで追跡する。
-  - 追跡先: https://github.com/kamoyouhei/mathematics/pull/28
+  - 追跡先: https://github.com/kamoyouhei/mathematics/pull/30
 
 ## P3: 歴史・研究最前線・継続更新
 
