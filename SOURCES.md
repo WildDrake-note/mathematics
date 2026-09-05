@@ -2266,6 +2266,83 @@ DOI・恒久識別子:
 - 限界: 主な射程は有限次元の凸最適化であり、非凸問題の大域最適性、無限次元変分問題、非滑らかな最適化、特定solverの数値的成功をこの資料だけから結論しない。
 - 確認者メモ: 不等式制約の向き、実行可能性、強双対が成り立つ仮定、KKTの必要性と十分性を分け、凸でない問題へ保証を拡張しない。
 
+#### SRC-MOREAU-1965-PROXIMITY-DUALITY
+
+- 種別: 学術誌掲載論文、近接写像と凸双対性の一次資料、NUMDAM公式保存版
+- 書誌情報: J. J. Moreau, *Proximité et dualité dans un espace hilbertien*, *Bulletin de la Société Mathématique de France*, vol. 93, pp.273--299, 1965
+- 版・更新日: 1965年掲載版。NUMDAMの書誌、DOI、巻、頁、言語と、公式保存PDFの誌面を照合した。
+- DOI: https://doi.org/10.24033/bsmf.1625
+- NUMDAM公式記録: https://numdam.org/articles/10.24033/bsmf.1625/
+- NUMDAM公式保存PDF: https://www.numdam.org/item/10.24033/bsmf.1625.pdf
+- 確認日: 2026-09-05
+- 査読・訂正・撤回状態: *Bulletin de la Société Mathématique de France*掲載論文である。NUMDAM公式記録に現代的な査読工程、包括的正誤表、訂正または撤回の表示は確認できなかったため、掲載事実と固定誌面を確認した資料として扱う。
+- 利用条件: 公式保存PDFは Copyright © Bulletin de la Société Mathématique de France 1965、all rights reserved相当の表示を持つ。NUMDAMでの公開を再利用許諾と解釈せず、数学的事実、定義、定理の仮定と射程の照合だけに用いる。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`、`ops/runs/2026-09-05-APP-001.md`
+- 確認した主張・箇所: Hilbert空間上の近接点・近接写像、凸関数の双対性、Moreau型の分解と近接作用素の基本的性質を確認した。
+- 限界: 原論文はHilbert空間上の凸解析を扱う。有限次元での具体的な近接勾配算法の反復計算、ISTAの収束率、画像復元modelの妥当性、非凸問題の保証をこの資料だけから導かない。
+- 確認者メモ: 本文の文章、定義文、証明表現、数式の配列、記号配置、図、例を複製・翻訳・改変せず、近接写像と双対性に関する数学的事実だけを独立に照合する。
+
+#### SRC-COMBETTES-WAJS-2005-FORWARD-BACKWARD
+
+- 種別: 査読誌掲載論文、複合凸最適化とforward--backward splittingの一次資料
+- 書誌情報: Patrick L. Combettes and Valérie R. Wajs, *Signal Recovery by Proximal Forward-Backward Splitting*, *Multiscale Modeling & Simulation*, vol. 4, no. 4, pp.1168--1200, 2005
+- 版・更新日: 書誌年は2005年。SIAM公式記録はonline publicationを2006-07-26と表示するため、書誌年とonline公開日を分けて記録する。
+- DOI: https://doi.org/10.1137/050626090
+- SIAM公式ページ: https://epubs.siam.org/doi/10.1137/050626090
+- 確認日: 2026-09-05
+- 査読・訂正・撤回状態: *Multiscale Modeling & Simulation*掲載論文。SIAM公式記録で著者、巻号、頁、DOI、online公開日を照合した。確認日時点で同ページに訂正または撤回の表示は確認しなかった。
+- 利用条件: Copyright © 2005 Society for Industrial and Applied Mathematics。SIAMの権利留保資料であり、CC等の一般的な再利用許諾は確認できない。閲覧可能性を複製・翻訳・改変許可とみなさず、数学的事実の照合だけに用いる。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`、`ops/runs/2026-09-05-APP-001.md`
+- 確認した主張・箇所: 二つの凸関数の和として表す複合最小化、滑らかな項のforward stepと非滑らかな項のproximal backward step、適切な正則性・step幅の下での反復収束、信号復元への適用範囲を確認した。
+- 限界: 論文の収束結論には関数の凸性・下半連続性、勾配のLipschitz性、解の存在、step幅などの条件がある。任意の非凸正則化、任意の可変step、有限反復での厳密解、観測画像の真値回復を保証する資料とは読まない。
+- 確認者メモ: 文章、証明表現、数式配列、算法記述、図、表、信号・画像例、codeを複製・翻訳・改変せず、複合凸問題とforward--backward収束の数学的事実だけを独立に照合する。
+
+#### SRC-BECK-TEBOULLE-2009-FISTA
+
+- 種別: 査読誌掲載論文、ISTA・FISTAと複合凸最適化の一次資料
+- 書誌情報: Amir Beck and Marc Teboulle, *A Fast Iterative Shrinkage-Thresholding Algorithm for Linear Inverse Problems*, *SIAM Journal on Imaging Sciences*, vol. 2, no. 1, pp.183--202, 2009
+- 版・更新日: 2009年掲載版。SIAM公式記録は2008-02-25投稿、2008-10-23受理、2009-03-04online公開と表示する。
+- DOI: https://doi.org/10.1137/080716542
+- SIAM公式ページ: https://epubs.siam.org/doi/10.1137/080716542
+- 確認日: 2026-09-05
+- 査読・訂正・撤回状態: *SIAM Journal on Imaging Sciences*掲載論文。SIAM公式記録で著者、巻号、頁、DOI、投稿・受理・公開日を照合した。確認日時点で同ページに訂正または撤回の表示は確認しなかった。
+- 利用条件: Copyright © 2009 Society for Industrial and Applied Mathematics。SIAMの権利留保資料であり、CC等の一般的な再利用許諾は確認できない。論文本文を複製・翻訳・改変せず、数学的事実の照合だけに用いる。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`、`ops/runs/2026-09-05-APP-001.md`
+- 確認した主張・箇所: 滑らかな凸項と単純な非滑らか凸項の和を最小化する設定、勾配のLipschitz定数、最小解の存在、固定stepまたはbacktrackingに関する仮定と、ISTAの目的値gapが $O(1/k)$ となる保証の射程を確認した。FISTAの加速保証はISTAの保証と区別して読んだ。
+- 限界: $O(1/k)$ は指定された複合凸問題、step選択、目的値gapについての漸近上界であり、任意の非凸問題、反復点距離、有限回での厳密解、実画像の知覚品質を無条件に保証しない。
+- 確認者メモ: 論文の文章、証明表現、式の順序、擬似code、図、表、画像、数値実験を複製・翻訳・改変せず、ISTAの仮定と $O(1/k)$ 保証を含む数学的事実だけを独立に照合する。
+
+#### SRC-RUDIN-OSHER-FATEMI-1992-TV-DENOISING
+
+- 種別: 査読誌掲載論文、total variation画像雑音除去の一次資料
+- 書誌情報: Leonid I. Rudin, Stanley Osher, and Emad Fatemi, *Nonlinear Total Variation Based Noise Removal Algorithms*, *Physica D: Nonlinear Phenomena*, vol. 60, nos. 1--4, pp.259--268, 1992
+- 版・更新日: 1992-11-01掲載版。Elsevier公式記録で著者、誌名、巻号、頁、日付、DOIを照合した。
+- DOI: https://doi.org/10.1016/0167-2789%2892%2990242-F
+- Elsevier公式ページ: https://www.sciencedirect.com/science/article/pii/016727899290242F
+- 確認日: 2026-09-05
+- 査読・訂正・撤回状態: *Physica D: Nonlinear Phenomena*掲載論文。Elsevier公式記録で固定書誌とabstractを確認した。確認日時点で同ページに訂正または撤回の表示は確認しなかった。
+- 利用条件: Elsevierの権利留保資料であり、公式ページにCC等の一般的な再利用許諾は示されない。公開abstractと書誌を閲覧できることを本文、図、式、算法の再利用許可とは解釈しない。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`、`ops/runs/2026-09-05-APP-001.md`
+- 確認した主張・箇所: 原論文が雑音統計に関する制約の下でtotal variationを最小化する制約形を提示し、Lagrange乗数とgradient-projection型の流れを用いることを、Elsevier公式abstractと固定書誌から確認した。
+- 限界: 後世に広く用いられる二乗data fidelityを加えた罰則形、その正則化parameter規約、離散化、境界条件、split Bregman法を原論文が同一の形で提示したとは扱わない。画像の真値回復、全ての雑音model、全てのparameter選択を保証するものでもない。
+- 確認者メモ: 原論文の文章、説明順、式配列、偏微分方程式の展開、図、画像、算法を複製・翻訳・改変せず、ROFの制約形という歴史的・数学的事実だけを独立に照合する。
+
+#### SRC-GETREUER-2012-ROF-IPOL
+
+- 種別: 査読付き再現可能研究論文、ROF罰則形・split Bregman実装の公式解説
+- 書誌情報: Pascal Getreuer, *Rudin-Osher-Fatemi Total Variation Denoising using Split Bregman*, *Image Processing On Line*, vol. 2, pp.74--95, 2012
+- 版・更新日: 原版は2012-05-19公開。IPOLの履歴では2012-08-07に二つの数式上の誤植を訂正し、current versionは2012-12-04公開でp.8のformula 35の誤植を訂正した。2022-01-01の変更は編集者情報の追加であり、数学的版の履歴と区別する。
+- DOI: https://doi.org/10.5201/ipol.2012.g-tvd
+- IPOL公式ページ・版履歴: https://www.ipol.im/pub/art/2012/g-tvd/
+- IPOL公式権利条件: https://www.ipol.im/meta/copyright/
+- 確認日: 2026-09-05
+- 査読・訂正・撤回状態: IPOLは論文本文とsource codeを査読し、online demonstrationを検査・管理するjournalである。公式ページの履歴で原版、二回の数式訂正、current version、後年の編集者情報追加を照合した。撤回表示は確認しなかったため、本文の参照版は2012-12-04のcurrent versionに固定する。
+- 利用条件: manuscriptはCC BY-NC-SA 3.0、付属codeはsimplified BSD licenseと表示され、両者の条件は同一でない。本書はMIT Licenseで公開するため、NonCommercial・ShareAlike条件を持つmanuscriptの文章、図、表、数式配列を移植しない。simplified BSDのcodeも今回使用、複製、翻案していない。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`、`ops/runs/2026-09-05-APP-001.md`
+- 確認した主張・箇所: 二乗data fidelityとtotal variationを組み合わせる罰則形、split Bregmanによる有限画像上の計算、Gaussian雑音を中心とする観測model、論文固有のparameter規約では小さい $\lambda$ が強いdenoisingを意味すること、版ごとの数式訂正を確認した。
+- 限界: 原ROF論文の制約形とIPOLの罰則形を同一の式として引用せず、 $\lambda$ の置き場所や係数が異なる資料間で大小の意味を移さない。経験的parameter初期化、有限画像、選んだ離散TV・境界処理、split Bregman実装の結果を、連続問題の一般定理や未知の真画像の回復保証とは読まない。
+- 確認者メモ: article manuscript、図、画像、式配列、説明、実験、online demo、付属codeを利用せず、罰則形、parameter規約、訂正履歴、適用限界に関する数学的・書誌的事実だけを独立に照合する。
+
 #### SRC-ASTROM-MURRAY-2008-FEEDBACK
 
 - 種別: feedback制御の専門教科書、出版社刊行書、大学公式repository公開版
