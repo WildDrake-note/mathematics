@@ -734,6 +734,7 @@
   - 追加実行記録（2）: [2026-09-05 RES-010 第2増分](ops/runs/2026-09-05-RES-010-2.md)
   - 追加進捗（2）: 結果カード `RF-11-004` として、Newton--Thorneによる総実体上の非CM Hilbertモジュラー形式の全対称冪リフトを、Annals正式版、CC BY 4.0の査読済み受理稿、固定arXiv第2版、Clayによる独立した重要性評価、否定検索に分けて確認した。第92章に線形代数から局所・大域へ進む入口、定理Aの全量化、証明地図、CM・重み・一般函手性の境界、独自演習7問と解答を追加した。
   - 残作業: Bianchiモジュラー形式のRamanujan・Sato--Tateと後続の平行重み境界を比較して独立カード化し、Galois表現など別系統の主要成果を一件ずつ検証する。`RF-11-001` は2026-11-12、`RF-11-002` は2026-11-28、`RF-11-003` と `RF-11-004` は2026-12-04までに前線を再確認し、訂正・撤回、仮定を弱める一般化、未解決境界を追う。保型形式・保型表現の体系的な基礎は `UNI-050` で整備する。
+  - 追加追跡先（2）: https://github.com/kamoyouhei/mathematics/pull/31
   - 追加追跡先: https://github.com/kamoyouhei/mathematics/pull/29
   - 追跡先: https://github.com/kamoyouhei/mathematics/pull/27
 

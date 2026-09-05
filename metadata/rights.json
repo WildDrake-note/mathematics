@@ -5310,6 +5310,8 @@
     {"path":"SOURCES.md","url":"https://arxiv.org/licenses/nonexclusive-distrib/1.0/license.html","purposeJa":"Newton--Thorne arXiv固定版に適用される非独占的配布ライセンス","sourceIds":["SRC-NEWTON-THORNE-2025-HILBERT-SYMMETRIC-POWER-ARXIV-V2"]},
     {"path":"SOURCES.md","url":"https://www.claymath.org/news/2024-clay-research-award/","purposeJa":"Newton--Thorne対称冪函手性の独立した研究史的位置づけ","sourceIds":["SRC-CLAY-2024-NEWTON-THORNE-AWARD"]},
     {"path":"ops/runs/2026-09-05-RES-010-2.md","url":"https://github.com/kamoyouhei/mathematics/pull/30","purposeJa":"RES-010第2増分の積み重ね基点Draft PR","sourceIds":[]},
+    {"path":"BACKLOG.md","url":"https://github.com/kamoyouhei/mathematics/pull/31","purposeJa":"RES-010第2増分のDraft PR追跡先","sourceIds":[]},
+    {"path":"ops/runs/2026-09-05-RES-010-2.md","url":"https://github.com/kamoyouhei/mathematics/pull/31","purposeJa":"RES-010第2増分のDraft PR","sourceIds":[]},
     {"path":"scripts/validate_rights.ps1","url":"https://\\S+$","purposeJa":"https参照だけを認める検証正規表現のテキスト","sourceIds":[]}
   ],
   "contentVerificationExceptions": {
@@ -5321,7 +5323,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "f3500ff783ead5d674c4448aa1305df1870143b5",
-    "BACKLOG.md": "11facd171105924436544722ca77edf0cb707265",
+    "BACKLOG.md": "cb1ba132cb465df0f6aab73c36d35b48f998617c",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -5494,7 +5496,7 @@
     "ops/runs/2026-08-30-RES-010.md": "cf54f4b13f73fa07d49ed1294184aba6aba62d2f",
     "ops/runs/2026-08-30-APP-001.md": "3ca0ede3fbdc523c8219a3e0506dd7bc4f71ba97",
     "ops/runs/2026-09-05-RES-010.md": "f3446db84145e4fb623ef1962c2d35907eb555da",
-    "ops/runs/2026-09-05-RES-010-2.md": "390c3780e7f3266d7358761438e1cce56595b6e7",
+    "ops/runs/2026-09-05-RES-010-2.md": "66d6e396518a82314cf439a81afff0c41e9ba0d4",
     "ops/runs/2026-09-05-APP-001.md": "3274e76ae6375d98c6ad05e0f3c9b518702289f0",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
