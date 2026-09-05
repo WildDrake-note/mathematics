@@ -381,7 +381,7 @@ foreach($raw in @($manifest.events)){
     if(-not($raw.taskId -is [string])-or [string]$raw.taskId -cnotmatch '^[A-Z]+-[0-9]{3}$'){Add-Error ($context+'.taskIdが正規IDではありません。')}
     if(-not$taskById.ContainsKey([string]$raw.taskId)){Add-Error ($context+'.taskIdがBACKLOGにありません。')}
     else { $actualLane=Get-Lane $taskById[[string]$raw.taskId] ([int]$manifest.policy.emergencyPriority) ([string]$manifest.policy.researchIdPattern); if($actualLane-cne[string]$raw.lane){Add-Error ('{0}.laneがタスク分類と一致しません: expected={1}' -f $context,$actualLane)} }
-    $runPath=[string]$raw.runPath; $runMatch=[regex]::Match($runPath,'^ops/runs/(?<date>\d{4}-\d{2}-\d{2})-(?<id>[A-Z]+-[0-9]{3})\.md$')
+    $runPath=[string]$raw.runPath; $runMatch=[regex]::Match($runPath,'^ops/runs/(?<date>\d{4}-\d{2}-\d{2})-(?<id>[A-Z]+-[0-9]{3})(?:-(?<ordinal>[2-9][0-9]*))?\.md$')
     if(-not($raw.runPath -is [string])-or-not$runMatch.Success){Add-Error ($context+'.runPathが正規形式ではありません。')}
     else{
         if($runMatch.Groups['date'].Value-cne[string]$raw.selectedOn-or$runMatch.Groups['id'].Value-cne[string]$raw.taskId){Add-Error ($context+'.runPathがselectedOn/taskIdと一致しません。')}
@@ -406,7 +406,7 @@ $activationRunPath='ops/runs/{0}-{1}.md' -f $manifest.trackingStartedOn,$manifes
 if(-not$eventRunPaths.ContainsKey($activationRunPath)){Add-Error ('採用イベントのrunPathがeventsにありません: {0}' -f $activationRunPath)}
 $runsDirectory=Join-Path $root 'ops\runs'
 foreach($runFile in @(Get-ChildItem -LiteralPath $runsDirectory -File -Filter '*.md')){
-    $nameMatch=[regex]::Match($runFile.Name,'^(?<date>\d{4}-\d{2}-\d{2})-(?<id>[A-Z]+-[0-9]{3})\.md$')
+    $nameMatch=[regex]::Match($runFile.Name,'^(?<date>\d{4}-\d{2}-\d{2})-(?<id>[A-Z]+-[0-9]{3})(?:-(?<ordinal>[2-9][0-9]*))?\.md$')
     if(-not$nameMatch.Success){
         if($runFile.Name-match'^(?<date>\d{4}-\d{2}-\d{2})-' ){
             $nameDate=Get-DateValue $Matches['date'] ('ops/runs/'+$runFile.Name) $false

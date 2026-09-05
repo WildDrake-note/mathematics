@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "ledgerPath": "book/記号と用語.md",
-  "lastChecked": "2026-08-30",
+  "lastChecked": "2026-09-05",
   "sourceIds": ["SRC-BIPM-2026-SI-9-401", "SRC-GITHUB-2026-MATH-MARKDOWN"],
   "categories": [
     {"id":"number-set","labelJa":"数の集合"},
@@ -475,7 +475,8 @@
     {"id":"SYM-KL-DIVERGENCE","categoryId":"information-cryptography","canonicalLatex":"D_{\\mathrm{KL}}(p\\Vert q)=\\sum_x p(x)\\log_2\\frac{p(x)}{q(x)}","readingJa":"pからqへのKL divergence","meaningJa":"二つの確率分布の相対的なずれを測る非負量。一般には対称でなく三角不等式も満たさない。","definedAt":{"path":"book/37-最適化・情報・数理モデル.md","heading":"情報量は確率分布に対して定義する"},"relatedTermIds":["TERM-RELATIVE-ENTROPY"]},
     {"id":"SYM-MUTUAL-INFORMATION","categoryId":"information-cryptography","canonicalLatex":"I(X;Y)=H(X)-H(X\\mid Y)=D_{\\mathrm{KL}}(p_{XY}\\Vert p_Xp_Y)","readingJa":"XとYの相互情報量I X Y","meaningJa":"一方を知ることで他方の不確実性が平均してどれだけ減るかを表す量。周辺分布の積からの相対entropyにも等しい。","definedAt":{"path":"book/37-最適化・情報・数理モデル.md","heading":"情報量は確率分布に対して定義する"},"relatedTermIds":["TERM-MUTUAL-INFORMATION"]},
     {"id":"SYM-CHANNEL-CAPACITY","categoryId":"information-cryptography","canonicalLatex":"C=\\max_{p(x)} I(X;Y)","readingJa":"離散無記憶通信路の容量C","meaningJa":"通信路を固定し、入力分布を選んで得られる相互情報量の最大値。信頼できる漸近的な伝送率の境界になる。","definedAt":{"path":"book/37-最適化・情報・数理モデル.md","heading":"通信路容量は入力分布も最適化する"},"relatedTermIds":["TERM-CHANNEL-CAPACITY"]},
-    {"id":"SYM-SIR-MODEL","categoryId":"mathematical-modeling-applications","canonicalLatex":"\\dot s=-\\beta si,\\quad \\dot i=\\beta si-\\gamma i,\\quad \\dot r=\\gamma i","readingJa":"割合で表したSIRモデル","meaningJa":"閉じた均質集団を感受性・感染・回復の三割合へ分ける決定論的常微分方程式モデル。","definedAt":{"path":"book/37-最適化・情報・数理モデル.md","heading":"SIR modelでは閾値の対象集団を固定する"},"relatedTermIds":["TERM-SIR-MODEL"]}
+    {"id":"SYM-SIR-MODEL","categoryId":"mathematical-modeling-applications","canonicalLatex":"\\dot s=-\\beta si,\\quad \\dot i=\\beta si-\\gamma i,\\quad \\dot r=\\gamma i","readingJa":"割合で表したSIRモデル","meaningJa":"閉じた均質集団を感受性・感染・回復の三割合へ分ける決定論的常微分方程式モデル。","definedAt":{"path":"book/37-最適化・情報・数理モデル.md","heading":"SIR modelでは閾値の対象集団を固定する"},"relatedTermIds":["TERM-SIR-MODEL"]},
+    {"id":"SYM-SYMMETRIC-POWER","categoryId":"linear-algebra","canonicalLatex":"\\operatorname{Sym}^m V","readingJa":"ベクトル空間Vのm次対称冪","meaningJa":"m重テンソル積で因子の置換による違いを同一視して作るベクトル空間。二次元Vでは単項式型のm+1個の基底をもつ。","definedAt":{"path":"book/92-研究最前線の読み方.md","heading":"1　二次元の情報を対称冪で持ち上げる"},"relatedTermIds":["TERM-SYMMETRIC-POWER"]}
   ],
   "terms": [
     {"id":"TERM-MAP","categoryId":"mapping","headwordJa":"写像","readingJa":"しゃぞう","definitionJa":"集合 A の各要素へ集合 B の要素をただ一つ対応させる規則。","definedAt":{"path":"book/08-集合と写像.md","heading":"写像"},"relatedSymbolIds":["SYM-MAP-DECLARATION","SYM-MAPS-TO","SYM-IDENTITY-MAP"]},
@@ -1479,7 +1480,12 @@
     {"id":"TERM-PERFECT-SECRECY","categoryId":"information-cryptography","headwordJa":"完全秘匿","readingJa":"かんぜんひとく","definitionJa":"暗号文を観測しても平文の事後分布が事前分布から変わらない情報理論的安全性。one-time padでは鍵の一様性、独立性、長さ、秘密共有、一回限りの使用が要る。","definedAt":{"path":"book/37-最適化・情報・数理モデル.md","heading":"one-time padは完全秘匿の仮定を見せる"},"relatedSymbolIds":[]},
     {"id":"TERM-SIR-MODEL","categoryId":"mathematical-modeling-applications","headwordJa":"SIRモデル","readingJa":"えすあいあーるもでる","definitionJa":"集団を感受性、感染、回復の区画へ分け、区画間の移動を表す感染症モデル。基本形は閉じた均質集団と一定の係数などを仮定する。","definedAt":{"path":"book/37-最適化・情報・数理モデル.md","heading":"SIR modelでは閾値の対象集団を固定する"},"relatedSymbolIds":["SYM-SIR-MODEL"]},
     {"id":"TERM-NASH-EQUILIBRIUM","categoryId":"mathematical-modeling-applications","headwordJa":"Nash均衡","readingJa":"なっしゅきんこう","definitionJa":"他のplayerのstrategyを固定したとき、どのplayerも自分だけのstrategy変更ではpayoffを改善できないstrategy組。効率性や動学的到達可能性は別の性質である。","definedAt":{"path":"book/37-最適化・情報・数理モデル.md","heading":"Nash均衡は一方的変更への安定性である"},"relatedSymbolIds":[]},
-    {"id":"TERM-EXTERNALITY","categoryId":"mathematical-modeling-applications","headwordJa":"外部性","readingJa":"がいぶせい","definitionJa":"ある意思決定が他者へ与える便益や損失の一部が、意思決定者の目的や市場価格に組み込まれないこと。私的な最適化と社会的評価をずらし得る。","definedAt":{"path":"book/37-最適化・情報・数理モデル.md","heading":"Nash均衡は一方的変更への安定性である"},"relatedSymbolIds":[]}
+    {"id":"TERM-EXTERNALITY","categoryId":"mathematical-modeling-applications","headwordJa":"外部性","readingJa":"がいぶせい","definitionJa":"ある意思決定が他者へ与える便益や損失の一部が、意思決定者の目的や市場価格に組み込まれないこと。私的な最適化と社会的評価をずらし得る。","definedAt":{"path":"book/37-最適化・情報・数理モデル.md","heading":"Nash均衡は一方的変更への安定性である"},"relatedSymbolIds":[]},
+    {"id":"TERM-SYMMETRIC-POWER","categoryId":"linear-algebra","headwordJa":"対称冪","readingJa":"たいしょうべき","definitionJa":"テンソル積の因子を入れ替える置換作用による違いを同一視して得る構成。二次元表現のm次対称冪はm+1次元の表現になる。","definedAt":{"path":"book/92-研究最前線の読み方.md","heading":"1　二次元の情報を対称冪で持ち上げる"},"relatedSymbolIds":["SYM-SYMMETRIC-POWER"]},
+    {"id":"TERM-AUTOMORPHIC-REPRESENTATION","categoryId":"number-theory","headwordJa":"保型表現","readingJa":"ほけいひょうげん","definitionJa":"アデール群上の関数空間に現れる表現として、場所ごとの局所表現を一つの大域対象へまとめる枠組み。本節ではGL_n上の尖点保型表現を扱う。","definedAt":{"path":"book/92-研究最前線の読み方.md","heading":"2　局所データを変換してから大域化する"},"relatedSymbolIds":[]},
+    {"id":"TERM-HILBERT-MODULAR-FORM","categoryId":"number-theory","headwordJa":"Hilbertモジュラー形式","readingJa":"ひるべるともじゅらーけいしき","definitionJa":"総実体に対して古典的モジュラー形式を一般化した保型形式。場所ごとの重みをもち、対応するGL_2の保型表現を通じて扱える。","definedAt":{"path":"book/92-研究最前線の読み方.md","heading":"3　定理Aの量化を一行ずつ読む"},"relatedSymbolIds":[]},
+    {"id":"TERM-LOCAL-LANGLANDS-PARAMETER","categoryId":"number-theory","headwordJa":"局所Langlandsパラメータ","readingJa":"きょくしょらんぐらんずぱらめーた","definitionJa":"局所体上の一般線形群の既約許容表現を、同じ次元の局所Galois・Weil--Deligne型データへ対応させる側のパラメータ。正規化を固定して比較する。","definedAt":{"path":"book/92-研究最前線の読み方.md","heading":"2　局所データを変換してから大域化する"},"relatedSymbolIds":[]},
+    {"id":"TERM-LANGLANDS-FUNCTORIALITY","categoryId":"number-theory","headwordJa":"Langlands函手性","readingJa":"らんぐらんずかんしゅせい","definitionJa":"L群の準同型などに沿って、一方の群の保型表現を別の群の保型表現へ移し、局所パラメータやL関数の対応を保つと期待される原理。個別系列の定理と一般予想を区別する。","definedAt":{"path":"book/92-研究最前線の読み方.md","heading":"4　「リフトが存在する」の強さ"},"relatedSymbolIds":[]}
   ],
   "exceptions": [
     {"id":"EXC-ARROW-DEPENDENCY","tokenOrLatex":"A \\to B","scopePaths":["book/概念の地図.md"],"meaningJa":"章Aが章Bの主要な学習前提である。","ruleJa":"写像の矢印ではないことをページ冒頭の凡例で説明する。","localLegendRequired":true},

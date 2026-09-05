@@ -12,10 +12,10 @@
 | 項目 | 件数 |
 |---|---:|
 | MSC検索プロファイル | 63 |
-| 検索実行 | 3 |
-| 研究カード | 3 |
-| 検証済み | 3 |
-| 短周期 / 分野周期 | 3 / 0 |
+| 検索実行 | 4 |
+| 研究カード | 4 |
+| 検証済み | 4 |
+| 短周期 / 分野周期 | 4 / 0 |
 
 ## 研究カード
 
@@ -24,6 +24,7 @@
 | RF-11-001 | 11B30 | 検証済み | 正式版 / 査読済み | m >= 2<br>Gはアーベル群でmG=0<br>Aは有限かつ空でない<br>\|A+A\| <= K\|A\| | Aは、位数が\|A\|以下のある部分群Hの高々(2K)^{O(m^3)}個の剰余類で被覆できる。さらにHはell A-ell Aに含まれ、ellは(2+m log K)^{O(m^3 log m)}で上から評価される。 | SRC-NAIR-2026-ADDITIVE-INFORMATION-SURVEY<br>SRC-RAGHAVAN-2026-FREIMAN-RUZSA-V2 | 2026-11-12（短周期） | RES-010 |
 | RF-11-002 | 11M26 | 検証済み | 正式版 / 査読済み | すべてのnで\|b_n\| <= 1<br>t_rは[0,T]内にあり互いの距離が1以上<br>各rで\|sum_{n=N}^{2N} b_n n^{it_r}\| >= V<br>零点密度では1/2 <= sigma <= 1<br>短区間の系では固定したepsilon>0かつx^{17/30+epsilon} <= y <= x^{0.99} | 大値点数は R <= T^{o(1)}(N^2 V^{-2}+N^{18/5}V^{-4}+T N^{12/5}V^{-4}) を満たす。1/2<=sigma<=1で、これから N(sigma,T) <= T^{15(1-sigma)/(3+5sigma)+o(1)} を得て、Inghamの評価と組み合わせると N(sigma,T) <= T^{30(1-sigma)/13+o(1)} となる。さらに所定のyについて pi(x+y)-pi(x)=y/log x+O_epsilon(y exp(-(log x)^{1/4})) を得る。 | SRC-STARICHKOVA-2025-SHORT-INTERVALS<br>SRC-CHEN-GUPTA-LI-2026-CHARACTER-LARGE-VALUES-V2 | 2026-11-28（短周期） | RES-010 |
 | RF-11-003 | 11G05 | 検証済み | 正式版 / 査読済み | K/Fは数体の二次拡大<br>AはF上のアーベル多様体<br>一般の環への帰結ではRは無限、可換、Z代数として有限生成<br>Hilbert第10問題を決定問題として述べる際はRの元と多項式について固定した有効符号化を用い、入力はR係数の有限個の変数をもつ多項式で、問うのはR内の解の存在 | 任意の二次拡大K/Fに対し、rank A(F)=rank A(K)>0となるA/Fが存在する。これにより任意の数体KでZはO_K上Diophantineであり、H10(O_K)は否定的、すなわちO_K係数の多項式がO_K解をもつかを全入力で決定する算法は存在しない。Eisenträgerの移送結果を通じ、同じ否定的結論は任意の無限で有限生成な可換Z代数にも及ぶ。 | SRC-KOYMANS-PAGANO-2026-H10-ADDITIVE-COMBINATORICS<br>SRC-GARCIA-FRITZ-PASTEN-VIDAUX-2025-H10Q-EFFECTIVITY | 2026-12-04（短周期） | RES-010 |
+| RF-11-004 | 11F41 | 検証済み | 正式版 / 査読済み | Fは総実体<br>piはGL_2(A_F)の尖点保型表現<br>piは非CM<br>pi_infinityは本質的平方可積分<br>nは2以上の整数 | GL_n(A_F)の尖点保型表現Pi_nが存在し、すべての場所vで rec_{F_v}(Pi_{n,v}) は Sym^{n-1} composed with rec_{F_v}(pi_v) と同型である。 | SRC-CLAY-2024-NEWTON-THORNE-AWARD | 2026-12-04（短周期） | RES-010 |
 
 ## 分類上の注意
 
@@ -32,6 +33,7 @@
 | RF-11-001 | 11B30 | MathSciNetは副分類11L05、14K05も表示するが、論文内容との整合を要再確認とした。出版社ページにはMSC2020に存在しないコードと無関係なキーワードも見つかったため、いずれも採用分類として転記しない。 |
 | RF-11-002 | 11M26, 11N05 | Annals正式ページのPrimary 2020は11M26、Secondaryは11N05である。研究カバレッジは本台帳の主分類だけをMSC大分類11へ投影する。 |
 | RF-11-003 | 11G05 | JAMS正式記録はMSC2020の11G05、03D35、03D25、11D99をすべてPrimaryとして表示する。本台帳の単一primaryMsc欄では結果の幾何的入力に対応する11G05を投影代表に選び、残る三分類はqueryBasisに保持する。出版社が優先順位を付けたという意味ではなく、研究カバレッジは代表分類のMSC大分類11だけへ投影する。 |
+| RF-11-004 | 11F41, 11F80 | Annals正式ページのPrimary 2020は11F41、Secondaryは11F80である。研究カバレッジは主分類11F41だけをMSC大分類11へ投影する。 |
 
 MSC小分類は現在、書式と大分類の存在だけを機械検証する。MSC2020の小分類完全一覧との照合は今後の拡張事項である。
 
@@ -108,6 +110,29 @@ MSC小分類は現在、書式と大分類の存在だけを機械検証する�
 |---|---|---|---|
 | `10.1007/s00222-025-01392-3` | 採用 | version-of-record-fixed, primary-claim-reconstructed, independent-peer-reviewed-proof, integrity-search-clear | 全文公開の査読済み正式版から主定理・系・証明地図を再構成し、別著者群によるJAMSの独立証明、否定検索、再確認期限をそろえてRF-11-003へ採用した。 |
 | `10.1090/jams/1081` | 保留 | independent-peer-reviewed-proof, same-main-consequence, distinct-rank-stability-method, monitor-corrections | 同じ主要帰結を別手法で得る独立した査読済み論文として確認経路に採用した。別カードとして重複計上せず、方法比較と今後の更新をRES-010で追跡する。 |
+
+### SR-2026-09-05-RF-11-004
+
+- カード: `RF-11-004`
+- 調査期間: 2022-12-07 から 2026-09-05
+- MSC: 11F41, 11F80
+
+| 検索ID | 経路 | 提供元 | 実行した式 | 結果数 | 確認数 |
+|---|---|---|---|---:|---:|
+| Q-NT-SYMMETRIC-POWER-ANNALS-DOI | 刊行状態 | SRC-NEWTON-THORNE-2026-HILBERT-SYMMETRIC-POWER-VOR | `10.4007/annals.2026.203.1.4` | 1 | 1 |
+| Q-NT-SYMMETRIC-POWER-CAMBRIDGE-AAM | 後続文献 | SRC-NEWTON-THORNE-2026-HILBERT-SYMMETRIC-POWER-AAM | `10.17863/CAM.125768 accepted manuscript symmetric power functoriality` | 1 | 1 |
+| Q-NT-SYMMETRIC-POWER-ARXIV-V2 | プレプリント | SRC-NEWTON-THORNE-2025-HILBERT-SYMMETRIC-POWER-ARXIV-V2 | `id:2212.03595v2` | 1 | 1 |
+| Q-NT-SYMMETRIC-POWER-CLAY-POSITIONING | 文献索引 | SRC-CLAY-2024-NEWTON-THORNE-AWARD | `site:claymath.org Newton Thorne 2024 Clay Research Award symmetric power functoriality` | 1 | 1 |
+
+| 否定的検索ID | 結果 | 関連件数 | 確認したhit（影響・解決） | 適用範囲の注意 |
+|---|---|---:|---|---|
+| NQ-NT-SYMMETRIC-POWER-PUBLICATION-INTEGRITY | 関連する問題なし | 0 | なし | 確認した公式記録では主定理を無効にする訂正・撤回・反例を見つけなかった。Crossmarkでは当該contentの更新データを取得できず、不存在を証明するものではない。 |
+| NQ-NT-SYMMETRIC-POWER-PREPRINT-INTEGRITY | 関連する問題なし | 0 | なし | v2がaccepted versionで初版から定理番号を変更したことは確認したが、主結果を無効にする訂正・撤回・反例は記録範囲で見つからなかった。不在を証明するものではない。 |
+
+| 候補 | 採否 | 理由コード | 記録 |
+|---|---|---|---|
+| `10.4007/annals.2026.203.1.4` | 採用 | version-of-record-fixed, primary-claim-reconstructed, independent-positioning-confirmed, integrity-search-clear | 査読済み正式版、CC BY 4.0の受理稿、accepted versionと表示された固定arXiv v2、独立した重要性の位置づけ、否定検索、再確認期限をそろえ、RF-11-004へ採用した。 |
+| `10.1017/fmp.2024.29` | 保留 | adjacent-result, later-stronger-result, frontier-comparison-incomplete, separate-card-required | Bianchiモジュラー形式のRamanujan・Sato--Tateは相補的な重要成果だが、potential automorphyとactual functoriality、平行重み境界、その後のより広い未査読結果を比較する必要があるため、独立カード候補としてRES-010へ残す。 |
 
 ## MSC検索プロファイル
 

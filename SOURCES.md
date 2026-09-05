@@ -2,7 +2,7 @@
 
 このファイルは、本文の数学的主張を追跡可能にし、教育課程と研究動向を継続的に更新するための基準です。リンクが存在すること、検索上位に出ること、広く読まれていることだけでは、主張の正しさや複製許可の根拠になりません。
 
-最終確認日: 2026-08-30
+最終確認日: 2026-09-05
 
 各リポジトリファイル、問題、図、引用候補、第三者ライセンス区画の公開可否は [RIGHTS.md](RIGHTS.md) に記録します。この資料台帳は主張の根拠、権利台帳は素材の利用可否を扱い、相互に参照します。
 
@@ -2834,6 +2834,63 @@ DOI・恒久識別子:
 - 利用条件: 出版社本文を翻訳・改変・再配布できるCC等の一般許諾を確認しなかったため、権利留保資料として扱う。必要最小限の書誌事実、要旨上の未解決状態、問題設定の違いだけを独自に要約し、文章、証明表現、数式配置、図、表を転載・翻訳しない。
 - 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-05-RES-010.md`
 - 確認者メモ: 高さ比較条件付きの決定不能性を、通常の `H10(Q)` の解決と混同しない。時点付きの未解決境界を支える補助資料であり、二つの主証明の確認経路には数えない。
+
+#### SRC-NEWTON-THORNE-2026-HILBERT-SYMMETRIC-POWER-VOR
+
+- 種別: 査読済み研究論文、出版社Version of Record、正式な書誌・要旨
+- 書誌情報: James Newton, Jack A. Thorne, *Symmetric power functoriality for Hilbert modular forms*, Annals of Mathematics 203(1), 2026, pp. 283--347
+- DOI: https://doi.org/10.4007/annals.2026.203.1.4
+- 出版社公式ページ: https://annals.math.princeton.edu/2026/203-1/p04
+- 出版履歴: received 2023-01-17、revised 2025-01-09、accepted 2024-02-18、online 2025-12-31。通常の時系列と逆に見える箇所を推測で修正せず、出版社表示のまま記録する。
+- 分類: MSC2020 Primary `11F41`、Secondary `11F80`
+- 確認日: 2026-09-05
+- 査読・訂正・撤回状態: Annalsの査読済み正式記録として題名、著者、巻号頁、DOI、要旨、MSC、履歴を確認した。正確な題名、DOI、著者名による否定検索では、同日までに主定理を無効にする正式な訂正、撤回、反例を確認しなかった。これは不存在の証明ではない。
+- 利用条件: Annalsの[投稿案内](https://annals.math.princeton.edu/submission-guidelines)は、CC BYを付せる対象をオープンアクセス場所に置かれたaccepted versionとして説明し、同誌のpublished versionには適用しない。正式版を権利留保資料として、必要最小限の書誌、要旨上の事実、分類だけを独自に要約し、文章、証明表現、図表、数式配置を転載・翻訳しない。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-05-RES-010-2.md`
+- 確認した主張・箇所: 正式ページの要旨で、総実体上の正則な非CM Hilbertモジュラー形式について全ての対称冪が存在するという主結果、書誌、MSC、公開状態を確認した。定理の全量化と証明地図は公開受理稿 `SRC-NEWTON-THORNE-2026-HILBERT-SYMMETRIC-POWER-AAM` から再構成する。
+- 確認者メモ: 「一般のLanglands函手性を解決」「すべての数体・Hilbertモジュラー形式を包含」と広げない。対称冪の次数と行き先の一般線形群の添字を一つずらして記録する。
+
+#### SRC-NEWTON-THORNE-2026-HILBERT-SYMMETRIC-POWER-AAM
+
+- 種別: 査読済み受理稿、著者accepted manuscript、open access一次本文
+- 書誌情報: James Newton, Jack A. Thorne, *Symmetric power functoriality for Hilbert modular forms*, accepted manuscript for Annals of Mathematics
+- Cambridgeリポジトリ記録: https://www.repository.cam.ac.uk/items/ce847a4c-9585-4189-89ef-9c88f5473114
+- リポジトリDOI: https://doi.org/10.17863/CAM.125768
+- 受理稿全文: https://api.repository.cam.ac.uk/server/api/core/bitstreams/6bd9d94f-51d3-42e2-9cb1-ffc812189ac5/content
+- 出版社DOI: https://doi.org/10.4007/annals.2026.203.1.4
+- 確認日: 2026-09-05
+- 査読・版状態: Cambridgeリポジトリがpeer-reviewed accepted versionとして収録し、出版社DOIへ対応付けている。Theorem A、導入、証明概略、CM・重み・テンソル積に関する但し書きを本文で確認した。Annals正式版との全文章の逐字差分を完了したとは主張しない。
+- 利用条件: リポジトリ記録は [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)（CC BY 4.0）を明示する。翻案には著者、題名、版、公式URL、ライセンス、変更の表示が必要である。本書では許諾の有無に依存せず、数学的事実、量化、仮定、証明中の役割だけを独自の日本語と説明順で再構成し、本文表現、図表、数式配置を転載・翻訳しない。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-05-RES-010-2.md`
+- 確認した主張・箇所: Theorem Aで、総実体 $F$、$\mathrm{GL}_2(\mathbb A_F)$ の非CM尖点保型表現 $\pi$、本質的平方可積分な $\pi_\infty$、任意の $n\ge2$、$\mathrm{GL}_n(\mathbb A_F)$ の尖点表現 $\Pi_n$、全場所での局所Langlandsパラメータの対称 $(n-1)$ 乗との一致を確認した。導入と証明概略からGalois表現、合同、level raising、patching、随伴Selmer群、特殊なテンソル積入力、Bertrandの仮説を使う帰納の役割を確認した。
+- 確認者メモ: CMの場合はリフトが存在しないのではなく $n>2$ で非尖点的になる。一部だけ重み1となる不正則な場合は主定理の射程外である。非平行重みを許す一方、paritiousでない場合まで一律に通常のGalois表現を付ける説明は避ける。
+
+#### SRC-NEWTON-THORNE-2025-HILBERT-SYMMETRIC-POWER-ARXIV-V2
+
+- 種別: 著者投稿プレプリント、accepted versionと表示された固定第2版
+- 書誌情報: James Newton, Jack A. Thorne, *Symmetric power functoriality for Hilbert modular forms*, arXiv:2212.03595v2 [math.NT], 2025
+- 版・更新日: v1は2022-12-07、固定参照版v2は2025-02-19。著者コメントはaccepted versionであり、初版から定理番号が変わったと明記する。
+- 公式URL: https://arxiv.org/abs/2212.03595v2
+- HTML全文: https://arxiv.org/html/2212.03595v2
+- arXiv識別子DOI: https://doi.org/10.48550/arXiv.2212.03595
+- arXivライセンス: https://arxiv.org/licenses/nonexclusive-distrib/1.0/license.html
+- 確認日: 2026-09-05
+- 査読・訂正・撤回状態: arXiv自体を査読の根拠にはせず、査読済み正式版を `SRC-NEWTON-THORNE-2026-HILBERT-SYMMETRIC-POWER-VOR` として分離する。固定第2版の要旨、版履歴、本文を、受理稿との対応と再現可能なlocatorの補助に使う。
+- 利用条件: arXivのnon-exclusive distribution licenseはarXivへ永続的・非独占的な配布権を与えるもので、第三者による一般的な翻訳・改変・再配布許諾ではない。権利留保資料として、書誌、版履歴、数学的事実だけを独自に要約し、本文表現、証明、図表、数式配置を転載・翻訳しない。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-05-RES-010-2.md`
+- 確認した主張・箇所: v2のTheorem Aと導入を受理稿に照合し、主定理の対象、仮定、結論、全場所での局所整合性、および版による定理番号変更の注意を確認した。
+- 確認者メモ: 固定第2版は正式版の代替ではない。将来の版更新、正式版との差、訂正・撤回表示を次回期限までに再確認する。
+
+#### SRC-CLAY-2024-NEWTON-THORNE-AWARD
+
+- 種別: 独立した研究史上の位置づけ、学術機関公式記事
+- 書誌情報: Clay Mathematics Institute, “2024 Clay Research Award,” 2024-05-01
+- 公式URL: https://www.claymath.org/news/2024-clay-research-award/
+- 確認日: 2026-09-05
+- 状態・用途: NewtonとThorneの対称冪函手性の仕事を、Langlands計画のprototype test caseかつmilestoneとする研究賞の公式説明を確認した。別著者による独立証明や技術的な査読資料とは扱わず、重要性の独立した位置づけにだけ使う。
+- 利用条件: 記事を翻訳・改変・再配布できるCC等の一般許諾を確認しなかったため、権利留保資料として扱う。必要最小限の事実と研究史上の位置づけを独自に要約し、記事の文章、写真、構成を転載・翻訳しない。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-05-RES-010-2.md`
+- 確認者メモ: 賞の授与は主定理の独立検証ではない。一次本文の定理照合と区別し、重要性についての第三者評価にのみ数える。
 
 ### 分野分類と文献探索
 
