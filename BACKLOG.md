@@ -700,7 +700,7 @@
   - 実行記録: [2026-08-30 APP-001](ops/runs/2026-08-30-APP-001.md)、[2026-09-05 APP-001](ops/runs/2026-09-05-APP-001.md)、[2026-09-05 APP-001-2](ops/runs/2026-09-05-APP-001-2.md)、[2026-09-06 APP-001](ops/runs/2026-09-06-APP-001.md)
   - 部分進捗: 第37章のモデル監査と各応用入口に加え、凸性・強凸性を算法より先に定義し、proper・下半連続な拡張実数値凸関数、劣勾配・劣微分、指示関数・法錐、凸共役とFenchel--Young等号、近接写像・soft-thresholding、近接勾配法の停止mappingと $O(1/k)$ 保証、FISTAの固定stepおよびbacktracking更新・energy・ $O(1/k^2)$ 目的gap保証、有限次元の一次元TV雑音除去を接続した。FISTAでは目的値が一時的に増え得る固定反例、局所model受理と大域Lipschitz定数・最適性停止の違い、rateが試行回数・反復点距離・総実行時間の保証ではない境界、過大な初期曲率を下げない一方向探索の限界、原論文より広いproper・下半連続な設定への独立導出を明記した。ROF原論文の制約形と後続の罰則形、正則化係数の逆向きの規約、contrast低下・staircasing・非単射forward mapの限界を分けた。独自演習は132問と全解答、固定入力だけを使う検算は34項目になった。第19章の未定義だった劣勾配から定義節への参照も追加した。
   - 残作業: 非凸非滑らか最適化、FISTAのrestart・単調化・曲率を下げて試す変種、Douglas--Rachford法・ADMM・主双対分割法、確率・robust・分散・半正定値・全域最適化、待ち行列・在庫・scheduleを原子的な増分で整備する。状態観測器を含むoutput feedback、非線形・確率・分散・PDE制御、filtering・system identification、network・有限block長・量子情報、暗号security reduction・protocol・格子暗号、物理・生物・経済・二次元画像の各専門章と実data検証を順次整備する。時点依存の標準と研究成果は対応する研究カードで追跡する。
-  - 追跡先: https://github.com/kamoyouhei/mathematics/pull/32
+  - 追跡先: https://github.com/kamoyouhei/mathematics/pull/34
 
 ## P3: 歴史・研究最前線・継続更新
 
