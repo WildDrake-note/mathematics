@@ -2304,13 +2304,14 @@ DOI・恒久識別子:
 - 版・更新日: 2009年掲載版。SIAM公式記録は2008-02-25投稿、2008-10-23受理、2009-03-04online公開と表示する。
 - DOI: https://doi.org/10.1137/080716542
 - SIAM公式ページ: https://epubs.siam.org/doi/10.1137/080716542
-- 確認日: 2026-09-05
-- 査読・訂正・撤回状態: *SIAM Journal on Imaging Sciences*掲載論文。SIAM公式記録で著者、巻号、頁、DOI、投稿・受理・公開日を照合した。確認日時点で同ページに訂正または撤回の表示は確認しなかった。
+- 著者公開本文: https://www.tau.ac.il/~becka/FISTA.pdf
+- 確認日: 2026-09-06
+- 査読・訂正・撤回状態: *SIAM Journal on Imaging Sciences*掲載論文。SIAM公式記録で著者、巻号、頁、DOI、投稿・受理・公開日を照合し、著者公開本文で算法と定理の量化を確認した。確認日時点でSIAM公式ページに訂正または撤回の表示は確認しなかった。
 - 利用条件: Copyright © 2009 Society for Industrial and Applied Mathematics。SIAMの権利留保資料であり、CC等の一般的な再利用許諾は確認できない。論文本文を複製・翻訳・改変せず、数学的事実の照合だけに用いる。
-- 使用箇所: `book/37-最適化・情報・数理モデル.md`、`ops/runs/2026-09-05-APP-001.md`、`ops/runs/2026-09-05-APP-001-2.md`
-- 確認した主張・箇所: 原論文が $g:\mathbb R^n\to\mathbb R$ を有限値・連続・凸、 $f:\mathbb R^n\to\mathbb R$ を凸かつ連続微分可能で、その勾配を全域Lipschitz、最小解集合を非空とすることを確認した。固定stepではLipschitz定数以上の二次上界係数を使うISTAとFISTAの更新、加速係数の漸化式、ISTAの $O(1/k)$ とFISTAの $O(1/k^2)$ の目的gap保証、FISTA定理の定数と $k\ge1$ という量化を別々に照合した。
-- 限界: 二つのrateは指定された複合凸問題、step選択、正確な近接計算、目的値gapについての上界である。目的値の一段ごとの単調性、反復点距離、近接勾配mappingの同じrate、有限回での厳密解、任意の非凸・inexact・可変step問題、実画像の知覚品質を無条件に保証しない。原論文の有限値連続な $g$ より広いproper・下半連続な拡張実数値凸関数への記述は、本文で近接最適性条件から独立に導く。
-- 確認者メモ: 論文の文章、証明表現、式の順序、擬似code、図、表、画像、数値実験を複製・翻訳・改変していない。ISTAとFISTAの更新・仮定・目的gap保証という数学的事実を照合し、本文の記号、導出順、一step不等式、energy説明、二次元例、演習、PowerShell検算は本書用に新規作成した。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`、`ops/runs/2026-09-05-APP-001.md`、`ops/runs/2026-09-05-APP-001-2.md`、`ops/runs/2026-09-06-APP-001.md`
+- 確認した主張・箇所: 原論文が $g:\mathbb R^n\to\mathbb R$ を有限値・連続・凸、 $f:\mathbb R^n\to\mathbb R$ を凸かつ連続微分可能で、その勾配を全域Lipschitz、最小解集合を非空とすることを確認した。固定stepではLipschitz定数以上の二次上界係数を使うISTAとFISTAの更新、加速係数の漸化式、ISTAの $O(1/k)$ とFISTAの $O(1/k^2)$ の目的gap保証を照合した。backtracking版では、初期値を正数とし、 $M=\eta^iM_{k-1}$ を増やして $F(p_M(y_k))\le Q_M(p_M(y_k),y_k)$ を初めて満たす更新、受理曲率を次回へ引き継ぐこと、可変曲率版の $O(1/k^2)$ 目的gap保証を照合した。本書では、 $M_k\le\eta L$ を正当化する十分条件として $0<M_0\le L$ を明示し、任意の $M_0>0$ には $\overline M=\max\{M_0,\eta L\}$ を使う上界を受理一step不等式から独立に導いた。
+- 限界: 二つのrateは指定された複合凸問題、step選択、正確な近接計算、目的値gapについての上界である。backtrackingの受理は大域Lipschitz定数や最適性の証明ではなく、内側試行の費用も外側反復数のrateに含まれない。目的値の一段ごとの単調性、反復点距離、近接勾配mappingの同じrate、有限回での厳密解、任意の非凸・inexact・可変step問題、実画像の知覚品質を無条件に保証しない。原論文の有限値連続な $g$ より広いproper・下半連続な拡張実数値凸関数への記述は、本文で近接最適性条件から独立に導く。
+- 確認者メモ: 論文の文章、証明表現、式の順序、擬似code、図、表、画像、数値実験を複製・翻訳・改変していない。ISTAとFISTAの固定step・backtracking更新、仮定、目的gap保証という数学的事実を照合し、本文の記号、導出順、一step不等式、energy説明、二次元例、演習、PowerShell検算は本書用に新規作成した。
 
 #### SRC-RUDIN-OSHER-FATEMI-1992-TV-DENOISING
 

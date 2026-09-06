@@ -14,10 +14,10 @@
 | 研究更新対象数 | 1 |
 | 通常枠カウンター | 3 / 3 |
 | 研究負債 | true |
-| 選択 | APP-001 |
-| レーン | ordinary |
-| 理由 | ordinary-after-research |
-| 原因コード | ordinary-slots-due, ordinary-after-research |
+| 選択 | RES-010 |
+| レーン | research |
+| 理由 | research-debt |
+| 原因コード | ordinary-slots-due, research-debt |
 | 期限到来カード | — |
 | 研究対象0件の棚卸し期限 | false |
 
@@ -79,6 +79,7 @@
 | 10 | 2026-09-05 | RES-010 | [ops/runs/2026-09-05-RES-010-2.md](ops/runs/2026-09-05-RES-010-2.md) | research | partial | — |
 | 11 | 2026-09-05 | APP-001 | [ops/runs/2026-09-05-APP-001-2.md](ops/runs/2026-09-05-APP-001-2.md) | ordinary | partial | — |
 | 12 | 2026-09-06 | RES-010 | [ops/runs/2026-09-06-RES-010.md](ops/runs/2026-09-06-RES-010.md) | research | partial | — |
+| 13 | 2026-09-06 | APP-001 | [ops/runs/2026-09-06-APP-001.md](ops/runs/2026-09-06-APP-001.md) | ordinary | partial | — |
 
 組込みfixture: 31件、すべて実データと同じ選択関数で検証。
 <!-- END GENERATED TASK SELECTION -->

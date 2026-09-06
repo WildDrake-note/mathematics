@@ -21,8 +21,8 @@
 
 | 項目 | 件数 |
 |---|---:|
-| 監査対象ファイル | 232 |
-| 自作を既定とするファイル | 232 |
+| 監査対象ファイル | 234 |
+| 自作を既定とするファイル | 234 |
 | 利用許諾済みの埋込区画 | 8 |
 | 適法な引用区画 | 0 |
 | 要確認候補 | 0 |
@@ -31,7 +31,7 @@
 | 追跡バイナリ素材 | 85 |
 | 自作Mermaid図 | 1 |
 | Markdown画像参照 | 85 |
-| 外部URL参照の個別確認 | 667 |
+| 外部URL参照の個別確認 | 669 |
 
 ## 来歴と制限資料の確認
 
@@ -43,6 +43,7 @@
 - RESTRICTED-ALON-SPENCER-PM4-UNI008-BOOK-21: 出版社刊行書とCopyrighted Material表示のある公式抜粋を権利留保資料として扱い、数学的事実、確率的手法の仮定、成立範囲だけを独立照合した。文章、証明、章構成、図、表、数値例、例題、演習、解答、TeXを複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-ALON-SPENCER-PM4-UNI023-BOOK-36: WileyのCopyrighted Material表示と権利留保を確認した。数学的事実、確率空間・独立性・漸近範囲・計算モデルの仮定だけを独立照合し、文章、証明表現、図、表、例題、演習、解答を複製・翻訳・書換えしていない。資料の表現は使用していない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-APOSTOL-IANT-UNI022-BOOK-35: Springerの権利留保された市販教科書について、出版社・所属機関の公式書誌から数学的事実、定義、定理の仮定、版、章・ページ範囲だけを独立照合した。文章、証明表現、章構成、数式配置、図、表、例題、演習、解答、TeXを複製・翻訳・書換えしていない。資料の表現は使用していない。 / 判定: 第三者表現の複製・翻訳なし。
+- RESTRICTED-APP001-FISTA-BACKTRACKING-RUN-LOG: 調査、原子範囲の選択、数学的主張、原論文との差、教材設計、固定検算、独立監査、残作業を独自に要約した。第三者資料の文章、証明表現、数式配列、算法枠、図、表、擬似code、source code、数値実験、例題、演習、解答、review本文を複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-APP001-FISTA-RUN-LOG: 調査、原子範囲の選択、数学的主張、原論文との差、教材設計、固定検算、独立監査、残作業を独自に要約した。第三者資料の文章、証明表現、数式配列、算法枠、図、表、擬似code、source code、数値実験、例題、演習、解答、review本文を複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-APP001-NONSMOOTH-RUN-LOG: 調査、資料の採否、凸性の定義順、数学的主張、教材設計、固定検算、監査、残作業を独自に要約した。第三者資料の文章、証明表現、数式配列、図、表、擬似code、source code、画像、例題、演習、解答、review本文を複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-APP001-RUN-LOG: 調査・設計・実装・監査・検証の経過を独自に要約した。第三者資料の文章、証明表現、数式配列、図、表、擬似code、例題、演習、解答、review本文を複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
@@ -53,7 +54,7 @@
 - RESTRICTED-AXLER-MIRA-UNI006-BOOK-19: CC BY-NC 4.0の非商用条件がある著者公開資料として、数学的事実と定理の仮定だけを照合した。文章、証明、図、例、問題、解答、コード、TeXを複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-AXLER-UNI002-BOOK-15: 定義、定理の仮定、標準形の成立範囲だけを照合した。文章、証明表現、図、表、例題、問題、解答、TeXを転記・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-BEALS-WONG-SPECIAL-FUNCTIONS-UNI020-BOOK-33: Cambridge University Pressの権利留保された市販教科書から、数学的事実、定義、正規化、枝、パラメータの除外値、漸近式の有効セクター、章範囲だけを独立照合した。文章、証明表現、数式配置、章構成、図、表、数値表、例、問題、解答、TeXを複製・翻訳・書換えしていない。資料の表現は使用していない。 / 判定: 第三者表現の複製・翻訳なし。
-- RESTRICTED-BECK-TEBOULLE-FISTA-APP001-BOOK-37: SIAM公式Version of Record書誌と権利留保を確認した。ISTA・FISTAの仮定、更新、定数、量化という数学的事実だけを照合した。本文の記号、説明順、原論文より広い設定への一step不等式とenergy導出、二次元の数値、問題、解答、PowerShell codeを独自に構成し、第三者の文章、証明表現、式の順序、算法枠、擬似code、図、表、画像、数値実験を複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
+- RESTRICTED-BECK-TEBOULLE-FISTA-APP001-BOOK-37: SIAM公式Version of Record書誌、著者公開本文、権利留保を確認した。ISTA・FISTAの仮定、固定step・backtracking更新、定数、量化という数学的事実だけを照合した。本文の記号、説明順、原論文より広い設定への一step不等式とenergy導出、初期曲率を明示した一般上界、局所受理反例、二次元の試行値、問題、解答、PowerShell codeを独自に構成し、第三者の文章、証明表現、式の順序、算法枠、擬似code、図、表、画像、数値実験を複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-BIRKHOFF-ABSTRACT-ALGEBRAS-UNI014-BOOK-27: Cambridge Philosophical Societyの権利留保された歴史的研究論文として、歴史的出典、当時の用語、定理の射程だけを照合した。現代的な説明、記号、証明、例、表、図、独自96問、全96解答、TeXは本書用に新規作成し、原論文の文章、証明表現、記号配置、章構成を複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-BONEH-SHOUP-CRYPTO-APP001-BOOK-37: 著者公式配布版の書誌と権利条件を確認した。安全性定義の区別と前提だけを照合し、文章、証明、攻撃例、図、表、算法、課題、解答、codeを複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-BOTELHO-FA-UNI005-BOOK-18: 出版社の権利留保資料として、書誌、章範囲、定義、定理の仮定だけを照合した。文章、証明、図、表、例、問題、解答、TeXを複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
@@ -387,6 +388,7 @@
 | [COVERAGE.md](COVERAGE.md) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2017-ELEMENTARY-MATH<br>SRC-MEXT-2017-JUNIOR-MATH<br>SRC-MEXT-2018-HIGH-MATH<br>SRC-MEXT-2026-WEB-TERMS | USE-MSC-COVERAGE-MD<br>USE-MEXT-COVERAGE-MD | Git blob OID確認済み |
 | [examples/app001-applied-models.ps1](examples/app001-applied-models.ps1) | examples、algorithms、verification-code | 自作 |  |  | Git blob OID確認済み |
 | [examples/app001-fista.ps1](examples/app001-fista.ps1) | examples、algorithms、verification-code | 自作 |  |  | Git blob OID確認済み |
+| [examples/app001-fista-backtracking.ps1](examples/app001-fista-backtracking.ps1) | examples、algorithms、verification-code | 自作 |  |  | Git blob OID確認済み |
 | [examples/app001-nonsmooth-convex.ps1](examples/app001-nonsmooth-convex.ps1) | examples、algorithms、verification-code | 自作 |  |  | Git blob OID確認済み |
 | [examples/uni006-bernoulli.ps1](examples/uni006-bernoulli.ps1) | examples、algorithms | 自作 |  |  | Git blob OID確認済み |
 | [examples/uni007-ode-methods.ps1](examples/uni007-ode-methods.ps1) | examples、algorithms | 自作 |  |  | Git blob OID確認済み |
@@ -460,6 +462,7 @@
 | [ops/runs/2026-09-05-APP-001-2.md](ops/runs/2026-09-05-APP-001-2.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-09-05-RES-010.md](ops/runs/2026-09-05-RES-010.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-09-05-RES-010-2.md](ops/runs/2026-09-05-RES-010-2.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [ops/runs/2026-09-06-APP-001.md](ops/runs/2026-09-06-APP-001.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-09-06-RES-010.md](ops/runs/2026-09-06-RES-010.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [README.md](README.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [RESEARCH_CARDS.md](RESEARCH_CARDS.md) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-GGMT-2024-MARTON-ARXIV-V2<br>SRC-GGMT-2026-MARTON-BOUNDED-TORSION<br>SRC-NAIR-2026-ADDITIVE-INFORMATION-SURVEY<br>SRC-RAGHAVAN-2026-FREIMAN-RUZSA-V2<br>SRC-MATHSCINET-MR5020798<br>SRC-CAMBRIDGE-2026-MARTON-REPOSITORY<br>SRC-GUTH-MAYNARD-2026-DIRICHLET-LARGE-VALUES<br>SRC-GUTH-MAYNARD-2026-ARXIV-V2<br>SRC-STARICHKOVA-2025-SHORT-INTERVALS<br>SRC-CHEN-GUPTA-LI-2026-CHARACTER-LARGE-VALUES-V2<br>SRC-MARDI-2026-GUTH-MAYNARD<br>SRC-ALPOGE-BHARGAVA-HO-SHNIDMAN-2026-RANK-STABILITY<br>SRC-KOYMANS-PAGANO-2026-H10-ADDITIVE-COMBINATORICS<br>SRC-KOYMANS-PAGANO-2025-H10-ARXIV-V3<br>SRC-GARCIA-FRITZ-PASTEN-VIDAUX-2025-H10Q-EFFECTIVITY<br>SRC-NEWTON-THORNE-2026-HILBERT-SYMMETRIC-POWER-VOR<br>SRC-NEWTON-THORNE-2026-HILBERT-SYMMETRIC-POWER-AAM<br>SRC-NEWTON-THORNE-2025-HILBERT-SYMMETRIC-POWER-ARXIV-V2<br>SRC-CLAY-2024-NEWTON-THORNE-AWARD<br>SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-VOR<br>SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-REPOSITORY<br>SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-ARXIV-V3<br>SRC-MATSUMOTO-2025-CM-RAMANUJAN-ARXIV-V3 |  | Git blob OID確認済み |
