@@ -2892,6 +2892,68 @@ DOI・恒久識別子:
 - 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-05-RES-010-2.md`
 - 確認者メモ: 賞の授与は主定理の独立検証ではない。一次本文の定理照合と区別し、重要性についての第三者評価にのみ数える。
 
+#### SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-VOR
+
+- 種別: 査読済み研究論文、出版社Version of Record、open access一次資料
+- 書誌情報: George Boxer, Frank Calegari, Toby Gee, James Newton, Jack A. Thorne, *The Ramanujan and Sato--Tate Conjectures for Bianchi modular forms*, Forum of Mathematics, Pi 13 (2025), e10, pp. 1--65
+- DOI: https://doi.org/10.1017/fmp.2024.29
+- 出版社公式ページ: https://www.cambridge.org/core/journals/forum-of-mathematics-pi/article/ramanujan-and-satotate-conjectures-for-bianchi-modular-forms/0A073881B84E8654DB6D11D064B78A4B
+- 出版履歴: received 2023-09-27、revised 2024-09-26、accepted 2024-10-27、published online 2025-02-21
+- 分類: MSC2020 Primary `11F55`, `11F80`
+- 確認日: 2026-09-06
+- 査読・訂正・撤回状態: Cambridge University Pressの査読済み正式記録である。刊行後の固定版 `arXiv:2309.15880v3` は、第2.1節のRemark 2.1.1にある正式版の主張が誤りだったと明記して本文を修正している。導入のTheorems A, Bと第7節の主要結論は固定第3版で照合した。正式な撤回や主定理を無効にする訂正は同日までに確認していないが、不在を証明するものではない。
+- 利用条件: 論文は [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)（CC BY 4.0）で公開されている。本書では許諾の有無に依存せず、書誌、数学的事実、量化、仮定、証明中の役割だけを独自の日本語と説明順で再構成し、本文表現、証明表現、図、表、数式配置を転載・翻訳しない。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-06-RES-010.md`
+- 確認した主張・箇所: IntroductionのTheorems A, B、§1.3、§§7.1--7.2で、虚CM体、平行重み、全有限場所でのtemperedness、非CM性、実数の正規化パラメータ、Sato--Tate測度、非実数の場合の群論的定式化、対称冪のpotential automorphyを確認した。
+- 確認者メモ: 虚二次体では正則代数的な入力の平行重み性が自動であるが、一般の虚CM体では仮定である。論文に掲載された著者の住所やメールアドレスは、本書の主張確認に不要なので転記しない。
+
+#### SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-REPOSITORY
+
+- 種別: 大学機関リポジトリの査読・版・権利記録、公開一次本文
+- 書誌情報: George Boxer, Frank Calegari, Toby Gee, James Newton, Jack A. Thorne, *The Ramanujan and Sato--Tate Conjectures for Bianchi modular forms*, Forum of Mathematics, Pi 13 (2025), e10
+- Cambridgeリポジトリ記録: https://www.repository.cam.ac.uk/items/45e39d5a-9515-4073-819e-8962395a7ece
+- リポジトリDOI: https://doi.org/10.17863/CAM.125769
+- 公開ファイル: https://www.repository.cam.ac.uk/bitstreams/4367fb24-e894-459c-b042-ab97a9c562ee/download
+- 出版社DOI: https://doi.org/10.1017/fmp.2024.29
+- 確認日: 2026-09-06
+- 査読・版状態: リポジトリ項目はPublished version、Peer-reviewedと表示し、ファイル欄をPrimary Accepted versionと表示する。媒体名の差を推測で統一せず、出版社DOIとの対応、公開本文、権利表示を確認する経路として使う。
+- 利用条件: リポジトリ記録は [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)（CC BY 4.0）を明示する。本書は数学的事実を独自に説明し、公開ファイルの文章、証明表現、図、表、数式配置を転載・翻訳しない。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-06-RES-010.md`
+- 確認した主張・箇所: リポジトリの書誌、著者、査読状態、出版社DOI、ライセンスと、公開本文のTheorems A, B、目次、MSC、受理履歴を確認した。
+- 確認者メモ: 権利と査読状態を支える公式経路であり、著者外の独立証明には数えない。刊行後の訂正文面は固定arXiv第3版で別に確認する。
+
+#### SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-ARXIV-V3
+
+- 種別: 著者投稿プレプリント、刊行後訂正を含む固定第3版
+- 書誌情報: George Boxer, Frank Calegari, Toby Gee, James Newton, Jack A. Thorne, *The Ramanujan and Sato--Tate Conjectures for Bianchi modular forms*, arXiv:2309.15880v3 [math.NT], 2025
+- 版・更新日: v1は2023-09-27、v2は2024-11-06、固定参照版v3は2025-03-27。v3の著者コメントは第2.1節の軽微な訂正を明示する。
+- 公式URL: https://arxiv.org/abs/2309.15880v3
+- HTML全文: https://arxiv.org/html/2309.15880v3
+- arXiv識別子DOI: https://doi.org/10.48550/arXiv.2309.15880
+- arXivライセンス: https://arxiv.org/licenses/nonexclusive-distrib/1.0/license.html
+- 確認日: 2026-09-06
+- 査読・訂正・撤回状態: arXiv自体を査読の根拠にはせず、査読済み正式版を別IDで固定する。v3の§1.5は正式版Remark 2.1.1の主張が誤りだったと明示し、§2.1では必要な単元の形へ修正する。Theorems A, Bとその導出に影響する変更は確認しなかった。Theorem 7.2.3には、非分岐場所で定義した共役類を扱う一方で集合 `S_pi` を非分岐場所の集合と記して補集合を走らせる内部不整合が残るため、導入Theorem B、直前の定義、Euler積を合わせて有限個の分岐場所を除く意味に限定して読む。これは公式erratumを確認したという意味ではない。
+- 利用条件: arXivのperpetual non-exclusive distribution licenseはarXivへの配布許諾であり、第三者への一般的な翻訳・改変・再配布許諾ではない。権利留保資料として、書誌、版履歴、数学的事実だけを独自に要約し、本文表現、証明、図表、数式配置を転載・翻訳しない。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-06-RES-010.md`
+- 確認した主張・箇所: v3のAbstract、Theorems A--C、§1.3--1.5、Remark 2.1.1、Theorems 7.1.1, 7.2.1, 7.2.3で、主張の全量化、Bianchiの場合の平行性、証明地図、後続研究、訂正点、Sato--Tate群による定式化を確認した。
+- 確認者メモ: 正式版との逐字差分を完了したとは主張しない。スカラー値のTheorem Bは導入の明確な量化から再構成し、非実数の場合は第7節の群論的定式化へ分ける。
+
+#### SRC-MATSUMOTO-2025-CM-RAMANUJAN-ARXIV-V3
+
+- 種別: 独立著者による後続プレプリント、固定第3版、未査読
+- 書誌情報: Kojiro Matsumoto, *On the potential automorphy and the local-global compatibility for the monodromy operators at p not equal to l over CM fields*, arXiv:2312.01551v3 [math.NT], 2025
+- 版・更新日: v1は2023-12-04、v2は2024-05-02、固定参照版v3は2025-11-29
+- 公式URL: https://arxiv.org/abs/2312.01551v3
+- HTML全文: https://arxiv.org/html/2312.01551v3
+- arXiv識別子DOI: https://doi.org/10.48550/arXiv.2312.01551
+- arXivライセンス: https://arxiv.org/licenses/nonexclusive-distrib/1.0/license.html
+- 確認日: 2026-09-06
+- 査読・訂正・撤回状態: 2026-09-06時点で、固定arXiv第3版を未査読プレプリントとして扱う。v3はtypo修正とコメント追加を著者コメントに記す。正式版、査読受理、撤回を示す記録は確認しなかったが、不在を証明するものではない。
+- 利用条件: arXivのperpetual non-exclusive distribution licenseは第三者への一般的な翻訳・改変・再配布許諾ではない。数学的事実、版、主張の比較だけを独自に要約し、文章、証明表現、図表、数式配置を転載・翻訳しない。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-06-RES-010.md`
+- 確認した主張・箇所: Theorem 1.5とTheorem 6.11で、CM体上の任意のcohomological cuspidal `GL_2` 表現について全有限場所のtemperednessを述べ、平行重みを仮定しないことを確認した。Corollary 6.22とRemark 6.23は、行列式の平行重みを仮定した対称冪のpotential automorphyとFrobenius固有値の分布への帰結を示唆するが、BoxerらのTheorem Bと同じ全量化を本文だけから確定したとは扱わない。
+- 確認者メモ: Boxerらとは異なる著者・方法による後続経路として、平行重み境界の更新を確認する。査読済み主結果の代替にせず、Sato--Tate側の厳密な一般化は次回調査へ残す。
+
 ### 分野分類と文献探索
 
 #### SRC-MSC-2020

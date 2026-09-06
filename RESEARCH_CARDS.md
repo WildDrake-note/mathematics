@@ -5,17 +5,17 @@
 研究成果カードは、査読済み版とプレプリントを区別し、一次資料とは別の著者群による位置づけ資料を確認する。否定的検索は指定した検索範囲と確認日の記録であり、誤り・撤回・反例が存在しないことの証明ではない。
 
 <!-- BEGIN GENERATED RESEARCH CARDS -->
-基準日: 2026-09-05
+基準日: 2026-09-06
 
 ## 集計
 
 | 項目 | 件数 |
 |---|---:|
 | MSC検索プロファイル | 63 |
-| 検索実行 | 4 |
-| 研究カード | 4 |
-| 検証済み | 4 |
-| 短周期 / 分野周期 | 4 / 0 |
+| 検索実行 | 5 |
+| 研究カード | 5 |
+| 検証済み | 5 |
+| 短周期 / 分野周期 | 5 / 0 |
 
 ## 研究カード
 
@@ -25,6 +25,7 @@
 | RF-11-002 | 11M26 | 検証済み | 正式版 / 査読済み | すべてのnで\|b_n\| <= 1<br>t_rは[0,T]内にあり互いの距離が1以上<br>各rで\|sum_{n=N}^{2N} b_n n^{it_r}\| >= V<br>零点密度では1/2 <= sigma <= 1<br>短区間の系では固定したepsilon>0かつx^{17/30+epsilon} <= y <= x^{0.99} | 大値点数は R <= T^{o(1)}(N^2 V^{-2}+N^{18/5}V^{-4}+T N^{12/5}V^{-4}) を満たす。1/2<=sigma<=1で、これから N(sigma,T) <= T^{15(1-sigma)/(3+5sigma)+o(1)} を得て、Inghamの評価と組み合わせると N(sigma,T) <= T^{30(1-sigma)/13+o(1)} となる。さらに所定のyについて pi(x+y)-pi(x)=y/log x+O_epsilon(y exp(-(log x)^{1/4})) を得る。 | SRC-STARICHKOVA-2025-SHORT-INTERVALS<br>SRC-CHEN-GUPTA-LI-2026-CHARACTER-LARGE-VALUES-V2 | 2026-11-28（短周期） | RES-010 |
 | RF-11-003 | 11G05 | 検証済み | 正式版 / 査読済み | K/Fは数体の二次拡大<br>AはF上のアーベル多様体<br>一般の環への帰結ではRは無限、可換、Z代数として有限生成<br>Hilbert第10問題を決定問題として述べる際はRの元と多項式について固定した有効符号化を用い、入力はR係数の有限個の変数をもつ多項式で、問うのはR内の解の存在 | 任意の二次拡大K/Fに対し、rank A(F)=rank A(K)>0となるA/Fが存在する。これにより任意の数体KでZはO_K上Diophantineであり、H10(O_K)は否定的、すなわちO_K係数の多項式がO_K解をもつかを全入力で決定する算法は存在しない。Eisenträgerの移送結果を通じ、同じ否定的結論は任意の無限で有限生成な可換Z代数にも及ぶ。 | SRC-KOYMANS-PAGANO-2026-H10-ADDITIVE-COMBINATORICS<br>SRC-GARCIA-FRITZ-PASTEN-VIDAUX-2025-H10Q-EFFECTIVITY | 2026-12-04（短周期） | RES-010 |
 | RF-11-004 | 11F41 | 検証済み | 正式版 / 査読済み | Fは総実体<br>piはGL_2(A_F)の尖点保型表現<br>piは非CM<br>pi_infinityは本質的平方可積分<br>nは2以上の整数 | GL_n(A_F)の尖点保型表現Pi_nが存在し、すべての場所vで rec_{F_v}(Pi_{n,v}) は Sym^{n-1} composed with rec_{F_v}(pi_v) と同型である。 | SRC-CLAY-2024-NEWTON-THORNE-AWARD | 2026-12-04（短周期） | RES-010 |
+| RF-11-005 | 11F55 | 検証済み | 正式版 / 査読済み | Fは虚CM体<br>piはGL_2(A_F)の正則代数的尖点保型表現<br>piは平行重みk>=2をもつ<br>Sato--Tate結論ではpiは非CM、すなわち二次CM拡大からの代数的Hecke指標の保型誘導ではない<br>半円測度によるスカラー表示では正規化パラメータa_vが実数である | Theorem Aの正規化では、すべての有限場所vでpi_vはtemperedであり、レベルと互いに素なvのSatakeパラメータalpha_v、beta_vは \|alpha_v\|=\|beta_v\|=N(v)^{(k-1)/2} を満たす。非CMの場合、正規化した非分岐局所共役類は、ST(pi)のHaar確率測度を共役類空間へ押し出した測度に従って等分布する。a_v=(alpha_v+beta_v)/(2N(v)^{(k-1)/2})が実数なら、その分布は[-1,1]上の密度 (2/pi)sqrt(1-x^2) dx である。 | SRC-MATSUMOTO-2025-CM-RAMANUJAN-ARXIV-V3 | 2026-12-05（短周期） | RES-010 |
 
 ## 分類上の注意
 
@@ -34,6 +35,7 @@
 | RF-11-002 | 11M26, 11N05 | Annals正式ページのPrimary 2020は11M26、Secondaryは11N05である。研究カバレッジは本台帳の主分類だけをMSC大分類11へ投影する。 |
 | RF-11-003 | 11G05 | JAMS正式記録はMSC2020の11G05、03D35、03D25、11D99をすべてPrimaryとして表示する。本台帳の単一primaryMsc欄では結果の幾何的入力に対応する11G05を投影代表に選び、残る三分類はqueryBasisに保持する。出版社が優先順位を付けたという意味ではなく、研究カバレッジは代表分類のMSC大分類11だけへ投影する。 |
 | RF-11-004 | 11F41, 11F80 | Annals正式ページのPrimary 2020は11F41、Secondaryは11F80である。研究カバレッジは主分類11F41だけをMSC大分類11へ投影する。 |
+| RF-11-005 | 11F55, 11F80 | Cambridge正式版はMSC2020の11F55と11F80をともにPrimaryとして掲げる。内部形式ではBianchiモジュラー形式を直接表す11F55を主分類、Galois表現を表す11F80を副分類とし、研究カバレッジには主分類の大分類11だけを投影する。 |
 
 MSC小分類は現在、書式と大分類の存在だけを機械検証する。MSC2020の小分類完全一覧との照合は今後の拡張事項である。
 
@@ -133,6 +135,29 @@ MSC小分類は現在、書式と大分類の存在だけを機械検証する�
 |---|---|---|---|
 | `10.4007/annals.2026.203.1.4` | 採用 | version-of-record-fixed, primary-claim-reconstructed, independent-positioning-confirmed, integrity-search-clear | 査読済み正式版、CC BY 4.0の受理稿、accepted versionと表示された固定arXiv v2、独立した重要性の位置づけ、否定検索、再確認期限をそろえ、RF-11-004へ採用した。 |
 | `10.1017/fmp.2024.29` | 保留 | adjacent-result, later-stronger-result, frontier-comparison-incomplete, separate-card-required | Bianchiモジュラー形式のRamanujan・Sato--Tateは相補的な重要成果だが、potential automorphyとactual functoriality、平行重み境界、その後のより広い未査読結果を比較する必要があるため、独立カード候補としてRES-010へ残す。 |
+
+### SR-2026-09-06-RF-11-005
+
+- カード: `RF-11-005`
+- 調査期間: 2023-09-27 から 2026-09-06
+- MSC: 11F55, 11F80
+
+| 検索ID | 経路 | 提供元 | 実行した式 | 結果数 | 確認数 |
+|---|---|---|---|---:|---:|
+| Q-BCGNT-BIANCHI-CAMBRIDGE-VOR | 刊行状態 | SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-VOR | `10.1017/fmp.2024.29` | 1 | 1 |
+| Q-BCGNT-BIANCHI-ARXIV-V3 | プレプリント | SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-ARXIV-V3 | `id:2309.15880v3` | 1 | 1 |
+| Q-BCGNT-BIANCHI-CAMBRIDGE-REPOSITORY | 文献索引 | SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-REPOSITORY | `10.17863/CAM.125769 Bianchi Ramanujan Sato-Tate` | 1 | 1 |
+| Q-BCGNT-BIANCHI-MATSUMOTO-FOLLOWUP | 後続文献 | SRC-MATSUMOTO-2025-CM-RAMANUJAN-ARXIV-V3 | `id:2312.01551v3 Ramanujan CM field parallel weight Bianchi` | 1 | 1 |
+
+| 否定的検索ID | 結果 | 関連件数 | 確認したhit（影響・解決） | 適用範囲の注意 |
+|---|---|---:|---|---|
+| NQ-BCGNT-BIANCHI-PUBLICATION-INTEGRITY | 関連情報あり | 2 | `NH-BCGNT-ARXIV-V3-SECTION-2-1-CORRECTION`: 主張を無効にしない / 解決済み — 技術的説明にはv3の修正後の定義を用いる。修正は尺度因子を単元のp乗として取り扱う局所事項で、Theorems A・Bの対象、仮定、結論を変えないことを定理文と導出で照合した。<br>`NH-BCGNT-THEOREM-7-2-3-SPI-INCONSISTENCY`: 主張を無効にしない / 解決済み — IntroductionのTheorem B、直前の共役類の定義、Euler積を合わせ、有限個のramifiedな場所をS_piとして除く意味に限定して読む。公式erratumは確認していないため推定訂正として明記し、主張本文にはTheorem Bの『レベルと互いに素な有限場所』という安全な表現を使う。 | 第2.1節の訂正とTheorem 7.2.3の集合名不整合を非adverseとして解決した。主結果を無効にする撤回・反例は記録範囲で確認しなかったが、不在を証明するものではない。 |
+| NQ-BCGNT-BIANCHI-FRONTIER-INTEGRITY | 関連情報あり | 1 | `NH-MATSUMOTO-2025-NONPARALLEL-RAMANUJAN`: 主張を無効にしない / 解決済み — 査読済み2025年論文の反例ではなく、別著者・別手法による後続一般化として分離する。虚二次体では平行重み性が自動なのでBianchiに対する元の結論を弱めない。Sato--Tateの平行重みなしの正確な全量化は別カード候補としてdeferし、版更新と査読状態を監視する。 | Matsumoto v3は未査読であり、RF-11-005の査読済み根拠やSato--Tate全体の独立査読確認には数えない。今後の正式刊行・改訂で位置づけが変わり得る。 |
+
+| 候補 | 採否 | 理由コード | 記録 |
+|---|---|---|---|
+| `10.1017/fmp.2024.29` | 採用 | version-of-record-fixed, primary-claim-reconstructed, independent-followup-confirmed, non-adverse-source-inconsistencies-resolved, frontier-boundary-recorded | 査読済み正式版、固定arXiv v3、機関リポジトリ、別著者による後続確認、既知の非adverseな訂正と本文不整合、再確認期限をそろえ、RF-11-005へ独立採用した。 |
+| `arXiv:2312.01551v3` | 保留 | non-peer-reviewed, later-stronger-result, parallel-weight-removed-for-ramanujan, sato-tate-formulation-requires-separate-audit, monitor-next-version | 平行重みを外したRamanujanとより広い局所大域両立性を与える重要な後続結果だが未査読であり、Sato--Tate側の正確な射程も別途比較が必要なため、独立カード候補として再確認する。 |
 
 ## MSC検索プロファイル
 
