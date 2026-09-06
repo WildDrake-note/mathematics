@@ -2955,6 +2955,78 @@ DOI・恒久識別子:
 - 確認した主張・箇所: Theorem 1.5とTheorem 6.11で、CM体上の任意のcohomological cuspidal `GL_2` 表現について全有限場所のtemperednessを述べ、平行重みを仮定しないことを確認した。Corollary 6.22とRemark 6.23は、行列式の平行重みを仮定した対称冪のpotential automorphyとFrobenius固有値の分布への帰結を示唆するが、BoxerらのTheorem Bと同じ全量化を本文だけから確定したとは扱わない。
 - 確認者メモ: Boxerらとは異なる著者・方法による後続経路として、平行重み境界の更新を確認する。査読済み主結果の代替にせず、Sato--Tate側の厳密な一般化は次回調査へ残す。
 
+#### SRC-PASKUNAS-QUAST-2026-REDUCTIVE-GALOIS-VOR
+
+- 種別: 査読済みVersion of Record、公開一次資料
+- 書誌情報: Vytautas Paškūnas, Julian Quast, *On local Galois deformation rings: generalised reductive groups*, Forum of Mathematics, Pi 14 (2026), e15, pp. 1--96
+- 出版社DOI: https://doi.org/10.1017/fmp.2026.10030
+- 公式ページ: https://www.cambridge.org/core/journals/forum-of-mathematics-pi/article/on-local-galois-deformation-rings-generalised-reductive-groups/2D7C5400C4BA7789C0E1CFF008D12E60
+- 正式版PDF: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2D7C5400C4BA7789C0E1CFF008D12E60/S2050508626100304a.pdf/on_local_galois_deformation_rings_generalised_reductive_groups.pdf
+- 受理・公開履歴: Received 2024-08-22、Revised 2026-01-05、Accepted 2026-02-17、Published online 2026-04-30
+- MSC2020: Primary 11F80, 11F85
+- 確認日: 2026-09-06
+- 査読・訂正・撤回状態: CambridgeのResearch ArticleとVersion of Recordを査読済み正式版として固定した。正確な題名、DOI、arXiv識別子による否定検索では、2026年論文へ適用される訂正・撤回・反例を記録範囲で確認しなかった。2024年の同名に近いcorrigendumは2023年の別論文への所属名訂正である。
+- 利用条件: 正式版は [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)（CC BY 4.0）で公開される。本書は出典を表示し、数学的事実、対象、量化、仮定、結論、証明中の役割を独自に再構成する。文章、証明表現、図、表、数式配置を転載・翻訳しない。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-06-RES-010-2.md`
+- 確認した主張・箇所: IntroductionのTheorems 1.1--1.3とCorollary 1.4、第3節の障害表示、第13--15節の次元・成分解析、第16節のL群・C群への適用について、局所完全交差、平坦性、相対次元、標数0への持ち上げ、被約性、一般ファイバーの正規性と、追加仮定を要する成分・一意分解性を確認した。
+- 確認者メモ: Theorem 1.1の無条件部分とTheorems 1.2--1.3の追加仮定を分離する。一般ファイバーの正規性を変形環全体の正規整域性へ強めず、L群・C群への適用をLanglands対応そのものの証明と言い換えない。
+
+#### SRC-PASKUNAS-QUAST-2026-REDUCTIVE-GALOIS-ARXIV-V2
+
+- 種別: 著者投稿プレプリント、査読報告後の固定第2版
+- 書誌情報: Vytautas Paškūnas, Julian Quast, *On local Galois deformation rings: generalised reductive groups*, arXiv:2404.14622v2 [math.NT], 2026
+- 版・更新日: v1は2024-04-22、固定参照版v2は2026-01-09。v2の著者コメントは査読報告後の軽微な改訂と記号索引の追加を記す。
+- 公式URL: https://arxiv.org/abs/2404.14622v2
+- HTML全文: https://arxiv.org/html/2404.14622v2
+- arXiv識別子DOI: https://doi.org/10.48550/arXiv.2404.14622
+- arXivライセンス: https://creativecommons.org/licenses/by/4.0/
+- 確認日: 2026-09-06
+- 査読・版状態: arXiv自体を査読の根拠にせず、査読済みCambridge正式版を別IDで固定する。Theorems 1.1--1.3、Corollary 1.4、第16節の主要な対象・仮定・結論が正式版と対応することを確認したが、全文章の逐字差分を完了したとは扱わない。固定第2版のPDFとexperimental HTMLではTheorem 16.2の相対次元から因子 `[F:Q_p]+1` が脱落する。Cambridge正式版はこの因子を含み、Theorem 1.1、Corollary 13.27、Theorem 16.2の証明とも整合するため、正式版の式を優先し、刊行時に解消された局所的な誤記として扱う。
+- 利用条件: 固定第2版は [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)（CC BY 4.0）で公開される。本書は出典を表示し、書誌、版履歴、数学的事実を独自に要約する。文章、証明表現、図表、数式配置は転載・翻訳しない。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-06-RES-010-2.md`
+- 確認した主張・箇所: Abstract、Theorems 1.1--1.3、Corollary 1.4、§1.4、§3、§13--16で、普遍枠付き変形環の表示、期待次元、証明地図、既約成分の条件、L群・C群への適用を照合した。
+- 確認者メモ: 技術内容を検索できる固定版として使う。同じ著者の版なので、独立した位置づけ経路には数えない。
+
+#### SRC-MIN-2025-EMERTON-GEE-II-ARXIV-V2
+
+- 種別: 独立著者による後続プレプリント、固定第2版、未査読
+- 書誌情報: Yu Min, *Classicality of derived Emerton--Gee stack II: generalised reductive groups*, arXiv:2411.12661v2 [math.NT, math.AG], 2025
+- 版・更新日: v1は2024-11-19、固定参照版v2は2025-10-03
+- 公式URL: https://arxiv.org/abs/2411.12661v2
+- HTML全文: https://arxiv.org/html/2411.12661v2
+- arXiv識別子DOI: https://doi.org/10.48550/arXiv.2411.12661
+- arXivライセンス: https://arxiv.org/licenses/nonexclusive-distrib/1.0/license.html
+- 確認日: 2026-09-06
+- 査読・訂正・撤回状態: 2026-09-06時点で正式な雑誌DOIまたは査読済みVersion of Recordを確認せず、未査読プレプリントとして扱う。版履歴はv2までで、撤回表示は確認しなかったが、不在を証明するものではない。
+- 利用条件: arXivの非独占的配布ライセンスを第三者への一般的な翻訳・改変許諾とみなさない。書誌、主定理の引用関係、下流利用という事実だけを独自に要約し、文章、証明表現、図表、数式配置を転載・翻訳しない。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-06-RES-010-2.md`
+- 確認した主張・箇所: Introduction §1.2のTheorem 1.11とTheorems 1.8, 1.13、§3.6--3.7で、Paškūnas--Quast Theorem 1.1を一般化簡約群の局所完全交差性の入力として明示し、導来Emerton--Geeスタックの古典性へ用いることを確認した。
+- 確認者メモ: 一次論文と著者が重ならない明示的な下流利用として位置づける。主定理の独立再証明または査読済み追認とは扱わず、正式刊行と次版を再確認する。
+
+#### SRC-BOECKLE-IYENGAR-PASKUNAS-2024-GALOIS-CORRIGENDUM
+
+- 種別: 査読誌の公式corrigendum、否定検索で見つかった別論文の識別資料
+- 書誌情報: Gebhard Böckle, Ashwin Iyengar, Vytautas Paškūnas, *On local Galois deformation rings -- Corrigendum*, Forum of Mathematics, Pi 12 (2024), e5
+- 出版社DOI: https://doi.org/10.1017/fmp.2024.3
+- 公式ページ: https://www.cambridge.org/core/journals/forum-of-mathematics-pi/article/on-local-galois-deformation-rings-corrigendum/89FE2FB6D2E384EFBEA5464757851C4B
+- 対象となる元論文: DOI `10.1017/fmp.2023.25`、Forum of Mathematics, Pi 11 (2023), e30
+- 確認日: 2026-09-06
+- 内容と影響: 元論文第1頁の所属機関名の綴りを訂正する一頁の文書であり、2026年の一般化簡約群論文 `10.1017/fmp.2026.10030` への訂正ではない。数学的主張への変更も記さない。
+- 利用条件: corrigendumは [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)（CC BY 4.0）で公開される。本書では検索結果の識別に必要な書誌事実と訂正の対象だけを独自に記録する。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-06-RES-010-2.md`
+- 確認者メモ: 題名の近さによる誤帰属を防ぐための非adverse hitである。RF-11-006の訂正資料または独立確認経路には数えない。
+
+#### SRC-ZBMATH-PASKUNAS-QUAST-2026-8196418
+
+- 種別: 独立した数学文献索引の書誌レコード
+- 書誌情報: zbMATH Open, Zbl 8196418, Paškūnas--Quast, *On local Galois deformation rings: generalised reductive groups*
+- 公式URL: https://zbmath.org/8196418
+- 確認日: 2026-09-06
+- 確認範囲: Forum of Mathematics, Pi 14 (2026), e15、DOI `10.1017/fmp.2026.10030`、arXiv `2404.14622`、MSC `11F80`, `11F85`、CC BY表示を照合した。
+- 利用条件と限界: 書誌事実と索引番号だけを記録し、要約文や検索出力を転載しない。公開レコードに独立reviewerの批評本文は確認できないため、主定理の独立評価または独立証明には数えない。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`ops/runs/2026-09-06-RES-010-2.md`
+- 確認者メモ: scholarly-index経路を再現するための資料であり、数学的主張はCambridge正式版から確認する。
+
 ### 分野分類と文献探索
 
 #### SRC-MSC-2020

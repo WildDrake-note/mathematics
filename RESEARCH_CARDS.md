@@ -12,10 +12,10 @@
 | 項目 | 件数 |
 |---|---:|
 | MSC検索プロファイル | 63 |
-| 検索実行 | 5 |
-| 研究カード | 5 |
-| 検証済み | 5 |
-| 短周期 / 分野周期 | 5 / 0 |
+| 検索実行 | 6 |
+| 研究カード | 6 |
+| 検証済み | 6 |
+| 短周期 / 分野周期 | 6 / 0 |
 
 ## 研究カード
 
@@ -26,6 +26,7 @@
 | RF-11-003 | 11G05 | 検証済み | 正式版 / 査読済み | K/Fは数体の二次拡大<br>AはF上のアーベル多様体<br>一般の環への帰結ではRは無限、可換、Z代数として有限生成<br>Hilbert第10問題を決定問題として述べる際はRの元と多項式について固定した有効符号化を用い、入力はR係数の有限個の変数をもつ多項式で、問うのはR内の解の存在 | 任意の二次拡大K/Fに対し、rank A(F)=rank A(K)>0となるA/Fが存在する。これにより任意の数体KでZはO_K上Diophantineであり、H10(O_K)は否定的、すなわちO_K係数の多項式がO_K解をもつかを全入力で決定する算法は存在しない。Eisenträgerの移送結果を通じ、同じ否定的結論は任意の無限で有限生成な可換Z代数にも及ぶ。 | SRC-KOYMANS-PAGANO-2026-H10-ADDITIVE-COMBINATORICS<br>SRC-GARCIA-FRITZ-PASTEN-VIDAUX-2025-H10Q-EFFECTIVITY | 2026-12-04（短周期） | RES-010 |
 | RF-11-004 | 11F41 | 検証済み | 正式版 / 査読済み | Fは総実体<br>piはGL_2(A_F)の尖点保型表現<br>piは非CM<br>pi_infinityは本質的平方可積分<br>nは2以上の整数 | GL_n(A_F)の尖点保型表現Pi_nが存在し、すべての場所vで rec_{F_v}(Pi_{n,v}) は Sym^{n-1} composed with rec_{F_v}(pi_v) と同型である。 | SRC-CLAY-2024-NEWTON-THORNE-AWARD | 2026-12-04（短周期） | RES-010 |
 | RF-11-005 | 11F55 | 検証済み | 正式版 / 査読済み | Fは虚CM体<br>piはGL_2(A_F)の正則代数的尖点保型表現<br>piは平行重みk>=2をもつ<br>Sato--Tate結論ではpiは非CM、すなわち二次CM拡大からの代数的Hecke指標の保型誘導ではない<br>半円測度によるスカラー表示では正規化パラメータa_vが実数である | Theorem Aの正規化では、すべての有限場所vでpi_vはtemperedであり、レベルと互いに素なvのSatakeパラメータalpha_v、beta_vは \|alpha_v\|=\|beta_v\|=N(v)^{(k-1)/2} を満たす。非CMの場合、正規化した非分岐局所共役類は、ST(pi)のHaar確率測度を共役類空間へ押し出した測度に従って等分布する。a_v=(alpha_v+beta_v)/(2N(v)^{(k-1)/2})が実数なら、その分布は[-1,1]上の密度 (2/pi)sqrt(1-x^2) dx である。 | SRC-MATSUMOTO-2025-CM-RAMANUJAN-ARXIV-V3 | 2026-12-05（短周期） | RES-010 |
+| RF-11-006 | 11F80 | 検証済み | 正式版 / 査読済み | FはQ_pの有限拡大<br>Oはp進体の整数環で一様化元varpiと剰余体kをもつ<br>Gは滑らかなアフィンO群スキームでG^0は簡約群、G/G^0は有限群スキーム<br>bar rho:Gamma_F -> G(k)は連続<br>成分解析では有限不分岐係数拡大後にG^0が分裂し、G/G^0が定数群スキームで、成分群への残余写像が定めるE/FについてOがmu_{p^infty}(E)を含む<br>成分定理ではG'=(G^0)'のpi_1(G')がエタール<br>成分解析の追加設定とエタール性の下で、追加の商群条件なしに一意分解性を得る次数範囲は[F:Q_p] >= 3 | R^square_bar rhoはO上平坦な局所完全交差で、相対次元はdim G_k([F:Q_p]+1)である。bar rhoは標数0へ持ち上がり、R^square_bar rhoは被約、その一般ファイバーは正規である。接方向数rと障害次元s=dim_k H^2(Gamma_F,ad bar rho)を用いてR=O[[x_1,...,x_r]]/(f_1,...,f_s)と表示でき、r-sは同じ期待次元に等しい。成分解析の追加設定の下でR^square_bar psi -> R^square_bar rhoは平坦であり、さらにpi_1(G')がエタールなら既約成分集合に全単射を導く。各chiについてR^{square,chi}_bar rhoとその特殊ファイバーR^{square,chi}_bar rho/varpiは局所完全交差の正規整域で、余次元[F:Q_p]まで正則である。[F:Q_p]>=3なら両方が一意分解整域となる。 | SRC-MIN-2025-EMERTON-GEE-II-ARXIV-V2 | 2026-12-05（短周期） | RES-010 |
 
 ## 分類上の注意
 
@@ -36,6 +37,7 @@
 | RF-11-003 | 11G05 | JAMS正式記録はMSC2020の11G05、03D35、03D25、11D99をすべてPrimaryとして表示する。本台帳の単一primaryMsc欄では結果の幾何的入力に対応する11G05を投影代表に選び、残る三分類はqueryBasisに保持する。出版社が優先順位を付けたという意味ではなく、研究カバレッジは代表分類のMSC大分類11だけへ投影する。 |
 | RF-11-004 | 11F41, 11F80 | Annals正式ページのPrimary 2020は11F41、Secondaryは11F80である。研究カバレッジは主分類11F41だけをMSC大分類11へ投影する。 |
 | RF-11-005 | 11F55, 11F80 | Cambridge正式版はMSC2020の11F55と11F80をともにPrimaryとして掲げる。内部形式ではBianchiモジュラー形式を直接表す11F55を主分類、Galois表現を表す11F80を副分類とし、研究カバレッジには主分類の大分類11だけを投影する。 |
+| RF-11-006 | 11F80, 11F85 | Cambridge正式版はMSC2020の11F80と11F85をともにPrimaryとして掲げる。内部形式ではGalois表現を直接表す11F80を主分類、p進理論と局所変形を表す11F85を副分類とし、研究カバレッジには主分類の大分類11だけを投影する。 |
 
 MSC小分類は現在、書式と大分類の存在だけを機械検証する。MSC2020の小分類完全一覧との照合は今後の拡張事項である。
 
@@ -158,6 +160,29 @@ MSC小分類は現在、書式と大分類の存在だけを機械検証する�
 |---|---|---|---|
 | `10.1017/fmp.2024.29` | 採用 | version-of-record-fixed, primary-claim-reconstructed, independent-followup-confirmed, non-adverse-source-inconsistencies-resolved, frontier-boundary-recorded | 査読済み正式版、固定arXiv v3、機関リポジトリ、別著者による後続確認、既知の非adverseな訂正と本文不整合、再確認期限をそろえ、RF-11-005へ独立採用した。 |
 | `arXiv:2312.01551v3` | 保留 | non-peer-reviewed, later-stronger-result, parallel-weight-removed-for-ramanujan, sato-tate-formulation-requires-separate-audit, monitor-next-version | 平行重みを外したRamanujanとより広い局所大域両立性を与える重要な後続結果だが未査読であり、Sato--Tate側の正確な射程も別途比較が必要なため、独立カード候補として再確認する。 |
+
+### SR-2026-09-06-RF-11-006
+
+- カード: `RF-11-006`
+- 調査期間: 2024-04-22 から 2026-09-06
+- MSC: 11F80, 11F85
+
+| 検索ID | 経路 | 提供元 | 実行した式 | 結果数 | 確認数 |
+|---|---|---|---|---:|---:|
+| Q-PQ-REDUCTIVE-CAMBRIDGE-VOR | 刊行状態 | SRC-PASKUNAS-QUAST-2026-REDUCTIVE-GALOIS-VOR | `10.1017/fmp.2026.10030` | 1 | 1 |
+| Q-PQ-REDUCTIVE-ARXIV-V2 | プレプリント | SRC-PASKUNAS-QUAST-2026-REDUCTIVE-GALOIS-ARXIV-V2 | `id:2404.14622v2` | 1 | 1 |
+| Q-PQ-MIN-INDEPENDENT-DOWNSTREAM | 後続文献 | SRC-MIN-2025-EMERTON-GEE-II-ARXIV-V2 | `id:2411.12661v2 Theorem 1.11 Paškūnas Quast local complete intersection` | 1 | 1 |
+| Q-PQ-REDUCTIVE-ZBMATH-RECORD | 文献索引 | SRC-ZBMATH-PASKUNAS-QUAST-2026-8196418 | `Zbl 8196418` | 1 | 1 |
+
+| 否定的検索ID | 結果 | 関連件数 | 確認したhit（影響・解決） | 適用範囲の注意 |
+|---|---|---:|---|---|
+| NQ-PQ-REDUCTIVE-PUBLICATION-INTEGRITY | 関連情報あり | 1 | `NH-PQ-DISTINCT-2024-CORRIGENDUM`: 主張を無効にしない / 解決済み — 元論文DOI 10.1017/fmp.2023.25とcorrigendum DOI 10.1017/fmp.2024.3を照合し、2026年の一般化簡約群論文DOI 10.1017/fmp.2026.10030には適用しない。主カードの訂正資料にも数えない。 | 別論文の所属名訂正を非adverseな識別hitとして解決した。2026年の主結果を無効にする訂正・撤回・反例は記録範囲で確認しなかったが、不在を証明するものではない。 |
+| NQ-PQ-REDUCTIVE-SOURCE-VERSION-DIFFERENCE | 関連情報あり | 1 | `NH-PQ-ARXIV-V2-DIMENSION-OMISSION`: 主張を無効にしない / 解決済み — Cambridge正式版のTheorem 16.2はdim Hhat_k([F:Q_p]+1)と記し、Theorem 1.1、Corollary 13.27、Theorem 16.2の証明もこの因子を支持する。正式版の式を採用し、刊行時に解消された局所的な誤記として扱う。 | 主定理1.1や論文の主要結論を変えない非adverseな局所的版差として解決した。式の照合には正式版を優先し、他の版差が存在しないことまでは保証しない。 |
+
+| 候補 | 採否 | 理由コード | 記録 |
+|---|---|---|---|
+| `10.1017/fmp.2026.10030` | 採用 | version-of-record-fixed, primary-claim-reconstructed, independent-downstream-use-confirmed, component-hypotheses-separated, non-adverse-title-collision-resolved | 査読済み正式版、査読報告後の固定arXiv第2版、別著者による明示的な下流利用、追加仮定を要する成分定理、否定検索、再確認期限をそろえ、RF-11-006へ採用した。 |
+| `arXiv:2411.12661v2` | 保留 | independent-downstream-use, non-peer-reviewed, not-an-independent-proof, monitor-publication-status | 一次論文の局所完全交差定理をEmerton--Geeスタックの古典性へ実際に用いる独立著者の後続研究である。主結果の代替候補ではなく、未査読なので正式刊行と新版を再確認する。 |
 
 ## MSC検索プロファイル
 
