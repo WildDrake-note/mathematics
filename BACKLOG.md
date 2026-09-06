@@ -740,6 +740,7 @@
   - 追加実行記録（4）: [2026-09-06 RES-010 第2増分](ops/runs/2026-09-06-RES-010-2.md)
   - 追加進捗（4）: 結果カード `RF-11-006` として、Paškūnas--Quastによる一般化簡約群値の局所Galois変形環を、査読済みCambridge正式版、CC BY 4.0の固定arXiv第2版、Yu Minの独立した下流利用、zbMATH書誌、否定検索に分けて確認した。第92章に合同から変形への入口、普遍枠付き変形環、期待次元、局所完全交差・被約・正規の区別、成分定理の追加仮定、L群・C群への適用境界、独自演習7問と解答を追加した。
   - 残作業: Matsumotoの非平行重み結果の正式刊行・訂正とSato--Tate側の正確な全量化、Yu Minの後続結果の査読・正式刊行、局所Galois変形環の非エタール・低次数・p進Hodge条件付き境界、Galois表現など別系統の主要成果を一件ずつ検証する。`RF-11-001` は2026-11-12、`RF-11-002` は2026-11-28、`RF-11-003` と `RF-11-004` は2026-12-04、`RF-11-005` と `RF-11-006` は2026-12-05までに前線を再確認し、訂正・撤回、仮定を弱める一般化、未解決境界を追う。スキーム・層、局所環、無限Galois理論、局所体、Galoisコホモロジー、保型形式・保型表現・Langlands対応の体系的な基礎は `UNI-024`, `UNI-033`, `UNI-035`, `UNI-036`, `UNI-038`, `UNI-050` で整備する。
+  - 追加追跡先（4）: https://github.com/kamoyouhei/mathematics/pull/35
   - 追加追跡先（3）: https://github.com/kamoyouhei/mathematics/pull/33
   - 追加追跡先（2）: https://github.com/kamoyouhei/mathematics/pull/31
   - 追加追跡先: https://github.com/kamoyouhei/mathematics/pull/29
