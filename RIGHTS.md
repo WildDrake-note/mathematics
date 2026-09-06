@@ -21,8 +21,8 @@
 
 | 項目 | 件数 |
 |---|---:|
-| 監査対象ファイル | 238 |
-| 自作を既定とするファイル | 238 |
+| 監査対象ファイル | 239 |
+| 自作を既定とするファイル | 239 |
 | 利用許諾済みの埋込区画 | 8 |
 | 適法な引用区画 | 0 |
 | 要確認候補 | 0 |
@@ -31,7 +31,7 @@
 | 追跡バイナリ素材 | 86 |
 | 自作Mermaid図 | 1 |
 | Markdown画像参照 | 86 |
-| 外部URL参照の個別確認 | 691 |
+| 外部URL参照の個別確認 | 695 |
 
 ## 来歴と制限資料の確認
 
@@ -424,6 +424,7 @@
 | [metadata/rights.json](metadata/rights.json) | generated-ledger、machine-readable-metadata、validation-code | 自作 | SRC-MSC-2020<br>SRC-MEXT-2026-WEB-TERMS |  | self-registry |
 | [metadata/task-selection.json](metadata/task-selection.json) | generated-ledger、machine-readable-metadata、validation-code | 自作 |  |  | Git blob OID確認済み |
 | [ops/DAILY_TASK.md](ops/DAILY_TASK.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
+| [ops/FUTURE_WORK.md](ops/FUTURE_WORK.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-13-ELEM-010.md](ops/runs/2026-07-13-ELEM-010.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-13-ELEM-011.md](ops/runs/2026-07-13-ELEM-011.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
 | [ops/runs/2026-07-13-SOURCE-001.md](ops/runs/2026-07-13-SOURCE-001.md) | policy、template、project-metadata | 自作 |  |  | Git blob OID確認済み |
