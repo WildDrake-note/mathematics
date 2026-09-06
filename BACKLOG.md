@@ -737,6 +737,7 @@
   - 追加実行記録（3）: [2026-09-06 RES-010](ops/runs/2026-09-06-RES-010.md)
   - 追加進捗（3）: 結果カード `RF-11-005` として、Boxer--Calegari--Gee--Newton--ThorneによるBianchiモジュラー形式のRamanujan・Sato--Tate予想を、査読済みCambridge正式版、固定arXiv第3版、機関リポジトリ、Matsumotoの独立した後続プレプリントに分けて確認した。第92章にSatakeパラメータ、temperedness、Sato--Tate測度、actualとpotentialの対比、定理A・Bの全量化、証明地図、版内の二つの局所的不整合、独自演習7問と解答を追加した。
   - 残作業: Matsumotoの非平行重み結果の正式刊行・訂正とSato--Tate側の正確な全量化、Galois表現など別系統の主要成果を一件ずつ検証する。`RF-11-001` は2026-11-12、`RF-11-002` は2026-11-28、`RF-11-003` と `RF-11-004` は2026-12-04、`RF-11-005` は2026-12-05までに前線を再確認し、訂正・撤回、仮定を弱める一般化、未解決境界を追う。保型形式・保型表現の体系的な基礎は `UNI-050` で整備する。
+  - 追加追跡先（3）: https://github.com/kamoyouhei/mathematics/pull/33
   - 追加追跡先（2）: https://github.com/kamoyouhei/mathematics/pull/31
   - 追加追跡先: https://github.com/kamoyouhei/mathematics/pull/29
   - 追跡先: https://github.com/kamoyouhei/mathematics/pull/27

@@ -5387,6 +5387,8 @@
     {"path":"SOURCES.md","url":"https://arxiv.org/html/2312.01551v3","purposeJa":"MatsumotoによるCM体上の後続研究arXiv固定第3版HTML本文","sourceIds":["SRC-MATSUMOTO-2025-CM-RAMANUJAN-ARXIV-V3"]},
     {"path":"SOURCES.md","url":"https://doi.org/10.48550/arXiv.2312.01551","purposeJa":"Matsumoto後続研究arXivレコードDOI","sourceIds":["SRC-MATSUMOTO-2025-CM-RAMANUJAN-ARXIV-V3"]},
     {"path":"ops/runs/2026-09-06-RES-010.md","url":"https://github.com/kamoyouhei/mathematics/pull/32","purposeJa":"RES-010第3増分の積み重ね基点Draft PR","sourceIds":[]},
+    {"path":"BACKLOG.md","url":"https://github.com/kamoyouhei/mathematics/pull/33","purposeJa":"RES-010第3増分のDraft PR追跡先","sourceIds":[]},
+    {"path":"ops/runs/2026-09-06-RES-010.md","url":"https://github.com/kamoyouhei/mathematics/pull/33","purposeJa":"RES-010第3増分のDraft PR","sourceIds":[]},
     {"path":"scripts/validate_rights.ps1","url":"https://\\S+$","purposeJa":"https参照だけを認める検証正規表現のテキスト","sourceIds":[]}
   ],
   "contentVerificationExceptions": {
@@ -5398,7 +5400,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "f3500ff783ead5d674c4448aa1305df1870143b5",
-    "BACKLOG.md": "0d985173775298c61bb8e2c4bb03963f76f2b083",
+    "BACKLOG.md": "55c7746f6e50f7d61b049c3104345c910465f939",
     "book.toml": "498e203ef5d34da4b1e4f5924107f9ec9a99033e",
     "book/00-読み方.md": "2a6890582ccc6436d18e6c7d9b6c7c5716529b26",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -5575,7 +5577,7 @@
     "ops/runs/2026-09-05-RES-010-2.md": "66d6e396518a82314cf439a81afff0c41e9ba0d4",
     "ops/runs/2026-09-05-APP-001.md": "3274e76ae6375d98c6ad05e0f3c9b518702289f0",
     "ops/runs/2026-09-05-APP-001-2.md": "1e2b082a40e7b63d053beefc4014f90257eb5a92",
-    "ops/runs/2026-09-06-RES-010.md": "7ead3a496c11293ea8d87694810b70ac34dafba8",
+    "ops/runs/2026-09-06-RES-010.md": "6db6292cd1b3b59f69c8b6c27a2ee0434539b725",
     "ops/runs/2026-07-13-ELEM-010.md": "06ff3bbc939bb942a08556832772e1f6dcbad364",
     "ops/runs/2026-07-13-ELEM-011.md": "0c906896db6e95b9b2eeeb53fac08d89715cbea0",
     "ops/runs/2026-07-14-SEC-001.md": "2c990cd4f36cb6d3c1f468941d752b930cafdf65",
