@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">状態観測器を用いる出力フィードバック</title>
+  <desc id="desc">対象の観測出力yと既知入力uを状態観測器へ渡し、推定状態xハットだけを制御器へ渡す閉ループ。真の状態xは制御器へ直結しない。制御器と観測器を別々に安定化すると、公称線形系では分離原理により全体を安定化できる。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#334155"/>
+    </marker>
+    <marker id="blue-arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 Z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="760" fill="#ffffff"/>
+  <text x="600" y="42" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="700" fill="#0f172a">観測した出力から状態を推定して制御する</text>
+  <rect x="404" y="62" width="392" height="42" rx="21" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="600" y="90" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#991b1b">制御器へ真の状態 x を直接渡さない</text>
+
+  <g font-family="sans-serif" text-anchor="middle">
+    <rect x="70" y="140" width="280" height="165" rx="18" fill="#e0f2fe" stroke="#0284c7" stroke-width="4"/>
+    <text x="210" y="179" font-size="23" font-weight="700" fill="#075985">対象（plant）</text>
+    <text x="210" y="218" font-size="21" fill="#0c4a6e">ẋ = Ax + Bu</text>
+    <text x="210" y="250" font-size="21" fill="#0c4a6e">y = Cx</text>
+    <text x="210" y="282" font-size="16" fill="#075985">内部状態 x ／ 測定できる出力 y</text>
+
+    <rect x="450" y="140" width="320" height="165" rx="18" fill="#dcfce7" stroke="#16a34a" stroke-width="4"/>
+    <text x="610" y="179" font-size="23" font-weight="700" fill="#166534">状態観測器</text>
+    <text x="610" y="218" font-size="20" fill="#14532d">x̂̇ = A x̂ + Bu</text>
+    <text x="610" y="249" font-size="20" fill="#14532d">＋ L(y − C x̂)</text>
+    <text x="610" y="282" font-size="16" fill="#166534">公称model・出力 y・既知入力 u</text>
+
+    <rect x="870" y="140" width="260" height="165" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="4"/>
+    <text x="1000" y="179" font-size="23" font-weight="700" fill="#92400e">制御器</text>
+    <text x="1000" y="224" font-size="23" fill="#78350f">u = −K x̂</text>
+    <text x="1000" y="263" font-size="17" font-weight="700" fill="#92400e">入力は x̂</text>
+    <text x="1000" y="286" font-size="15" fill="#92400e">x そのものではない</text>
+  </g>
+
+  <g fill="none" stroke="#334155" stroke-width="4" marker-end="url(#arrow)">
+    <path d="M350 220 H438"/>
+    <path d="M770 220 H858"/>
+    <path d="M1000 305 V350 Q1000 375 975 375 H235 Q210 375 210 350 V317"/>
+    <path d="M610 375 V317"/>
+  </g>
+  <g font-family="sans-serif" font-size="20" font-weight="700" fill="#0f172a">
+    <text x="394" y="207" text-anchor="middle">y</text>
+    <text x="814" y="207" text-anchor="middle">x̂</text>
+    <text x="834" y="365" text-anchor="middle">u</text>
+    <text x="628" y="351">同じ u</text>
+  </g>
+
+  <rect x="328" y="402" width="544" height="62" rx="16" fill="#f1f5f9" stroke="#64748b" stroke-width="3"/>
+  <text x="600" y="441" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#0f172a">e = x − x̂　なら　ė = (A − LC)e</text>
+
+  <g font-family="sans-serif" text-anchor="middle">
+    <rect x="70" y="500" width="300" height="122" rx="16" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+    <text x="220" y="536" font-size="21" font-weight="700" fill="#1e40af">制御器を設計</text>
+    <text x="220" y="570" font-size="18" fill="#1e3a8a">K = (2, 3)</text>
+    <text x="220" y="598" font-size="18" fill="#1e3a8a">spec(A − BK) = {−1, −2}</text>
+
+    <rect x="450" y="500" width="300" height="122" rx="16" fill="#f0fdf4" stroke="#16a34a" stroke-width="3"/>
+    <text x="600" y="536" font-size="21" font-weight="700" fill="#166534">観測器を設計</text>
+    <text x="600" y="570" font-size="18" fill="#14532d">L = (7, 12)ᵀ</text>
+    <text x="600" y="598" font-size="18" fill="#14532d">spec(A − LC) = {−3, −4}</text>
+
+    <rect x="830" y="500" width="300" height="122" rx="16" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+    <text x="980" y="536" font-size="21" font-weight="700" fill="#5b21b6">公称系の分離原理</text>
+    <text x="980" y="570" font-size="17" fill="#4c1d95">block上三角</text>
+    <text x="980" y="598" font-size="17" fill="#4c1d95">全体の極 = 二組の極の合併</text>
+  </g>
+
+  <g fill="none" stroke="#2563eb" stroke-width="4" marker-end="url(#blue-arrow)">
+    <path d="M370 590 V638 H790 Q818 638 830 610"/>
+    <path d="M750 561 H818"/>
+  </g>
+
+  <rect x="70" y="656" width="1060" height="68" rx="16" fill="#fff7ed" stroke="#f97316" stroke-width="3"/>
+  <text x="600" y="684" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#9a3412">外乱 w・観測雑音 v があれば　ė = (A − LC)e + w − Lv</text>
+  <text x="600" y="710" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#7c2d12">速い公称極は、model誤差への頑健性や雑音の小ささを自動的には保証しない</text>
+
+  <text x="1160" y="744" text-anchor="end" font-family="sans-serif" font-size="14" fill="#64748b">有限次元・連続時間LTI・D=0</text>
+</svg>

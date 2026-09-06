@@ -2355,10 +2355,25 @@ DOI・恒久識別子:
 - 確認日: 2026-08-30
 - 査読・訂正・撤回状態: 学術誌の査読論文ではない。CaltechAUTHORSで書誌、章別PDF、出版社、ISBNを照合し、著者wikiが現在は第2版と章別訂正を維持することを確認した。APP-001の根拠は2008年初版に固定し、第2版の変更を暗黙に混ぜない。撤回表示は確認しなかった。
 - 利用条件: Copyright © 2008 Princeton University Press。CaltechAUTHORSは「reprinted with permission」と表示し、著者wikiも出版社がweb公開を認めたとするが、CC等の一般的な再利用許諾ではない。文章、図、例、code、演習を複製・翻訳・改変しない。
-- 使用箇所: `book/37-最適化・情報・数理モデル.md`の「線形制御では状態・入力・観測を行列で結ぶ」から「LQRは性能と入力費用を二次形式で比べる」まで、`ops/runs/2026-08-30-APP-001.md`
-- 確認した主張・箇所: Ch.2のstate-space modeling、Ch.4の安定性とLyapunov解析、Ch.5の線形系、Ch.6のreachability、state feedback、stabilization、Ch.7のobservabilityと状態推定、Ch.12のmodel不確実性とrobustnessの射程を照合した。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`の「線形制御では状態・入力・観測を行列で結ぶ」から「LQRは性能と入力費用を二次形式で比べる」まで、`ops/runs/2026-08-30-APP-001.md`、`ops/runs/2026-09-06-APP-001-2.md`
+- 確認した主張・箇所: Ch.2のstate-space modeling、Ch.4の安定性とLyapunov解析、Ch.5の線形系、Ch.6のreachability・state feedback・stabilization、Ch.7 §§7.1--7.3のobservability・状態推定・推定状態を使う制御、Ch.12のmodel不確実性とrobustnessの射程を照合した。
 - 限界: 入門書の射程であり、非線形・分布・確率・PDE制御、system identification、安全重視系の認証を網羅しない。可制御性が物理actuatorの実現可能性を保証するとは読まない。
 - 確認者メモ: 連続時間と離散時間、reachabilityとcontrollabilityの用語範囲、内部安定性と入出力性能、公称modelとrobustnessを区別する。
+
+#### SRC-LUENBERGER-1966-OBSERVERS
+
+- 種別: 線形状態観測器の原著学術論文、出版社公式書誌
+- 書誌情報: David G. Luenberger, “Observers for Multivariable Systems,” *IEEE Transactions on Automatic Control*, 11(2), 190--197, 1966
+- 版・更新日: IEEE公式記録の1966-04-30刊行版に固定する。
+- DOI: https://doi.org/10.1109/TAC.1966.1098323
+- 出版社公式ページ: https://ieeexplore.ieee.org/document/1098323/
+- 確認日: 2026-09-06
+- 査読・訂正・撤回状態: IEEE公式ページで誌名、巻号、頁、刊行日、DOI、著者、abstractを照合した。訂正または撤回の表示は確認しなかった。
+- 利用条件: IEEEの権利留保資料であり、一般的な再利用許諾を確認していない。書誌情報と数学的・歴史的事実だけを照合し、本文、説明順、式配列、図、表、例を複製・翻訳・改変しない。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`の「状態を直接測れないときは観測器で推定する」と「推定状態feedbackには分離原理がある」、`ops/runs/2026-09-06-APP-001-2.md`
+- 確認した主張・箇所: 直接測れない線形系の状態を既知の入力と観測から線形動的系で推定するという原著の目的、複数出力系のobserver、推定状態をfeedbackへ使うときの安定性に関するabstractの射程を照合した。full-order observerの誤差式、block三角行列、数値例、演習は本書内で独立に導出した。
+- 限界: 原論文のabstractだけから確率的最適性、雑音へのrobustness、未知modelの同定、非線形系、離散時間系までを結論しない。本増分は正確な公称行列と既知入力を仮定する有限次元・実係数・連続時間LTI系に限定する。
+- 確認者メモ: 「observerで安定化できる」と「任意の推定極を置ける」を区別し、可観測性より弱い可検出性で安定observerが存在する主張は、観測不能部分空間の安定性を明示して独立に記述する。
 
 #### SRC-MIT-OCW-2008-16-323-OPTIMAL-CONTROL
 
