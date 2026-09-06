@@ -181,7 +181,7 @@ MSC小分類は現在、書式と大分類の存在だけを機械検証する�
 
 | 候補 | 採否 | 理由コード | 記録 |
 |---|---|---|---|
-| `10.1017/fmp.2026.10030` | 採用 | version-of-record-fixed, primary-claim-reconstructed, independent-downstream-use-confirmed, component-hypotheses-separated, non-adverse-title-collision-resolved | 査読済み正式版、査読報告後の固定arXiv第2版、別著者による明示的な下流利用、追加仮定を要する成分定理、否定検索、再確認期限をそろえ、RF-11-006へ採用した。 |
+| `10.1017/fmp.2026.10030` | 採用 | version-of-record-fixed, primary-claim-reconstructed, independent-downstream-use-confirmed, component-hypotheses-separated, non-adverse-title-collision-resolved, non-adverse-source-version-difference-resolved | 査読済み正式版、査読報告後の固定arXiv第2版、別著者による明示的な下流利用、追加仮定を要する成分定理、題名衝突と局所的版差を分けた否定検索、再確認期限をそろえ、RF-11-006へ採用した。 |
 | `arXiv:2411.12661v2` | 保留 | independent-downstream-use, non-peer-reviewed, not-an-independent-proof, monitor-publication-status | 一次論文の局所完全交差定理をEmerton--Geeスタックの古典性へ実際に用いる独立著者の後続研究である。主結果の代替候補ではなく、未査読なので正式刊行と新版を再確認する。 |
 
 ## MSC検索プロファイル

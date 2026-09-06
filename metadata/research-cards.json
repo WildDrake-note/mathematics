@@ -838,7 +838,7 @@
         },
         {
           "id": "NQ-PQ-REDUCTIVE-SOURCE-VERSION-DIFFERENCE",
-          "providerSourceIds": ["SRC-PASKUNAS-QUAST-2026-REDUCTIVE-GALOIS-VOR", "SRC-PASKUNAS-QUAST-2026-REDUCTIVE-GALOIS-ARXIV-V2", "SRC-MIN-2025-EMERTON-GEE-II-ARXIV-V2"],
+          "providerSourceIds": ["SRC-PASKUNAS-QUAST-2026-REDUCTIVE-GALOIS-VOR", "SRC-PASKUNAS-QUAST-2026-REDUCTIVE-GALOIS-ARXIV-V2"],
           "expression": "(\"2404.14622\" AND \"Theorem 16.2\") AND (dimension OR discrepancy OR correction OR rendering OR omission)",
           "executedOn": "2026-09-06",
           "resultCount": null,
@@ -863,8 +863,8 @@
         {
           "identifier": "10.1017/fmp.2026.10030",
           "decision": "adopt",
-          "reasonCodes": ["version-of-record-fixed", "primary-claim-reconstructed", "independent-downstream-use-confirmed", "component-hypotheses-separated", "non-adverse-title-collision-resolved"],
-          "noteJa": "査読済み正式版、査読報告後の固定arXiv第2版、別著者による明示的な下流利用、追加仮定を要する成分定理、否定検索、再確認期限をそろえ、RF-11-006へ採用した。"
+          "reasonCodes": ["version-of-record-fixed", "primary-claim-reconstructed", "independent-downstream-use-confirmed", "component-hypotheses-separated", "non-adverse-title-collision-resolved", "non-adverse-source-version-difference-resolved"],
+          "noteJa": "査読済み正式版、査読報告後の固定arXiv第2版、別著者による明示的な下流利用、追加仮定を要する成分定理、題名衝突と局所的版差を分けた否定検索、再確認期限をそろえ、RF-11-006へ採用した。"
         },
         {
           "identifier": "arXiv:2411.12661v2",
@@ -1342,7 +1342,7 @@
       "questionJa": "p進局所体の絶対Galois群から一般化簡約群へ値を取る任意のmod p連続表現について、枠付き普遍変形環の存在、期待次元、特異性、標数0への持ち上げ、既約成分を一様に制御できるか。",
       "claim": {
         "primarySourceId": "SRC-PASKUNAS-QUAST-2026-REDUCTIVE-GALOIS-VOR",
-        "locator": {"section":"Introduction Sections 1.1-1.6; Sections 3, 13-16","theorem":"Theorems 1.1, 1.2, 1.3; Corollary 1.4; Corollary 13.27; Theorem 14.6; Corollaries 15.20, 15.22, 15.28-15.30; Theorems 16.2-16.5","pages":"3-10, 19-24, 59-88"},
+        "locator": {"section":"Introduction Sections 1.1-1.6; Sections 3, 13-16","theorem":"Theorems 1.1, 1.2, 1.3; Corollary 1.4; Corollary 13.27; Theorem 14.6; Corollaries 15.20, 15.22, 15.28-15.30; Theorems 16.2-16.5","pages":"2-10, 19-24, 59-88"},
         "objectsJa": "任意の素数p、p進局所体F、整数環Oと剰余体k、単位連結成分が簡約群で成分群スキームが有限な滑らかなアフィンO群スキームG、連続残余表現bar rho:Gamma_F -> G(k)、その枠付き普遍変形環R^square_bar rho。",
         "quantifiersJa": "任意の素数p、任意の有限拡大F/Q_p、仮定を満たす任意のG、任意の連続bar rhoについてTheorem 1.1が成立し、pをGの型に対して十分大きいとする追加条件を置かない。成分解析の追加設定の下では商変形環からの自然写像が平坦であり、既約成分集合の比較と成分の正規整域性にはさらにpi_1(G')のエタール性、一意分解性にはFの次数などの仮定を課す。",
         "assumptionsJa": ["FはQ_pの有限拡大", "Oはp進体の整数環で一様化元varpiと剰余体kをもつ", "Gは滑らかなアフィンO群スキームでG^0は簡約群、G/G^0は有限群スキーム", "bar rho:Gamma_F -> G(k)は連続", "成分解析では有限不分岐係数拡大後にG^0が分裂し、G/G^0が定数群スキームで、成分群への残余写像が定めるE/FについてOがmu_{p^infty}(E)を含む", "成分定理ではG'=(G^0)'のpi_1(G')がエタール", "成分解析の追加設定とエタール性の下で、追加の商群条件なしに一意分解性を得る次数範囲は[F:Q_p] >= 3"],
