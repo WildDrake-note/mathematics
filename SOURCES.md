@@ -2963,11 +2963,11 @@ DOI・恒久識別子:
 - HTML全文: https://arxiv.org/html/2312.01551v3
 - arXiv識別子DOI: https://doi.org/10.48550/arXiv.2312.01551
 - arXivライセンス: https://arxiv.org/licenses/nonexclusive-distrib/1.0/license.html
-- 確認日: 2026-09-06
-- 査読・訂正・撤回状態: 2026-09-06時点で、固定arXiv第3版を未査読プレプリントとして扱う。v3はtypo修正とコメント追加を著者コメントに記す。正式版、査読受理、撤回を示す記録は確認しなかったが、不在を証明するものではない。
+- 確認日: 2026-09-14
+- 査読・訂正・撤回状態: 2026-09-14時点で、固定arXiv第3版を未査読プレプリントとして扱う。v3はtypo修正とコメント追加を著者コメントに記す。固定第3版、PDF冒頭、正確な題名・著者・arXiv識別子による検索を再確認した範囲では、正式版、査読受理、撤回を示す記録を確認しなかったが、不在を証明するものではない。
 - 利用条件: arXivのperpetual non-exclusive distribution licenseは第三者への一般的な翻訳・改変・再配布許諾ではない。数学的事実、版、主張の比較だけを独自に要約し、文章、証明表現、図表、数式配置を転載・翻訳しない。
 - 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-06-RES-010.md`
-- 確認した主張・箇所: Theorem 1.5とTheorem 6.11で、CM体上の任意のcohomological cuspidal `GL_2` 表現について全有限場所のtemperednessを述べ、平行重みを仮定しないことを確認した。Corollary 6.22とRemark 6.23は、行列式の平行重みを仮定した対称冪のpotential automorphyとFrobenius固有値の分布への帰結を示唆するが、BoxerらのTheorem Bと同じ全量化を本文だけから確定したとは扱わない。
+- 確認した主張・箇所: Theorem 1.5とTheorem 6.11で、CM体上の任意のcohomological cuspidal `GL_2` 表現について全有限場所のtemperednessを述べ、平行重みを仮定しないことを確認した。Corollary 6.22の対象は階数2のstrongly irreducible・regular・pureなvery weakly compatible systemであり、行列式の平行重みを仮定する。同系の各対称冪のpotential automorphyと、Remark 6.23によるFrobenius固有値の分布への帰結を確認したが、BoxerらのTheorem Bと同じ全量化を本文だけから確定したとは扱わない。
 - 確認者メモ: Boxerらとは異なる著者・方法による後続経路として、平行重み境界の更新を確認する。査読済み主結果の代替にせず、Sato--Tate側の厳密な一般化は次回調査へ残す。
 
 #### SRC-PASKUNAS-QUAST-2026-REDUCTIVE-GALOIS-VOR
