@@ -3011,12 +3011,23 @@ DOI・恒久識別子:
 - HTML全文: https://arxiv.org/html/2411.12661v2
 - arXiv識別子DOI: https://doi.org/10.48550/arXiv.2411.12661
 - arXivライセンス: https://arxiv.org/licenses/nonexclusive-distrib/1.0/license.html
-- 確認日: 2026-09-06
-- 査読・訂正・撤回状態: 2026-09-06時点で正式な雑誌DOIまたは査読済みVersion of Recordを確認せず、未査読プレプリントとして扱う。版履歴はv2までで、撤回表示は確認しなかったが、不在を証明するものではない。
+- 確認日: 2026-09-14
+- 査読・訂正・撤回状態: 2026-09-14時点で正式な雑誌DOIまたは査読済みVersion of Recordを確認せず、未査読プレプリントとして扱う。arXivの版履歴は2025-10-03付のv2までで、著者公式業績一覧でも雑誌名・DOI・受理表示を確認しなかった。撤回表示も確認しなかったが、いずれも不在を証明するものではない。
 - 利用条件: arXivの非独占的配布ライセンスを第三者への一般的な翻訳・改変許諾とみなさない。書誌、主定理の引用関係、下流利用という事実だけを独自に要約し、文章、証明表現、図表、数式配置を転載・翻訳しない。
 - 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-06-RES-010-2.md`
 - 確認した主張・箇所: Introduction §1.2のTheorem 1.11とTheorems 1.8, 1.13、§3.6--3.7で、Paškūnas--Quast Theorem 1.1を一般化簡約群の局所完全交差性の入力として明示し、導来Emerton--Geeスタックの古典性へ用いることを確認した。
 - 確認者メモ: 一次論文と著者が重ならない明示的な下流利用として位置づける。主定理の独立再証明または査読済み追認とは扱わず、正式刊行と次版を再確認する。
+
+#### SRC-MIN-2026-AUTHOR-PUBLICATIONS
+
+- 種別: 著者公式業績一覧、刊行状態の補助確認
+- 書誌情報: Yu Min, *Publications and Preprints*, author homepage
+- 公式URL: https://sites.google.com/view/yu-min
+- 確認日: 2026-09-14
+- 確認内容: `Classicality of derived Emerton--Gee stack II: generalised reductive groups` は2024年の項目として掲載されるが、雑誌名、DOI、受理済みまたは `to appear` の表示はない。同じ一覧では別論文に掲載誌や `to appear in Math. Annalen` が明記されるため、arXiv第2版を未査読プレプリントとして扱う判断を補助する。
+- 限界: 著者一覧の更新遅延や記載省略を排除できず、刊行されていないことの証明にはならない。正式な査読・刊行状態は出版社、DOI登録、arXivのjournal referenceを優先して再確認する。
+- 利用条件: 公開ページの文章や個人連絡先を複製せず、論文題名と刊行表示の有無という書誌事実だけを独自に要約する。
+- 使用箇所: `book/92-研究最前線の読み方.md`、`SOURCES.md`
 
 #### SRC-BOECKLE-IYENGAR-PASKUNAS-2024-GALOIS-CORRIGENDUM
 
