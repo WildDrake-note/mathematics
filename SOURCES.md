@@ -2344,6 +2344,34 @@ DOI・恒久識別子:
 - 限界: 原ROF論文の制約形とIPOLの罰則形を同一の式として引用せず、 $\lambda$ の置き場所や係数が異なる資料間で大小の意味を移さない。経験的parameter初期化、有限画像、選んだ離散TV・境界処理、split Bregman実装の結果を、連続問題の一般定理や未知の真画像の回復保証とは読まない。
 - 確認者メモ: article manuscript、図、画像、式配列、説明、実験、online demo、付属codeを利用せず、罰則形、parameter規約、訂正履歴、適用限界に関する数学的・書誌的事実だけを独立に照合する。
 
+#### SRC-KALMAN-1960-FILTERING
+
+- 種別: 離散時間線形filteringの原著学術論文、出版社公式記録
+- 書誌情報: R. E. Kalman, “A New Approach to Linear Filtering and Prediction Problems,” *Journal of Basic Engineering*, 82(1), 35--45, 1960
+- DOI: https://doi.org/10.1115/1.3662552
+- 出版社公式ページ: https://asmedigitalcollection.asme.org/fluidsengineering/article/82/1/35/397706/A-New-Approach-to-Linear-Filtering-and-Prediction
+- 確認日: 2026-09-14
+- 査読・訂正・撤回状態: ASME公式記録で誌名、巻号、頁、刊行日、著者、DOIを照合した。訂正・撤回表示は確認しなかったが、不在を証明するものではない。
+- 利用条件: ASMEの権利留保資料であり、一般的な翻訳・改変・再配布許諾を確認していない。書誌、数学的事実、仮定、定理の射程だけを独自に要約し、本文、式配列、図、表、例を複製・翻訳しない。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`の離散時間Kalman filter節
+- 確認した主張・箇所: 状態遷移による線形filtering、条件付き期待値と直交射影、最適線形filterの再帰形、予測誤差共分散の非線形差分方程式、定常・非定常問題を同じ枠で扱う射程を確認した。
+- 限界: 1960年原著の記法を本書へ転載せず、現代的な線形Gaussian条件付き分布の表記はMIT講義資料と第19章の多変量正規分布から独立に再構成する。非線形・非Gaussian問題へ同じ正確性を広げない。
+
+#### SRC-MIT-OCW-2006-2-160-KALMAN
+
+- 種別: 大学公式大学院講義資料、離散・連続Kalman filter
+- 書誌情報: Harry Asada, *2.160 Identification, Estimation, and Learning*, Massachusetts Institute of Technology, MIT OpenCourseWare, Spring 2006, Lectures 5--7
+- 講義ノート一覧: https://ocw.mit.edu/courses/2-160-identification-estimation-and-learning-spring-2006/pages/lecture-notes
+- Lecture 5公式ページ: https://ocw.mit.edu/courses/2-160-identification-estimation-and-learning-spring-2006/resources/lecture_5
+- Lecture 6公式ページ: https://ocw.mit.edu/courses/2-160-identification-estimation-and-learning-spring-2006/resources/lecture_6
+- MIT OCW利用条件: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
+- 確認日: 2026-09-14
+- 査読・訂正・撤回状態: 査読論文ではない。MIT公式ページで講義、担当教員、開講時期、Lecture 5の状態空間・filter枠組み、Lecture 6のgain・共分散更新・離散再帰という主題を照合した。
+- 利用条件: MIT OpenCourseWareの現行条件はCC BY-NC-SA 4.0であり、本リポジトリのMIT Licenseとは同一でない。文章、図、式配列、問題、解答を複製・翻訳せず、定義、仮定、更新式の独立照合に限定する。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`の離散時間Kalman filter節
+- 確認した主張・箇所: 線形状態空間model、process・観測雑音、予測と観測更新、Kalman gain、誤差共分散の再帰、離散filterと連続filterの区別を確認した。
+- 限界: 本書では有限次元・離散時間・既知parameter・線形Gaussianの場合だけを学習可能な入口とし、Kalman--Bucy、extended・unscented・particle filter、smoothing、system identificationを同じ保証へ含めない。
+
 #### SRC-ASTROM-MURRAY-2008-FEEDBACK
 
 - 種別: feedback制御の専門教科書、出版社刊行書、大学公式repository公開版

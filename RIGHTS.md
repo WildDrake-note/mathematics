@@ -9,7 +9,7 @@
 要確認素材の本体はGitへ追加しません。調査中にローカル保存が必要な場合は、追跡対象外の quarantine/ に隔離し、台帳またはIssueにはURL、理由、必要な次作業だけを残します。
 
 <!-- BEGIN GENERATED RIGHTS -->
-最終監査日: 2026-09-06
+最終監査日: 2026-09-14
 
 ## 判定
 
@@ -31,7 +31,7 @@
 | 追跡バイナリ素材 | 86 |
 | 自作Mermaid図 | 1 |
 | Markdown画像参照 | 86 |
-| 外部URL参照の個別確認 | 696 |
+| 外部URL参照の個別確認 | 701 |
 
 ## 来歴と制限資料の確認
 
@@ -111,6 +111,7 @@
 - RESTRICTED-JUDSON-BEEZER-AATA-UNI011-BOOK-24: GNU FDL 1.2以降の著者公式資料であるが、GFDL表現をMIT本文へ混在させず、数学的事実、定義、定理の仮定と結論だけを独立照合した。自由群・群表示・語の問題の根拠には用いていない。第24章の文章、証明表現、章構成、例題、演習、図、表、解答、TeX、コードは独自作成し、複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-JUDSON-UNI003-BOOK-16: 定義、定理の仮定と結論、扱う範囲だけを照合した。文章、証明表現、章構成、図、表、例題、問題、解答、TeXを転記・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-JUDSON-UNI013-BOOK-26: GNU Free Documentation Licenseで公開された資料から、数学的事実、定義、定理の仮定、標準例の事実関係だけを独立照合した。第26章の説明順、文章、証明表現、数値例、反例、表、図、コード、独自96問、全96解答、TeXを複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
+- RESTRICTED-KALMAN-FILTER-APP001-BOOK-37: ASME公式記録とMIT公式講義ページで書誌、対象、仮定、更新の役割、利用条件を照合した。第37章の記号、説明順、条件付き分布の記述、scalar数値例、反例となる適用限界、表、演習、解答を独立に構成し、第三者資料の文章、式配列、図、表、例題、問題、解答を複製・翻訳・書換えしていない。MIT OCWのCC BY-NC-SA素材をMIT License本文へ移植していない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-KELLEY-GT-UNI015-BOOK-28: Doverの権利留保された市販教科書として、数学的事実、定義、定理の仮定、歴史的用語法、部分ネット規約だけを独立照合した。文章、定義文、証明表現、章構成、例、反例、問題、演習、解答、図、表、TeXを複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-LAM-FCNR2-UNI014-BOOK-27: Springerの権利留保資料として、数学的事実、定義、定理の仮定、左右規約だけを独立照合した。第27章の説明順、文章、証明表現、固定例、反例、表、図、PowerShellコード、独自96問、全96解答、TeXを複製・翻訳・書換えしていない。 / 判定: 第三者表現の複製・翻訳なし。
 - RESTRICTED-LEAN-REFERENCE-4-32-0-UNI010-BOOK-23: ReferenceソースとLean 4公式リポジトリのApache License 2.0を確認した。第23章の4行のmodus ponens断片は一般的な命題と証明項を示すため独自作成し、公式文書やリポジトリのコード、文章、図を複製・翻訳・書換えしていない。公式資料は機能、検査境界、安定版番号の事実照合だけに使用したため、第23章の断片をoriginalとして扱う。 / 判定: 第三者表現の複製・翻訳なし。
@@ -298,7 +299,7 @@
 | [book/34-近似理論・数値計算.md](book/34-近似理論・数値計算.md) | book-text、proofs、examples、problems、answers、tables、algorithms、diagrams | 自作 | SRC-OVALL-2024-NM<br>SRC-TREFETHEN-2019-ATAP-EXT<br>SRC-NIST-DLMF<br>SRC-SAAD-2003-IMSL2<br>SRC-BRENNER-SCOTT-2008-MTFEM3<br>SRC-LEVEQUE-2002-FVMHP<br>SRC-VERFURTH-2013-APEET-FEM |  | Git blob OID確認済み |
 | [book/35-代数的・解析的整数論.md](book/35-代数的・解析的整数論.md) | book-text、proofs、examples、problems、answers、tables、algorithms、diagrams、code-fragments | 自作 | SRC-MILNE-2020-ANT308<br>SRC-MIT-OCW-2021-18785-NT1<br>SRC-APOSTOL-1976-IANT<br>SRC-MONTGOMERY-VAUGHAN-2006-MNT1<br>SRC-COHEN-2007-NT1<br>SRC-NIST-DLMF |  | Git blob OID確認済み |
 | [book/36-マトロイド・発展的組合せ論・グラフ算法.md](book/36-マトロイド・発展的組合せ論・グラフ算法.md) | book-text、proofs、examples、problems、answers、tables、algorithms、diagrams、code-fragments | 自作 | SRC-OXLEY-2011-MATROID2<br>SRC-SCHRIJVER-2003-CO<br>SRC-FUJISHIGE-2005-SFO2<br>SRC-CYGAN-ETAL-2015-PA<br>SRC-WILLIAMSON-SHMOYS-2011-DAA<br>SRC-STANLEY-2012-EC1-2E<br>SRC-STANLEY-2023-EC2-2E<br>SRC-FLAJOLET-SEDGEWICK-2009-AC<br>SRC-DIESTEL-2025-GT6<br>SRC-ALON-SPENCER-2016-PM4<br>SRC-AHK-2018-HODGE-CG<br>SRC-CCPV-2011-SUBMOD-MATROID |  | Git blob OID確認済み |
-| [book/37-最適化・情報・数理モデル.md](book/37-最適化・情報・数理モデル.md) | book-text、proofs、examples、problems、answers、tables、algorithms、diagrams、code-fragments | 自作 | SRC-BOYD-VANDENBERGHE-2004-CONVEX<br>SRC-MOREAU-1965-PROXIMITY-DUALITY<br>SRC-COMBETTES-WAJS-2005-FORWARD-BACKWARD<br>SRC-BECK-TEBOULLE-2009-FISTA<br>SRC-RUDIN-OSHER-FATEMI-1992-TV-DENOISING<br>SRC-GETREUER-2012-ROF-IPOL<br>SRC-SCHRIJVER-2003-CO<br>SRC-ASTROM-MURRAY-2008-FEEDBACK<br>SRC-LUENBERGER-1966-OBSERVERS<br>SRC-MIT-OCW-2008-16-323-OPTIMAL-CONTROL<br>SRC-SHANNON-1948-COMMUNICATION<br>SRC-COVER-THOMAS-2006-EIT2<br>SRC-RSA-1978-PUBLIC-KEY<br>SRC-BONEH-SHOUP-2023-APPLIED-CRYPTO-06<br>SRC-NIST-2024-PQC-STANDARDS<br>SRC-MIT-OCW-2015-18-354J-CONTINUUM<br>SRC-MIT-OCW-2005-6-013-EM<br>SRC-MIT-OCW-2016-8-04-QUANTUM<br>SRC-MIT-OCW-2013-8-333-STATMECH<br>SRC-MIT-OCW-2020-8-962-GR<br>SRC-MIT-OCW-2010-18-03-SIR<br>SRC-MURRAY-2002-MATH-BIO-I3<br>SRC-OSBORNE-2004-IGT<br>SRC-OSBORNE-RUBINSTEIN-2023-MICRO2<br>SRC-ARROW-DEBREU-1954-COMPETITIVE-EQUILIBRIUM |  | Git blob OID確認済み |
+| [book/37-最適化・情報・数理モデル.md](book/37-最適化・情報・数理モデル.md) | book-text、proofs、examples、problems、answers、tables、algorithms、diagrams、code-fragments | 自作 | SRC-BOYD-VANDENBERGHE-2004-CONVEX<br>SRC-MOREAU-1965-PROXIMITY-DUALITY<br>SRC-COMBETTES-WAJS-2005-FORWARD-BACKWARD<br>SRC-BECK-TEBOULLE-2009-FISTA<br>SRC-RUDIN-OSHER-FATEMI-1992-TV-DENOISING<br>SRC-GETREUER-2012-ROF-IPOL<br>SRC-SCHRIJVER-2003-CO<br>SRC-ASTROM-MURRAY-2008-FEEDBACK<br>SRC-LUENBERGER-1966-OBSERVERS<br>SRC-KALMAN-1960-FILTERING<br>SRC-MIT-OCW-2006-2-160-KALMAN<br>SRC-MIT-OCW-2008-16-323-OPTIMAL-CONTROL<br>SRC-SHANNON-1948-COMMUNICATION<br>SRC-COVER-THOMAS-2006-EIT2<br>SRC-RSA-1978-PUBLIC-KEY<br>SRC-BONEH-SHOUP-2023-APPLIED-CRYPTO-06<br>SRC-NIST-2024-PQC-STANDARDS<br>SRC-MIT-OCW-2015-18-354J-CONTINUUM<br>SRC-MIT-OCW-2005-6-013-EM<br>SRC-MIT-OCW-2016-8-04-QUANTUM<br>SRC-MIT-OCW-2013-8-333-STATMECH<br>SRC-MIT-OCW-2020-8-962-GR<br>SRC-MIT-OCW-2010-18-03-SIR<br>SRC-MURRAY-2002-MATH-BIO-I3<br>SRC-OSBORNE-2004-IGT<br>SRC-OSBORNE-RUBINSTEIN-2023-MICRO2<br>SRC-ARROW-DEBREU-1954-COMPETITIVE-EQUILIBRIUM |  | Git blob OID確認済み |
 | [book/90-大学数学への地図.md](book/90-大学数学への地図.md) | book-text、examples、problems、answers、tables | 自作 |  |  | Git blob OID確認済み |
 | [book/91-現代数学の分野地図.md](book/91-現代数学の分野地図.md) | book-text、tables、problems、answers、bibliographic-guidance | 自作 | SRC-MSC-2020 | USE-MSC-BOOK-91 | Git blob OID確認済み |
 | [book/92-研究最前線の読み方.md](book/92-研究最前線の読み方.md) | book-text、tables、problems、answers、bibliographic-guidance | 自作 | SRC-MSC-2020<br>SRC-ZBMATH-OPEN<br>SRC-MATHSCINET<br>SRC-ARXIV-MATH<br>SRC-CROSSREF<br>SRC-DOI-RESOLVER<br>SRC-IMU-ICM-PROCEEDINGS<br>SRC-GGMT-2024-MARTON-ARXIV-V2<br>SRC-GGMT-2026-MARTON-BOUNDED-TORSION<br>SRC-NAIR-2026-ADDITIVE-INFORMATION-SURVEY<br>SRC-RAGHAVAN-2026-FREIMAN-RUZSA-V2<br>SRC-MATHSCINET-MR5020798<br>SRC-CAMBRIDGE-2026-MARTON-REPOSITORY<br>SRC-GUTH-MAYNARD-2026-DIRICHLET-LARGE-VALUES<br>SRC-GUTH-MAYNARD-2026-ARXIV-V2<br>SRC-STARICHKOVA-2025-SHORT-INTERVALS<br>SRC-CHEN-GUPTA-LI-2026-CHARACTER-LARGE-VALUES-V2<br>SRC-MARDI-2026-GUTH-MAYNARD<br>SRC-ALPOGE-BHARGAVA-HO-SHNIDMAN-2026-RANK-STABILITY<br>SRC-KOYMANS-PAGANO-2026-H10-ADDITIVE-COMBINATORICS<br>SRC-KOYMANS-PAGANO-2025-H10-ARXIV-V3<br>SRC-GARCIA-FRITZ-PASTEN-VIDAUX-2025-H10Q-EFFECTIVITY<br>SRC-NEWTON-THORNE-2026-HILBERT-SYMMETRIC-POWER-VOR<br>SRC-NEWTON-THORNE-2026-HILBERT-SYMMETRIC-POWER-AAM<br>SRC-NEWTON-THORNE-2025-HILBERT-SYMMETRIC-POWER-ARXIV-V2<br>SRC-CLAY-2024-NEWTON-THORNE-AWARD<br>SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-VOR<br>SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-REPOSITORY<br>SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-ARXIV-V3<br>SRC-MATSUMOTO-2025-CM-RAMANUJAN-ARXIV-V3<br>SRC-PASKUNAS-QUAST-2026-REDUCTIVE-GALOIS-VOR<br>SRC-PASKUNAS-QUAST-2026-REDUCTIVE-GALOIS-ARXIV-V2<br>SRC-MIN-2025-EMERTON-GEE-II-ARXIV-V2<br>SRC-BOECKLE-IYENGAR-PASKUNAS-2024-GALOIS-CORRIGENDUM |  | Git blob OID確認済み |
