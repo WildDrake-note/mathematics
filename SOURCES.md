@@ -2372,6 +2372,23 @@ DOI・恒久識別子:
 - 確認した主張・箇所: 線形状態空間model、process・観測雑音、予測と観測更新、Kalman gain、誤差共分散の再帰、離散filterと連続filterの区別を確認した。
 - 限界: 本書では有限次元・離散時間・既知parameter・線形Gaussianの場合だけを学習可能な入口とし、Kalman--Bucy、extended・unscented・particle filter、smoothing、system identificationを同じ保証へ含めない。
 
+#### SRC-MIT-OCW-2006-2-160-SYSTEM-ID
+
+- 種別: 大学公式大学院講義資料、system identificationとinformativeな実験
+- 書誌情報: Harry Asada, *2.160 Identification, Estimation, and Learning*, Massachusetts Institute of Technology, MIT OpenCourseWare, Spring 2006, Lectures 9 and 15--17
+- 講義ノート一覧: https://ocw.mit.edu/courses/2-160-identification-estimation-and-learning-spring-2006/pages/lecture-notes
+- Lecture 9公式ページ: https://ocw.mit.edu/courses/2-160-identification-estimation-and-learning-spring-2006/resources/lecture_9
+- Lecture 15公式ページ: https://ocw.mit.edu/courses/2-160-identification-estimation-and-learning-spring-2006/resources/lecture_15
+- Lecture 16公式ページ: https://ocw.mit.edu/courses/2-160-identification-estimation-and-learning-spring-2006/resources/lecture_16
+- Lecture 17公式ページ: https://ocw.mit.edu/courses/2-160-identification-estimation-and-learning-spring-2006/resources/lecture_17
+- MIT OCW利用条件: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
+- 確認日: 2026-09-20
+- 査読・訂正・撤回状態: 査読論文ではない。MIT公式ページで講義、担当教員、開講時期、prediction model、system identificationへのspectral analysis、informative data、consistency、persistence of excitation、informativeな実験という講義主題を照合した。
+- 利用条件: MIT OpenCourseWareの現行条件はCC BY-NC-SA 4.0であり、本リポジトリのMIT Licenseとは同一でない。文章、図、式配列、問題、解答を複製・翻訳せず、用語、問題設定、仮定の役割の独立照合に限定する。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`のsystem identification節
+- 確認した主張・箇所: 線形systemのprediction model、informative dataと実験、persistence of excitation、signal-to-noise ratio、同定と予測誤差に基づく検証を区別する必要を確認した。
+- 限界: 第37章では有限dataの静的線形parameter modelと設計行列のrankだけを厳密に導出する。一般の動的model、確率的consistency、周波数領域同定、closed-loop同定、最適実験設計を、有限行列のrank条件だけから結論しない。
+
 #### SRC-ASTROM-MURRAY-2008-FEEDBACK
 
 - 種別: feedback制御の専門教科書、出版社刊行書、大学公式repository公開版

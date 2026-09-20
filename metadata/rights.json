@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "ledgerPath": "RIGHTS.md",
-  "lastChecked": "2026-09-14",
+  "lastChecked": "2026-09-20",
   "publication": {
     "allTrackedFilesPublic": true,
     "unresolvedTrackedPolicy": "forbid",
@@ -1398,6 +1398,7 @@
         "SRC-LUENBERGER-1966-OBSERVERS",
         "SRC-KALMAN-1960-FILTERING",
         "SRC-MIT-OCW-2006-2-160-KALMAN",
+        "SRC-MIT-OCW-2006-2-160-SYSTEM-ID",
         "SRC-MIT-OCW-2008-16-323-OPTIMAL-CONTROL",
         "SRC-SHANNON-1948-COMMUNICATION",
         "SRC-COVER-THOMAS-2006-EIT2",
@@ -1415,7 +1416,7 @@
         "SRC-OSBORNE-RUBINSTEIN-2023-MICRO2",
         "SRC-ARROW-DEBREU-1954-COMPETITIVE-EQUILIBRIUM"
       ],
-      "provenanceJa": "数理modelの監査、滑らかな算法、劣微分・法錐・凸共役・近接写像・近接勾配・固定stepおよびbacktracking FISTA・有限次元TVを含む非滑らかな凸最適化、線形・整数・変分最適化、最適制御、可観測性・可検出性、full-order状態観測器、推定状態feedbackの分離原理、離散時間線形Gaussian Kalman filter、情報理論、暗号、数理物理、数理生物、数理経済について、著者・大学・出版社・標準機関・学術誌の公式資料から数学的事実、定義、定理の仮定、標準の状態、版だけを独立照合した。単位、仮定、校正、検証、保証、限界を一つの監査手順で往復する説明順、本文、証明、固定例、反例、表、算法、独自144問と全144解答を本書用に新規作成した。第三者資料の文章、証明表現、章構成、図、表、擬似code、例題、演習、解答、TeX、programを複製・翻訳・書換えしていない。",
+      "provenanceJa": "数理modelの監査、滑らかな算法、劣微分・法錐・凸共役・近接写像・近接勾配・固定stepおよびbacktracking FISTA・有限次元TVを含む非滑らかな凸最適化、線形・整数・変分最適化、最適制御、可観測性・可検出性、full-order状態観測器、推定状態feedbackの分離原理、離散時間線形Gaussian Kalman filter、有限dataの線形parameter同定、情報理論、暗号、数理物理、数理生物、数理経済について、著者・大学・出版社・標準機関・学術誌の公式資料から数学的事実、定義、定理の仮定、標準の状態、版だけを独立照合した。単位、仮定、校正、検証、保証、限界を一つの監査手順で往復する説明順、本文、証明、固定例、反例、表、算法、独自148問と全148解答を本書用に新規作成した。第三者資料の文章、証明表現、章構成、図、表、擬似code、例題、演習、解答、TeX、programを複製・翻訳・書換えしていない。",
       "nextActionJa": "対象、単位、識別性、最適性・安定性・情報量・安全性・均衡の仮定、標準状態、問題、解答または参照版を変更するときに出典確認と独自性レビューを同期する。"
     },
     {
@@ -3450,6 +3451,16 @@
       "reviewedAt": "2026-09-14"
     },
     {
+      "id": "RESTRICTED-SYSTEM-IDENTIFICATION-APP001-BOOK-37",
+      "filePath": "book/37-最適化・情報・数理モデル.md",
+      "sourceIds": ["SRC-MIT-OCW-2006-2-160-SYSTEM-ID"],
+      "comparedLocationJa": "MIT OCW 2.160 Lectures 9 and 15--17のprediction model、system identification、informative data、persistence of excitationと、第37章の有限data線形parameter model、正規方程式、rankによる一意性・識別不能性、独自例、演習145--148と解答",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "MIT公式講義ページで科目、担当教員、開講時期、講義主題、利用条件を照合した。第37章の記号、説明順、有限行列による導出、full rank例、rank不足反例、比較表、演習、解答を独立に構成し、第三者資料の文章、式配列、図、表、例題、問題、解答を複製・翻訳・書換えしていない。MIT OCWのCC BY-NC-SA素材をMIT License本文へ移植していない。",
+      "reviewedAt": "2026-09-20"
+    },
+    {
       "id": "RESTRICTED-MIT-OCW-OPTIMAL-CONTROL-APP001-BOOK-37",
       "filePath": "book/37-最適化・情報・数理モデル.md",
       "sourceIds": ["SRC-MIT-OCW-2008-16-323-OPTIMAL-CONTROL"],
@@ -4982,7 +4993,7 @@
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/pages/week-2/","purposeJa":"MIT OCW 18.335J Week 2","sourceIds":["SRC-MIT-OCW-2019-18-335J"]},
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/pages/week-3/","purposeJa":"MIT OCW 18.335J Week 3","sourceIds":["SRC-MIT-OCW-2019-18-335J"]},
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/pages/week-4/","purposeJa":"MIT OCW 18.335J Week 4","sourceIds":["SRC-MIT-OCW-2019-18-335J"]},
-    {"path":"SOURCES.md","url":"https://ocw.mit.edu/pages/privacy-and-terms-of-use/","purposeJa":"MIT OpenCourseWare利用条件","sourceIds":["SRC-MIT-OCW-2019-18-335J","SRC-MIT-OCW-2010-18-02SC","SRC-MIT-OCW-2018-18-04","SRC-MIT-OCW-2021-18-102","SRC-MIT-OCW-2016-18-650","SRC-MIT-OCW-2023-18-706","SRC-MIT-OCW-2020-18-745","SRC-MIT-OCW-2004-18-901","SRC-MIT-OCW-2016-18-905","SRC-MIT-OCW-2020-18-906","SRC-MIT-OCW-2021-18785-NT1","SRC-MIT-OCW-2008-16-323-OPTIMAL-CONTROL","SRC-MIT-OCW-2015-18-354J-CONTINUUM","SRC-MIT-OCW-2005-6-013-EM","SRC-MIT-OCW-2016-8-04-QUANTUM","SRC-MIT-OCW-2013-8-333-STATMECH","SRC-MIT-OCW-2020-8-962-GR","SRC-MIT-OCW-2010-18-03-SIR","SRC-MIT-OCW-2006-2-160-KALMAN"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/pages/privacy-and-terms-of-use/","purposeJa":"MIT OpenCourseWare利用条件","sourceIds":["SRC-MIT-OCW-2019-18-335J","SRC-MIT-OCW-2010-18-02SC","SRC-MIT-OCW-2018-18-04","SRC-MIT-OCW-2021-18-102","SRC-MIT-OCW-2016-18-650","SRC-MIT-OCW-2023-18-706","SRC-MIT-OCW-2020-18-745","SRC-MIT-OCW-2004-18-901","SRC-MIT-OCW-2016-18-905","SRC-MIT-OCW-2020-18-906","SRC-MIT-OCW-2021-18785-NT1","SRC-MIT-OCW-2008-16-323-OPTIMAL-CONTROL","SRC-MIT-OCW-2015-18-354J-CONTINUUM","SRC-MIT-OCW-2005-6-013-EM","SRC-MIT-OCW-2016-8-04-QUANTUM","SRC-MIT-OCW-2013-8-333-STATMECH","SRC-MIT-OCW-2020-8-962-GR","SRC-MIT-OCW-2010-18-03-SIR","SRC-MIT-OCW-2006-2-160-KALMAN","SRC-MIT-OCW-2006-2-160-SYSTEM-ID"]},
     {"path":"SOURCES.md","url":"https://www.mat.univie.ac.at/~gerald/ftp/book-ode/ode","purposeJa":"Teschl『Ordinary Differential Equations and Dynamical Systems』著者公式ページ","sourceIds":["SRC-TESCHL-2012-ODEDS"]},
     {"path":"SOURCES.md","url":"https://www.mat.univie.ac.at/~gerald/ftp/book-ode/ode.pdf","purposeJa":"Teschl『Ordinary Differential Equations and Dynamical Systems』著者公式電子版","sourceIds":["SRC-TESCHL-2012-ODEDS"]},
     {"path":"SOURCES.md","url":"https://bookstore.ams.org/gsm-140","purposeJa":"Teschl『Ordinary Differential Equations and Dynamical Systems』AMS公式書誌","sourceIds":["SRC-TESCHL-2012-ODEDS"]},
@@ -5410,9 +5421,13 @@
     {"path":"SOURCES.md","url":"https://www.ipol.im/meta/copyright/","purposeJa":"IPOL manuscript・softwareの公式権利条件","sourceIds":["SRC-GETREUER-2012-ROF-IPOL"]},
     {"path":"SOURCES.md","url":"https://doi.org/10.1115/1.3662552","purposeJa":"Kalman離散時間線形filtering原著のDOI","sourceIds":["SRC-KALMAN-1960-FILTERING"]},
     {"path":"SOURCES.md","url":"https://asmedigitalcollection.asme.org/fluidsengineering/article/82/1/35/397706/A-New-Approach-to-Linear-Filtering-and-Prediction","purposeJa":"Kalman原著のASME公式書誌・本文","sourceIds":["SRC-KALMAN-1960-FILTERING"]},
-    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/2-160-identification-estimation-and-learning-spring-2006/pages/lecture-notes","purposeJa":"MIT OCW 2.160 Kalman filter講義ノート一覧","sourceIds":["SRC-MIT-OCW-2006-2-160-KALMAN"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/2-160-identification-estimation-and-learning-spring-2006/pages/lecture-notes","purposeJa":"MIT OCW 2.160講義ノート一覧","sourceIds":["SRC-MIT-OCW-2006-2-160-KALMAN","SRC-MIT-OCW-2006-2-160-SYSTEM-ID"]},
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/2-160-identification-estimation-and-learning-spring-2006/resources/lecture_5","purposeJa":"MIT OCW 2.160 Lecture 5公式ページ","sourceIds":["SRC-MIT-OCW-2006-2-160-KALMAN"]},
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/2-160-identification-estimation-and-learning-spring-2006/resources/lecture_6","purposeJa":"MIT OCW 2.160 Lecture 6公式ページ","sourceIds":["SRC-MIT-OCW-2006-2-160-KALMAN"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/2-160-identification-estimation-and-learning-spring-2006/resources/lecture_9","purposeJa":"MIT OCW 2.160 Lecture 9 prediction modeling公式ページ","sourceIds":["SRC-MIT-OCW-2006-2-160-SYSTEM-ID"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/2-160-identification-estimation-and-learning-spring-2006/resources/lecture_15","purposeJa":"MIT OCW 2.160 Lecture 15 system identification公式ページ","sourceIds":["SRC-MIT-OCW-2006-2-160-SYSTEM-ID"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/2-160-identification-estimation-and-learning-spring-2006/resources/lecture_16","purposeJa":"MIT OCW 2.160 Lecture 16 informative data公式ページ","sourceIds":["SRC-MIT-OCW-2006-2-160-SYSTEM-ID"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/2-160-identification-estimation-and-learning-spring-2006/resources/lecture_17","purposeJa":"MIT OCW 2.160 Lecture 17 persistence of excitation公式ページ","sourceIds":["SRC-MIT-OCW-2006-2-160-SYSTEM-ID"]},
 
     {"path":"SOURCES.md","url":"https://authors.library.caltech.edu/records/yzs24-xsx88","purposeJa":"Åström--Murray『Feedback Systems』Caltech公式repository","sourceIds":["SRC-ASTROM-MURRAY-2008-FEEDBACK"]},
     {"path":"SOURCES.md","url":"https://fbswiki.org/","purposeJa":"Åström--Murray『Feedback Systems』著者公式補助ページ","sourceIds":["SRC-ASTROM-MURRAY-2008-FEEDBACK"]},
@@ -5543,7 +5558,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "f3500ff783ead5d674c4448aa1305df1870143b5",
-    "BACKLOG.md": "ac46995142a031b7d6fb50b4601a46a7c2ba6135",
+    "BACKLOG.md": "f9ad2e36f6e8a0a070f024e2b26b955153668dca",
     "book.toml": "57570069b78991108e5a66f9a174ade04e766485",
     "book/00-読み方.md": "f27db13f0dc1b6fbdd8a5b9988d6e414c207f600",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -5588,7 +5603,7 @@
     "book/34-近似理論・数値計算.md": "3f1639f54b707137baacab6b4eec6151f1476897",
     "book/35-代数的・解析的整数論.md": "8d8b6024a6d2736fd7329639d3367f4f21b97a1c",
     "book/36-マトロイド・発展的組合せ論・グラフ算法.md": "527d598c6993b5b2ecbc9c6e1efef484d90fd6fb",
-    "book/37-最適化・情報・数理モデル.md": "e090a25974ddfa84c4d5ef9825f7a278a7ff60ce",
+    "book/37-最適化・情報・数理モデル.md": "1482438f140bf3ca8e8c224d48cb9f1d3813fbf1",
     "book/90-大学数学への地図.md": "021c2ff1b41c7c099647da55c88c347262dd64d3",
     "book/91-現代数学の分野地図.md": "119e0e106a6177024644adb0b33f044ed3cdb547",
     "book/92-研究最前線の読み方.md": "4a421423ec6a74661ed75ec9e92f3a851aaad5de",
@@ -5774,7 +5789,7 @@
     "scripts/validate_notation.ps1": "cab6b70f6cd2d6607c6644e3f3ebcd6e3f98b617",
     "scripts/validate_rights.ps1": "36c727d6377ca6f84aa00fed33a94ff729f8f8b7",
     "scripts/validate_task_selection.ps1": "7edf45a662966e0ab6e8a2a34b4676cb19a680ae",
-    "SOURCES.md": "f5a75fa4a1a48f264d4ca54934cc39eec677a007",
+    "SOURCES.md": "ae72f38a7a655ca062d95059211cc251cfd9cdb5",
     "TASK_SELECTION.md": "71bbfb872d6f2e4b98700838555201049efeffe6"
   },
   "unresolvedCandidates": []
