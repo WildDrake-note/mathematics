@@ -23,6 +23,18 @@ $ledgerPath = Join-Path $root 'book\記号と用語.md'
 $errors = New-Object System.Collections.ArrayList
 $strictUtf8 = New-Object System.Text.UTF8Encoding($false, $true)
 
+function Test-JsonInteger($Value) {
+    if ($null -eq $Value) { return $false }
+    $isIntegerType = $Value -is [sbyte] -or $Value -is [byte] -or
+        $Value -is [int16] -or $Value -is [uint16] -or
+        $Value -is [int32] -or $Value -is [uint32] -or
+        $Value -is [int64] -or $Value -is [uint64]
+    if (-not $isIntegerType) { return $false }
+    if ($Value -is [uint64]) { return $Value -le [uint64][int]::MaxValue }
+    $number = [int64]$Value
+    return $number -ge [int]::MinValue -and $number -le [int]::MaxValue
+}
+
 $requiredCategoryIds = @(
     'number-set',
     'equality-order',
@@ -586,7 +598,7 @@ $rootRequired = @('schemaVersion', 'ledgerPath', 'lastChecked', 'sourceIds', 'ca
 if (-not (Test-ObjectShape -Object $notation -Context 'notation.jsonのルート' -Required $rootRequired)) {
     Stop-IfErrors
 }
-if (-not ($notation.schemaVersion -is [int]) -or $notation.schemaVersion -ne 1) {
+if (-not (Test-JsonInteger $notation.schemaVersion) -or $notation.schemaVersion -ne 1) {
     Add-Error ('schemaVersionは整数1でなければなりません: {0}' -f $notation.schemaVersion)
 }
 if (-not ($notation.ledgerPath -is [string]) -or $notation.ledgerPath -cne 'book/記号と用語.md') {

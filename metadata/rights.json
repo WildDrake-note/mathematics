@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "ledgerPath": "RIGHTS.md",
-  "lastChecked": "2026-09-20",
+  "lastChecked": "2026-12-05",
   "publication": {
     "allTrackedFilesPublic": true,
     "unresolvedTrackedPolicy": "forbid",
@@ -102,6 +102,7 @@
       "ops/runs/2026-09-06-APP-001.md",
       "ops/runs/2026-09-06-RES-010-2.md",
       "ops/runs/2026-09-06-APP-001-2.md",
+      "ops/runs/2026-12-05-RES-010.md",
       "README.md",
         "ROADMAP.md",
         "SOURCES.md"
@@ -1502,7 +1503,16 @@
        "SRC-PASKUNAS-QUAST-2026-REDUCTIVE-GALOIS-VOR",
        "SRC-PASKUNAS-QUAST-2026-REDUCTIVE-GALOIS-ARXIV-V2",
        "SRC-MIN-2025-EMERTON-GEE-II-ARXIV-V2",
-       "SRC-BOECKLE-IYENGAR-PASKUNAS-2024-GALOIS-CORRIGENDUM"
+       "SRC-BOECKLE-IYENGAR-PASKUNAS-2024-GALOIS-CORRIGENDUM",
+       "SRC-GAITSGORY-RASKIN-GLC-I-ARXIV-V3",
+       "SRC-ARINKIN-ETAL-GLC-II-ARXIV-V3",
+       "SRC-CAMPBELL-ETAL-GLC-III-ARXIV-V1",
+       "SRC-ARINKIN-ETAL-GLC-IV-ARXIV-V1",
+       "SRC-GAITSGORY-RASKIN-GLC-V-ARXIV-V3",
+       "SRC-MPIM-GAITSGORY-GLC-PROJECT",
+       "SRC-IHES-2024-GAITSGORY-GLC",
+       "SRC-QUANTA-2024-GEOMETRIC-LANGLANDS",
+       "SRC-IAS-2025-GAITSGORY-BREAKTHROUGH"
       ],
       "provenanceJa": "サービス名、書誌情報、調査方法などの事実を公式ページで確認し、説明、手順、練習、解答方針、研究成果の日本語による再構成は独自作成した。研究資料の表現は別の制限資料照合記録で確認する。",
       "nextActionJa": "外部サービスの仕様変更と研究成果の訂正・撤回・後続研究を日付付きで再確認する。"
@@ -1544,7 +1554,16 @@
        "SRC-PASKUNAS-QUAST-2026-REDUCTIVE-GALOIS-ARXIV-V2",
        "SRC-MIN-2025-EMERTON-GEE-II-ARXIV-V2",
        "SRC-BOECKLE-IYENGAR-PASKUNAS-2024-GALOIS-CORRIGENDUM",
-       "SRC-ZBMATH-PASKUNAS-QUAST-2026-8196418"
+       "SRC-ZBMATH-PASKUNAS-QUAST-2026-8196418",
+       "SRC-GAITSGORY-RASKIN-GLC-I-ARXIV-V3",
+       "SRC-ARINKIN-ETAL-GLC-II-ARXIV-V3",
+       "SRC-CAMPBELL-ETAL-GLC-III-ARXIV-V1",
+       "SRC-ARINKIN-ETAL-GLC-IV-ARXIV-V1",
+       "SRC-GAITSGORY-RASKIN-GLC-V-ARXIV-V3",
+       "SRC-MPIM-GAITSGORY-GLC-PROJECT",
+       "SRC-IHES-2024-GAITSGORY-GLC",
+       "SRC-QUANTA-2024-GEOMETRIC-LANGLANDS",
+       "SRC-IAS-2025-GAITSGORY-BREAKTHROUGH"
       ],
       "provenanceJa": "研究成果カードの選定、主張・仮定・限界の日本語による再構成、再確認運用、生成台帳、検証ロジックは独自作成した。外部資料の表現は別の制限資料照合記録で確認する。",
       "nextActionJa": "正本JSON、生成Markdown、検証コードを同期し、各カードの期限に訂正・撤回・後続研究と権利状態を再確認する。"
@@ -3829,6 +3848,46 @@
       "copiedOrTranslatedExpressionFound": false,
       "findingJa": "調査手順、検索式、採否判断、数学的主張、誇張回避、確認範囲、再確認計画を独自に記録した。第三者資料の文章、証明表現、数式配列、図、表、review本文、検索結果一覧を複製・翻訳・書換えしていない。",
       "reviewedAt": "2026-09-06"
+    },
+    {
+      "id": "RESTRICTED-RES010-RF-14-001-METADATA",
+      "filePath": "metadata/research-cards.json",
+      "sourceIds": ["SRC-GAITSGORY-RASKIN-GLC-I-ARXIV-V3", "SRC-ARINKIN-ETAL-GLC-II-ARXIV-V3", "SRC-CAMPBELL-ETAL-GLC-III-ARXIV-V1", "SRC-ARINKIN-ETAL-GLC-IV-ARXIV-V1", "SRC-GAITSGORY-RASKIN-GLC-V-ARXIV-V3", "SRC-MPIM-GAITSGORY-GLC-PROJECT", "SRC-IHES-2024-GAITSGORY-GLC", "SRC-QUANTA-2024-GEOMETRIC-LANGLANDS", "SRC-IAS-2025-GAITSGORY-BREAKTHROUGH"],
+      "comparedLocationJa": "五部作I--Vのabstract・Introduction・Vの0.1--0.3と1.1、arXiv版履歴、著者公式集約、IHESの射程説明、著者外専門家の位置づけ、受賞記録と、RF-14-001の書誌、主張、仮定、分業、適用外、確認経路、再確認情報",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "書誌、版・査読状態、数学的対象、量化、主定理、五論文の役割、証明中の入力、適用外、継続監視条件だけを照合し、独自の日本語構造化データとして再構成した。外部資料の文章、要旨、式配列、証明、図、表、検索結果一覧を複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-12-05"
+    },
+    {
+      "id": "RESTRICTED-RES010-RF-14-001-LEDGER",
+      "filePath": "RESEARCH_CARDS.md",
+      "sourceIds": ["SRC-GAITSGORY-RASKIN-GLC-I-ARXIV-V3", "SRC-ARINKIN-ETAL-GLC-II-ARXIV-V3", "SRC-CAMPBELL-ETAL-GLC-III-ARXIV-V1", "SRC-ARINKIN-ETAL-GLC-IV-ARXIV-V1", "SRC-GAITSGORY-RASKIN-GLC-V-ARXIV-V3", "SRC-MPIM-GAITSGORY-GLC-PROJECT", "SRC-IHES-2024-GAITSGORY-GLC", "SRC-QUANTA-2024-GEOMETRIC-LANGLANDS", "SRC-IAS-2025-GAITSGORY-BREAKTHROUGH"],
+      "comparedLocationJa": "固定preprint五本、著者公式集約、研究機関・独立位置づけ資料、および正本JSONから決定的に生成されたRF-14-001研究カード台帳",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "機械可読な独自正本から生成した日本語台帳である。外部資料からは書誌事実、数学的主張、射程、論文間の分業、資料状態だけを照合し、第三者の文章、要旨、証明表現、数式配置、図、表を複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-12-05"
+    },
+    {
+      "id": "RESTRICTED-RES010-RF-14-001-BOOK-92",
+      "filePath": "book/92-研究最前線の読み方.md",
+      "sourceIds": ["SRC-GAITSGORY-RASKIN-GLC-I-ARXIV-V3", "SRC-ARINKIN-ETAL-GLC-II-ARXIV-V3", "SRC-CAMPBELL-ETAL-GLC-III-ARXIV-V1", "SRC-ARINKIN-ETAL-GLC-IV-ARXIV-V1", "SRC-GAITSGORY-RASKIN-GLC-V-ARXIV-V3", "SRC-MPIM-GAITSGORY-GLC-PROJECT", "SRC-IHES-2024-GAITSGORY-GLC", "SRC-QUANTA-2024-GEOMETRIC-LANGLANDS", "SRC-IAS-2025-GAITSGORY-BREAKTHROUGH"],
+      "comparedLocationJa": "両側のDG圏とLanglands関手、I--Vの役割、Vのmultiplicity oneと低genus処理、unramified・characteristic zeroという射程、資料・査読状態と、第92章の可換模型、定義、比較表、読み順、独自演習7問・解答",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "対象、主定理、仮定、証明の役割分担、適用外、版・査読状態だけを照合し、可換例から圏同値へ進む説明順、比較表、注意、演習7問、全解答を独立に構成した。外部資料の文章、要旨、証明表現、式配列、図、表、問題、解答を複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-12-05"
+    },
+    {
+      "id": "RESTRICTED-RES010-RF-14-001-RUN-LOG",
+      "filePath": "ops/runs/2026-12-05-RES-010.md",
+      "sourceIds": ["SRC-GAITSGORY-RASKIN-GLC-I-ARXIV-V3", "SRC-ARINKIN-ETAL-GLC-II-ARXIV-V3", "SRC-CAMPBELL-ETAL-GLC-III-ARXIV-V1", "SRC-ARINKIN-ETAL-GLC-IV-ARXIV-V1", "SRC-GAITSGORY-RASKIN-GLC-V-ARXIV-V3", "SRC-MPIM-GAITSGORY-GLC-PROJECT", "SRC-IHES-2024-GAITSGORY-GLC", "SRC-QUANTA-2024-GEOMETRIC-LANGLANDS", "SRC-IAS-2025-GAITSGORY-BREAKTHROUGH"],
+      "comparedLocationJa": "固定preprint五本、著者公式集約、独立位置づけ、版履歴、否定検索と、RES-010実行記録の採否、主張、射程、権利、残作業",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "調査範囲、採否判断、数学的主張、誇張回避、確認範囲、再確認計画を独自に記録した。第三者資料の文章、証明表現、数式配列、図、表、review本文、検索結果一覧を複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-12-05"
     }
   ],
   "problemSetReview": {
@@ -5549,6 +5608,16 @@
     {"path":"ops/FUTURE_WORK.md","url":"https://github.com/kamoyouhei/mathematics/issues/36","purposeJa":"前回の中断・再開引き継ぎ記録","sourceIds":[]},
     {"path":"ops/FUTURE_WORK.md","url":"https://github.com/kamoyouhei/mathematics/pull/37","purposeJa":"停止時点の最新積み重ね型Draft PR","sourceIds":[]},
     {"path":"ops/FUTURE_WORK.md","url":"https://github.com/kamoyouhei/mathematics/pull/35","purposeJa":"停止時点の積み重ね基点Draft PR","sourceIds":[]},
+    {"path":"SOURCES.md","url":"https://arxiv.org/abs/2405.03599v3","purposeJa":"幾何Langlands五部作IのarXiv固定第3版","sourceIds":["SRC-GAITSGORY-RASKIN-GLC-I-ARXIV-V3"]},
+    {"path":"SOURCES.md","url":"https://arxiv.org/abs/2405.03648v3","purposeJa":"幾何Langlands五部作IIのarXiv固定第3版","sourceIds":["SRC-ARINKIN-ETAL-GLC-II-ARXIV-V3"]},
+    {"path":"SOURCES.md","url":"https://arxiv.org/abs/2409.07051v1","purposeJa":"幾何Langlands五部作IIIのarXiv固定第1版","sourceIds":["SRC-CAMPBELL-ETAL-GLC-III-ARXIV-V1"]},
+    {"path":"SOURCES.md","url":"https://arxiv.org/abs/2409.08670v1","purposeJa":"幾何Langlands五部作IVのarXiv固定第1版","sourceIds":["SRC-ARINKIN-ETAL-GLC-IV-ARXIV-V1"]},
+    {"path":"SOURCES.md","url":"https://arxiv.org/abs/2409.09856v3","purposeJa":"幾何Langlands五部作VのarXiv固定第3版","sourceIds":["SRC-GAITSGORY-RASKIN-GLC-V-ARXIV-V3"]},
+    {"path":"SOURCES.md","url":"https://arxiv.org/html/2409.09856v3","purposeJa":"幾何Langlands五部作VのarXiv固定第3版HTML本文","sourceIds":["SRC-GAITSGORY-RASKIN-GLC-V-ARXIV-V3"]},
+    {"path":"SOURCES.md","url":"https://people.mpim-bonn.mpg.de/gaitsgde/GLC/","purposeJa":"幾何Langlands五部作の著者公式集約ページ","sourceIds":["SRC-MPIM-GAITSGORY-GLC-PROJECT"]},
+    {"path":"SOURCES.md","url":"https://www.ihes.fr/en/gaitsgory-glc","purposeJa":"IHESによる幾何Langlands五部作の設定・射程説明","sourceIds":["SRC-IHES-2024-GAITSGORY-GLC"]},
+    {"path":"SOURCES.md","url":"https://www.quantamagazine.org/monumental-proof-settles-geometric-langlands-conjecture-20240719/","purposeJa":"著者外専門家を含む幾何Langlands五部作の独立した位置づけ","sourceIds":["SRC-QUANTA-2024-GEOMETRIC-LANGLANDS"]},
+    {"path":"SOURCES.md","url":"https://ias.edu/news/ias-scholars-2025-breakthrough-prize","purposeJa":"IASによるGaitsgoryの2025 Breakthrough Prize受賞記録","sourceIds":["SRC-IAS-2025-GAITSGORY-BREAKTHROUGH"]},
     {"path":"scripts/validate_rights.ps1","url":"https://\\S+$","purposeJa":"https参照だけを認める検証正規表現のテキスト","sourceIds":[]}
   ],
   "contentVerificationExceptions": {
@@ -5560,7 +5629,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "f3500ff783ead5d674c4448aa1305df1870143b5",
-    "BACKLOG.md": "e8621824152b703feb8adf250a92ba8fb83b28b2",
+    "BACKLOG.md": "555a00b9a1d95b068dafb09b2f9ac52be27dbcfd",
     "book.toml": "57570069b78991108e5a66f9a174ade04e766485",
     "book/00-読み方.md": "f27db13f0dc1b6fbdd8a5b9988d6e414c207f600",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -5608,7 +5677,7 @@
     "book/37-最適化・情報・数理モデル.md": "e52166e66e1d6f73393f15338edeb4adc16615a7",
     "book/90-大学数学への地図.md": "021c2ff1b41c7c099647da55c88c347262dd64d3",
     "book/91-現代数学の分野地図.md": "119e0e106a6177024644adb0b33f044ed3cdb547",
-    "book/92-研究最前線の読み方.md": "4a421423ec6a74661ed75ec9e92f3a851aaad5de",
+    "book/92-研究最前線の読み方.md": "79d2ddee22e6c045f96887df67842e1e048270ef",
     "book/SUMMARY.md": "b0eee67137d07b9039e6ec21c48ae5adf611926c",
     "book/assets/app001-cross-domain-state-flow.svg": "7052a6acd6dfca8157bd89330b0f24745cf18bb2",
     "book/assets/app001-model-audit.svg": "d891f5717ccff1bd18963b17a30d1c9305188836",
@@ -5699,7 +5768,7 @@
     "book/概念の地図.md": "a81f1aff16e9e584b6d5af7d8f55f63ace0f7278",
     "book/記号と用語.md": "e74b5dff54cc7a3dd8d2c020fbf211f380e22b71",
     "CONTRIBUTING.md": "7704de70ebfe781c04870817feddeaf9a0b63ad4",
-    "COVERAGE.md": "f9e0944decafeb747e68eec2c7f5357f8598cb6a",
+    "COVERAGE.md": "c6b369fe82f101689f20db62bed733c0827d596a",
     "examples/app001-applied-models.ps1": "9835d2c84d1c0cbee8d35179290e43f7e4bad40a",
     "examples/app001-fista-backtracking.ps1": "5f07e232662d856aba57c199f019f883e7f87e60",
     "examples/app001-fista.ps1": "88f825199f3d74ff27e36dece9515e7a7d1d4f73",
@@ -5724,11 +5793,11 @@
     "examples/uni022-number-theory.ps1": "47ddb165de90ef66fdd2c78c0e9aabf0b3367dc1",
     "examples/uni023-matroid-combinatorics.ps1": "2a0b1ed7dd8ec4e5fd411205190986bf22e86d2e",
     "LICENSE.md": "e07a7a6f8641be30614b72f3bbfb3d662e337e32",
-    "metadata/coverage.json": "32e5ff904bb28616e9554bc3132b1aeecf6d1a36",
-    "metadata/research-cards.json": "e732a41cc6bfc8b1514160886bebe7c42960cce5",
+    "metadata/coverage.json": "3d004464f45c30beea3dd7c899e1eecd51b05b36",
+    "metadata/research-cards.json": "cdd1217d9bc44d5cd0663918c4e67110c5eb3f00",
     "metadata/dependencies.json": "c80b19488c5750f21029767de53f1b9780408ae3",
     "metadata/notation.json": "6623963fe00891cd9180337790031ae367462e6a",
-    "metadata/task-selection.json": "6fc51b90f8b0acc6bc64f69f3435870c03b454c5",
+    "metadata/task-selection.json": "939c2e23952fb506a644ec8b0142f38b94199ad4",
     "ops/DAILY_TASK.md": "e741e6656a26a8d37d726d002df86498fd4685b8",
     "ops/FUTURE_WORK.md": "01fbfe2dfd7db52878da570e3085cd2a4b0bfecf",
     "ops/runs/2026-08-14-RES-001.md": "985b948261ff00144464374bffddd77376f566e2",
@@ -5782,17 +5851,18 @@
     "ops/runs/2026-08-13-META-003.md": "f67f2a10d3074b5d58f5fe5ddfe71d4922932de2",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
     "README.md": "f7c820d114ed91c53ee08b7bf074987fa3a5d9f1",
-    "RESEARCH_CARDS.md": "b12b9d3696fc668390d26e177355b6d54bb7687b",
+    "RESEARCH_CARDS.md": "3324c4f0f049ab5943dca0bef5751922eb08491f",
     "ROADMAP.md": "d433299b344cf030f99f5319575f9c1e5b2ce5c6",
     "scripts/validate.ps1": "7df717ed3f55b85b35747b69dd664f6164b21868",
-    "scripts/validate_coverage.ps1": "a310e1cdea8ea7333f6fe76afc712f1b1a7cc8db",
-    "scripts/validate_research_cards.ps1": "261b0300663091762da523f4fdfab6a795bb521c",
-    "scripts/validate_dependencies.ps1": "f75e8a765e666c3458529e9c60871864371b20b3",
-    "scripts/validate_notation.ps1": "cab6b70f6cd2d6607c6644e3f3ebcd6e3f98b617",
+    "scripts/validate_coverage.ps1": "72018206a550b9eb8824a592b9b77a82d40f237e",
+    "scripts/validate_research_cards.ps1": "e396cab4dd3a303127686e447a74d650a3fc68fc",
+    "scripts/validate_dependencies.ps1": "64ad292fc370ab60f31df8224921a994e8b5d1c6",
+    "scripts/validate_notation.ps1": "7e34a1467fa1e88dddb899b5275aff117934ed90",
     "scripts/validate_rights.ps1": "36c727d6377ca6f84aa00fed33a94ff729f8f8b7",
-    "scripts/validate_task_selection.ps1": "7edf45a662966e0ab6e8a2a34b4676cb19a680ae",
-    "SOURCES.md": "6c25c6da30a9721b49f5c367a8ac429f9f13910d",
-    "TASK_SELECTION.md": "71bbfb872d6f2e4b98700838555201049efeffe6"
+    "scripts/validate_task_selection.ps1": "9ab787993a956ab0a912d129a98b978d64975d0a",
+    "SOURCES.md": "d4cacf589cd92c510897aacbf1b26fe1f4f3836b",
+    "TASK_SELECTION.md": "b3d7254d3ee21e6c4e93c31be78db335442fd981",
+    "ops/runs/2026-12-05-RES-010.md": "fcaa481857fddad7b96c1fd8861b465596622f75"
   },
   "unresolvedCandidates": []
 }

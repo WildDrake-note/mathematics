@@ -3017,6 +3017,103 @@ DOI・恒久識別子:
 - 確認した主張・箇所: Theorem 1.5とTheorem 6.11で、CM体上の任意のcohomological cuspidal `GL_2` 表現について全有限場所のtemperednessを述べ、平行重みを仮定しないことを確認した。Corollary 6.22の対象は階数2のstrongly irreducible・regular・pureなvery weakly compatible systemであり、行列式の平行重みを仮定する。同系の各対称冪のpotential automorphyと、Remark 6.23によるFrobenius固有値の分布への帰結を確認したが、BoxerらのTheorem Bと同じ全量化を本文だけから確定したとは扱わない。
 - 確認者メモ: Boxerらとは異なる著者・方法による後続経路として、平行重み境界の更新を確認する。査読済み主結果の代替にせず、Sato--Tate側の厳密な一般化は次回調査へ残す。
 
+#### SRC-GAITSGORY-RASKIN-GLC-I-ARXIV-V3
+
+- 種別: 著者一次プレプリント、固定第3版
+- 書誌情報: Dennis Gaitsgory and Sam Raskin, *Proof of the geometric Langlands conjecture I: construction of the functor*, `arXiv:2405.03599v3`, 2025-09-30
+- 固定版: https://arxiv.org/abs/2405.03599v3
+- 確認日: 2026-12-05
+- 査読・訂正・撤回状態: arXiv上の未査読プレプリント。v1は2024-05-06、v3は2025-09-30。査読済み正式版、撤回表示は記録範囲で確認していないが、不在を証明するものではない。
+- 利用条件: arXiv上の権利条件を個別確認し、一般的な翻訳・改変・再配布許諾へ依存しない。数学的事実、主張、定義、版情報だけを独自に要約し、文章、式配列、図、証明を複製・翻訳しない。
+- 使用箇所: `book/92-研究最前線の読み方.md`の実地検証7、`metadata/research-cards.json`の`RF-14-001`
+- 確認した主張・箇所: characteristic zeroのde Rham・Betti設定におけるautomorphic側からspectral側へのLanglands関手の構成、restricted・non-restricted、tempered・non-temperedの定式化の関係をabstractとIntroductionで確認した。
+- 限界: 五部作全体の同値の証明を本論文Iだけへ帰属させず、II--Vの担当と分ける。
+
+#### SRC-ARINKIN-ETAL-GLC-II-ARXIV-V3
+
+- 種別: 著者一次プレプリント、固定第3版
+- 書誌情報: D. Arinkin et al., *Proof of the geometric Langlands conjecture II: Kac-Moody localization and the FLE*, `arXiv:2405.03648v3`, 2024-09-11
+- 固定版: https://arxiv.org/abs/2405.03648v3
+- 確認日: 2026-12-05
+- 査読・訂正・撤回状態: arXiv上の未査読プレプリント。査読済み正式版、撤回表示は記録範囲で確認していない。
+- 利用条件: 権利留保資料として扱い、数学的事実と論文間の役割だけを独自に要約する。
+- 使用箇所: `book/92-研究最前線の読み方.md`の実地検証7、`metadata/research-cards.json`の`RF-14-001`
+- 確認した主張・箇所: critical levelのfundamental local equivalenceの定式化・証明、Kac--Moody localizationと大域Langlands関手の相互作用をabstractとIntroductionで確認した。
+- 限界: FLEの全技術的仮定や無限型ind-coherent sheafの基礎を本書が再証明したとは扱わない。
+
+#### SRC-CAMPBELL-ETAL-GLC-III-ARXIV-V1
+
+- 種別: 著者一次プレプリント、固定第1版
+- 書誌情報: Justin Campbell et al., *Proof of the geometric Langlands conjecture III: compatibility with parabolic induction*, `arXiv:2409.07051v1`, 2024-09-11
+- 固定版: https://arxiv.org/abs/2409.07051v1
+- 確認日: 2026-12-05
+- 査読・訂正・撤回状態: arXiv上の未査読プレプリント。2026-12-05時点でv1が最新。査読済み正式版、撤回表示は記録範囲で確認していない。
+- 利用条件: 権利留保資料として扱い、数学的事実と論文間の役割だけを独自に要約する。
+- 使用箇所: `book/92-研究最前線の読み方.md`の実地検証7、`metadata/research-cards.json`の`RF-14-001`
+- 確認した主張・箇所: Langlands関手とEisenstein series・constant termの互換性、Eisenstein-generated subcategory上の同値をabstractとIntroductionで確認した。
+- 限界: Eisenstein部分の結果をcuspidal部分を含む全圏の同値と同一視しない。
+
+#### SRC-ARINKIN-ETAL-GLC-IV-ARXIV-V1
+
+- 種別: 著者一次プレプリント、固定第1版
+- 書誌情報: D. Arinkin et al., *Proof of the geometric Langlands conjecture IV: ambidexterity*, `arXiv:2409.08670v1`, 2024-09-13
+- 固定版: https://arxiv.org/abs/2409.08670v1
+- 確認日: 2026-12-05
+- 査読・訂正・撤回状態: arXiv上の未査読プレプリント。2026-12-05時点でv1が最新。査読済み正式版、撤回表示は記録範囲で確認していない。
+- 利用条件: 権利留保資料として扱い、数学的事実と論文間の役割だけを独自に要約する。
+- 使用箇所: `book/92-研究最前線の読み方.md`の実地検証7、`metadata/research-cards.json`の`RF-14-001`
+- 確認した主張・箇所: $G=\mathrm{GL}_n$、classical groups、cuspidal category上のambidexterity、generic operの空間のcontractibilityへの還元をabstractとIntroductionで確認した。
+- 限界: abstractで列挙される中間段階を、各群・各genusに一様な単一証明と表現しない。
+
+#### SRC-GAITSGORY-RASKIN-GLC-V-ARXIV-V3
+
+- 種別: 著者一次プレプリント、固定第3版、CC BY 4.0
+- 書誌情報: Dennis Gaitsgory and Sam Raskin, *Proof of the geometric Langlands conjecture V: the multiplicity one theorem*, `arXiv:2409.09856v3`, 2026-01-16
+- 固定版: https://arxiv.org/abs/2409.09856v3
+- 固定本文: https://arxiv.org/html/2409.09856v3
+- ライセンス: https://creativecommons.org/licenses/by/4.0/
+- 確認日: 2026-12-05
+- 査読・訂正・撤回状態: arXiv上の未査読プレプリント。v1は2024-09-15、v3は2026-01-16。査読済み正式版、撤回表示は記録範囲で確認していない。
+- 利用条件: CC BY 4.0だが、本書では表現を再利用せず、主張、仮定、証明地図、適用外を独自に再構成する。
+- 使用箇所: `book/92-研究最前線の読み方.md`の実地検証7、`metadata/research-cards.json`の`RF-14-001`
+- 確認した主張・箇所: Introduction 0.1--0.3と1.1で、Langlands関手が同値であるという主定理、irreducible local systemに対するHecke eigensheafのmultiplicity one、主議論の三つの幾何学的入力、低genus・型による分岐、de RhamからBettiへの移送を確認した。
+- 限界: 「unique up to tensoring by a vector space」を集合として一対象だけという意味に弱めない。de Rhamの最終argumentをBetti・étaleへそのまま適用したとは書かない。
+
+#### SRC-MPIM-GAITSGORY-GLC-PROJECT
+
+- 種別: 著者公式集約ページ、研究project一次資料
+- URL: https://people.mpim-bonn.mpg.de/gaitsgde/GLC/
+- 確認日: 2026-12-05
+- 確認した内容: 五論文の題名、順序、著者project、対象がcategoricalかつunramifiedなgeometric Langlands conjectureであることを確認した。
+- 限界: 査読記録ではなく、著者側のproject説明である。
+
+#### SRC-IHES-2024-GAITSGORY-GLC
+
+- 種別: 研究機関による著者解説・位置づけ
+- URL: https://www.ihes.fr/en/gaitsgory-glc
+- 公開日: 2024-08-05
+- 確認日: 2026-12-05
+- 確認した内容: de Rham・Betti・正標数のétaleという設定の区別、automorphic側のprincipal bundleとspectral側のlocal system、今回の成果をunramified版とする位置づけを確認した。
+- 限界: 全証明の独立査読や正式刊行記録ではない。
+
+#### SRC-QUANTA-2024-GEOMETRIC-LANGLANDS
+
+- 種別: 独立した科学報道、著者外専門家の位置づけ
+- URL: https://www.quantamagazine.org/monumental-proof-settles-geometric-langlands-conjecture-20240719/
+- 公開日: 2024-07-19
+- 確認日: 2026-12-05
+- 確認した内容: 五部作の規模と経緯、Peter Scholze、David Ben-Zvi、Alexander Beilinsonら著者外研究者による重要性評価、専門家による継続的な精査が必要という位置づけを確認した。
+- 限界: 二次報道であり、定理の仮定や証明の根拠には使わない。引用された評価を独立した数学的再証明とは数えない。
+
+#### SRC-IAS-2025-GAITSGORY-BREAKTHROUGH
+
+- 種別: 研究機関による受賞記録・位置づけ
+- URL: https://ias.edu/news/ias-scholars-2025-breakthrough-prize
+- 公開年: 2025
+- 確認日: 2026-12-05
+- 確認した内容: Dennis Gaitsgoryへの2025 Breakthrough Prize in Mathematicsの授賞理由がgeometric Langlands conjectureの証明における中心的役割を挙げることを確認した。
+- 限界: 賞の記録は重要性評価であり、五論文の査読済み正式版や全補題の検証を意味しない。
+
 #### SRC-PASKUNAS-QUAST-2026-REDUCTIVE-GALOIS-VOR
 
 - 種別: 査読済みVersion of Record、公開一次資料

@@ -12,6 +12,18 @@ try { [Console]::OutputEncoding = New-Object System.Text.UTF8Encoding($false) } 
 $root = [System.IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..'))
 $manifestPath = Join-Path $root 'metadata\task-selection.json'
 $errors = New-Object System.Collections.ArrayList
+
+function Test-JsonInteger($Value) {
+    if ($null -eq $Value) { return $false }
+    $isIntegerType = $Value -is [sbyte] -or $Value -is [byte] -or
+        $Value -is [int16] -or $Value -is [uint16] -or
+        $Value -is [int32] -or $Value -is [uint32] -or
+        $Value -is [int64] -or $Value -is [uint64]
+    if (-not $isIntegerType) { return $false }
+    if ($Value -is [uint64]) { return $Value -le [uint64][int]::MaxValue }
+    $number = [int64]$Value
+    return $number -ge [int]::MinValue -and $number -le [int]::MaxValue
+}
 $strictUtf8 = New-Object System.Text.UTF8Encoding($false, $true)
 
 function Add-Error([string]$Message) { [void]$errors.Add($Message) }
@@ -319,7 +331,7 @@ if (-not ($manifest.events -is [System.Array])) { Add-Error 'eventsはJSON配列
 if (-not ($manifest.researchRechecks -is [System.Array])) { Add-Error 'researchRechecksはJSON配列でなければなりません。' }
 if (-not ($manifest.fixtures -is [System.Array])) { Add-Error 'fixturesはJSON配列でなければなりません。' }
 Stop-IfErrors
-if (-not ($manifest.schemaVersion -is [int]) -or $manifest.schemaVersion -ne 1) { Add-Error ('schemaVersionは整数1でなければなりません: {0}' -f $manifest.schemaVersion) }
+if (-not (Test-JsonInteger $manifest.schemaVersion) -or $manifest.schemaVersion -ne 1) { Add-Error ('schemaVersionは整数1でなければなりません: {0}' -f $manifest.schemaVersion) }
 $asOf = Get-DateValue $manifest.asOf 'asOf' $false
 $trackingStartedOn = Get-DateValue $manifest.trackingStartedOn 'trackingStartedOn' $false
 try {
@@ -343,11 +355,11 @@ if ([string]$manifest.trackingStartedOn -cne '2026-08-13') { Add-Error 'tracking
 if (-not ($manifest.activationTaskId -is [string]) -or [string]$manifest.activationTaskId -cnotmatch '^[A-Z]+-[0-9]{3}$') { Add-Error 'activationTaskIdが正規IDではありません。' }
 foreach ($pair in @(@('ordinarySlots',3),@('fastRecheckDays',90),@('fieldRecheckDays',365),@('zeroTargetAuditDays',90),@('emergencyPriority',0))) {
     $name=$pair[0]; $expected=[int]$pair[1]
-    if (-not ($manifest.policy.$name -is [int]) -or [int]$manifest.policy.$name -ne $expected) { Add-Error ('policy.{0}は{1}でなければなりません。' -f $name,$expected) }
+    if (-not (Test-JsonInteger $manifest.policy.$name) -or [int]$manifest.policy.$name -ne $expected) { Add-Error ('policy.{0}は{1}でなければなりません。' -f $name,$expected) }
 }
 if (-not ($manifest.policy.researchIdPattern -is [string]) -or [string]$manifest.policy.researchIdPattern -cne '^RES-[0-9]{3}$') { Add-Error 'policy.researchIdPatternは^RES-[0-9]{3}$でなければなりません。' }
 if (-not ($manifest.policy.candidateStates -is [System.Array]) -or @($manifest.policy.candidateStates | Where-Object { -not ($_ -is [string]) }).Count -gt 0 -or (@($manifest.policy.candidateStates) -join ',') -cne 'ready,in-progress') { Add-Error 'policy.candidateStatesは文字列ready,in-progressの順でなければなりません。' }
-foreach ($name in @('runCount','ordinaryRunCount','researchRunCount','machineReadableOutcomeMissingCount','safeInitialOrdinaryCounter')) { if (-not ($manifest.legacyHistory.$name -is [int]) -or [int]$manifest.legacyHistory.$name -lt 0) { Add-Error ('legacyHistory.{0}は非負整数でなければなりません。' -f $name) } }
+foreach ($name in @('runCount','ordinaryRunCount','researchRunCount','machineReadableOutcomeMissingCount','safeInitialOrdinaryCounter')) { if (-not (Test-JsonInteger $manifest.legacyHistory.$name) -or [int]$manifest.legacyHistory.$name -lt 0) { Add-Error ('legacyHistory.{0}は非負整数でなければなりません。' -f $name) } }
 if ($manifest.legacyHistory.runCount -ne 35 -or $manifest.legacyHistory.ordinaryRunCount -ne 35 -or $manifest.legacyHistory.researchRunCount -ne 0 -or $manifest.legacyHistory.machineReadableOutcomeMissingCount -ne 28 -or $manifest.legacyHistory.safeInitialOrdinaryCounter -ne 3) { Add-Error 'legacyHistoryの採用時スナップショットはruns=35, ordinary=35, research=0, missing=28, safeCounter=3でなければなりません。' }
 if ([int]$manifest.legacyHistory.ordinaryRunCount + [int]$manifest.legacyHistory.researchRunCount -ne [int]$manifest.legacyHistory.runCount) { Add-Error 'legacyHistoryのordinaryRunCountとresearchRunCountの和がrunCountと一致しません。' }
 if (-not ($manifest.legacyHistory.orderRecoverable -is [bool]) -or [bool]$manifest.legacyHistory.orderRecoverable) { Add-Error 'legacyHistory.orderRecoverableはfalseでなければなりません。' }
@@ -367,7 +379,7 @@ $researchTargetCount=@($coverage.mscCoverage | Where-Object {@($_.researchCardId
 $events=New-Object System.Collections.ArrayList; $expectedSequence=1; $previousSelectedOn=$null; $eventRunPaths=@{}
 foreach($raw in @($manifest.events)){
     $context='events[{0}]' -f ($expectedSequence-1); if(-not (Test-Shape $raw $context @('sequence','selectedOn','taskId','runPath','lane','outcome','completedOn'))){$expectedSequence++;continue}
-    if(-not($raw.sequence -is [int])-or [int]$raw.sequence -ne $expectedSequence){Add-Error ('{0}.sequenceは{1}でなければなりません。' -f $context,$expectedSequence)}
+    if(-not(Test-JsonInteger $raw.sequence)-or [int]$raw.sequence -ne $expectedSequence){Add-Error ('{0}.sequenceは{1}でなければなりません。' -f $context,$expectedSequence)}
     $selectedOn=Get-DateValue $raw.selectedOn ($context+'.selectedOn') $false; $completedOn=Get-DateValue $raw.completedOn ($context+'.completedOn') $true
     if(-not($raw.lane -is [string])-or @('emergency','ordinary','research') -cnotcontains [string]$raw.lane){Add-Error ($context+'.laneが不正です。')}
     if(-not($raw.outcome -is [string])-or @('completed','partial','blocked','failed') -cnotcontains [string]$raw.outcome){Add-Error ($context+'.outcomeが不正です。')}
@@ -469,7 +481,7 @@ foreach($fixture in @($manifest.fixtures)){
     if(-not($expected.lane-is[string])-or@('none','emergency','ordinary','research')-cnotcontains[string]$expected.lane){Add-Error ($context+'.expected.laneが不正です。')}
     foreach($booleanName in @('researchDebt','debtRetained')){if(-not($expected.$booleanName-is[bool])){Add-Error ('{0}.expected.{1}はbooleanでなければなりません。' -f $context,$booleanName)}}
     if((Has-Property $expected 'zeroTargetAuditDue')-and-not($expected.zeroTargetAuditDue-is[bool])){Add-Error ($context+'.expected.zeroTargetAuditDueはbooleanでなければなりません。')}
-    foreach($integerName in @('ordinaryCounter','researchTargetCount')){if(-not($expected.$integerName-is[int])-or[int]$expected.$integerName-lt0){Add-Error ('{0}.expected.{1}は非負整数でなければなりません。' -f $context,$integerName)}}
+    foreach($integerName in @('ordinaryCounter','researchTargetCount')){if(-not(Test-JsonInteger $expected.$integerName)-or[int]$expected.$integerName-lt0){Add-Error ('{0}.expected.{1}は非負整数でなければなりません。' -f $context,$integerName)}}
     if(-not($expected.candidateIds-is[System.Array])){Add-Error ($context+'.expected.candidateIdsは配列でなければなりません。')}
     foreach($arrayName in @('reasonCodes','dueCardIds')){if((Has-Property $expected $arrayName)-and-not($expected.$arrayName-is[System.Array])){Add-Error ('{0}.expected.{1}は配列でなければなりません。' -f $context,$arrayName)}}
     if($expected.candidateIds-is[System.Array]){foreach($id in @($expected.candidateIds)){if(-not($id-is[string])-or[string]$id-cnotmatch'^[A-Z]+-[0-9]{3}$'){Add-Error ($context+'.expected.candidateIdsに不正なIDがあります。')}}}
@@ -484,22 +496,22 @@ foreach($fixture in @($manifest.fixtures)){
         $syntheticFixtureCount++
         [void](Test-Shape $fixture $context @('id','kind','asOf','coverageResearchTargetCount','bootstrap','history','tasks','expected') @('permutationDeterminism','activationComplete','researchRechecks'))
         $fixtureAsOf=Get-DateValue $fixture.asOf ($context+'.asOf') $false
-        if(-not($fixture.coverageResearchTargetCount-is[int])-or[int]$fixture.coverageResearchTargetCount-lt0){Add-Error ($context+'.coverageResearchTargetCountは非負整数でなければなりません。')}
+        if(-not(Test-JsonInteger $fixture.coverageResearchTargetCount)-or[int]$fixture.coverageResearchTargetCount-lt0){Add-Error ($context+'.coverageResearchTargetCountは非負整数でなければなりません。')}
         if(-not($fixture.history-is[System.Array])){Add-Error ($context+'.historyは配列でなければなりません。')}
         if(-not($fixture.tasks-is[System.Array])){Add-Error ($context+'.tasksは配列でなければなりません。')}
         if((Has-Property $fixture 'permutationDeterminism')-and-not($fixture.permutationDeterminism-is[bool])){Add-Error ($context+'.permutationDeterminismはbooleanでなければなりません。')}
         if((Has-Property $fixture 'activationComplete')-and-not($fixture.activationComplete-is[bool])){Add-Error ($context+'.activationCompleteはbooleanでなければなりません。')}
         if((Has-Property $fixture 'researchRechecks')-and-not($fixture.researchRechecks-is[System.Array])){Add-Error ($context+'.researchRechecksは配列でなければなりません。')}
         if(-not(Test-Shape $fixture.bootstrap ($context+'.bootstrap') @('ordinaryCounter','zeroTargetAuditedOn'))){continue}
-        if(-not($fixture.bootstrap.ordinaryCounter-is[int])-or[int]$fixture.bootstrap.ordinaryCounter-lt0-or[int]$fixture.bootstrap.ordinaryCounter-gt[int]$manifest.policy.ordinarySlots){Add-Error ($context+'.bootstrap.ordinaryCounterが範囲内の整数ではありません。')}
+        if(-not(Test-JsonInteger $fixture.bootstrap.ordinaryCounter)-or[int]$fixture.bootstrap.ordinaryCounter-lt0-or[int]$fixture.bootstrap.ordinaryCounter-gt[int]$manifest.policy.ordinarySlots){Add-Error ($context+'.bootstrap.ordinaryCounterが範囲内の整数ではありません。')}
         $fixtureZero=Get-DateValue $fixture.bootstrap.zeroTargetAuditedOn ($context+'.bootstrap.zeroTargetAuditedOn') $true
         $fixtureTasks=New-Object System.Collections.ArrayList;$fixtureTaskIds=@{}
         foreach($rawTask in @($fixture.tasks)){
             $taskContext=$context+'.tasks['+$fixtureTasks.Count+']'
             if(-not(Test-Shape $rawTask $taskContext @('id','priority','rank','checked','state','dependencies','completionDate','completionRecord'))){continue}
             if(-not($rawTask.id-is[string])-or[string]$rawTask.id-cnotmatch'^[A-Z]+-[0-9]{3}$'){Add-Error ($taskContext+'.idが不正です。')}elseif($fixtureTaskIds.ContainsKey([string]$rawTask.id)){Add-Error ($taskContext+'.idが重複しています。')}else{$fixtureTaskIds[[string]$rawTask.id]=$true}
-            if(-not($rawTask.priority-is[int])-or[int]$rawTask.priority-lt0-or[int]$rawTask.priority-gt3){Add-Error ($taskContext+'.priorityは0から3の整数でなければなりません。')}
-            if(-not($rawTask.rank-is[int])-or[int]$rawTask.rank-lt0-or[int]$rawTask.rank-gt999){Add-Error ($taskContext+'.rankは0から999の整数でなければなりません。')}
+            if(-not(Test-JsonInteger $rawTask.priority)-or[int]$rawTask.priority-lt0-or[int]$rawTask.priority-gt3){Add-Error ($taskContext+'.priorityは0から3の整数でなければなりません。')}
+            if(-not(Test-JsonInteger $rawTask.rank)-or[int]$rawTask.rank-lt0-or[int]$rawTask.rank-gt999){Add-Error ($taskContext+'.rankは0から999の整数でなければなりません。')}
             if(-not($rawTask.checked-is[bool])){Add-Error ($taskContext+'.checkedはbooleanでなければなりません。')}
             if(-not($rawTask.state-is[string])-or@('ready','in-progress','blocked','done')-cnotcontains[string]$rawTask.state){Add-Error ($taskContext+'.stateが不正です。')}
             if(-not($rawTask.dependencies-is[System.Array])){Add-Error ($taskContext+'.dependenciesは配列でなければなりません。')}

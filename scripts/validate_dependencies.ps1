@@ -17,6 +17,18 @@ $manifestPath = Join-Path $root 'metadata\dependencies.json'
 $summaryPath = Join-Path $root 'book\SUMMARY.md'
 $errors = New-Object System.Collections.ArrayList
 
+function Test-JsonInteger($Value) {
+    if ($null -eq $Value) { return $false }
+    $isIntegerType = $Value -is [sbyte] -or $Value -is [byte] -or
+        $Value -is [int16] -or $Value -is [uint16] -or
+        $Value -is [int32] -or $Value -is [uint32] -or
+        $Value -is [int64] -or $Value -is [uint64]
+    if (-not $isIntegerType) { return $false }
+    if ($Value -is [uint64]) { return $Value -le [uint64][int]::MaxValue }
+    $number = [int64]$Value
+    return $number -ge [int]::MinValue -and $number -le [int]::MaxValue
+}
+
 function Add-Error {
     param([Parameter(Mandatory = $true)][string]$Message)
     [void]$errors.Add($Message)
@@ -73,7 +85,7 @@ foreach ($property in $requiredManifestProperties) {
 }
 Stop-IfErrors
 
-if (-not ($manifest.schemaVersion -is [int])) {
+if (-not (Test-JsonInteger $manifest.schemaVersion)) {
     Add-Error 'schemaVersionは整数でなければなりません。'
 }
 foreach ($property in @('entryId', 'frontierId', 'navigationPath')) {

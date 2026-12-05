@@ -3,7 +3,7 @@
 この台帳の生成範囲は `metadata/task-selection.json`、`BACKLOG.md`、`metadata/coverage.json` を正本とします。手作業で表を変更せず、正本を更新してから専用検証器を実行してください。
 
 <!-- BEGIN GENERATED TASK SELECTION -->
-基準日: 2026-09-06
+基準日: 2026-12-05
 
 ## 現在の判定
 
@@ -11,14 +11,14 @@
 |---|---|
 | タスク総数 | 83 |
 | 候補数 | 28 |
-| 研究更新対象数 | 1 |
+| 研究更新対象数 | 2 |
 | 通常枠カウンター | 3 / 3 |
 | 研究負債 | true |
-| 選択 | RES-010 |
-| レーン | research |
-| 理由 | research-debt |
-| 原因コード | ordinary-slots-due, research-debt |
-| 期限到来カード | — |
+| 選択 | APP-001 |
+| レーン | ordinary |
+| 理由 | ordinary-after-research |
+| 原因コード | ordinary-slots-due, research-card-due, ordinary-after-research |
+| 期限到来カード | RF-11-001, RF-11-002, RF-11-003, RF-11-004, RF-11-005, RF-11-006 |
 | 研究対象0件の棚卸し期限 | false |
 
 ## 運用規則
@@ -82,6 +82,7 @@
 | 13 | 2026-09-06 | APP-001 | [ops/runs/2026-09-06-APP-001.md](ops/runs/2026-09-06-APP-001.md) | ordinary | partial | — |
 | 14 | 2026-09-06 | RES-010 | [ops/runs/2026-09-06-RES-010-2.md](ops/runs/2026-09-06-RES-010-2.md) | research | partial | — |
 | 15 | 2026-09-06 | APP-001 | [ops/runs/2026-09-06-APP-001-2.md](ops/runs/2026-09-06-APP-001-2.md) | ordinary | partial | — |
+| 16 | 2026-12-05 | RES-010 | [ops/runs/2026-12-05-RES-010.md](ops/runs/2026-12-05-RES-010.md) | research | partial | — |
 
 組込みfixture: 31件、すべて実データと同じ選択関数で検証。
 <!-- END GENERATED TASK SELECTION -->

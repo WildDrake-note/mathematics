@@ -22,6 +22,18 @@ $backlogPath = Join-Path $root 'BACKLOG.md'
 $sourcesPath = Join-Path $root 'SOURCES.md'
 $ledgerPath = Join-Path $root 'COVERAGE.md'
 $errors = New-Object System.Collections.ArrayList
+
+function Test-JsonInteger($Value) {
+    if ($null -eq $Value) { return $false }
+    $isIntegerType = $Value -is [sbyte] -or $Value -is [byte] -or
+        $Value -is [int16] -or $Value -is [uint16] -or
+        $Value -is [int32] -or $Value -is [uint32] -or
+        $Value -is [int64] -or $Value -is [uint64]
+    if (-not $isIntegerType) { return $false }
+    if ($Value -is [uint64]) { return $Value -le [uint64][int]::MaxValue }
+    $number = [int64]$Value
+    return $number -ge [int]::MinValue -and $number -le [int]::MaxValue
+}
 $strictUtf8 = New-Object System.Text.UTF8Encoding($false, $true)
 
 # MSC2020の2桁分類データはMRとzbMATHの共同成果をCC BY-NC-SA 4.0に従って検証用へ変換した。
@@ -354,7 +366,7 @@ $rootRequired = @('schemaVersion', 'ledgerPath', 'lastChecked', 'maturityLevels'
 if (-not (Test-ObjectShape -Object $coverage -Context 'coverage.jsonのルート' -Required $rootRequired)) {
     Stop-IfErrors
 }
-if (-not ($coverage.schemaVersion -is [int]) -or $coverage.schemaVersion -ne 2) {
+if (-not (Test-JsonInteger $coverage.schemaVersion) -or $coverage.schemaVersion -ne 2) {
     Add-Error ('schemaVersionは整数2でなければなりません: {0}' -f $coverage.schemaVersion)
 }
 if (-not ($coverage.ledgerPath -is [string]) -or $coverage.ledgerPath -cne 'COVERAGE.md') {

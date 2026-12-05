@@ -5,17 +5,17 @@
 研究成果カードは、査読済み版とプレプリントを区別し、一次資料とは別の著者群による位置づけ資料を確認する。否定的検索は指定した検索範囲と確認日の記録であり、誤り・撤回・反例が存在しないことの証明ではない。
 
 <!-- BEGIN GENERATED RESEARCH CARDS -->
-基準日: 2026-09-06
+基準日: 2026-12-05
 
 ## 集計
 
 | 項目 | 件数 |
 |---|---:|
 | MSC検索プロファイル | 63 |
-| 検索実行 | 6 |
-| 研究カード | 6 |
-| 検証済み | 6 |
-| 短周期 / 分野周期 | 6 / 0 |
+| 検索実行 | 7 |
+| 研究カード | 7 |
+| 検証済み | 7 |
+| 短周期 / 分野周期 | 7 / 0 |
 
 ## 研究カード
 
@@ -27,6 +27,7 @@
 | RF-11-004 | 11F41 | 検証済み | 正式版 / 査読済み | Fは総実体<br>piはGL_2(A_F)の尖点保型表現<br>piは非CM<br>pi_infinityは本質的平方可積分<br>nは2以上の整数 | GL_n(A_F)の尖点保型表現Pi_nが存在し、すべての場所vで rec_{F_v}(Pi_{n,v}) は Sym^{n-1} composed with rec_{F_v}(pi_v) と同型である。 | SRC-CLAY-2024-NEWTON-THORNE-AWARD | 2026-12-04（短周期） | RES-010 |
 | RF-11-005 | 11F55 | 検証済み | 正式版 / 査読済み | Fは虚CM体<br>piはGL_2(A_F)の正則代数的尖点保型表現<br>piは平行重みk>=2をもつ<br>Sato--Tate結論ではpiは非CM、すなわち二次CM拡大からの代数的Hecke指標の保型誘導ではない<br>半円測度によるスカラー表示では正規化パラメータa_vが実数である | Theorem Aの正規化では、すべての有限場所vでpi_vはtemperedであり、レベルと互いに素なvのSatakeパラメータalpha_v、beta_vは \|alpha_v\|=\|beta_v\|=N(v)^{(k-1)/2} を満たす。非CMの場合、正規化した非分岐局所共役類は、ST(pi)のHaar確率測度を共役類空間へ押し出した測度に従って等分布する。a_v=(alpha_v+beta_v)/(2N(v)^{(k-1)/2})が実数なら、その分布は[-1,1]上の密度 (2/pi)sqrt(1-x^2) dx である。 | SRC-MATSUMOTO-2025-CM-RAMANUJAN-ARXIV-V3 | 2026-12-05（短周期） | RES-010 |
 | RF-11-006 | 11F80 | 検証済み | 正式版 / 査読済み | FはQ_pの有限拡大<br>Oはp進体の整数環で一様化元varpiと剰余体kをもつ<br>Gは滑らかなアフィンO群スキームでG^0は簡約群、G/G^0は有限群スキーム<br>bar rho:Gamma_F -> G(k)は連続<br>成分解析では有限不分岐係数拡大後にG^0が分裂し、G/G^0が定数群スキームで、成分群への残余写像が定めるE/FについてOがmu_{p^infty}(E)を含む<br>成分定理ではG'=(G^0)'のpi_1(G')がエタール<br>成分解析の追加設定とエタール性の下で、追加の商群条件なしに一意分解性を得る次数範囲は[F:Q_p] >= 3 | R^square_bar rhoはO上平坦な局所完全交差で、相対次元はdim G_k([F:Q_p]+1)である。bar rhoは標数0へ持ち上がり、R^square_bar rhoは被約、その一般ファイバーは正規である。接方向数rと障害次元s=dim_k H^2(Gamma_F,ad bar rho)を用いてR=O[[x_1,...,x_r]]/(f_1,...,f_s)と表示でき、r-sは同じ期待次元に等しい。成分解析の追加設定の下でR^square_bar psi -> R^square_bar rhoは平坦であり、さらにpi_1(G')がエタールなら既約成分集合に全単射を導く。各chiについてR^{square,chi}_bar rhoとその特殊ファイバーR^{square,chi}_bar rho/varpiは局所完全交差の正規整域で、余次元[F:Q_p]まで正則である。[F:Q_p]>=3なら両方が一意分解整域となる。 | SRC-MIN-2025-EMERTON-GEE-II-ARXIV-V2 | 2026-12-05（短周期） | RES-010 |
+| RF-14-001 | 14H60 | 検証済み | プレプリントのみ / 未査読 | 基礎体は標数0<br>Xは滑らかな射影曲線<br>Gは連結簡約群<br>大域・非分岐設定でmarked pointや特異接続を入れない<br>automorphic側はhalf-twisted D加群のDG圏<br>spectral側はglobal nilpotent coneにsingular supportをもつind-coherent sheafのDG圏 | Langlands関手L_G:D-mod_{1/2}(Bun_G)->IndCoh_Nilp(LS_checkG)はDG圏の同値であり、標準的なWhittaker、Hecke、Eisenstein構造と両立する。既約local system上の残るcuspidal部分では、Hecke eigensheafがvector spaceをtensorする自由度を除いて一意となるmultiplicity oneが同値を閉じる。 | SRC-QUANTA-2024-GEOMETRIC-LANGLANDS | 2027-03-05（短周期） | RES-010 |
 
 ## 分類上の注意
 
@@ -38,6 +39,7 @@
 | RF-11-004 | 11F41, 11F80 | Annals正式ページのPrimary 2020は11F41、Secondaryは11F80である。研究カバレッジは主分類11F41だけをMSC大分類11へ投影する。 |
 | RF-11-005 | 11F55, 11F80 | Cambridge正式版はMSC2020の11F55と11F80をともにPrimaryとして掲げる。内部形式ではBianchiモジュラー形式を直接表す11F55を主分類、Galois表現を表す11F80を副分類とし、研究カバレッジには主分類の大分類11だけを投影する。 |
 | RF-11-006 | 11F80, 11F85 | Cambridge正式版はMSC2020の11F80と11F85をともにPrimaryとして掲げる。内部形式ではGalois表現を直接表す11F80を主分類、p進理論と局所変形を表す11F85を副分類とし、研究カバレッジには主分類の大分類11だけを投影する。 |
+| RF-14-001 | 14H60, 18N25 | 五部作は代数幾何、表現論、高次圏論を横断する。曲線上のbundleとsheafのmoduliを表す14H60を主分類、高次圏を表す18N25を副分類とし、研究カバレッジは主分類の大分類14へ投影する。 |
 
 MSC小分類は現在、書式と大分類の存在だけを機械検証する。MSC2020の小分類完全一覧との照合は今後の拡張事項である。
 
@@ -183,6 +185,28 @@ MSC小分類は現在、書式と大分類の存在だけを機械検証する�
 |---|---|---|---|
 | `10.1017/fmp.2026.10030` | 採用 | version-of-record-fixed, primary-claim-reconstructed, independent-downstream-use-confirmed, component-hypotheses-separated, non-adverse-title-collision-resolved, non-adverse-source-version-difference-resolved | 査読済み正式版、査読報告後の固定arXiv第2版、別著者による明示的な下流利用、追加仮定を要する成分定理、題名衝突と局所的版差を分けた否定検索、再確認期限をそろえ、RF-11-006へ採用した。 |
 | `arXiv:2411.12661v2` | 保留 | independent-downstream-use, non-peer-reviewed, not-an-independent-proof, monitor-publication-status | 一次論文の局所完全交差定理をEmerton--Geeスタックの古典性へ実際に用いる独立著者の後続研究である。主結果の代替候補ではなく、未査読なので正式刊行と新版を再確認する。 |
+
+### SR-2026-12-05-RF-14-001
+
+- カード: `RF-14-001`
+- 調査期間: 2024-05-06 から 2026-12-05
+- MSC: 14H60, 18N25
+
+| 検索ID | 経路 | 提供元 | 実行した式 | 結果数 | 確認数 |
+|---|---|---|---|---:|---:|
+| Q-GLC-FIVE-ARXIV | プレプリント | SRC-GAITSGORY-RASKIN-GLC-V-ARXIV-V3 | `id_list=2405.03599,2405.03648,2409.07051,2409.08670,2409.09856` | 5 | 5 |
+| Q-GLC-OFFICIAL-PROJECT | 刊行状態 | SRC-MPIM-GAITSGORY-GLC-PROJECT | `people.mpim-bonn.mpg.de/gaitsgde/GLC` | 1 | 1 |
+| Q-GLC-INDEPENDENT-POSITIONING | 後続文献 | SRC-QUANTA-2024-GEOMETRIC-LANGLANDS | `Quanta geometric Langlands proof Scholze Ben-Zvi Beilinson` | 1 | 1 |
+| Q-GLC-IAS-INSTITUTIONAL-RECORD | 文献索引 | SRC-IAS-2025-GAITSGORY-BREAKTHROUGH | `IAS Gaitsgory 2025 Breakthrough Prize geometric Langlands` | 1 | 1 |
+
+| 否定的検索ID | 結果 | 関連件数 | 確認したhit（影響・解決） | 適用範囲の注意 |
+|---|---|---:|---|---|
+| NQ-GLC-FIVE-PUBLICATION-INTEGRITY | 関連する問題なし | 0 | なし | 五部作全体の査読済み正式版と主定理を無効にする訂正・撤回・反例は記録範囲で確認しなかったが、不在を証明するものではない。 |
+| NQ-GLC-FIVE-FRONTIER-BOUNDARY | 関連する問題なし | 0 | なし | 射程外の分野に別の部分結果がないという意味ではない。五部作が直接証明する範囲の境界だけを記録した。 |
+
+| 候補 | 採否 | 理由コード | 記録 |
+|---|---|---|---|
+| `arXiv:2405.03599v3,2405.03648v3,2409.07051v1,2409.08670v1,2409.09856v3` | 採用 | primary-series-fixed, claim-scope-reconstructed, independent-positioning-confirmed, preprint-status-explicit, unramified-boundary-recorded | 五本の固定版、著者公式集約、独立した位置づけ、資料状態、古典的・ramified・正標数への境界、再確認期限をそろえ、RF-14-001へ採用した。 |
 
 ## MSC検索プロファイル
 

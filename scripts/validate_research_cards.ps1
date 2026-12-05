@@ -38,6 +38,18 @@ function Has-Property($Object, [string]$Name) {
     return $null -ne $Object -and @($Object.PSObject.Properties.Name) -ccontains $Name
 }
 
+function Test-JsonInteger($Value) {
+    if ($null -eq $Value) { return $false }
+    $isIntegerType = $Value -is [sbyte] -or $Value -is [byte] -or
+        $Value -is [int16] -or $Value -is [uint16] -or
+        $Value -is [int32] -or $Value -is [uint32] -or
+        $Value -is [int64] -or $Value -is [uint64]
+    if (-not $isIntegerType) { return $false }
+    if ($Value -is [uint64]) { return $Value -le [uint64][int]::MaxValue }
+    $number = [int64]$Value
+    return $number -ge [int]::MinValue -and $number -le [int]::MaxValue
+}
+
 function Test-DuplicateJsonKeys([string]$Text, [string]$DisplayPath) {
     $frames = New-Object System.Collections.ArrayList
     for ($index = 0; $index -lt $Text.Length; $index++) {
@@ -133,13 +145,13 @@ function Test-Core($Data) {
     $mscMajors = @('00','01','03','05','06','08','11','12','13','14','15','16','17','18','19','20','22','26','28','30','31','32','33','34','35','37','39','40','41','42','43','44','45','46','47','49','51','52','53','54','55','57','58','60','62','65','68','70','74','76','78','80','81','82','83','85','86','90','91','92','93','94','97')
     $rootFields = @('schemaVersion','asOf','ledgerPath','protocolTaskId','policy','searchProfiles','searchRuns','cards','fixtures')
     if (-not (Test-ShapeCode $Data $rootFields @() $codes)) { return @($codes) }
-    if (-not ($Data.schemaVersion -is [int]) -or [int]$Data.schemaVersion -ne 1) { Add-Code $codes 'SCHEMA_VERSION' }
+    if (-not (Test-JsonInteger $Data.schemaVersion) -or [int]$Data.schemaVersion -ne 1) { Add-Code $codes 'SCHEMA_VERSION' }
     if ([string]$Data.ledgerPath -cne 'RESEARCH_CARDS.md' -or [string]$Data.protocolTaskId -cne 'RES-001') { Add-Code $codes 'ROOT_CONSTANT' }
     $asOf = Get-DateValue $Data.asOf $codes
 
     $policyFields = @('mscEdition','fastMaxDays','fieldMaxDays','cardIdPattern','verifiedDecision','coverageEligibleState','workflowStates','candidateDecisions','publicationStates','peerReviewStates','monitoringKinds','integrityOutcomes','negativeHitImpacts','mscSubclassValidation')
     if (Test-ShapeCode $Data.policy $policyFields @() $codes) {
-        if ([string]$Data.policy.mscEdition -cne 'MSC2020' -or -not ($Data.policy.fastMaxDays -is [int]) -or [int]$Data.policy.fastMaxDays -ne 90 -or -not ($Data.policy.fieldMaxDays -is [int]) -or [int]$Data.policy.fieldMaxDays -ne 365) { Add-Code $codes 'POLICY_CONSTANT' }
+        if ([string]$Data.policy.mscEdition -cne 'MSC2020' -or -not (Test-JsonInteger $Data.policy.fastMaxDays) -or [int]$Data.policy.fastMaxDays -ne 90 -or -not (Test-JsonInteger $Data.policy.fieldMaxDays) -or [int]$Data.policy.fieldMaxDays -ne 365) { Add-Code $codes 'POLICY_CONSTANT' }
         if ([string]$Data.policy.cardIdPattern -cne '^RF-[0-9]{2}-[0-9]{3}$' -or [string]$Data.policy.verifiedDecision -cne 'adopt' -or [string]$Data.policy.coverageEligibleState -cne 'verified') { Add-Code $codes 'POLICY_CONSTANT' }
         if ((@($Data.policy.workflowStates) -join ',') -cne 'candidate,investigating,verified,hold,retracted,retired') { Add-Code $codes 'POLICY_ENUM' }
         if ((@($Data.policy.candidateDecisions) -join ',') -cne 'adopt,defer,reject') { Add-Code $codes 'POLICY_ENUM' }
@@ -203,9 +215,9 @@ function Test-Core($Data) {
                 if ($null -ne $queryDate -and $null -ne $from -and $queryDate -lt $from) { Add-Code $codes 'QUERY_DATE_OUTSIDE_WINDOW' }
                 if ($null -ne $queryDate -and $null -ne $through -and $queryDate -gt $through) { Add-Code $codes 'QUERY_DATE_OUTSIDE_WINDOW' }
                 if (-not (Test-ShapeCode $query.screening @('mode','screenedCount','order','cutoffRationaleJa') @() $codes)) { continue }
-                if (-not ($query.screening.screenedCount -is [int]) -or [int]$query.screening.screenedCount -lt 0) { Add-Code $codes 'SCREENING_COUNT_INVALID' }
+                if (-not (Test-JsonInteger $query.screening.screenedCount) -or [int]$query.screening.screenedCount -lt 0) { Add-Code $codes 'SCREENING_COUNT_INVALID' }
                 if ([string]$query.retrievalStatus -ceq 'counted') {
-                    if (-not ($query.resultCount -is [int]) -or [int]$query.resultCount -lt 0) { Add-Code $codes 'RESULT_COUNT_INVALID' }
+                    if (-not (Test-JsonInteger $query.resultCount) -or [int]$query.resultCount -lt 0) { Add-Code $codes 'RESULT_COUNT_INVALID' }
                     if ([string]$query.screening.mode -ceq 'all' -and [int]$query.screening.screenedCount -ne [int]$query.resultCount) { Add-Code $codes 'SCREENING_COUNT_MISMATCH' }
                 }
                 elseif ([string]$query.retrievalStatus -ceq 'not-recorded') {
@@ -229,12 +241,12 @@ function Test-Core($Data) {
                 if ($null -ne $negativeDate -and $null -ne $asOf -and $negativeDate -gt $asOf) { Add-Code $codes 'DATE_IN_FUTURE' }
                 if ($null -ne $negativeDate -and $null -ne $from -and $negativeDate -lt $from) { Add-Code $codes 'QUERY_DATE_OUTSIDE_WINDOW' }
                 if ($null -ne $negativeDate -and $null -ne $through -and $negativeDate -gt $through) { Add-Code $codes 'QUERY_DATE_OUTSIDE_WINDOW' }
-                if (-not ($negative.relevantHitCount -is [int]) -or [int]$negative.relevantHitCount -lt 0) { Add-Code $codes 'NEGATIVE_COUNT_INVALID' }
+                if (-not (Test-JsonInteger $negative.relevantHitCount) -or [int]$negative.relevantHitCount -lt 0) { Add-Code $codes 'NEGATIVE_COUNT_INVALID' }
                 if (@('no-relevant-hit','relevant-hit','inconclusive') -cnotcontains [string]$negative.outcome) { Add-Code $codes 'NEGATIVE_OUTCOME_INVALID' }
                 if ([int]$negative.relevantHitCount -gt 0 -and [string]$negative.outcome -cne 'relevant-hit') { Add-Code $codes 'NEGATIVE_COUNT_CONFLICT' }
                 if ([int]$negative.relevantHitCount -eq 0 -and [string]$negative.outcome -ceq 'relevant-hit') { Add-Code $codes 'NEGATIVE_COUNT_CONFLICT' }
                 if ([string]$negative.retrievalStatus -ceq 'counted') {
-                    if (-not ($negative.resultCount -is [int]) -or [int]$negative.resultCount -lt 0) { Add-Code $codes 'RESULT_COUNT_INVALID' }
+                    if (-not (Test-JsonInteger $negative.resultCount) -or [int]$negative.resultCount -lt 0) { Add-Code $codes 'RESULT_COUNT_INVALID' }
                 }
                 elseif ([string]$negative.retrievalStatus -ceq 'not-recorded') {
                     if ($null -ne $negative.resultCount) { Add-Code $codes 'UNCOUNTED_QUERY_INVALID' }
@@ -320,12 +332,12 @@ function Test-Core($Data) {
                 if (-not (Test-ShapeCode $card.publication.versionOfRecord @('sourceId','doi','publicationYear','acceptedOn') @() $codes)) { Add-Code $codes 'VOR_DOI_REQUIRED' }
                 else {
                     if ([string]$card.publication.versionOfRecord.doi -cnotmatch '^10\.[0-9]{4,9}/\S+$') { Add-Code $codes 'VOR_DOI_REQUIRED' }
-                    if (-not ($card.publication.versionOfRecord.publicationYear -is [int]) -or [int]$card.publication.versionOfRecord.publicationYear -lt 1600) { Add-Code $codes 'PUBLICATION_YEAR_INVALID' }
+                    if (-not (Test-JsonInteger $card.publication.versionOfRecord.publicationYear) -or [int]$card.publication.versionOfRecord.publicationYear -lt 1600) { Add-Code $codes 'PUBLICATION_YEAR_INVALID' }
                     elseif ($null -ne $asOf -and [int]$card.publication.versionOfRecord.publicationYear -gt $asOf.Year) { Add-Code $codes 'DATE_IN_FUTURE' }
                     if ($doiSet.ContainsKey(([string]$card.publication.versionOfRecord.doi).ToLowerInvariant())) { Add-Code $codes 'DOI_DUPLICATE' } else { $doiSet[([string]$card.publication.versionOfRecord.doi).ToLowerInvariant()] = $true }
                     $acceptedDate = Get-DateValue $card.publication.versionOfRecord.acceptedOn $codes
                     if ($null -ne $acceptedDate -and $null -ne $asOf -and $acceptedDate -gt $asOf) { Add-Code $codes 'DATE_IN_FUTURE' }
-                    if ($null -ne $acceptedDate -and $card.publication.versionOfRecord.publicationYear -is [int] -and $acceptedDate.Year -gt [int]$card.publication.versionOfRecord.publicationYear) { Add-Code $codes 'PUBLICATION_DATE_ORDER' }
+                    if ($null -ne $acceptedDate -and (Test-JsonInteger $card.publication.versionOfRecord.publicationYear) -and $acceptedDate.Year -gt [int]$card.publication.versionOfRecord.publicationYear) { Add-Code $codes 'PUBLICATION_DATE_ORDER' }
                 }
                 if ([string]$card.publication.peerReviewStatus -cne 'peer-reviewed') { Add-Code $codes 'PUBLICATION_STATE_CONFLICT' }
             }
@@ -544,7 +556,7 @@ function Test-CoverageProjectionCore($Data, $Coverage) {
     $expectedCodes = @($Data.searchProfiles | ForEach-Object { [string]$_.mscMajor })
     $asOf = Get-DateValue $Data.asOf $codes
     if ($null -eq $Coverage -or -not ($Coverage -is [System.Management.Automation.PSCustomObject])) { Add-Code $codes 'COVERAGE_SCHEMA'; return @($codes) }
-    if (-not (Has-Property $Coverage 'schemaVersion') -or -not ($Coverage.schemaVersion -is [int]) -or [int]$Coverage.schemaVersion -ne 2) { Add-Code $codes 'COVERAGE_SCHEMA' }
+    if (-not (Has-Property $Coverage 'schemaVersion') -or -not (Test-JsonInteger $Coverage.schemaVersion) -or [int]$Coverage.schemaVersion -ne 2) { Add-Code $codes 'COVERAGE_SCHEMA' }
     if (-not (Has-Property $Coverage 'mscCoverage') -or -not ($Coverage.mscCoverage -is [System.Array])) { Add-Code $codes 'COVERAGE_SCHEMA' }
     else {
         $expectedByMajor = @{}
