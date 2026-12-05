@@ -2372,6 +2372,32 @@ DOI・恒久識別子:
 - 確認した主張・箇所: 線形状態空間model、process・観測雑音、予測と観測更新、Kalman gain、誤差共分散の再帰、離散filterと連続filterの区別を確認した。
 - 限界: 本書では有限次元・離散時間・既知parameter・線形Gaussianの場合だけを学習可能な入口とし、Kalman--Bucy、extended・unscented・particle filter、smoothing、system identificationを同じ保証へ含めない。
 
+#### SRC-RAUCH-TUNG-STRIEBEL-1965-SMOOTHER
+
+- 種別: 線形Gaussian smoothingの原著学術論文、出版社公式記録
+- 書誌情報: H. E. Rauch, F. Tung and C. T. Striebel, “Maximum Likelihood Estimates of Linear Dynamic Systems,” *AIAA Journal*, 3(8), 1445--1450, 1965
+- DOI: https://doi.org/10.2514/3.3166
+- 出版社公式ページ: https://arc.aiaa.org/doi/10.2514/3.3166
+- 確認日: 2026-12-05
+- 査読・訂正・撤回状態: AIAA公式記録で題名、著者、巻号、頁、刊行年、DOIを照合した。訂正・撤回表示は記録範囲で確認しなかったが、不在を証明するものではない。
+- 利用条件: AIAAの権利留保資料であり、一般的な翻訳・改変・再配布許諾を確認していない。書誌、数学的事実、問題設定、再帰の役割だけを独自に要約し、本文、式配列、図、表、数値例を複製・翻訳しない。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`のRTS smoother節
+- 確認した主張・箇所: additive Gaussian雑音下の線形動的systemについて、filteringとsmoothingの状態推定・誤差共分散を結ぶ差分方程式、forward filteringとbackward smoothingへの分解、smoothingによる推定誤差低減という対象を公式abstractと書誌で確認した。
+- 限界: 本書の現代的な条件付きGaussian記法、Loewner順序による共分散比較、scalar例、演習は独自に再構成する。原著のmaximum likelihoodという表現を、仮定外のmodelや任意の非線形推定問題の保証へ広げない。
+
+#### SRC-MIT-OCW-2014-6-438-KALMAN-SMOOTHING
+
+- 種別: 大学公式大学院講義資料、Gaussian HMMのfilteringとsmoothing
+- 書誌情報: MIT OpenCourseWare, *6.438 Algorithms for Inference*, Fall 2014, Lecture 13, “BP on Gaussian Hidden Markov Models: Kalman Filtering and Smoothing”
+- 公式講義PDF: https://ocw.mit.edu/courses/6-438-algorithms-for-inference-fall-2014/6a29d3d38474e9c62b746fa646899552_MIT6_438F14_Lec13.pdf
+- MIT OCW利用条件: https://ocw.mit.edu/pages/privacy-and-terms-of-use/
+- 確認日: 2026-12-05
+- 査読・訂正・撤回状態: 査読論文ではない。MIT公式講義資料で、linear dynamical systemをGaussian hidden Markov modelとして扱い、forward Kalman filteringとbackward RTS smoothingにより全観測に条件付けた周辺分布を計算する主題を確認した。
+- 利用条件: MIT OpenCourseWareの現行条件はCC BY-NC-SA 4.0であり、本リポジトリのMIT Licenseとは同一でない。文章、図、式配列、問題、解答を複製・翻訳せず、定義、条件付き分布、forward-backward構造の独立照合に限定する。
+- 使用箇所: `book/37-最適化・情報・数理モデル.md`のRTS smoother節
+- 確認した主張・箇所: Kalman filterがGaussian HMMのforward計算、RTS smootherがbackward passとして全dataに基づく各時刻の周辺分布を作ること、backward passが保存したforward marginalsを利用することを確認した。
+- 限界: 本書は有限次元・離散時間・線形Gaussian・fixed-intervalの場合だけを正確な再帰として扱う。fixed-lag・fixed-point、非線形Gaussian近似、particle smoother、parameter学習を同じ式の保証へ含めない。
+
 #### SRC-MIT-OCW-2006-2-160-SYSTEM-ID
 
 - 種別: 大学公式大学院講義資料、system identificationとinformativeな実験

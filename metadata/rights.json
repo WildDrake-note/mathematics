@@ -103,6 +103,7 @@
       "ops/runs/2026-09-06-RES-010-2.md",
       "ops/runs/2026-09-06-APP-001-2.md",
       "ops/runs/2026-12-05-RES-010.md",
+      "ops/runs/2026-12-05-APP-001.md",
       "README.md",
         "ROADMAP.md",
         "SOURCES.md"
@@ -1399,6 +1400,8 @@
         "SRC-LUENBERGER-1966-OBSERVERS",
         "SRC-KALMAN-1960-FILTERING",
         "SRC-MIT-OCW-2006-2-160-KALMAN",
+        "SRC-RAUCH-TUNG-STRIEBEL-1965-SMOOTHER",
+        "SRC-MIT-OCW-2014-6-438-KALMAN-SMOOTHING",
         "SRC-MIT-OCW-2006-2-160-SYSTEM-ID",
         "SRC-MIT-OCW-2008-16-323-OPTIMAL-CONTROL",
         "SRC-SHANNON-1948-COMMUNICATION",
@@ -1417,7 +1420,7 @@
         "SRC-OSBORNE-RUBINSTEIN-2023-MICRO2",
         "SRC-ARROW-DEBREU-1954-COMPETITIVE-EQUILIBRIUM"
       ],
-      "provenanceJa": "数理modelの監査、滑らかな算法、劣微分・法錐・凸共役・近接写像・近接勾配・固定stepおよびbacktracking FISTA・有限次元TVを含む非滑らかな凸最適化、線形・整数・変分最適化、最適制御、可観測性・可検出性、full-order状態観測器、推定状態feedbackの分離原理、離散時間線形Gaussian Kalman filter、有限dataの線形parameter同定と正則化RLS、情報理論、暗号、数理物理、数理生物、数理経済について、著者・大学・出版社・標準機関・学術誌の公式資料から数学的事実、定義、定理の仮定、標準の状態、版だけを独立照合した。単位、仮定、校正、検証、保証、限界を一つの監査手順で往復する説明順、本文、証明、固定例、反例、表、算法、独自152問と全152解答を本書用に新規作成した。第三者資料の文章、証明表現、章構成、図、表、擬似code、例題、演習、解答、TeX、programを複製・翻訳・書換えしていない。",
+      "provenanceJa": "数理modelの監査、滑らかな算法、劣微分・法錐・凸共役・近接写像・近接勾配・固定stepおよびbacktracking FISTA・有限次元TVを含む非滑らかな凸最適化、線形・整数・変分最適化、最適制御、可観測性・可検出性、full-order状態観測器、推定状態feedbackの分離原理、離散時間線形Gaussian Kalman filterとRTS fixed-interval smoother、有限dataの線形parameter同定と正則化RLS、情報理論、暗号、数理物理、数理生物、数理経済について、著者・大学・出版社・標準機関・学術誌の公式資料から数学的事実、定義、定理の仮定、標準の状態、版だけを独立照合した。単位、仮定、校正、検証、保証、限界を一つの監査手順で往復する説明順、本文、証明、固定例、反例、表、算法、独自156問と全156解答を本書用に新規作成した。第三者資料の文章、証明表現、章構成、図、表、擬似code、例題、演習、解答、TeX、programを複製・翻訳・書換えしていない。",
       "nextActionJa": "対象、単位、識別性、最適性・安定性・情報量・安全性・均衡の仮定、標準状態、問題、解答または参照版を変更するときに出典確認と独自性レビューを同期する。"
     },
     {
@@ -3470,6 +3473,16 @@
       "reviewedAt": "2026-09-14"
     },
     {
+      "id": "RESTRICTED-RTS-SMOOTHER-APP001-BOOK-37",
+      "filePath": "book/37-最適化・情報・数理モデル.md",
+      "sourceIds": ["SRC-RAUCH-TUNG-STRIEBEL-1965-SMOOTHER", "SRC-MIT-OCW-2014-6-438-KALMAN-SMOOTHING"],
+      "comparedLocationJa": "Rauch--Tung--Striebel原著の線形Gaussian filtering・smoothing再帰と誤差共分散、MIT OCW 6.438 Lecture 13のGaussian HMMに対するforward Kalman filtering・backward RTS smoothing、および第37章のfixed-interval smoothing gain、終端条件、Loewner順序、scalar例、delay・適用限界、独自演習153--156と解答",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "AIAA公式記録とMIT公式講義資料で書誌、対象、forward-backward構造、全観測に条件付けるsmoothingの役割、利用条件を照合した。第37章の記号、説明順、条件付きGaussianの表記、有理数scalar例、共分散比較、offline・delayの注意、表、演習、解答を独立に構成し、第三者資料の文章、式配列、図、表、数値例、問題、解答を複製・翻訳・書換えしていない。MIT OCWのCC BY-NC-SA素材をMIT License本文へ移植していない。",
+      "reviewedAt": "2026-12-05"
+    },
+    {
       "id": "RESTRICTED-SYSTEM-IDENTIFICATION-APP001-BOOK-37",
       "filePath": "book/37-最適化・情報・数理モデル.md",
       "sourceIds": ["SRC-MIT-OCW-2006-2-160-SYSTEM-ID"],
@@ -3888,6 +3901,16 @@
       "copiedOrTranslatedExpressionFound": false,
       "findingJa": "調査範囲、採否判断、数学的主張、誇張回避、確認範囲、再確認計画を独自に記録した。第三者資料の文章、証明表現、数式配列、図、表、review本文、検索結果一覧を複製・翻訳・書換えしていない。",
       "reviewedAt": "2026-12-05"
+    },
+    {
+      "id": "RESTRICTED-RTS-SMOOTHER-APP001-RUN-LOG",
+      "filePath": "ops/runs/2026-12-05-APP-001.md",
+      "sourceIds": ["SRC-RAUCH-TUNG-STRIEBEL-1965-SMOOTHER", "SRC-MIT-OCW-2014-6-438-KALMAN-SMOOTHING"],
+      "comparedLocationJa": "AIAA公式書誌・abstract、MIT OCW 6.438 Lecture 13のforward-backward構造と、APP-001実行記録の対象、採用資料、追加内容、権利、残作業",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "調査範囲、書誌、数学的対象、保証境界、独自構成、再確認計画を本書用に記録した。第三者資料の文章、式配列、図、表、数値例、問題、解答を複製・翻訳・書換えしていない。",
+      "reviewedAt": "2026-12-05"
     }
   ],
   "problemSetReview": {
@@ -3941,7 +3964,7 @@
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章から第36章までの各専門章の独自96問と全96解答、第37章の独自140問と全140解答、第92章の各実地検証にある独自7問と解答方針は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章から第36章までの各専門章の独自96問と全96解答、第37章の独自156問と全156解答、第92章の各実地検証にある独自7問と解答方針は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -5052,7 +5075,7 @@
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/pages/week-2/","purposeJa":"MIT OCW 18.335J Week 2","sourceIds":["SRC-MIT-OCW-2019-18-335J"]},
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/pages/week-3/","purposeJa":"MIT OCW 18.335J Week 3","sourceIds":["SRC-MIT-OCW-2019-18-335J"]},
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/pages/week-4/","purposeJa":"MIT OCW 18.335J Week 4","sourceIds":["SRC-MIT-OCW-2019-18-335J"]},
-    {"path":"SOURCES.md","url":"https://ocw.mit.edu/pages/privacy-and-terms-of-use/","purposeJa":"MIT OpenCourseWare利用条件","sourceIds":["SRC-MIT-OCW-2019-18-335J","SRC-MIT-OCW-2010-18-02SC","SRC-MIT-OCW-2018-18-04","SRC-MIT-OCW-2021-18-102","SRC-MIT-OCW-2016-18-650","SRC-MIT-OCW-2023-18-706","SRC-MIT-OCW-2020-18-745","SRC-MIT-OCW-2004-18-901","SRC-MIT-OCW-2016-18-905","SRC-MIT-OCW-2020-18-906","SRC-MIT-OCW-2021-18785-NT1","SRC-MIT-OCW-2008-16-323-OPTIMAL-CONTROL","SRC-MIT-OCW-2015-18-354J-CONTINUUM","SRC-MIT-OCW-2005-6-013-EM","SRC-MIT-OCW-2016-8-04-QUANTUM","SRC-MIT-OCW-2013-8-333-STATMECH","SRC-MIT-OCW-2020-8-962-GR","SRC-MIT-OCW-2010-18-03-SIR","SRC-MIT-OCW-2006-2-160-KALMAN","SRC-MIT-OCW-2006-2-160-SYSTEM-ID"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/pages/privacy-and-terms-of-use/","purposeJa":"MIT OpenCourseWare利用条件","sourceIds":["SRC-MIT-OCW-2019-18-335J","SRC-MIT-OCW-2010-18-02SC","SRC-MIT-OCW-2018-18-04","SRC-MIT-OCW-2021-18-102","SRC-MIT-OCW-2016-18-650","SRC-MIT-OCW-2023-18-706","SRC-MIT-OCW-2020-18-745","SRC-MIT-OCW-2004-18-901","SRC-MIT-OCW-2016-18-905","SRC-MIT-OCW-2020-18-906","SRC-MIT-OCW-2021-18785-NT1","SRC-MIT-OCW-2008-16-323-OPTIMAL-CONTROL","SRC-MIT-OCW-2015-18-354J-CONTINUUM","SRC-MIT-OCW-2005-6-013-EM","SRC-MIT-OCW-2016-8-04-QUANTUM","SRC-MIT-OCW-2013-8-333-STATMECH","SRC-MIT-OCW-2020-8-962-GR","SRC-MIT-OCW-2010-18-03-SIR","SRC-MIT-OCW-2006-2-160-KALMAN","SRC-MIT-OCW-2006-2-160-SYSTEM-ID","SRC-MIT-OCW-2014-6-438-KALMAN-SMOOTHING"]},
     {"path":"SOURCES.md","url":"https://www.mat.univie.ac.at/~gerald/ftp/book-ode/ode","purposeJa":"Teschl『Ordinary Differential Equations and Dynamical Systems』著者公式ページ","sourceIds":["SRC-TESCHL-2012-ODEDS"]},
     {"path":"SOURCES.md","url":"https://www.mat.univie.ac.at/~gerald/ftp/book-ode/ode.pdf","purposeJa":"Teschl『Ordinary Differential Equations and Dynamical Systems』著者公式電子版","sourceIds":["SRC-TESCHL-2012-ODEDS"]},
     {"path":"SOURCES.md","url":"https://bookstore.ams.org/gsm-140","purposeJa":"Teschl『Ordinary Differential Equations and Dynamical Systems』AMS公式書誌","sourceIds":["SRC-TESCHL-2012-ODEDS"]},
@@ -5618,6 +5641,9 @@
     {"path":"SOURCES.md","url":"https://www.ihes.fr/en/gaitsgory-glc","purposeJa":"IHESによる幾何Langlands五部作の設定・射程説明","sourceIds":["SRC-IHES-2024-GAITSGORY-GLC"]},
     {"path":"SOURCES.md","url":"https://www.quantamagazine.org/monumental-proof-settles-geometric-langlands-conjecture-20240719/","purposeJa":"著者外専門家を含む幾何Langlands五部作の独立した位置づけ","sourceIds":["SRC-QUANTA-2024-GEOMETRIC-LANGLANDS"]},
     {"path":"SOURCES.md","url":"https://ias.edu/news/ias-scholars-2025-breakthrough-prize","purposeJa":"IASによるGaitsgoryの2025 Breakthrough Prize受賞記録","sourceIds":["SRC-IAS-2025-GAITSGORY-BREAKTHROUGH"]},
+    {"path":"SOURCES.md","url":"https://doi.org/10.2514/3.3166","purposeJa":"Rauch--Tung--Striebel線形smoothing原著のDOI","sourceIds":["SRC-RAUCH-TUNG-STRIEBEL-1965-SMOOTHER"]},
+    {"path":"SOURCES.md","url":"https://arc.aiaa.org/doi/10.2514/3.3166","purposeJa":"Rauch--Tung--Striebel線形smoothing原著のAIAA公式記録","sourceIds":["SRC-RAUCH-TUNG-STRIEBEL-1965-SMOOTHER"]},
+    {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/6-438-algorithms-for-inference-fall-2014/6a29d3d38474e9c62b746fa646899552_MIT6_438F14_Lec13.pdf","purposeJa":"MIT OCW 6.438 Kalman filtering・smoothing公式講義資料","sourceIds":["SRC-MIT-OCW-2014-6-438-KALMAN-SMOOTHING"]},
     {"path":"scripts/validate_rights.ps1","url":"https://\\S+$","purposeJa":"https参照だけを認める検証正規表現のテキスト","sourceIds":[]}
   ],
   "contentVerificationExceptions": {
@@ -5629,7 +5655,7 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "f3500ff783ead5d674c4448aa1305df1870143b5",
-    "BACKLOG.md": "555a00b9a1d95b068dafb09b2f9ac52be27dbcfd",
+    "BACKLOG.md": "fc33e6cf15fee1c03219d7fac0063c7a195617e9",
     "book.toml": "57570069b78991108e5a66f9a174ade04e766485",
     "book/00-読み方.md": "f27db13f0dc1b6fbdd8a5b9988d6e414c207f600",
     "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
@@ -5674,7 +5700,7 @@
     "book/34-近似理論・数値計算.md": "3f1639f54b707137baacab6b4eec6151f1476897",
     "book/35-代数的・解析的整数論.md": "8d8b6024a6d2736fd7329639d3367f4f21b97a1c",
     "book/36-マトロイド・発展的組合せ論・グラフ算法.md": "527d598c6993b5b2ecbc9c6e1efef484d90fd6fb",
-    "book/37-最適化・情報・数理モデル.md": "e52166e66e1d6f73393f15338edeb4adc16615a7",
+    "book/37-最適化・情報・数理モデル.md": "2bdaf7afa1dad931c11c8f44030e8e51833bb1e4",
     "book/90-大学数学への地図.md": "021c2ff1b41c7c099647da55c88c347262dd64d3",
     "book/91-現代数学の分野地図.md": "119e0e106a6177024644adb0b33f044ed3cdb547",
     "book/92-研究最前線の読み方.md": "79d2ddee22e6c045f96887df67842e1e048270ef",
@@ -5768,7 +5794,7 @@
     "book/概念の地図.md": "a81f1aff16e9e584b6d5af7d8f55f63ace0f7278",
     "book/記号と用語.md": "e74b5dff54cc7a3dd8d2c020fbf211f380e22b71",
     "CONTRIBUTING.md": "7704de70ebfe781c04870817feddeaf9a0b63ad4",
-    "COVERAGE.md": "c6b369fe82f101689f20db62bed733c0827d596a",
+    "COVERAGE.md": "d6c62b9cabda4ecd7ce5dec54b216a571657feec",
     "examples/app001-applied-models.ps1": "9835d2c84d1c0cbee8d35179290e43f7e4bad40a",
     "examples/app001-fista-backtracking.ps1": "5f07e232662d856aba57c199f019f883e7f87e60",
     "examples/app001-fista.ps1": "88f825199f3d74ff27e36dece9515e7a7d1d4f73",
@@ -5793,11 +5819,11 @@
     "examples/uni022-number-theory.ps1": "47ddb165de90ef66fdd2c78c0e9aabf0b3367dc1",
     "examples/uni023-matroid-combinatorics.ps1": "2a0b1ed7dd8ec4e5fd411205190986bf22e86d2e",
     "LICENSE.md": "e07a7a6f8641be30614b72f3bbfb3d662e337e32",
-    "metadata/coverage.json": "3d004464f45c30beea3dd7c899e1eecd51b05b36",
+    "metadata/coverage.json": "42083449f5810e17ea6caa6db30b7b63eeb2d64c",
     "metadata/research-cards.json": "cdd1217d9bc44d5cd0663918c4e67110c5eb3f00",
     "metadata/dependencies.json": "c80b19488c5750f21029767de53f1b9780408ae3",
     "metadata/notation.json": "6623963fe00891cd9180337790031ae367462e6a",
-    "metadata/task-selection.json": "939c2e23952fb506a644ec8b0142f38b94199ad4",
+    "metadata/task-selection.json": "305f3d98b937c2cad66f8e304a4deb58000ad3f0",
     "ops/DAILY_TASK.md": "e741e6656a26a8d37d726d002df86498fd4685b8",
     "ops/FUTURE_WORK.md": "01fbfe2dfd7db52878da570e3085cd2a4b0bfecf",
     "ops/runs/2026-08-14-RES-001.md": "985b948261ff00144464374bffddd77376f566e2",
@@ -5860,9 +5886,10 @@
     "scripts/validate_notation.ps1": "7e34a1467fa1e88dddb899b5275aff117934ed90",
     "scripts/validate_rights.ps1": "36c727d6377ca6f84aa00fed33a94ff729f8f8b7",
     "scripts/validate_task_selection.ps1": "9ab787993a956ab0a912d129a98b978d64975d0a",
-    "SOURCES.md": "d4cacf589cd92c510897aacbf1b26fe1f4f3836b",
-    "TASK_SELECTION.md": "b3d7254d3ee21e6c4e93c31be78db335442fd981",
-    "ops/runs/2026-12-05-RES-010.md": "fcaa481857fddad7b96c1fd8861b465596622f75"
+    "SOURCES.md": "35004e2741aa19247962c4351ea7a78d33c1cb86",
+    "TASK_SELECTION.md": "5a8348ff587e0ae8d3c1d12619fef1a8f53eaf6c",
+    "ops/runs/2026-12-05-RES-010.md": "fcaa481857fddad7b96c1fd8861b465596622f75",
+    "ops/runs/2026-12-05-APP-001.md": "e6787bb35f16e88132ee878627c647d01385d4b3"
   },
   "unresolvedCandidates": []
 }
