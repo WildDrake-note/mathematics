@@ -1640,6 +1640,190 @@
           "noteJa": "数体全般への拡張の依存先と査読を追う。"
         }
       ]
+    },
+    {
+      "id": "SR-2026-12-15-RF-11-004-RECHECK",
+      "cardId": "RF-11-004",
+      "asOf": "2026-12-15",
+      "window": {
+        "from": "2026-09-06",
+        "through": "2026-12-15",
+        "basisJa": "前回調査の翌日から基準日までの訂正・進展を探し、元の論文の定理6.5と、期間前に公開された基底変換の比較資料も確認した。"
+      },
+      "queryBasis": {
+        "mscCodes": [
+          "11F41",
+          "11F80"
+        ],
+        "objects": [
+          "Hilbert modular form",
+          "cuspidal automorphic representation of GL2 over a totally real field",
+          "local Langlands parameter",
+          "symmetric power representation"
+        ],
+        "properties": [
+          "symmetric power functoriality",
+          "cuspidality",
+          "compatibility at every place",
+          "automorphy lifting"
+        ],
+        "conditions": [
+          "totally real field",
+          "non-CM",
+          "essentially square-integrable infinity type",
+          "every integer n at least 2"
+        ],
+        "theoremNames": [
+          "symmetric power functoriality for Hilbert modular forms",
+          "Theorem A"
+        ],
+        "synonyms": [
+          "all symmetric power lifts",
+          "Sym^{n-1} lift to GL_n",
+          "Hilbert modular symmetric powers",
+          "non-abelian base change for symmetric power liftings"
+        ],
+        "arxivCategories": [
+          "math.NT"
+        ],
+        "crosswalkRationaleJa": "Annals正式ページのPrimary 11F41とSecondary 11F80を同格の検索語に使う。内部の単一主分類にはHilbertモジュラー形式を直接表す11F41を採用し、保型表現とGalois表現の両側から射程を確認する。"
+      },
+      "queries": [
+        {
+          "id": "Q-NT-RECHECK-ANNALS",
+          "route": "publication-status",
+          "providerSourceId": "SRC-NEWTON-THORNE-2026-HILBERT-SYMMETRIC-POWER-VOR",
+          "logicalExpression": "Exact record for 10.4007/annals.2026.203.1.4",
+          "executedExpression": "10.4007/annals.2026.203.1.4",
+          "executedOn": "2026-12-15",
+          "resultCount": 1,
+          "retrievalStatus": "counted",
+          "screening": {
+            "mode": "all",
+            "screenedCount": 1,
+            "order": "identifier",
+            "cutoffRationaleJa": "Annalsの正式ページで要旨と巻号頁、公開日、受理日、DOIを確認した。"
+          }
+        },
+        {
+          "id": "Q-NT-RECHECK-CAMBRIDGE",
+          "route": "scholarly-index",
+          "providerSourceId": "SRC-NEWTON-THORNE-2026-HILBERT-SYMMETRIC-POWER-AAM",
+          "logicalExpression": "Exact record for 10.17863/CAM.125768",
+          "executedExpression": "10.17863/CAM.125768",
+          "executedOn": "2026-12-15",
+          "resultCount": 1,
+          "retrievalStatus": "counted",
+          "screening": {
+            "mode": "all",
+            "screenedCount": 1,
+            "order": "identifier",
+            "cutoffRationaleJa": "Cambridgeの機関リポジトリで書誌を調べ、受理稿の1頁と50頁を照合した。"
+          }
+        },
+        {
+          "id": "Q-NT-RECHECK-ARXIV",
+          "route": "preprint",
+          "providerSourceId": "SRC-NEWTON-THORNE-2025-HILBERT-SYMMETRIC-POWER-ARXIV-V2",
+          "logicalExpression": "Exact record for arXiv:2212.03595v2",
+          "executedExpression": "arXiv:2212.03595v2",
+          "executedOn": "2026-12-15",
+          "resultCount": 1,
+          "retrievalStatus": "counted",
+          "screening": {
+            "mode": "all",
+            "screenedCount": 1,
+            "order": "identifier",
+            "cutoffRationaleJa": "版履歴と定理A、6.5の第1項と第2項の仮定を照合した。"
+          }
+        },
+        {
+          "id": "Q-NT-RECHECK-CLAY",
+          "route": "citation-followup",
+          "providerSourceId": "SRC-CLAY-2024-NEWTON-THORNE-AWARD",
+          "logicalExpression": "Exact record for 2024 Clay Research Award (Newton and Thorne)",
+          "executedExpression": "2024 Clay Research Award (Newton and Thorne)",
+          "executedOn": "2026-12-15",
+          "resultCount": 1,
+          "retrievalStatus": "counted",
+          "screening": {
+            "mode": "all",
+            "screenedCount": 1,
+            "order": "identifier",
+            "cutoffRationaleJa": "受賞記事で独立した位置づけを再確認した。"
+          }
+        },
+        {
+          "id": "Q-NT-RECHECK-BASE-CHANGE",
+          "route": "citation-followup",
+          "providerSourceId": "SRC-CLOZEL-NEWTON-THORNE-2024-BASE-CHANGE-V2",
+          "logicalExpression": "Exact record for arXiv:2312.01774v2",
+          "executedExpression": "arXiv:2312.01774v2",
+          "executedOn": "2026-12-15",
+          "resultCount": 1,
+          "retrievalStatus": "counted",
+          "screening": {
+            "mode": "all",
+            "screenedCount": 1,
+            "order": "identifier",
+            "cutoffRationaleJa": "関連稿の定理1.1で入力と出力の基礎体が異なることを確認した。"
+          }
+        }
+      ],
+      "negativeQueries": [
+        {
+          "id": "NQ-NT-RECHECK-ANNALS",
+          "providerSourceIds": [
+            "SRC-NEWTON-THORNE-2026-HILBERT-SYMMETRIC-POWER-VOR",
+            "SRC-NEWTON-THORNE-2026-HILBERT-SYMMETRIC-POWER-AAM"
+          ],
+          "expression": "\"10.4007/annals.2026.203.1.4\" erratum OR correction OR retraction OR gap OR counterexample",
+          "executedOn": "2026-12-15",
+          "resultCount": null,
+          "retrievalStatus": "not-recorded",
+          "relevantHitCount": 0,
+          "outcome": "no-relevant-hit",
+          "hits": [],
+          "scopeJa": "出版社の記録、Cambridgeの受理稿、識別子で主張を覆す情報を探した。",
+          "caveatJa": "検索範囲で主結論を覆す訂正・撤回は未確認。Crossrefの更新関係は今回取得できなかった。"
+        },
+        {
+          "id": "NQ-NT-RECHECK-PREPRINT",
+          "providerSourceIds": [
+            "SRC-NEWTON-THORNE-2025-HILBERT-SYMMETRIC-POWER-ARXIV-V2",
+            "SRC-ARXIV-MATH"
+          ],
+          "expression": "\"2212.03595\" OR \"Symmetric power functoriality for Hilbert modular forms\" correction OR errata OR withdrawn OR error OR flaw OR retraction",
+          "executedOn": "2026-12-15",
+          "resultCount": null,
+          "retrievalStatus": "not-recorded",
+          "relevantHitCount": 0,
+          "outcome": "no-relevant-hit",
+          "hits": [],
+          "scopeJa": "題名と識別子による検索、受理稿との比較、著者稿の版履歴を確認した。",
+          "caveatJa": "全証明の再検証ではなく、検索範囲外の訂正・反例を排除しない。"
+        }
+      ],
+      "candidates": [
+        {
+          "identifier": "10.4007/annals.2026.203.1.4",
+          "decision": "defer",
+          "reasonCodes": [
+            "already-adopted",
+            "scope-preserved"
+          ],
+          "noteJa": "総実体上の定理Aの採用を維持し、同論文のCM体上の定理6.5第2項と分けて説明した。"
+        },
+        {
+          "identifier": "arXiv:2312.01774v2",
+          "decision": "defer",
+          "reasonCodes": [
+            "different-conclusion",
+            "monitor-next-version"
+          ],
+          "noteJa": "有理数体からの基底変換を比較資料とし、版更新と刊行状況を追う。"
+        }
+      ]
     }
   ],
   "cards": [
@@ -1977,14 +2161,14 @@
         "peerReviewStatus": "peer-reviewed",
         "versionOfRecord": {"sourceId":"SRC-NEWTON-THORNE-2026-HILBERT-SYMMETRIC-POWER-VOR","doi":"10.4007/annals.2026.203.1.4","publicationYear":2026,"acceptedOn":"2024-02-18"},
         "preprint": {"sourceId":"SRC-NEWTON-THORNE-2025-HILBERT-SYMMETRIC-POWER-ARXIV-V2","identifier":"arXiv:2212.03595v2","firstPostedOn":"2022-12-07","versionPostedOn":"2025-02-19"},
-        "versionCorrespondence": {"status":"claim-equivalent","checkedOn":"2026-09-05","summaryJa":"Cambridge受理稿とarXiv v2のTheorem A、およびAnnals正式ページの要旨について、対象、全主要仮定、全n、尖点性、全場所での局所整合性が一致することを確認した。Annals正式版との逐字差分を完了したという意味ではなく、arXiv v2では初版から定理番号が変わっている。"}
+        "versionCorrespondence": {"status":"claim-equivalent","checkedOn":"2026-12-15","summaryJa":"Cambridge受理稿とarXiv v2のTheorem A、およびAnnals正式ページの要旨について、対象、全主要仮定、全n、尖点性、全場所での局所整合性が一致することを確認した。Annals正式版との逐字差分を完了したという意味ではなく、arXiv v2では初版から定理番号が変わっている。"}
       },
       "confirmationRoutes": [
         {
           "id": "CR-NT-PRIMARY-AAM",
           "kind": "primary-content",
           "sourceId": "SRC-NEWTON-THORNE-2026-HILBERT-SYMMETRIC-POWER-AAM",
-          "checkedOn": "2026-09-05",
+          "checkedOn": "2026-12-15",
           "locator": "Theorem A; Introduction; proof overview and stated limitations",
           "independentOfPrimary": false,
           "independenceBasisJa": "著者の査読済み受理稿そのものから主張と証明地図を再構成する経路であり、独立な確認経路には数えない。",
@@ -1994,7 +2178,7 @@
           "id": "CR-NT-INDEPENDENT-POSITIONING",
           "kind": "independent-positioning",
           "sourceId": "SRC-CLAY-2024-NEWTON-THORNE-AWARD",
-          "checkedOn": "2026-09-05",
+          "checkedOn": "2026-12-15",
           "locator": "2024 Clay Research Award announcement",
           "independentOfPrimary": true,
           "independenceBasisJa": "Clay Mathematics Instituteによる著者外の学術機関評価で、成果の研究史上の重要性を位置づける。技術的な独立証明や査読には数えない。",
@@ -2002,32 +2186,32 @@
         }
       ],
       "integrity": {
-        "checkedOn": "2026-09-05",
+        "checkedOn": "2026-12-15",
         "publisherRecordChecked": true,
         "doiMetadataChecked": true,
         "preprintHistoryChecked": true,
         "mathReviewMetadataChecked": false,
-        "negativeQueryIds": ["NQ-NT-SYMMETRIC-POWER-PUBLICATION-INTEGRITY", "NQ-NT-SYMMETRIC-POWER-PREPRINT-INTEGRITY"],
+        "negativeQueryIds": ["NQ-NT-SYMMETRIC-POWER-PUBLICATION-INTEGRITY", "NQ-NT-SYMMETRIC-POWER-PREPRINT-INTEGRITY", "NQ-NT-RECHECK-ANNALS", "NQ-NT-RECHECK-PREPRINT"],
         "correctionSourceIds": [],
         "retractionSourceIds": [],
         "outcome": "clear-within-recorded-scope",
-        "noteJa": "2026-09-05時点でAnnals正式ページと巻一覧、Cambridge受理稿、arXiv v2と版履歴、DOI・Crossref更新関係、正確な題名・識別子による否定検索を確認した。主定理を無効にする公式な訂正・撤回・反例は記録範囲で確認しなかった。Crossmarkの当該content更新データは利用不能であり、不在を証明するものではない。"
+        "noteJa": "2026-12-15にAnnalsの正式記録とDOI表示、Cambridgeの受理稿、arXivの版履歴と第2版、Clayの記事を再確認した。定理Aと定理6.5第1項の対応を確認し、第2項の対象を分けた。題名・識別子による検索範囲では主結果を無効にする訂正・撤回・反例を確認しなかった。Crossrefの更新関係は今回取得できず、不在の証明には使わない。"
       },
-      "searchRunIds": ["SR-2026-09-05-RF-11-004"],
-      "sourceIds": ["SRC-NEWTON-THORNE-2026-HILBERT-SYMMETRIC-POWER-VOR", "SRC-NEWTON-THORNE-2026-HILBERT-SYMMETRIC-POWER-AAM", "SRC-NEWTON-THORNE-2025-HILBERT-SYMMETRIC-POWER-ARXIV-V2", "SRC-CLAY-2024-NEWTON-THORNE-AWARD"],
+      "searchRunIds": ["SR-2026-09-05-RF-11-004", "SR-2026-12-15-RF-11-004-RECHECK"],
+      "sourceIds": ["SRC-NEWTON-THORNE-2026-HILBERT-SYMMETRIC-POWER-VOR", "SRC-NEWTON-THORNE-2026-HILBERT-SYMMETRIC-POWER-AAM", "SRC-NEWTON-THORNE-2025-HILBERT-SYMMETRIC-POWER-ARXIV-V2", "SRC-CLAY-2024-NEWTON-THORNE-AWARD", "SRC-CLOZEL-NEWTON-THORNE-2024-BASE-CHANGE-V2"],
       "prerequisites": {
         "bookPaths": ["book/15-線形写像と線形代数.md", "book/24-有限群と表現論.md", "book/26-体とGalois理論.md", "book/35-代数的・解析的整数論.md", "book/92-研究最前線の読み方.md"],
         "missingBacklogIds": ["UNI-050"]
       },
       "monitoring": {
         "kind": "fast",
-        "contentCheckedOn": "2026-09-05",
-        "frontierCheckedOn": "2026-09-05",
-        "dueOn": "2026-12-04",
+        "contentCheckedOn": "2026-12-15",
+        "frontierCheckedOn": "2026-12-15",
+        "dueOn": "2027-03-15",
         "nextTaskId": "RES-010",
-        "triggersJa": ["Annals、DOI、CambridgeリポジトリまたはarXivの訂正・撤回・新版", "一般化または仮定を弱める後続研究", "部分的重み1、CM体、一般テンソル積函手性への進展", "Bianchiモジュラー形式のRamanujan・Sato--Tateと平行重み境界の更新"]
+        "triggersJa": ["Annals、DOI、CambridgeリポジトリまたはarXivの訂正・撤回・新版", "一般化または仮定を弱める後続研究", "部分的重み1、定理6.5第2項の仮定を緩めるCM体上の進展、一般テンソル積、基底変換の関連稿の改訂", "Bianchiモジュラー形式のRamanujan・Sato--Tateと平行重み境界の更新"]
       },
-      "limitationsJa": "Clayの経路は著者外の独立した重要性評価であって独立証明ではない。定理と証明構造は査読済み受理稿から確認したが、全補題を独立に再証明していない。基礎体は総実体、入力は非CMかつ正則なHilbertモジュラー形式に対応する範囲であり、一般のLanglands函手性、任意の数体、部分的重み1、全L関数予想、明示算法へ広げない。"
+      "limitationsJa": "Clayの経路は著者外の独立した重要性評価であって独立証明ではない。定理と証明構造は査読済み受理稿から確認したが、全補題を独立に再証明していない。基礎体は総実体、入力は非CMかつ正則なHilbertモジュラー形式に対応する範囲であり、一般のLanglands函手性、任意の数体、部分的重み1、全L関数予想、明示算法へ広げない。 定理Aでn=2なら元の表現を選べる。CM体上の定理6.5第2項はRAECSDCかつ二次拡大からの保型誘導でないという別条件を要する。関連稿の定理1.1は有理数体上からの基底変換である。"
     },
     {
       "id": "RF-11-005",

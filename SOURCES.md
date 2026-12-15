@@ -2411,13 +2411,13 @@ DOI・恒久識別子:
 #### SRC-SARKKA-2012-SMOOTHING
 
 - 種別: 大学講義資料
-- 書誌情報: Simo Särkkä, *Bayesian Estimation of Time-Varying Systems: Discrete-Time Systems*, Aalto University, 2012, §§4.4.1–4.4.2, pp.109–112.
+- 書誌情報: Simo Särkkä, *Bayesian Estimation of Time-Varying Systems: Discrete-Time Systems*, Aalto University, 2012, Theorem 3.1, Algorithm 3.5, §§4.4.1–4.4.2.
 - 著者公開版: https://users.aalto.fi/~ssarkka/course_k2012/full_course_booklet_2012.pdf
 - 確認日: 2026-12-15
 - 査読・訂正・撤回状態: 講義資料。査読済みの研究報告としては扱わない。
 - 利用条件: 権利留保として扱い、文章・図表・設問は転載しない。
-- 使用箇所: 第37章「一分前の温度と、一分目の温度」
-- 確認した主張・箇所: 固定点に対するゲイン積と逐次更新、固定遅れに対する有限回の後向き再帰。本文は線形の場合をRTS式の差から導き、観測列を独自に設定した。
+- 使用箇所: 第37章「一分前の温度と、一分目の温度」「連続状態で何を近似すると情報が消えるか」
+- 確認した主張・箇所: 固定点に対するゲイン積と逐次更新、固定遅れに対する有限回の後向き再帰。本文は線形の場合をRTS式の差から導き、観測列を独自に設定した。定理3.1で密度の更新、アルゴリズム3.5で非線形関数を一次近似する段階を確認した。つまみの例では二値観測の尤度を直接積分した。
 - 限界: 非線形モデルでの近似精度や有限精度演算での安定性は、この節では保証しない。
 
 #### SRC-MIT-OCW-2006-2-160-SYSTEM-ID
@@ -3038,7 +3038,7 @@ DOI・恒久識別子:
 - 出版社公式ページ: https://annals.math.princeton.edu/2026/203-1/p04
 - 出版履歴: received 2023-01-17、revised 2025-01-09、accepted 2024-02-18、online 2025-12-31。通常の時系列と逆に見える箇所を推測で修正せず、出版社表示のまま記録する。
 - 分類: MSC2020 Primary `11F41`、Secondary `11F80`
-- 確認日: 2026-09-05
+- 確認日: 2026-09-05（2026-12-15に刊行記録と要旨を再確認）
 - 査読・訂正・撤回状態: Annalsの査読済み正式記録として題名、著者、巻号頁、DOI、要旨、MSC、履歴を確認した。正確な題名、DOI、著者名による否定検索では、同日までに主定理を無効にする正式な訂正、撤回、反例を確認しなかった。これは不存在の証明ではない。
 - 利用条件: Annalsの[投稿案内](https://annals.math.princeton.edu/submission-guidelines)は、CC BYを付せる対象をオープンアクセス場所に置かれたaccepted versionとして説明し、同誌のpublished versionには適用しない。正式版を権利留保資料として、必要最小限の書誌、要旨上の事実、分類だけを独自に要約し、文章、証明表現、図表、数式配置を転載・翻訳しない。
 - 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-05-RES-010-2.md`
@@ -3053,7 +3053,7 @@ DOI・恒久識別子:
 - リポジトリDOI: https://doi.org/10.17863/CAM.125768
 - 受理稿全文: https://api.repository.cam.ac.uk/server/api/core/bitstreams/6bd9d94f-51d3-42e2-9cb1-ffc812189ac5/content
 - 出版社DOI: https://doi.org/10.4007/annals.2026.203.1.4
-- 確認日: 2026-09-05
+- 確認日: 2026-09-05（2026-12-15に受理稿1頁の定理Aと50頁の定理6.5を再確認）
 - 査読・版状態: Cambridgeリポジトリがpeer-reviewed accepted versionとして収録し、出版社DOIへ対応付けている。Theorem A、導入、証明概略、CM・重み・テンソル積に関する但し書きを本文で確認した。Annals正式版との全文章の逐字差分を完了したとは主張しない。
 - 利用条件: リポジトリ記録は [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)（CC BY 4.0）を明示する。翻案には著者、題名、版、公式URL、ライセンス、変更の表示が必要である。本書では許諾の有無に依存せず、数学的事実、量化、仮定、証明中の役割だけを独自の日本語と説明順で再構成し、本文表現、図表、数式配置を転載・翻訳しない。
 - 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-05-RES-010-2.md`
@@ -3069,19 +3069,33 @@ DOI・恒久識別子:
 - HTML全文: https://arxiv.org/html/2212.03595v2
 - arXiv識別子DOI: https://doi.org/10.48550/arXiv.2212.03595
 - arXivライセンス: https://arxiv.org/licenses/nonexclusive-distrib/1.0/license.html
-- 確認日: 2026-09-05
+- 確認日: 2026-09-05（2026-12-15に版履歴、定理A、定理6.5を再確認）
 - 査読・訂正・撤回状態: arXiv自体を査読の根拠にはせず、査読済み正式版を `SRC-NEWTON-THORNE-2026-HILBERT-SYMMETRIC-POWER-VOR` として分離する。固定第2版の要旨、版履歴、本文を、受理稿との対応と再現可能なlocatorの補助に使う。
 - 利用条件: arXivのnon-exclusive distribution licenseはarXivへ永続的・非独占的な配布権を与えるもので、第三者による一般的な翻訳・改変・再配布許諾ではない。権利留保資料として、書誌、版履歴、数学的事実だけを独自に要約し、本文表現、証明、図表、数式配置を転載・翻訳しない。
 - 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-05-RES-010-2.md`
 - 確認した主張・箇所: v2のTheorem Aと導入を受理稿に照合し、主定理の対象、仮定、結論、全場所での局所整合性、および版による定理番号変更の注意を確認した。
 - 確認者メモ: 固定第2版は正式版の代替ではない。将来の版更新、正式版との差、訂正・撤回表示を次回期限までに再確認する。
 
+#### SRC-CLOZEL-NEWTON-THORNE-2024-BASE-CHANGE-V2
+
+- 種別: 関連研究のプレプリント
+- 書誌情報: Laurent Clozel, James Newton, Jack A. Thorne, *Non-abelian base change for symmetric power liftings of holomorphic modular forms*, arXiv:2312.01774v2
+- 版・更新日: 初版2023-12-04、第2版2024-06-07
+- 公式URL: https://arxiv.org/abs/2312.01774
+- 固定版本文: https://arxiv.org/html/2312.01774v2
+- 確認日: 2026-12-15
+- 査読・訂正・撤回状態: 今回の調査範囲で査読済みの刊行を確認できず、関連稿として記録する。
+- 利用条件: 権利留保として扱う。数学的な対象と仮定を確認し、説明と比較表を独自に作成した。本文・証明・図表を転載または翻訳しない。
+- 使用箇所: 第92章の実地検証4、RF-11-004の再確認記録
+- 確認した主張・箇所: 定理1.1。非CM、正則代数的な有理数体上の尖点保型表現から出発する対称冪の総実体への基底変換。対称冪の次数と基礎体の違いを区別した。
+- 限界: 総実体上の全入力を扱う定理Aとは出発点が違い、著者も重なる。独立証明には数えない。
+
 #### SRC-CLAY-2024-NEWTON-THORNE-AWARD
 
 - 種別: 独立した研究史上の位置づけ、学術機関公式記事
 - 書誌情報: Clay Mathematics Institute, “2024 Clay Research Award,” 2024-05-01
 - 公式URL: https://www.claymath.org/news/2024-clay-research-award/
-- 確認日: 2026-09-05
+- 確認日: 2026-09-05（2026-12-15に記事による研究史上の位置づけを再確認）
 - 状態・用途: NewtonとThorneの対称冪函手性の仕事を、Langlands計画のprototype test caseかつmilestoneとする研究賞の公式説明を確認した。別著者による独立証明や技術的な査読資料とは扱わず、重要性の独立した位置づけにだけ使う。
 - 利用条件: 記事を翻訳・改変・再配布できるCC等の一般許諾を確認しなかったため、権利留保資料として扱う。必要最小限の事実と研究史上の位置づけを独自に要約し、記事の文章、写真、構成を転載・翻訳しない。
 - 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-05-RES-010-2.md`
