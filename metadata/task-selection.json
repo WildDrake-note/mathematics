@@ -278,6 +278,24 @@
       "lane": "research",
       "outcome": "partial",
       "completedOn": null
+    },
+    {
+      "sequence": 29,
+      "selectedOn": "2026-12-15",
+      "taskId": "APP-001",
+      "runPath": "ops/runs/2026-12-15-APP-001-6.md",
+      "lane": "ordinary",
+      "outcome": "partial",
+      "completedOn": null
+    },
+    {
+      "sequence": 30,
+      "selectedOn": "2026-12-15",
+      "taskId": "RES-010",
+      "runPath": "ops/runs/2026-12-15-RES-010-6.md",
+      "lane": "research",
+      "outcome": "partial",
+      "completedOn": null
     }
   ],
   "researchRechecks": [

@@ -95,6 +95,8 @@
 | 26 | 2026-12-15 | RES-010 | [ops/runs/2026-12-15-RES-010-4.md](ops/runs/2026-12-15-RES-010-4.md) | research | partial | — |
 | 27 | 2026-12-15 | APP-001 | [ops/runs/2026-12-15-APP-001-5.md](ops/runs/2026-12-15-APP-001-5.md) | ordinary | partial | — |
 | 28 | 2026-12-15 | RES-010 | [ops/runs/2026-12-15-RES-010-5.md](ops/runs/2026-12-15-RES-010-5.md) | research | partial | — |
+| 29 | 2026-12-15 | APP-001 | [ops/runs/2026-12-15-APP-001-6.md](ops/runs/2026-12-15-APP-001-6.md) | ordinary | partial | — |
+| 30 | 2026-12-15 | RES-010 | [ops/runs/2026-12-15-RES-010-6.md](ops/runs/2026-12-15-RES-010-6.md) | research | partial | — |
 
 組込みfixture: 31件、すべて実データと同じ選択関数で検証。
 <!-- END GENERATED TASK SELECTION -->

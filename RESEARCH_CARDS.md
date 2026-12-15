@@ -12,7 +12,7 @@
 | 項目 | 件数 |
 |---|---:|
 | MSC検索プロファイル | 63 |
-| 検索実行 | 13 |
+| 検索実行 | 15 |
 | 研究カード | 7 |
 | 検証済み | 7 |
 | 短周期 / 分野周期 | 7 / 0 |
@@ -233,6 +233,29 @@ MSC小分類は現在、書式と大分類の存在だけを機械検証する�
 |---|---|---|---|
 | `arXiv:2405.03599v3,2405.03648v3,2409.07051v1,2409.08670v1,2409.09856v3` | 採用 | primary-series-fixed, claim-scope-reconstructed, independent-positioning-confirmed, preprint-status-explicit, unramified-boundary-recorded | 五本の固定版、著者公式集約、独立した位置づけ、資料状態、古典的・ramified・正標数への境界、再確認期限をそろえ、RF-14-001へ採用した。 |
 
+### SR-2026-12-15-RF-11-001-SUPPLEMENT
+
+- カード: `RF-11-001`
+- 調査期間: 2026-04-01 から 2026-12-15
+- MSC: 11B30
+
+| 検索ID | 経路 | 提供元 | 実行した式 | 結果数 | 確認数 |
+|---|---|---|---|---:|---:|
+| Q-PFR-SUP-INDEX | 文献索引 | SRC-CASTRO-SILVA-2026-ALGORITHMIC-PFR-V1 | `arXiv:2604.04547v1` | 1 | 1 |
+| Q-PFR-SUP-APRIL | プレプリント | SRC-CASTRO-SILVA-2026-ALGORITHMIC-PFR-V1 | `2604.04547v1 Theorem 1.2` | 1 | 1 |
+| Q-PFR-SUP-ECCC | 後続文献 | SRC-ARUNACHALAM-DUTT-GREWAL-GUPTE-2026-ALGORITHMIC-PFR-V1 | `ECCC TR26-189 Theorem 1.2` | 1 | 1 |
+| Q-PFR-SUP-STATUS | 刊行状態 | SRC-ARUNACHALAM-DUTT-GREWAL-GUPTE-2026-ALGORITHMIC-PFR-V1 | `arXiv:2609.20771v1` | 1 | 1 |
+
+| 否定的検索ID | 結果 | 関連件数 | 確認したhit（影響・解決） | 適用範囲の注意 |
+|---|---|---:|---|---|
+| NQ-PFR-SUP-1 | 関連する問題なし | 0 | なし | 問題の不在を保証しない。全証明の再検証は未実施。 |
+| NQ-PFR-SUP-2 | 関連する問題なし | 0 | なし | 確認した範囲では訂正・撤回を見つけなかった。査読済みとの判断には使わない。 |
+
+| 候補 | 採否 | 理由コード | 記録 |
+|---|---|---|---|
+| `arXiv:2604.04547v1` | 保留 | different-conclusion, monitor-next-version | 倍加定数を固定した算法版。定理1.2とその直後を合わせて読んだ。 |
+| `arXiv:2609.20771v1` | 保留 | different-conclusion, monitor-next-version | 倍加定数も変数に含む算法版。入力と出力を明示し、一般の有界指数群には拡張しない。 |
+
 ### SR-2026-12-15-RF-11-002-RECHECK
 
 - カード: `RF-11-002`
@@ -332,6 +355,29 @@ MSC小分類は現在、書式と大分類の存在だけを機械検証する�
 |---|---|---|---|
 | `10.1017/fmp.2024.29` | 保留 | already-adopted, scope-preserved | 平行重みの主定理を維持し、定理7.2.1の強既約性による分岐を明示した。 |
 | `10.1215/00127094-2025-0079` | 保留 | different-conclusion, monitor-next-version | 掲載記録は更新した。松本の著者稿と刊行版の対応、行列式の条件、分布への推論は別に検証する。 |
+
+### SR-2026-12-15-RF-11-005-SUPPLEMENT
+
+- カード: `RF-11-005`
+- 調査期間: 2026-07-01 から 2026-12-15
+- MSC: 11F55, 11F80, 11F75, 11F70, 11F33
+
+| 検索ID | 経路 | 提供元 | 実行した式 | 結果数 | 確認数 |
+|---|---|---|---|---:|---:|
+| Q-CM-SUP-INDEX | 文献索引 | SRC-ACHTW-2026-CM-AT-P-V1 | `arXiv:2607.11763v1` | 1 | 1 |
+| Q-CM-SUP-JULY | プレプリント | SRC-ACHTW-2026-CM-AT-P-V1 | `2607.11763 1.2.1. Theorem` | 1 | 1 |
+| Q-CM-SUP-DEC | 後続文献 | SRC-HEVESI-MCDONALD-2026-CM-V1 | `2612.01671 Theorem 1.1 and Theorem 3.6` | 1 | 1 |
+| Q-CM-SUP-STATUS | 刊行状態 | SRC-HEVESI-MCDONALD-2026-CM-V1 | `arXiv:2612.01671v1` | 1 | 1 |
+
+| 否定的検索ID | 結果 | 関連件数 | 確認したhit（影響・解決） | 適用範囲の注意 |
+|---|---|---:|---|---|
+| NQ-CM-SUP-1 | 関連する問題なし | 0 | なし | 問題の不在を保証しない。全証明の再検証は未実施。 |
+| NQ-CM-SUP-2 | 関連する問題なし | 0 | なし | 確認した範囲では訂正・撤回を見つけなかった。査読済みとの判断には使わない。 |
+
+| 候補 | 採否 | 理由コード | 記録 |
+|---|---|---|---|
+| `arXiv:2607.11763v1` | 保留 | different-conclusion, monitor-next-version | 7月稿の定理1.2.1は係数の素数の上での主張。等分布の強化ではない。 |
+| `arXiv:2612.01671v1` | 保留 | different-conclusion, monitor-next-version | 12月稿は先行稿の結論の一部を別証明したと報告する。共著者と入力を共有する。 |
 
 ### SR-2026-12-15-RF-11-006-RECHECK
 

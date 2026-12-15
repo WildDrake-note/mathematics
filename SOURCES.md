@@ -1930,6 +1930,7 @@ DOI・恒久識別子:
 - 使用箇所: `book/35-代数的・解析的整数論.md`、`examples/uni022-number-theory.ps1`、`book/assets/uni022-number-field-lattice.svg`、`book/assets/uni022-euler-product.svg`、`book/assets/uni022-local-global.svg`、`ops/runs/2026-08-14-UNI-022.md`
 - 確認した主張・箇所: Lecture 1--3の絶対値・離散付値・局所化・Dedekind整域・イデアル分解、Lecture 4--7のノルム・トレース・判別式・イデアルノルム・Dedekind--Kummer・Frobenius、Lecture 8--12の完備体・付値環・Henselの補題・局所体・分岐・different、Lecture 13の大域体と積公式、Lecture 14の幾何数論とMinkowski、Lecture 15のDirichlet単数定理、Lecture 16のRiemannゼータ関数と素数定理、Lecture 17の関数等式、Lecture 18のDirichlet $L$ 関数と算術級数中の素数、Lecture 19のDedekindゼータ関数と解析的類数公式を確認した。
 - 確認者メモ: Lecture 1冒頭の「複素平面全体へのanalytic continuation」と直後の $s=1$ の極は、Lecture 16--17で示される「$s=1$ に単純極を持つ有理型接続」として読む。数体と関数体、Archimedes素点と非Archimedes素点、加法的付値と乗法的絶対値、正規化前後を混同しない。PNT、Dirichletの算術級数定理、Chebotarev密度定理を結論の強さと必要な解析入力ごとに分ける。文章、証明表現、図、表、例題、演習、問題解答、TeXを複製・翻訳・改変利用しない。
+- 追加確認（2026-12-15）: 第9講pp. 5–6の補題9.15・9.16と比較。第21章と第35章では整数係数の場合を扱い、二項展開による一桁ずつの証明と7進の例を独自に作成した。
 
 #### SRC-APOSTOL-1976-IANT
 
@@ -2408,6 +2409,17 @@ DOI・恒久識別子:
 - 利用条件: MIT OCWの非商用・継承条件に留意し、資料の文章、図、問題、解答を転載・翻訳しない。
 - 使用箇所: 第37章の有限状態の平滑化。隠れマルコフモデルで次状態ごとに和を取る計算を照合した。ランプと二乗を表示する計器の例は本書独自のもの。
 
+#### SRC-MIT-THERMAL-RESISTANCE-16-4
+
+- 種別: 大学講義資料
+- 書誌情報: Massachusetts Institute of Technology, Thermodynamics and Propulsion, §16.4, *Thermal Resistance Circuits*, 式(16.21).
+- 大学公開版: https://web.mit.edu/16.unified/www/FALL/thermodynamics/notes/node118.html
+- 確認日: 2026-12-15
+- 査読・訂正・撤回状態: 大学の教材。研究成果の査読記録には使わない。
+- 利用条件: 権利留保として扱い、図や文章は転載しない。
+- 使用箇所: 第20章「温度差が逆転するのはなぜか」、第37章「二つの温度の和だけを測る」。
+- 確認した主張・箇所: 温度差を熱抵抗で割る熱流率のモデルを確認。抵抗の逆数を熱コンダクタンスとし、熱を通す部分の蓄熱を無視できるとの仮定を置いた。二物体の解と離散化、計器の比較は本書用に作成した。
+
 #### SRC-VAN-HANDEL-2007-FILTERING
 
 - 種別: 大学講義資料
@@ -2419,6 +2431,7 @@ DOI・恒久識別子:
 - 使用箇所: 第37章「一秒を細かく区切ると情報は増えるか」、演習173～176と解答。
 - 確認した主張・箇所: 定理7.3.1の平均と共分散、定理7.3.6の制御入力がない場合を照合。一次元・定係数で、観測雑音の係数を正とした。累計と増分、静止時の十分性、離散近似の誤差を本書用に計算した。
 - 限界: 離散模型による係数の導出は、連続時間の条件付き分布の定理を独立に証明するものではない。
+- 追加確認（2026-12-15）: 第7.3節の定理7.3.1と7.3.6について、制御入力も状態雑音もない二次元状態、一次元観測に適用。第37章で和と差の独立性、相関を入れた比較、演習177～180を補った。
 
 #### SRC-SARKKA-2012-SMOOTHING
 
@@ -2845,6 +2858,18 @@ DOI・恒久識別子:
 - 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-12-05-RES-010-2.md`
 - 確認した主張・限界: v2のTheorem 1.1は、非空な $A\subseteq\mathbf F_2^n$ と $|A+A|\le K|A|$ に対し、$|H|\le|A|$ の部分空間の高々 $2K^{5.287}$ 個の剰余類で $A$ を被覆すると主張する。これはLiaoの指数9を改善する未査読の特殊場合であり、一般の有界指数 $m$ に同じ指数を与えない。
 
+#### SRC-CASTRO-SILVA-2026-ALGORITHMIC-PFR-V1
+
+- 種別: 著者稿、加法的組合せ論の算法的研究
+- 書誌情報: Davi Castro-Silva, Jop Briët, Srinivasan Arunachalam, Arkopal Dutt, Tom Gur, *An algorithmic Polynomial Freiman-Ruzsa theorem*, arXiv:2604.04547v1, 2026-04-06.
+- 公式記録: https://arxiv.org/abs/2604.04547v1
+- HTML全文: https://arxiv.org/html/2604.04547v1
+- 確認日: 2026-12-15
+- 査読・訂正・撤回状態: 著者稿第1版で確認した。統合前の二稿を別の独立した追認として扱わない。査読・刊行は未確認。
+- 利用条件: arXivの表示はCC BY 4.0。著者・版を明示し、数学的な主張を独自の例で説明する。本文・図・証明の表現は転載しない。
+- 使用箇所: 第92章「多項式時間というとき何を変数にするか」、RF-11-001の関連研究。
+- 確認した主張・箇所: 定理1.2と直後の計算量（pp. 2–3）。一様標本と所属の問い合わせを用い、成功確率は3分の2以上。次元についての多項式時間の表示では倍加定数を固定し、詳細な上界にはこの定数の指数的な因子がある。下界とは読まない。
+
 #### SRC-ARUNACHALAM-DUTT-GREWAL-GUPTE-2026-ALGORITHMIC-PFR-V1
 
 - 種別: 著者投稿プレプリント、特殊場合の算法的後続研究
@@ -2859,6 +2884,8 @@ DOI・恒久識別子:
 - 利用条件: arXivページはarXiv.org perpetual non-exclusive licenseを表示するため権利留保資料として扱う。書誌事実と数学的主張を独自に要約し、文章、証明、図表、数式配置を転載・翻訳しない。
 - 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-12-05-RES-010-2.md`
 - 確認した主張・限界: $A\subseteq\mathbf F_2^n$ への一様標本生成とmembership oracleを仮定し、失敗確率を $\delta$ とすると、乱択算法が $\operatorname{poly}(n,K,\log(1/\delta))$ 時間・標本・membership queryで、$|H|\le|A|$ かつ $K^{O(1)}$ 個の剰余類で $A$ を被覆する部分空間 $H$ を出力する。一般の有界指数群への算法化、決定論的算法、明示的に列挙された入力だけからの無条件な多項式時間を主張しない。
+- 追加確認（2026-12-15）: ECCCの報告書TR26-189、p. 4の定理1.2と先行研究の比較を確認。出力は部分空間の基底で、計算量を4月稿と比較した。
+- ECCC本文: https://eccc.weizmann.ac.il/report/2026/189/download/
 
 #### SRC-TEORTH-PFR-LEAN-FORMALIZATION-2026
 
@@ -3158,6 +3185,30 @@ DOI・恒久識別子:
 - 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-06-RES-010.md`
 - 確認した主張・箇所: v3のAbstract、Theorems A--C、§1.3--1.5、Remark 2.1.1、Theorems 7.1.1, 7.2.1, 7.2.3で、主張の全量化、Bianchiの場合の平行性、証明地図、後続研究、訂正点、Sato--Tate群による定式化を確認した。
 - 確認者メモ: 正式版との逐字差分を完了したとは主張しない。スカラー値のTheorem Bは導入の明確な量化から再構成し、非実数の場合は第7節の群論的定式化へ分ける。
+
+#### SRC-ACHTW-2026-CM-AT-P-V1
+
+- 種別: 著者稿、数論の関連研究
+- 書誌情報: Lambert A’Campo, Bence Hevesi, Jack A. Thorne, Dmitri Whitmore, *Local-global compatibility of automorphic Galois representations over CM fields at p*, arXiv:2607.11763v1, 2026-07-13.
+- 公式記録: https://arxiv.org/abs/2607.11763v1
+- 本文: https://arxiv.org/pdf/2607.11763
+- 確認日: 2026-12-15
+- 査読・訂正・撤回状態: 第1版の主張を確認。査読・正式刊行は未確認。
+- 利用条件: arXivの表示はCC BY 4.0。主張の範囲を記述し、第三者の文章、図や証明を転載しない。
+- 使用箇所: 第92章「同じ素数の上で何を比較するか」、RF-11-005の関連研究。
+- 確認した主張・箇所: p. 5、定理1.2.1。係数の素数の上でのde Rham性、埋め込み付きの重みと、半単純化した局所大域整合性を区別した。等分布や無条件の整数係数版へは広げない。
+
+#### SRC-HEVESI-MCDONALD-2026-CM-V1
+
+- 種別: 著者稿、数論の関連研究
+- 書誌情報: Bence Hevesi, Vaughan McDonald, *Partially completed cohomology and local-global compatibility over CM fields*, arXiv:2612.01671v1, 2026-12-01.
+- 公式記録: https://arxiv.org/abs/2612.01671v1
+- 本文: https://arxiv.org/pdf/2612.01671
+- 確認日: 2026-12-15
+- 査読・訂正・撤回状態: 第1版の主張を確認。査読・正式刊行は未確認。7月稿と共著者および証明の一部の入力を共有する。
+- 利用条件: arXivの表示はCC BY-NC-ND 4.0。書誌と数学的事実のみを参照した。本文の転載・翻訳・改変、図表や証明の取り込みは行わない。
+- 使用箇所: 第92章「同じ素数の上で何を比較するか」、RF-11-005の関連研究。
+- 確認した主張・箇所: pp. 1–2、定理1.1と直後の解説。潜在的半安定性とHodge–Tate重みの別証明である。p. 26、定理3.6には仮定(i)～(vi)があり、定理1.1と区別した。
 
 #### SRC-MATSUMOTO-2026-CM-RAMANUJAN-DUKE
 
