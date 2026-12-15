@@ -2396,7 +2396,19 @@ DOI・恒久識別子:
 - 利用条件: MIT OpenCourseWareの現行条件はCC BY-NC-SA 4.0であり、本リポジトリのMIT Licenseとは同一でない。文章、図、式配列、問題、解答を複製・翻訳せず、定義、条件付き分布、forward-backward構造の独立照合に限定する。
 - 使用箇所: `book/37-最適化・情報・数理モデル.md`のRTS smoother節
 - 確認した主張・箇所: Kalman filterがGaussian HMMのforward計算、RTS smootherがbackward passとして全dataに基づく各時刻の周辺分布を作ること、backward passが保存したforward marginalsを利用することを確認した。
-- 限界: 本書は有限次元・離散時間・線形Gaussian・fixed-intervalの場合だけを正確な再帰として扱う。fixed-lag・fixed-point、非線形Gaussian近似、particle smoother、parameter学習を同じ式の保証へ含めない。
+- 限界: この資料による照合は線形ガウスモデルの固定区間平滑化までとする。非線形近似、粒子平滑化、パラメータ学習を同じ保証に含めない。
+
+#### SRC-SARKKA-2012-SMOOTHING
+
+- 種別: 大学講義資料
+- 書誌情報: Simo Särkkä, *Bayesian Estimation of Time-Varying Systems: Discrete-Time Systems*, Aalto University, 2012, §§4.4.1–4.4.2, pp.109–112.
+- 著者公開版: https://users.aalto.fi/~ssarkka/course_k2012/full_course_booklet_2012.pdf
+- 確認日: 2026-12-15
+- 査読・訂正・撤回状態: 講義資料。査読済みの研究報告としては扱わない。
+- 利用条件: 権利留保として扱い、文章・図表・設問は転載しない。
+- 使用箇所: 第37章「一分前の温度と、一分目の温度」
+- 確認した主張・箇所: 固定点に対するゲイン積と逐次更新、固定遅れに対する有限回の後向き再帰。本文は線形の場合をRTS式の差から導き、観測列を独自に設定した。
+- 限界: 非線形モデルでの近似精度や有限精度演算での安定性は、この節では保証しない。
 
 #### SRC-MIT-OCW-2006-2-160-SYSTEM-ID
 
@@ -2849,7 +2861,7 @@ DOI・恒久識別子:
 - 出版社公式ページ: https://annals.math.princeton.edu/2026/203-2/p06
 - 受理・公開履歴: received 2024-07-08、revised 2025-03-29、accepted 2025-04-16、published online 2026-03-01
 - 分類: MSC2020 Primary `11M26`、Secondary `11N05`
-- 確認日: 2026-08-30
+- 確認日: 2026-12-15
 - 査読・訂正・撤回状態: Annalsの巻号、頁、受理・公開履歴を確認し、査読済みVersion of Recordとして扱う。同日までに出版社ページ、DOI、arXiv履歴、正確な題名を用いた検索で主定理を無効にする訂正・撤回・反例を確認しなかった。これは不存在の証明ではない。
 - 利用条件: 出版社ページに本論文を一般的に翻訳・改変・再配布できるCC表示を確認しなかったため、権利留保資料として扱う。書誌、分類、刊行状態、要旨が示す数学的事実だけを照合し、文章、証明表現、図、表、数式配置を転載・翻訳しない。
 - 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-08-30-RES-010.md`
@@ -2864,7 +2876,7 @@ DOI・恒久識別子:
 - 公式URL: https://arxiv.org/abs/2405.20552v2
 - HTML全文: https://arxiv.org/html/2405.20552v2
 - arXiv識別子DOI: https://doi.org/10.48550/arXiv.2405.20552
-- 確認日: 2026-08-30
+- 確認日: 2026-12-15
 - 査読・訂正・撤回状態: arXivそのものを査読の根拠には使わず、査読済み正式版は `SRC-GUTH-MAYNARD-2026-DIRICHLET-LARGE-VALUES` として分離する。v2は正式版公開後の現行版であり、序論の優越性に関する表現をv1より限定している。これは主定理の撤回ではなく、比較範囲の精密化として記録する。
 - 利用条件: arXiv v2のHTMLは [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)（CC BY 4.0）を表示する。翻案時は著者、題名、固定版、公式URL、ライセンス、変更を示す。本リポジトリのMIT Licenseへ原論文を再許諾したように表示しない。本書では表現を転載せず、数学的事実を独自の日本語と説明順で再構成する。
 - 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-08-30-RES-010.md`
@@ -2892,19 +2904,33 @@ DOI・恒久識別子:
 - 版・更新日: v1は2025-07-11投稿、v2は2026-07-27改訂。v2では三著者の共同成果となり、版を `arXiv:2507.08296v2` に固定する。
 - 公式URL: https://arxiv.org/abs/2507.08296v2
 - arXiv識別子DOI: https://doi.org/10.48550/arXiv.2507.08296
-- 確認日: 2026-08-30
+- 確認日: 2026-12-15
 - 査読・訂正・撤回状態: arXivプレプリントであり、査読済み刊行版を確認していない。Guth--Maynard法を指標付きDirichlet多項式へ適用する後続研究として記録し、元論文の独立証明や確定した一般化とは扱わない。
 - 利用条件: 今回の確認では固定版を翻訳・改変・再配布できるCC等の許諾を確定しなかったため、権利留保資料として扱う。書誌、版履歴、要旨上の事実だけを独自に要約し、本文、証明表現、数式配置、図表を転載・翻訳しない。
 - 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-08-30-RES-010.md`
 - 確認した主張・箇所: v2の要旨、コメント、分類から、Guth--Maynard法の適用、Dirichlet L関数族の零点密度指数 `7/3`、v1からの著者・内容更新を確認した。別カード候補としてdeferし、RF-11-002の主張根拠には使わない。
 - 確認者メモ: 指標なしのRiemannゼータ関数と指標付きL関数族を混同しない。未査読のため「確立した拡張」と断定しない。
 
+#### SRC-LI-2026-TRILINEAR-V2
+
+- 種別: 後続研究のプレプリント
+- 書誌情報: Runbo Li, *Large value estimates for Dirichlet polynomials and trilinear sums over short intervals*, arXiv:2610.18923v2 [math.NT], 2026
+- 版・更新日: 初版2026-10-12、第2版2026-11-20
+- 公式URL: https://arxiv.org/abs/2610.18923v2
+- 固定版本文: https://arxiv.org/html/2610.18923v2
+- 確認日: 2026-12-15
+- 査読・訂正・撤回状態: 査読済みの正式刊行を確認できず、後続候補として保留。
+- 利用条件: 権利留保として扱う。書誌と比較する量を確認し、原文・図表・証明は転載しない。
+- 使用箇所: 第92章の実地検証2、RF-11-002の再確認記録
+- 確認した主張・箇所: §1の定理1と直後の注記。区間のパラメータ0.52を固定したときの因子の長さの条件を比較した。
+- 限界: 定理全体の独立検証は行っていない。素数計数の一様な漸近式の指数更新とは扱わない。
+
 #### SRC-MARDI-2026-GUTH-MAYNARD
 
 - 種別: 数学研究データの知識グラフ書誌レコード
 - 書誌情報: MaRDI Portal, *New large value estimates for Dirichlet polynomials*
 - 公式URL: https://portal.mardi4nfdi.de/wiki/New_large_value_estimates_for_Dirichlet_polynomials
-- 確認日: 2026-08-30
+- 確認日: 2026-12-15
 - 状態・用途: 題名、著者、DOI、掲載誌、MSCに結び付く一件のメタデータを出版社正式ページと照合する検索経路に限って使う。数学的主張の正しさや査読状態の独立確認には用いない。
 - 利用条件: ウェブ表示の再利用条件を本調査で確定しなかったため、権利留保資料として扱い、必要最小限の書誌事実だけを参照する。ページの説明文、データ出力、表示構成を転載しない。
 - 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`ops/runs/2026-08-30-RES-010.md`

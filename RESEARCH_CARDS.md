@@ -12,7 +12,7 @@
 | 項目 | 件数 |
 |---|---:|
 | MSC検索プロファイル | 63 |
-| 検索実行 | 8 |
+| 検索実行 | 9 |
 | 研究カード | 7 |
 | 検証済み | 7 |
 | 短周期 / 分野周期 | 7 / 0 |
@@ -22,7 +22,7 @@
 | ID | MSC | 状態 | 公開状態 | 定理の仮定 | 主張 | 独立した位置づけ | 次回確認 | 次の担当 |
 |---|---|---|---|---|---|---|---|---|
 | RF-11-001 | 11B30 | 検証済み | 正式版 / 査読済み | m >= 2<br>Gはアーベル群でmG=0<br>Aは有限かつ空でない<br>\|A+A\| <= K\|A\| | Aは、位数が\|A\|以下のある部分群Hの高々(2K)^{O(m^3)}個の剰余類で被覆できる。さらにHはell A-ell Aに含まれ、ellは(2+m log K)^{O(m^3 log m)}で上から評価される。 | SRC-NAIR-2026-ADDITIVE-INFORMATION-SURVEY<br>SRC-RAGHAVAN-2026-FREIMAN-RUZSA-V2<br>SRC-SONG-YUE-2026-MARTON-EXPONENT-V2<br>SRC-ARUNACHALAM-DUTT-GREWAL-GUPTE-2026-ALGORITHMIC-PFR-V1 | 2027-03-05（短周期） | RES-010 |
-| RF-11-002 | 11M26 | 検証済み | 正式版 / 査読済み | すべてのnで\|b_n\| <= 1<br>t_rは[0,T]内にあり互いの距離が1以上<br>各rで\|sum_{n=N}^{2N} b_n n^{it_r}\| >= V<br>零点密度では1/2 <= sigma <= 1<br>短区間の系では固定したepsilon>0かつx^{17/30+epsilon} <= y <= x^{0.99} | 大値点数は R <= T^{o(1)}(N^2 V^{-2}+N^{18/5}V^{-4}+T N^{12/5}V^{-4}) を満たす。1/2<=sigma<=1で、これから N(sigma,T) <= T^{15(1-sigma)/(3+5sigma)+o(1)} を得て、Inghamの評価と組み合わせると N(sigma,T) <= T^{30(1-sigma)/13+o(1)} となる。さらに所定のyについて pi(x+y)-pi(x)=y/log x+O_epsilon(y exp(-(log x)^{1/4})) を得る。 | SRC-STARICHKOVA-2025-SHORT-INTERVALS<br>SRC-CHEN-GUPTA-LI-2026-CHARACTER-LARGE-VALUES-V2 | 2026-11-28（短周期） | RES-010 |
+| RF-11-002 | 11M26 | 検証済み | 正式版 / 査読済み | 正の整数N、V>0、すべてのnで\|b_n\| <= 1<br>t_rは[0,T]内にあり互いの距離が1以上<br>各rで\|sum_{n=N}^{2N} b_n n^{it_r}\| >= V<br>零点密度では1/2 <= sigma <= 1<br>短区間の系では固定したepsilon>0かつx^{17/30+epsilon} <= y <= x^{0.99} | 大値点数は R <= T^{o(1)}(N^2 V^{-2}+N^{18/5}V^{-4}+T N^{12/5}V^{-4}) を満たす。1/2<=sigma<=1で、これから N(sigma,T) <= T^{15(1-sigma)/(3+5sigma)+o(1)} を得て、Inghamの評価と組み合わせると N(sigma,T) <= T^{30(1-sigma)/13+o(1)} となる。さらに所定のyについて pi(x+y)-pi(x)=y/log x+O_epsilon(y exp(-(log x)^{1/4})) を得る。 | SRC-STARICHKOVA-2025-SHORT-INTERVALS<br>SRC-CHEN-GUPTA-LI-2026-CHARACTER-LARGE-VALUES-V2 | 2027-03-15（短周期） | RES-010 |
 | RF-11-003 | 11G05 | 検証済み | 正式版 / 査読済み | K/Fは数体の二次拡大<br>AはF上のアーベル多様体<br>一般の環への帰結ではRは無限、可換、Z代数として有限生成<br>Hilbert第10問題を決定問題として述べる際はRの元と多項式について固定した有効符号化を用い、入力はR係数の有限個の変数をもつ多項式で、問うのはR内の解の存在 | 任意の二次拡大K/Fに対し、rank A(F)=rank A(K)>0となるA/Fが存在する。これにより任意の数体KでZはO_K上Diophantineであり、H10(O_K)は否定的、すなわちO_K係数の多項式がO_K解をもつかを全入力で決定する算法は存在しない。Eisenträgerの移送結果を通じ、同じ否定的結論は任意の無限で有限生成な可換Z代数にも及ぶ。 | SRC-KOYMANS-PAGANO-2026-H10-ADDITIVE-COMBINATORICS<br>SRC-GARCIA-FRITZ-PASTEN-VIDAUX-2025-H10Q-EFFECTIVITY | 2026-12-04（短周期） | RES-010 |
 | RF-11-004 | 11F41 | 検証済み | 正式版 / 査読済み | Fは総実体<br>piはGL_2(A_F)の尖点保型表現<br>piは非CM<br>pi_infinityは本質的平方可積分<br>nは2以上の整数 | GL_n(A_F)の尖点保型表現Pi_nが存在し、すべての場所vで rec_{F_v}(Pi_{n,v}) は Sym^{n-1} composed with rec_{F_v}(pi_v) と同型である。 | SRC-CLAY-2024-NEWTON-THORNE-AWARD | 2026-12-04（短周期） | RES-010 |
 | RF-11-005 | 11F55 | 検証済み | 正式版 / 査読済み | Fは虚CM体<br>piはGL_2(A_F)の正則代数的尖点保型表現<br>piは平行重みk>=2をもつ<br>Sato--Tate結論ではpiは非CM、すなわち二次CM拡大からの代数的Hecke指標の保型誘導ではない<br>半円測度によるスカラー表示では正規化パラメータa_vが実数である | Theorem Aの正規化では、すべての有限場所vでpi_vはtemperedであり、レベルと互いに素なvのSatakeパラメータalpha_v、beta_vは \|alpha_v\|=\|beta_v\|=N(v)^{(k-1)/2} を満たす。非CMの場合、正規化した非分岐局所共役類は、ST(pi)のHaar確率測度を共役類空間へ押し出した測度に従って等分布する。a_v=(alpha_v+beta_v)/(2N(v)^{(k-1)/2})が実数なら、その分布は[-1,1]上の密度 (2/pi)sqrt(1-x^2) dx である。 | SRC-MATSUMOTO-2025-CM-RAMANUJAN-ARXIV-V3 | 2026-12-05（短周期） | RES-010 |
@@ -232,6 +232,31 @@ MSC小分類は現在、書式と大分類の存在だけを機械検証する�
 | 候補 | 採否 | 理由コード | 記録 |
 |---|---|---|---|
 | `arXiv:2405.03599v3,2405.03648v3,2409.07051v1,2409.08670v1,2409.09856v3` | 採用 | primary-series-fixed, claim-scope-reconstructed, independent-positioning-confirmed, preprint-status-explicit, unramified-boundary-recorded | 五本の固定版、著者公式集約、独立した位置づけ、資料状態、古典的・ramified・正標数への境界、再確認期限をそろえ、RF-14-001へ採用した。 |
+
+### SR-2026-12-15-RF-11-002-RECHECK
+
+- カード: `RF-11-002`
+- 調査期間: 2026-08-31 から 2026-12-15
+- MSC: 11M26, 11N05
+
+| 検索ID | 経路 | 提供元 | 実行した式 | 結果数 | 確認数 |
+|---|---|---|---|---:|---:|
+| Q-GM-RECHECK-ANNALS | 刊行状態 | SRC-GUTH-MAYNARD-2026-DIRICHLET-LARGE-VALUES | `10.4007/annals.2026.203.2.6` | 1 | 1 |
+| Q-GM-RECHECK-ARXIV | プレプリント | SRC-GUTH-MAYNARD-2026-ARXIV-V2 | `arXiv:2405.20552v2` | 1 | 1 |
+| Q-GM-RECHECK-MARDI | 文献索引 | SRC-MARDI-2026-GUTH-MAYNARD | `New large value estimates for Dirichlet polynomials` | 1 | 1 |
+| Q-GM-RECHECK-CHARACTERS | 後続文献 | SRC-CHEN-GUPTA-LI-2026-CHARACTER-LARGE-VALUES-V2 | `arXiv:2507.08296v2` | 1 | 1 |
+| Q-GM-RECHECK-TRILINEAR | 後続文献 | SRC-LI-2026-TRILINEAR-V2 | `arXiv:2610.18923v2` | 1 | 1 |
+
+| 否定的検索ID | 結果 | 関連件数 | 確認したhit（影響・解決） | 適用範囲の注意 |
+|---|---|---:|---|---|
+| NQ-GM-RECHECK-INTEGRITY | 関連する問題なし | 0 | なし | 主結果を覆す新しい訂正・撤回・反例は確認しなかった。調べた範囲を超えて不在を保証しない。 |
+| NQ-GM-RECHECK-FRONTIER | 関連情報あり | 2 | `NH-GM-RECHECK-CHARACTERS`: 主張を無効にしない / 解決済み — 指標付きの族を扱うため、ゼータ関数に対する指数と区別した。<br>`NH-GM-RECHECK-TRILINEAR`: 主張を無効にしない / 解決済み — 定理1の条件の改善と、素数計数の漸近式の適用範囲を区別した。 | 後続2件は版を固定した候補であり、査読済みの主定理の置換や独立証明には用いない。 |
+
+| 候補 | 採否 | 理由コード | 記録 |
+|---|---|---|---|
+| `10.4007/annals.2026.203.2.6` | 保留 | already-adopted, integrity-recheck-clear, scope-preserved | 採用済みの結論を維持し、同じ論文を重複して採用しない。 |
+| `arXiv:2507.08296v2` | 保留 | different-family, monitor-next-version | 指標付きの族に対する結果として刊行状況を継続確認する。 |
+| `arXiv:2610.18923v2` | 保留 | different-conclusion, monitor-next-version | 三重和の評価に関する後続候補として版、依存結果と査読状況を追う。 |
 
 ## MSC検索プロファイル
 

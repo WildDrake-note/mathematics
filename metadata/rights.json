@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "ledgerPath": "RIGHTS.md",
-  "lastChecked": "2026-12-05",
+  "lastChecked": "2026-12-15",
   "publication": {
     "allTrackedFilesPublic": true,
     "unresolvedTrackedPolicy": "forbid",
@@ -105,6 +105,8 @@
       "ops/runs/2026-12-05-RES-010.md",
       "ops/runs/2026-12-05-RES-010-2.md",
       "ops/runs/2026-12-05-APP-001.md",
+      "ops/runs/2026-12-15-APP-001.md",
+      "ops/runs/2026-12-15-RES-010.md",
       "README.md",
         "ROADMAP.md",
         "SOURCES.md"
@@ -1403,6 +1405,7 @@
         "SRC-MIT-OCW-2006-2-160-KALMAN",
         "SRC-RAUCH-TUNG-STRIEBEL-1965-SMOOTHER",
         "SRC-MIT-OCW-2014-6-438-KALMAN-SMOOTHING",
+        "SRC-SARKKA-2012-SMOOTHING",
         "SRC-MIT-OCW-2006-2-160-SYSTEM-ID",
         "SRC-MIT-OCW-2008-16-323-OPTIMAL-CONTROL",
         "SRC-SHANNON-1948-COMMUNICATION",
@@ -1421,7 +1424,7 @@
         "SRC-OSBORNE-RUBINSTEIN-2023-MICRO2",
         "SRC-ARROW-DEBREU-1954-COMPETITIVE-EQUILIBRIUM"
       ],
-      "provenanceJa": "数理modelの監査、滑らかな算法、劣微分・法錐・凸共役・近接写像・近接勾配・固定stepおよびbacktracking FISTA・有限次元TVを含む非滑らかな凸最適化、線形・整数・変分最適化、最適制御、可観測性・可検出性、full-order状態観測器、推定状態feedbackの分離原理、離散時間線形Gaussian Kalman filterとRTS fixed-interval smoother、有限dataの線形parameter同定と正則化RLS、情報理論、暗号、数理物理、数理生物、数理経済について、著者・大学・出版社・標準機関・学術誌の公式資料から数学的事実、定義、定理の仮定、標準の状態、版だけを独立照合した。単位、仮定、校正、検証、保証、限界を一つの監査手順で往復する説明順、本文、証明、固定例、反例、表、算法、独自156問と全156解答を本書用に新規作成した。第三者資料の文章、証明表現、章構成、図、表、擬似code、例題、演習、解答、TeX、programを複製・翻訳・書換えしていない。",
+      "provenanceJa": "数理modelの監査、滑らかな算法、劣微分・法錐・凸共役・近接写像・近接勾配・固定stepおよびbacktracking FISTA・有限次元TVを含む非滑らかな凸最適化、線形・整数・変分最適化、最適制御、可観測性・可検出性、full-order状態観測器、推定状態feedbackの分離原理、離散時間線形Gaussian Kalman filterと固定区間・固定点・固定遅れ平滑化、有限dataの線形parameter同定と正則化RLS、情報理論、暗号、数理物理、数理生物、数理経済について、著者・大学・出版社・標準機関・学術誌の公式資料から数学的事実、定義、定理の仮定、標準の状態、版だけを独立照合した。単位、仮定、校正、検証、保証、限界を一つの監査手順で往復する説明順、本文、証明、固定例、反例、表、算法、独自160問と全160解答を本書用に新規作成した。第三者資料の文章、証明表現、章構成、図、表、擬似code、例題、演習、解答、TeX、programを複製・翻訳・書換えしていない。",
       "nextActionJa": "対象、単位、識別性、最適性・安定性・情報量・安全性・均衡の仮定、標準状態、問題、解答または参照版を変更するときに出典確認と独自性レビューを同期する。"
     },
     {
@@ -1495,6 +1498,7 @@
       "SRC-STARICHKOVA-2025-SHORT-INTERVALS",
       "SRC-CHEN-GUPTA-LI-2026-CHARACTER-LARGE-VALUES-V2",
       "SRC-MARDI-2026-GUTH-MAYNARD",
+      "SRC-LI-2026-TRILINEAR-V2",
       "SRC-ALPOGE-BHARGAVA-HO-SHNIDMAN-2026-RANK-STABILITY",
       "SRC-KOYMANS-PAGANO-2026-H10-ADDITIVE-COMBINATORICS",
       "SRC-KOYMANS-PAGANO-2025-H10-ARXIV-V3",
@@ -1548,6 +1552,7 @@
       "SRC-STARICHKOVA-2025-SHORT-INTERVALS",
       "SRC-CHEN-GUPTA-LI-2026-CHARACTER-LARGE-VALUES-V2",
       "SRC-MARDI-2026-GUTH-MAYNARD",
+      "SRC-LI-2026-TRILINEAR-V2",
       "SRC-ALPOGE-BHARGAVA-HO-SHNIDMAN-2026-RANK-STABILITY",
       "SRC-KOYMANS-PAGANO-2026-H10-ADDITIVE-COMBINATORICS",
       "SRC-KOYMANS-PAGANO-2025-H10-ARXIV-V3",
@@ -1818,6 +1823,30 @@
     }
   ],
   "restrictedSourceReviews": [
+    {
+      "id": "RESTRICTED-LI-TRILINEAR-RES010-BOOK-92",
+      "filePath": "book/92-研究最前線の読み方.md",
+      "sourceIds": [
+        "SRC-LI-2026-TRILINEAR-V2"
+      ],
+      "comparedLocationJa": "定理1、直後の注記と第92章の比較",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "版と仮定を照合し、因子の長さと素数計数の範囲を区別する説明を独自に作成した。",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "id": "RESTRICTED-SARKKA-SMOOTHING-APP001-BOOK-37",
+      "filePath": "book/37-最適化・情報・数理モデル.md",
+      "sourceIds": [
+        "SRC-SARKKA-2012-SMOOTHING"
+      ],
+      "comparedLocationJa": "講義資料第4.4節と第37章の固定点・固定遅れ平滑化",
+      "rightsClass": "original",
+      "copiedOrTranslatedExpressionFound": false,
+      "findingJa": "固定する時刻とゲイン積を照合した。温度の例、再帰の導出、表、演習と解答は自作である。",
+      "reviewedAt": "2026-12-15"
+    },
     {
       "id": "RESTRICTED-RES001-RESEARCH-CARD-METADATA",
       "filePath": "metadata/research-cards.json",
@@ -4011,7 +4040,7 @@
       "book/91-現代数学の分野地図.md",
       "book/92-研究最前線の読み方.md"
     ],
-    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章から第36章までの各専門章の独自96問と全96解答、第37章の独自156問と全156解答、第92章の各実地検証にある独自7問と解答方針は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
+    "provenanceJa": "現存する例、練習、問題、解答、解答方針は本書用に新規作成され、外部の問題集・試験・教科書から転記していない。第07章の36問と全解答、第08章の24問と全解答、第09章の80問と全解答、第10章の54問と全解答、第10A章の120問と全解答、第10B章の72問と全解答、第10C章の72問と全解答、第10D章の96問と全解答、第11章の60問と全解答、第12章の96問と全解答、第14章から第36章までの各専門章の独自96問と全96解答、第37章の独自160問と全160解答、第92章の各実地検証にある独自7問と解答方針は、独自の数値・文脈・証明で作成し、参照資料の例題・問題・証明・解答を複製または翻訳していない。",
     "nextActionJa": "問題追加時は数値、文脈、設問、解答を独自に作り、外部由来なら素材単位で別記録する。"
   },
   "blockquoteReviews": [
@@ -5690,6 +5719,9 @@
     {"path":"SOURCES.md","url":"https://ias.edu/news/ias-scholars-2025-breakthrough-prize","purposeJa":"IASによるGaitsgoryの2025 Breakthrough Prize受賞記録","sourceIds":["SRC-IAS-2025-GAITSGORY-BREAKTHROUGH"]},
     {"path":"SOURCES.md","url":"https://doi.org/10.2514/3.3166","purposeJa":"Rauch--Tung--Striebel線形smoothing原著のDOI","sourceIds":["SRC-RAUCH-TUNG-STRIEBEL-1965-SMOOTHER"]},
     {"path":"SOURCES.md","url":"https://arc.aiaa.org/doi/10.2514/3.3166","purposeJa":"Rauch--Tung--Striebel線形smoothing原著のAIAA公式記録","sourceIds":["SRC-RAUCH-TUNG-STRIEBEL-1965-SMOOTHER"]},
+    {"path":"SOURCES.md","url":"https://users.aalto.fi/~ssarkka/course_k2012/full_course_booklet_2012.pdf","purposeJa":"固定点と固定遅れの平滑化に関する講義資料","sourceIds":["SRC-SARKKA-2012-SMOOTHING"]},
+    {"path":"SOURCES.md","url":"https://arxiv.org/abs/2610.18923v2","purposeJa":"三重和に関する後続研究の版履歴","sourceIds":["SRC-LI-2026-TRILINEAR-V2"]},
+    {"path":"SOURCES.md","url":"https://arxiv.org/html/2610.18923v2","purposeJa":"三重和に関する後続研究の定理1と注記","sourceIds":["SRC-LI-2026-TRILINEAR-V2"]},
     {"path":"SOURCES.md","url":"https://ocw.mit.edu/courses/6-438-algorithms-for-inference-fall-2014/6a29d3d38474e9c62b746fa646899552_MIT6_438F14_Lec13.pdf","purposeJa":"MIT OCW 6.438 Kalman filtering・smoothing公式講義資料","sourceIds":["SRC-MIT-OCW-2014-6-438-KALMAN-SMOOTHING"]},
     {"path":"SOURCES.md","url":"https://arxiv.org/abs/2608.30336v2","purposeJa":"Song--YueによるMarton被覆指数改善のarXiv固定第2版","sourceIds":["SRC-SONG-YUE-2026-MARTON-EXPONENT-V2"]},
     {"path":"SOURCES.md","url":"https://arxiv.org/html/2608.30336v2","purposeJa":"Song--Yue論文arXiv固定第2版HTML本文","sourceIds":["SRC-SONG-YUE-2026-MARTON-EXPONENT-V2"]},
@@ -5712,11 +5744,11 @@
     ".github/ISSUE_TEMPLATE/research.yml": "f01d8404a39bc1c9ad5b09c736839fa3b7c1edab",
     ".github/pull_request_template.md": "713727253bc0dd8c5d60a4497753b39b70c811c5",
     ".gitignore": "f3500ff783ead5d674c4448aa1305df1870143b5",
-    "BACKLOG.md": "87cce4c8cc67f34816bd957a9c54486fc1657629",
+    "BACKLOG.md": "9138b851c214cc3cd7c2095a9e4b57d043c0e0f1",
     "book.toml": "57570069b78991108e5a66f9a174ade04e766485",
-    "book/00-読み方.md": "f27db13f0dc1b6fbdd8a5b9988d6e414c207f600",
-    "book/01-数えるということ.md": "7666f8e9fc734b6836c434c34f0ce8a5f030eeff",
-    "book/02-たし算とひき算.md": "6b44920ce482477d676676f8a725152e3f349f23",
+    "book/00-読み方.md": "2ae38e93de6e8224bb5ca47f05aee2f03aa11e06",
+    "book/01-数えるということ.md": "ab8eac56efef15db5d2c5150f0a3116b252f7a42",
+    "book/02-たし算とひき算.md": "6e7806f37e5c6df2246fb82db6f215975a6af319",
     "book/03-かけ算とわり算.md": "a46b7decb2b95569faa9407e108bc82a354a3ed3",
     "book/04-形と測定.md": "62912c687280be36f28598a8794ce3a98e9cb21c",
     "book/05A-負の数と数直線.md": "f346c61e15c9f42425b881ac23a306ec9328ed49",
@@ -5724,7 +5756,7 @@
     "book/05B-量・図形・変化・データ.md": "e52f0ab2f1ca79eda05ecc57ed6ddc68b7042f3b",
     "book/06-規則と未知数.md": "221ff74d40b28c4d43218a07c1cf82bf19eea0d2",
     "book/07-論理と証明.md": "d65bd6589702ded72cc6037bbd7cab1a53077571",
-    "book/08-集合と写像.md": "fccba014c4efd3ca7db3c168fd8fedb0e665767c",
+    "book/08-集合と写像.md": "c031c41eb58b1e377d5fb89fdcaede2dc38a7486",
     "book/09-座標・関数・変化.md": "393dbf51501bed1294da8b9c03d3837a2c9f439a",
     "book/10-数の世界を広げる.md": "73299f4bf7fc8ea126f7c248df9c8e0b207ab63d",
     "book/10B-多項式・複素数・数列.md": "2f68b040e322dc5da5dfae3cf7586ec359ca9e4b",
@@ -5741,7 +5773,7 @@
     "book/18-多変数・複素・関数解析.md": "8bb8e33ba0063abf86e384568a88645ae7413fc4",
     "book/19-測度・確率・統計推測.md": "ca305754f57c8a70ebdd41cb4e47e3eb1310ce96",
     "book/20-微分方程式・力学系・数値解析.md": "d88e014c7210fd1ce8832c4e17808a8e6d5d94ef",
-    "book/21-整数論・組合せ論・グラフ理論.md": "aa216c23427ff5b624c2ca0f08e54d05b5f90f2e",
+    "book/21-整数論・組合せ論・グラフ理論.md": "d20a4c1e4d8106586040ec7b7c4f0883743ce1ac",
     "book/22-微分幾何・代数的位相・代数幾何.md": "4701d2389ce2b282b4168d359779ac6952191e28",
     "book/23-論理・集合論・圏論・計算理論.md": "dc165b22abdeecb3a578ec6f9409f16994a0d03f",
     "book/24-有限群と表現論.md": "4a068829d190d0e773a98c938818c49b455b3b3c",
@@ -5757,10 +5789,10 @@
     "book/34-近似理論・数値計算.md": "3f1639f54b707137baacab6b4eec6151f1476897",
     "book/35-代数的・解析的整数論.md": "8d8b6024a6d2736fd7329639d3367f4f21b97a1c",
     "book/36-マトロイド・発展的組合せ論・グラフ算法.md": "527d598c6993b5b2ecbc9c6e1efef484d90fd6fb",
-    "book/37-最適化・情報・数理モデル.md": "2bdaf7afa1dad931c11c8f44030e8e51833bb1e4",
+    "book/37-最適化・情報・数理モデル.md": "f461450b38380e1afdc02267f9b3be897c52f360",
     "book/90-大学数学への地図.md": "021c2ff1b41c7c099647da55c88c347262dd64d3",
     "book/91-現代数学の分野地図.md": "119e0e106a6177024644adb0b33f044ed3cdb547",
-    "book/92-研究最前線の読み方.md": "69599bda452e3cc88aa760613cc81324edf2521c",
+    "book/92-研究最前線の読み方.md": "8df703f03d835af55d8c6bf63ac6ecd3946ea05b",
     "book/SUMMARY.md": "b0eee67137d07b9039e6ec21c48ae5adf611926c",
     "book/assets/app001-cross-domain-state-flow.svg": "7052a6acd6dfca8157bd89330b0f24745cf18bb2",
     "book/assets/app001-model-audit.svg": "d891f5717ccff1bd18963b17a30d1c9305188836",
@@ -5851,7 +5883,7 @@
     "book/概念の地図.md": "a81f1aff16e9e584b6d5af7d8f55f63ace0f7278",
     "book/記号と用語.md": "e74b5dff54cc7a3dd8d2c020fbf211f380e22b71",
     "CONTRIBUTING.md": "7704de70ebfe781c04870817feddeaf9a0b63ad4",
-    "COVERAGE.md": "715c1ec08350ae6376f643746fda0969e0db4e3f",
+    "COVERAGE.md": "c4083d7515861c1c9260fe435dd422d076331581",
     "examples/app001-applied-models.ps1": "9835d2c84d1c0cbee8d35179290e43f7e4bad40a",
     "examples/app001-fista-backtracking.ps1": "5f07e232662d856aba57c199f019f883e7f87e60",
     "examples/app001-fista.ps1": "88f825199f3d74ff27e36dece9515e7a7d1d4f73",
@@ -5876,11 +5908,11 @@
     "examples/uni022-number-theory.ps1": "47ddb165de90ef66fdd2c78c0e9aabf0b3367dc1",
     "examples/uni023-matroid-combinatorics.ps1": "2a0b1ed7dd8ec4e5fd411205190986bf22e86d2e",
     "LICENSE.md": "e07a7a6f8641be30614b72f3bbfb3d662e337e32",
-    "metadata/coverage.json": "01c3d3cfe49d6942d3834ef29304ade8b2900e76",
-    "metadata/research-cards.json": "3337b27a765d09b0a71e313259b83469082ab73e",
+    "metadata/coverage.json": "acd2158d72a49ce5d8287c1fdb147d19df44058e",
+    "metadata/research-cards.json": "f2cc8a822959c1483f7d4d4e731d1adf8e64c50e",
     "metadata/dependencies.json": "c80b19488c5750f21029767de53f1b9780408ae3",
     "metadata/notation.json": "6623963fe00891cd9180337790031ae367462e6a",
-    "metadata/task-selection.json": "f8e65eaf21fb4c508343b1433d10aeeda8db172a",
+    "metadata/task-selection.json": "51f83c1807b10db1ef1b819096c4548733e2e530",
     "ops/DAILY_TASK.md": "e741e6656a26a8d37d726d002df86498fd4685b8",
     "ops/FUTURE_WORK.md": "01fbfe2dfd7db52878da570e3085cd2a4b0bfecf",
     "ops/runs/2026-08-14-RES-001.md": "985b948261ff00144464374bffddd77376f566e2",
@@ -5933,8 +5965,8 @@
     "ops/runs/2026-08-13-UNI-020.md": "baaed772d8d4a0630526b5096b8bf7a44d85918b",
     "ops/runs/2026-08-13-META-003.md": "f67f2a10d3074b5d58f5fe5ddfe71d4922932de2",
     "ops/runs/2026-07-13-SOURCE-001.md": "07fb34e93e6e576042ab374c5f72d800f3b2f46b",
-    "README.md": "f7c820d114ed91c53ee08b7bf074987fa3a5d9f1",
-    "RESEARCH_CARDS.md": "5083909be61567bf82ffe3e58637347f9f6d1178",
+    "README.md": "99fc93153aa2c87094e6b29fc8f094f267c383ed",
+    "RESEARCH_CARDS.md": "5f2f49c0e72ba2b3275c5cb08cea0d3818644dab",
     "ROADMAP.md": "d433299b344cf030f99f5319575f9c1e5b2ce5c6",
     "scripts/validate.ps1": "7df717ed3f55b85b35747b69dd664f6164b21868",
     "scripts/validate_coverage.ps1": "72018206a550b9eb8824a592b9b77a82d40f237e",
@@ -5943,11 +5975,13 @@
     "scripts/validate_notation.ps1": "7e34a1467fa1e88dddb899b5275aff117934ed90",
     "scripts/validate_rights.ps1": "36c727d6377ca6f84aa00fed33a94ff729f8f8b7",
     "scripts/validate_task_selection.ps1": "9ab787993a956ab0a912d129a98b978d64975d0a",
-    "SOURCES.md": "66a9e46221ca871d5bf511182d828c5afada2aae",
-    "TASK_SELECTION.md": "1dbe777e1e22089b8e0ce363e6910584e8e71a3d",
+    "SOURCES.md": "527013e758bb41718586a04271997da4243b3e46",
+    "TASK_SELECTION.md": "ee3348b0bf0777c22f163bf7f2f07153a883bdab",
     "ops/runs/2026-12-05-RES-010.md": "fcaa481857fddad7b96c1fd8861b465596622f75",
     "ops/runs/2026-12-05-RES-010-2.md": "1280812ce8ae1f197ecf420387f9d40d8906210b",
-    "ops/runs/2026-12-05-APP-001.md": "e6787bb35f16e88132ee878627c647d01385d4b3"
+    "ops/runs/2026-12-05-APP-001.md": "e6787bb35f16e88132ee878627c647d01385d4b3",
+    "ops/runs/2026-12-15-APP-001.md": "e4118447eae4c2962afab09605385d9ee2a8af42",
+    "ops/runs/2026-12-15-RES-010.md": "2af23e3adf3bc1b5b8664be3856ddc38221a2e99"
   },
   "unresolvedCandidates": []
 }
