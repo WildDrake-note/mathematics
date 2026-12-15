@@ -17,8 +17,8 @@
 | 選択 | APP-001 |
 | レーン | ordinary |
 | 理由 | ordinary-after-research |
-| 原因コード | ordinary-slots-due, research-card-due, ordinary-after-research |
-| 期限到来カード | RF-11-006 |
+| 原因コード | ordinary-slots-due, ordinary-after-research |
+| 期限到来カード | — |
 | 研究対象0件の棚卸し期限 | false |
 
 ## 運用規則
@@ -93,6 +93,8 @@
 | 24 | 2026-12-15 | RES-010 | [ops/runs/2026-12-15-RES-010-3.md](ops/runs/2026-12-15-RES-010-3.md) | research | partial | — |
 | 25 | 2026-12-15 | APP-001 | [ops/runs/2026-12-15-APP-001-4.md](ops/runs/2026-12-15-APP-001-4.md) | ordinary | partial | — |
 | 26 | 2026-12-15 | RES-010 | [ops/runs/2026-12-15-RES-010-4.md](ops/runs/2026-12-15-RES-010-4.md) | research | partial | — |
+| 27 | 2026-12-15 | APP-001 | [ops/runs/2026-12-15-APP-001-5.md](ops/runs/2026-12-15-APP-001-5.md) | ordinary | partial | — |
+| 28 | 2026-12-15 | RES-010 | [ops/runs/2026-12-15-RES-010-5.md](ops/runs/2026-12-15-RES-010-5.md) | research | partial | — |
 
 組込みfixture: 31件、すべて実データと同じ選択関数で検証。
 <!-- END GENERATED TASK SELECTION -->

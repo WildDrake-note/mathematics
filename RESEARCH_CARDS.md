@@ -12,7 +12,7 @@
 | 項目 | 件数 |
 |---|---:|
 | MSC検索プロファイル | 63 |
-| 検索実行 | 12 |
+| 検索実行 | 13 |
 | 研究カード | 7 |
 | 検証済み | 7 |
 | 短周期 / 分野周期 | 7 / 0 |
@@ -26,7 +26,7 @@
 | RF-11-003 | 11G05 | 検証済み | 正式版 / 査読済み | K/Fは数体の二次拡大<br>AはF上のアーベル多様体<br>一般の環への帰結ではRは無限、可換、Z代数として有限生成<br>Hilbert第10問題を決定問題として述べる際はRの元と多項式について固定した有効符号化を用い、入力はR係数の有限個の変数をもつ多項式で、問うのはR内の解の存在 | 任意の二次拡大K/Fに対し、rank A(F)=rank A(K)>0となるA/Fが存在する。これにより任意の数体KでZはO_K上Diophantineであり、H10(O_K)は否定的、すなわちO_K係数の多項式がO_K解をもつかを全入力で決定する算法は存在しない。Eisenträgerの移送結果を通じ、同じ否定的結論は任意の無限で有限生成な可換Z代数にも及ぶ。 | SRC-KOYMANS-PAGANO-2026-H10-ADDITIVE-COMBINATORICS<br>SRC-GARCIA-FRITZ-PASTEN-VIDAUX-2025-H10Q-EFFECTIVITY | 2027-03-15（短周期） | RES-010 |
 | RF-11-004 | 11F41 | 検証済み | 正式版 / 査読済み | Fは総実体<br>piはGL_2(A_F)の尖点保型表現<br>piは非CM<br>pi_infinityは本質的平方可積分<br>nは2以上の整数 | GL_n(A_F)の尖点保型表現Pi_nが存在し、すべての場所vで rec_{F_v}(Pi_{n,v}) は Sym^{n-1} composed with rec_{F_v}(pi_v) と同型である。 | SRC-CLAY-2024-NEWTON-THORNE-AWARD | 2027-03-15（短周期） | RES-010 |
 | RF-11-005 | 11F55 | 検証済み | 正式版 / 査読済み | Fは虚CM体<br>piはGL_2(A_F)の正則代数的尖点保型表現<br>piは平行重みk>=2をもつ<br>Sato--Tate結論ではpiは非CM、すなわち二次CM拡大からの代数的Hecke指標の保型誘導ではない<br>半円測度によるスカラー表示では正規化パラメータa_vが実数である | Theorem Aの正規化では、すべての有限場所vでpi_vはtemperedであり、レベルと互いに素なvのSatakeパラメータalpha_v、beta_vは \|alpha_v\|=\|beta_v\|=N(v)^{(k-1)/2} を満たす。非CMの場合、正規化した非分岐局所共役類は、ST(pi)のHaar確率測度を共役類空間へ押し出した測度に従って等分布する。a_v=(alpha_v+beta_v)/(2N(v)^{(k-1)/2})が実数なら、その分布は[-1,1]上の密度 (2/pi)sqrt(1-x^2) dx である。 | SRC-MATSUMOTO-2025-CM-RAMANUJAN-ARXIV-V3 | 2027-03-15（短周期） | RES-010 |
-| RF-11-006 | 11F80 | 検証済み | 正式版 / 査読済み | FはQ_pの有限拡大<br>Oはp進体の整数環で一様化元varpiと剰余体kをもつ<br>Gは滑らかなアフィンO群スキームでG^0は簡約群、G/G^0は有限群スキーム<br>bar rho:Gamma_F -> G(k)は連続<br>成分解析では有限不分岐係数拡大後にG^0が分裂し、G/G^0が定数群スキームで、成分群への残余写像が定めるE/FについてOがmu_{p^infty}(E)を含む<br>成分定理ではG'=(G^0)'のpi_1(G')がエタール<br>成分解析の追加設定とエタール性の下で、追加の商群条件なしに一意分解性を得る次数範囲は[F:Q_p] >= 3 | R^square_bar rhoはO上平坦な局所完全交差で、相対次元はdim G_k([F:Q_p]+1)である。bar rhoは標数0へ持ち上がり、R^square_bar rhoは被約、その一般ファイバーは正規である。接方向数rと障害次元s=dim_k H^2(Gamma_F,ad bar rho)を用いてR=O[[x_1,...,x_r]]/(f_1,...,f_s)と表示でき、r-sは同じ期待次元に等しい。成分解析の追加設定の下でR^square_bar psi -> R^square_bar rhoは平坦であり、さらにpi_1(G')がエタールなら既約成分集合に全単射を導く。各chiについてR^{square,chi}_bar rhoとその特殊ファイバーR^{square,chi}_bar rho/varpiは局所完全交差の正規整域で、余次元[F:Q_p]まで正則である。[F:Q_p]>=3なら両方が一意分解整域となる。 | SRC-MIN-2025-EMERTON-GEE-II-ARXIV-V2 | 2026-12-05（短周期） | RES-010 |
+| RF-11-006 | 11F80 | 検証済み | 正式版 / 査読済み | FはQ_pの有限拡大<br>Oはp進体の整数環で一様化元varpiと剰余体kをもつ<br>Gは滑らかなアフィンO群スキームでG^0は簡約群、G/G^0は有限群スキーム<br>bar rho:Gamma_F -> G(k)は連続<br>成分解析では有限不分岐係数拡大後にG^0が分裂し、G/G^0が定数群スキームで、成分群への残余写像が定めるE/FについてOがmu_{p^infty}(E)を含む<br>成分定理ではG'=(G^0)'のpi_1(G')がエタール<br>成分解析の追加設定とエタール性の下で、追加の商群条件なしに一意分解性を得る次数範囲は[F:Q_p] >= 3 | R^square_bar rhoはO上平坦な局所完全交差で、相対次元はdim G_k([F:Q_p]+1)である。bar rhoは標数0へ持ち上がり、R^square_bar rhoは被約、その一般ファイバーは正規である。枠付き接空間の次元rと障害次元s=dim_k H^2(Gamma_F,ad bar rho)を用いてR=O[[x_1,...,x_r]]/(f_1,...,f_s)と表示でき、r-sは同じ期待次元に等しい。成分解析の追加設定の下でR^square_bar psi -> R^square_bar rhoは平坦であり、さらにpi_1(G')がエタールなら既約成分集合に全単射を導く。各chiについてR^{square,chi}_bar rhoとその特殊ファイバーR^{square,chi}_bar rho/varpiは局所完全交差の正規整域で、余次元[F:Q_p]まで正則である。[F:Q_p]>=3なら両方が一意分解整域となる。 | SRC-MIN-2025-EMERTON-GEE-II-ARXIV-V2 | 2027-03-15（短周期） | RES-010 |
 | RF-14-001 | 14H60 | 検証済み | プレプリントのみ / 未査読 | 基礎体は標数0<br>Xは滑らかな射影曲線<br>Gは連結簡約群<br>大域・非分岐設定でmarked pointや特異接続を入れない<br>automorphic側はhalf-twisted D加群のDG圏<br>spectral側はglobal nilpotent coneにsingular supportをもつind-coherent sheafのDG圏 | Langlands関手L_G:D-mod_{1/2}(Bun_G)->IndCoh_Nilp(LS_checkG)はDG圏の同値であり、標準的なWhittaker、Hecke、Eisenstein構造と両立する。既約local system上の残るcuspidal部分では、Hecke eigensheafがvector spaceをtensorする自由度を除いて一意となるmultiplicity oneが同値を閉じる。 | SRC-QUANTA-2024-GEOMETRIC-LANGLANDS | 2027-03-05（短周期） | RES-010 |
 
 ## 分類上の注意
@@ -332,6 +332,30 @@ MSC小分類は現在、書式と大分類の存在だけを機械検証する�
 |---|---|---|---|
 | `10.1017/fmp.2024.29` | 保留 | already-adopted, scope-preserved | 平行重みの主定理を維持し、定理7.2.1の強既約性による分岐を明示した。 |
 | `10.1215/00127094-2025-0079` | 保留 | different-conclusion, monitor-next-version | 掲載記録は更新した。松本の著者稿と刊行版の対応、行列式の条件、分布への推論は別に検証する。 |
+
+### SR-2026-12-15-RF-11-006-RECHECK
+
+- カード: `RF-11-006`
+- 調査期間: 2026-09-07 から 2026-12-15
+- MSC: 11F80, 11F85
+
+| 検索ID | 経路 | 提供元 | 実行した式 | 結果数 | 確認数 |
+|---|---|---|---|---:|---:|
+| Q-PQ-RECHECK-VOR | 刊行状態 | SRC-PASKUNAS-QUAST-2026-REDUCTIVE-GALOIS-VOR | `10.1017/fmp.2026.10030` | 1 | 1 |
+| Q-PQ-RECHECK-ZBMATH | 文献索引 | SRC-ZBMATH-PASKUNAS-QUAST-2026-8196418 | `Zbl 8196418` | 未記録 | 0 |
+| Q-PQ-RECHECK-ARXIV | プレプリント | SRC-PASKUNAS-QUAST-2026-REDUCTIVE-GALOIS-ARXIV-V2 | `arXiv:2404.14622v2` | 1 | 1 |
+| Q-PQ-RECHECK-MIN | 後続文献 | SRC-MIN-2025-EMERTON-GEE-II-ARXIV-V2 | `arXiv:2411.12661v2` | 1 | 1 |
+| Q-PQ-RECHECK-PUBLICATIONS | 刊行状態 | SRC-MIN-2026-AUTHOR-PUBLICATIONS | `Classicality of derived Emerton–Gee stack II: generalised reductive groups` | 1 | 1 |
+
+| 否定的検索ID | 結果 | 関連件数 | 確認したhit（影響・解決） | 適用範囲の注意 |
+|---|---|---:|---|---|
+| NQ-PQ-RECHECK-VOR | 関連情報あり | 1 | `NH-PQ-RECHECK-VOR`: 主張を無効にしない / 解決済み — 著者・年・対象論文で区別し、2026年論文の数学的訂正には数えなかった。 | Crossrefの更新関係とzbMATH個別記録は再取得できていない。 |
+| NQ-PQ-RECHECK-ARXIV | 関連情報あり | 1 | `NH-PQ-RECHECK-ARXIV`: 主張を無効にしない / 解決済み — 刊行版の定理16.2と定理1.1で次数の因子を確認し、正式版を維持した。 | 既知の版差を再確認した。全証明の再検証や訂正の不在の保証はしていない。 |
+
+| 候補 | 採否 | 理由コード | 記録 |
+|---|---|---|---|
+| `10.1017/fmp.2026.10030` | 保留 | already-adopted, scope-preserved | 定理1.1の採用を維持し、枠付き接空間と障害空間の次元の制約を補った。 |
+| `arXiv:2411.12661v2` | 保留 | different-conclusion, monitor-next-version | 修正版スタックの冪零完備化後の結論。利用箇所を確認し、査読と刊行を追う。 |
 
 ## MSC検索プロファイル
 
