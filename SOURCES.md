@@ -2411,13 +2411,13 @@ DOI・恒久識別子:
 #### SRC-SARKKA-2012-SMOOTHING
 
 - 種別: 大学講義資料
-- 書誌情報: Simo Särkkä, *Bayesian Estimation of Time-Varying Systems: Discrete-Time Systems*, Aalto University, 2012, Theorem 3.1, Algorithm 3.5, §§4.4.1–4.4.2.
+- 書誌情報: Simo Särkkä, *Bayesian Estimation of Time-Varying Systems: Discrete-Time Systems*, Aalto University, 2012, Theorems 3.1 and 4.1, Algorithm 3.5, §§4.4.1–4.4.2.
 - 著者公開版: https://users.aalto.fi/~ssarkka/course_k2012/full_course_booklet_2012.pdf
 - 確認日: 2026-12-15
 - 査読・訂正・撤回状態: 講義資料。査読済みの研究報告としては扱わない。
 - 利用条件: 権利留保として扱い、文章・図表・設問は転載しない。
-- 使用箇所: 第37章「一分前の温度と、一分目の温度」「連続状態で何を近似すると情報が消えるか」
-- 確認した主張・箇所: 固定点に対するゲイン積と逐次更新、固定遅れに対する有限回の後向き再帰。本文は線形の場合をRTS式の差から導き、観測列を独自に設定した。定理3.1で密度の更新、アルゴリズム3.5で非線形関数を一次近似する段階を確認した。つまみの例では二値観測の尤度を直接積分した。
+- 使用箇所: 第37章「一分前の温度と、一分目の温度」「連続状態で何を近似すると情報が消えるか」「つまみが動くと過去と現在の予想はどう変わるか」
+- 確認した主張・箇所: 固定点に対するゲイン積と逐次更新、固定遅れに対する有限回の後向き再帰。本文は線形の場合をRTS式の差から導き、観測列を独自に設定した。定理3.1で密度の更新、アルゴリズム3.5で非線形関数を一次近似する段階を確認した。定理4.1では未来の観測を含む平滑化の条件付けを確認した。つまみの例は二値観測の尤度を直接積分し、中点による近似とも比較した。
 - 限界: 非線形モデルでの近似精度や有限精度演算での安定性は、この節では保証しない。
 
 #### SRC-MIT-OCW-2006-2-160-SYSTEM-ID
@@ -3109,7 +3109,7 @@ DOI・恒久識別子:
 - 出版社公式ページ: https://www.cambridge.org/core/journals/forum-of-mathematics-pi/article/ramanujan-and-satotate-conjectures-for-bianchi-modular-forms/0A073881B84E8654DB6D11D064B78A4B
 - 出版履歴: received 2023-09-27、revised 2024-09-26、accepted 2024-10-27、published online 2025-02-21
 - 分類: MSC2020 Primary `11F55`, `11F80`
-- 確認日: 2026-09-06
+- 確認日: 2026-09-06（2026-12-15に第1.4節と第7.2節の記述・刊行記録を再確認）
 - 査読・訂正・撤回状態: Cambridge University Pressの査読済み正式記録である。刊行後の固定版 `arXiv:2309.15880v3` は、第2.1節のRemark 2.1.1にある正式版の主張が誤りだったと明記して本文を修正している。導入のTheorems A, Bと第7節の主要結論は固定第3版で照合した。正式な撤回や主定理を無効にする訂正は同日までに確認していないが、不在を証明するものではない。
 - 利用条件: 論文は [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)（CC BY 4.0）で公開されている。本書では許諾の有無に依存せず、書誌、数学的事実、量化、仮定、証明中の役割だけを独自の日本語と説明順で再構成し、本文表現、証明表現、図、表、数式配置を転載・翻訳しない。
 - 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-06-RES-010.md`
@@ -3124,7 +3124,7 @@ DOI・恒久識別子:
 - リポジトリDOI: https://doi.org/10.17863/CAM.125769
 - 公開ファイル: https://www.repository.cam.ac.uk/bitstreams/4367fb24-e894-459c-b042-ab97a9c562ee/download
 - 出版社DOI: https://doi.org/10.1017/fmp.2024.29
-- 確認日: 2026-09-06
+- 確認日: 2026-09-06（2026-12-15に機関リポジトリの書誌を再確認）
 - 査読・版状態: リポジトリ項目はPublished version、Peer-reviewedと表示し、ファイル欄をPrimary Accepted versionと表示する。媒体名の差を推測で統一せず、出版社DOIとの対応、公開本文、権利表示を確認する経路として使う。
 - 利用条件: リポジトリ記録は [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)（CC BY 4.0）を明示する。本書は数学的事実を独自に説明し、公開ファイルの文章、証明表現、図、表、数式配置を転載・翻訳しない。
 - 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-06-RES-010.md`
@@ -3140,28 +3140,41 @@ DOI・恒久識別子:
 - HTML全文: https://arxiv.org/html/2309.15880v3
 - arXiv識別子DOI: https://doi.org/10.48550/arXiv.2309.15880
 - arXivライセンス: https://arxiv.org/licenses/nonexclusive-distrib/1.0/license.html
-- 確認日: 2026-09-06
+- 確認日: 2026-09-06（2026-12-15に版履歴、定理7.2.1と定理7.2.3を再確認）
 - 査読・訂正・撤回状態: arXiv自体を査読の根拠にはせず、査読済み正式版を別IDで固定する。v3の§1.5は正式版Remark 2.1.1の主張が誤りだったと明示し、§2.1では必要な単元の形へ修正する。Theorems A, Bとその導出に影響する変更は確認しなかった。Theorem 7.2.3には、非分岐場所で定義した共役類を扱う一方で集合 `S_pi` を非分岐場所の集合と記して補集合を走らせる内部不整合が残るため、導入Theorem B、直前の定義、Euler積を合わせて有限個の分岐場所を除く意味に限定して読む。これは公式erratumを確認したという意味ではない。
 - 利用条件: arXivのperpetual non-exclusive distribution licenseはarXivへの配布許諾であり、第三者への一般的な翻訳・改変・再配布許諾ではない。権利留保資料として、書誌、版履歴、数学的事実だけを独自に要約し、本文表現、証明、図表、数式配置を転載・翻訳しない。
 - 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-06-RES-010.md`
 - 確認した主張・箇所: v3のAbstract、Theorems A--C、§1.3--1.5、Remark 2.1.1、Theorems 7.1.1, 7.2.1, 7.2.3で、主張の全量化、Bianchiの場合の平行性、証明地図、後続研究、訂正点、Sato--Tate群による定式化を確認した。
 - 確認者メモ: 正式版との逐字差分を完了したとは主張しない。スカラー値のTheorem Bは導入の明確な量化から再構成し、非実数の場合は第7節の群論的定式化へ分ける。
 
+#### SRC-MATSUMOTO-2026-CM-RAMANUJAN-DUKE
+
+- 種別: 研究論文の雑誌掲載記録。定理の確認には別に登録した著者稿を用いる。
+- 書誌情報: Kojiro Matsumoto, *On the potential automorphy and the local-global compatibility for the monodromy operators at p ≠ l over CM fields*, Duke Mathematical Journal 175 (2026), no. 14
+- DOI: https://doi.org/10.1215/00127094-2025-0079
+- 巻号と識別子の照合: https://green-journals.com/report/?issn=0012-7094
+- 著者、表題と掲載誌の照合: https://www.scilove.app/article/10.1215/00127094-2025-0079
+- 確認日: 2026-12-15
+- 査読・訂正・撤回状態: 掲載情報は二次書誌から確認した。出版社版本文、受理日、訂正一覧、著者稿との逐字対応は未確認。終頁は記載を保留する。
+- 利用条件: 権利留保として扱う。引用した書誌以外に資料の文章や図表を複製・翻訳しない。
+- 使用箇所: 第92章の実地検証5、RF-11-005の再確認記録
+- 確認した主張・箇所: 書誌の更新に限る。条件の比較はBoxerらの第1.4節と松本の著者稿第3版の定理6.11、系6.22、注6.23に基づく。
+
 #### SRC-MATSUMOTO-2025-CM-RAMANUJAN-ARXIV-V3
 
-- 種別: 独立著者による後続プレプリント、固定第3版、未査読
+- 種別: 独立著者による後続研究の著者稿、固定第3版
 - 書誌情報: Kojiro Matsumoto, *On the potential automorphy and the local-global compatibility for the monodromy operators at p not equal to l over CM fields*, arXiv:2312.01551v3 [math.NT], 2025
 - 版・更新日: v1は2023-12-04、v2は2024-05-02、固定参照版v3は2025-11-29
 - 公式URL: https://arxiv.org/abs/2312.01551v3
 - HTML全文: https://arxiv.org/html/2312.01551v3
 - arXiv識別子DOI: https://doi.org/10.48550/arXiv.2312.01551
 - arXivライセンス: https://arxiv.org/licenses/nonexclusive-distrib/1.0/license.html
-- 確認日: 2026-09-14
-- 査読・訂正・撤回状態: 2026-09-14時点で、固定arXiv第3版を未査読プレプリントとして扱う。v3はtypo修正とコメント追加を著者コメントに記す。固定第3版、PDF冒頭、正確な題名・著者・arXiv識別子による検索を再確認した範囲では、正式版、査読受理、撤回を示す記録を確認しなかったが、不在を証明するものではない。
+- 確認日: 2026-09-14（2026-12-15に著者稿の定理6.11、系6.22、注6.23と雑誌掲載記録を再確認）
+- 査読・訂正・撤回状態: 2026-09-14の調査後、Duke Mathematical Journalの掲載記録を確認した。雑誌の書誌と著者稿の版を分け、定理番号は著者稿に基づく。
 - 利用条件: arXivのperpetual non-exclusive distribution licenseは第三者への一般的な翻訳・改変・再配布許諾ではない。数学的事実、版、主張の比較だけを独自に要約し、文章、証明表現、図表、数式配置を転載・翻訳しない。
 - 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-09-06-RES-010.md`
 - 確認した主張・箇所: Theorem 1.5とTheorem 6.11で、CM体上の任意のcohomological cuspidal `GL_2` 表現について全有限場所のtemperednessを述べ、平行重みを仮定しないことを確認した。Corollary 6.22の対象は階数2のstrongly irreducible・regular・pureなvery weakly compatible systemであり、行列式の平行重みを仮定する。同系の各対称冪のpotential automorphyと、Remark 6.23によるFrobenius固有値の分布への帰結を確認したが、BoxerらのTheorem Bと同じ全量化を本文だけから確定したとは扱わない。
-- 確認者メモ: Boxerらとは異なる著者・方法による後続経路として、平行重み境界の更新を確認する。査読済み主結果の代替にせず、Sato--Tate側の厳密な一般化は次回調査へ残す。
+- 確認者メモ: Boxerらとは異なる著者・方法による後続経路として、平行重み境界の更新を確認する。Boxerらの第1.4節の評価と系6.22の行列式の仮定を分け、刊行版での対応確認を残す。
 
 #### SRC-GAITSGORY-RASKIN-GLC-I-ARXIV-V3
 

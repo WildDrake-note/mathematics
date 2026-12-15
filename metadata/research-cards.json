@@ -1824,6 +1824,236 @@
           "noteJa": "有理数体からの基底変換を比較資料とし、版更新と刊行状況を追う。"
         }
       ]
+    },
+    {
+      "id": "SR-2026-12-15-RF-11-005-RECHECK",
+      "cardId": "RF-11-005",
+      "asOf": "2026-12-15",
+      "window": {
+        "from": "2026-09-07",
+        "through": "2026-12-15",
+        "basisJa": "前回の調査以後の刊行と訂正を調べ、同じ定理の量化と仮定を正式版と著者稿で再確認した。"
+      },
+      "queryBasis": {
+        "mscCodes": [
+          "11F55",
+          "11F80"
+        ],
+        "objects": [
+          "Bianchi modular form",
+          "regular algebraic cuspidal automorphic representation of GL2 over an imaginary CM field",
+          "Satake parameter",
+          "rank two compatible system of Galois representations"
+        ],
+        "properties": [
+          "Ramanujan temperedness",
+          "Sato-Tate equidistribution",
+          "purity",
+          "potential automorphy of symmetric powers"
+        ],
+        "conditions": [
+          "imaginary CM field",
+          "parallel weight at least 2",
+          "non-CM for the Sato-Tate conclusion",
+          "real normalized parameters for the scalar semicircle formulation"
+        ],
+        "theoremNames": [
+          "Ramanujan conjecture for Bianchi modular forms",
+          "Sato-Tate conjecture for Bianchi modular forms",
+          "Theorem A",
+          "Theorem B",
+          "Theorem 7.1.1",
+          "Theorem 7.2.3"
+        ],
+        "synonyms": [
+          "temperedness of Bianchi modular forms",
+          "equidistribution of Bianchi Hecke eigenvalues",
+          "potential automorphy over imaginary CM fields"
+        ],
+        "arxivCategories": [
+          "math.NT"
+        ],
+        "crosswalkRationaleJa": "Cambridge正式版はMSC2020の11F55と11F80をともにPrimaryとして掲げる。内部の単一主分類にはBianchiモジュラー形式を直接表す11F55を採用し、Galois表現を表す11F80を副分類に置き、Ramanujanの局所評価とSato--Tateの分布の双方から探索する。"
+      },
+      "queries": [
+        {
+          "id": "Q-BCGNT-RECHECK-VOR",
+          "route": "publication-status",
+          "providerSourceId": "SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-VOR",
+          "logicalExpression": "Exact record for 10.1017/fmp.2024.29",
+          "executedExpression": "10.1017/fmp.2024.29",
+          "executedOn": "2026-12-15",
+          "resultCount": 1,
+          "retrievalStatus": "counted",
+          "screening": {
+            "mode": "all",
+            "screenedCount": 1,
+            "order": "identifier",
+            "cutoffRationaleJa": "出版社の書誌と第1.4節、定理7.2.3、証明で使う判定条件を照合した。"
+          }
+        },
+        {
+          "id": "Q-BCGNT-RECHECK-CAMBRIDGE",
+          "route": "scholarly-index",
+          "providerSourceId": "SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-REPOSITORY",
+          "logicalExpression": "Exact record for 10.17863/CAM.125769",
+          "executedExpression": "10.17863/CAM.125769",
+          "executedOn": "2026-12-15",
+          "resultCount": 1,
+          "retrievalStatus": "counted",
+          "screening": {
+            "mode": "all",
+            "screenedCount": 1,
+            "order": "identifier",
+            "cutoffRationaleJa": "大学リポジトリの書誌と要旨で刊行記録を照合した。"
+          }
+        },
+        {
+          "id": "Q-BCGNT-RECHECK-ARXIV",
+          "route": "preprint",
+          "providerSourceId": "SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-ARXIV-V3",
+          "logicalExpression": "Exact record for arXiv:2309.15880v3",
+          "executedExpression": "arXiv:2309.15880v3",
+          "executedOn": "2026-12-15",
+          "resultCount": 1,
+          "retrievalStatus": "counted",
+          "screening": {
+            "mode": "all",
+            "screenedCount": 1,
+            "order": "identifier",
+            "cutoffRationaleJa": "版履歴と第2.1節の修正、定理7.2.1、7.2.3を確認した。"
+          }
+        },
+        {
+          "id": "Q-BCGNT-RECHECK-MATSUMOTO",
+          "route": "citation-followup",
+          "providerSourceId": "SRC-MATSUMOTO-2025-CM-RAMANUJAN-ARXIV-V3",
+          "logicalExpression": "Exact record for arXiv:2312.01551v3",
+          "executedExpression": "arXiv:2312.01551v3",
+          "executedOn": "2026-12-15",
+          "resultCount": 1,
+          "retrievalStatus": "counted",
+          "screening": {
+            "mode": "all",
+            "screenedCount": 1,
+            "order": "identifier",
+            "cutoffRationaleJa": "定理6.11と系6.22、注6.23で条件と結論を比較した。"
+          }
+        },
+        {
+          "id": "Q-BCGNT-RECHECK-DUKE",
+          "route": "publication-status",
+          "providerSourceId": "SRC-MATSUMOTO-2026-CM-RAMANUJAN-DUKE",
+          "logicalExpression": "Exact record for 10.1215/00127094-2025-0079",
+          "executedExpression": "10.1215/00127094-2025-0079",
+          "executedOn": "2026-12-15",
+          "resultCount": 1,
+          "retrievalStatus": "counted",
+          "screening": {
+            "mode": "all",
+            "screenedCount": 1,
+            "order": "identifier",
+            "cutoffRationaleJa": "同じ論文の掲載記録を二つの書誌で照合した。出版社版本文は未取得。"
+          }
+        }
+      ],
+      "negativeQueries": [
+        {
+          "id": "NQ-BCGNT-RECHECK-VOR",
+          "providerSourceIds": [
+            "SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-VOR",
+            "SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-ARXIV-V3"
+          ],
+          "expression": "\"10.1017/fmp.2024.29\" erratum OR retraction OR correction OR counterexample OR gap",
+          "executedOn": "2026-12-15",
+          "resultCount": null,
+          "retrievalStatus": "not-recorded",
+          "relevantHitCount": 1,
+          "outcome": "relevant-hit",
+          "hits": [
+            {
+              "id": "NH-BCGNT-RECHECK-SPI",
+              "sourceId": "SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-VOR",
+              "impact": "non-adverse",
+              "resolved": true,
+              "findingJa": "定理7.2.3の集合記号が直前の定義と整合しない。",
+              "resolutionJa": "導入の定理Bと直前の定義に合わせ、非分岐場所を走らせると明示した。"
+            }
+          ],
+          "scopeJa": "正式版の定理と証明で使う集合の範囲を点検した。",
+          "caveatJa": "既知の表記の問題。新たな公式訂正を確認したという意味ではない。"
+        },
+        {
+          "id": "NQ-BCGNT-RECHECK-ARXIV",
+          "providerSourceIds": [
+            "SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-ARXIV-V3",
+            "SRC-ARXIV-MATH"
+          ],
+          "expression": "\"2309.15880\" \"Bianchi\" correction OR erratum OR withdrawn OR gap OR counterexample",
+          "executedOn": "2026-12-15",
+          "resultCount": null,
+          "retrievalStatus": "not-recorded",
+          "relevantHitCount": 1,
+          "outcome": "relevant-hit",
+          "hits": [
+            {
+              "id": "NH-BCGNT-RECHECK-SCALE",
+              "sourceId": "SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-ARXIV-V3",
+              "impact": "non-adverse",
+              "resolved": true,
+              "findingJa": "著者稿第3版の第2.1節は尺度因子の扱いを修正している。",
+              "resolutionJa": "前回記録の局所修正と照合し、定理A・Bの採用判断を維持した。"
+            }
+          ],
+          "scopeJa": "主論文の版履歴と訂正に関する情報を調査した。",
+          "caveatJa": "全補題の再証明は行っていない。"
+        },
+        {
+          "id": "NQ-BCGNT-RECHECK-DUKE",
+          "providerSourceIds": [
+            "SRC-MATSUMOTO-2025-CM-RAMANUJAN-ARXIV-V3",
+            "SRC-MATSUMOTO-2026-CM-RAMANUJAN-DUKE"
+          ],
+          "expression": "\"2312.01551\" Matsumoto Ramanujan CM fields 2026 journal publication DOI Sato Tate",
+          "executedOn": "2026-12-15",
+          "resultCount": null,
+          "retrievalStatus": "not-recorded",
+          "relevantHitCount": 1,
+          "outcome": "relevant-hit",
+          "hits": [
+            {
+              "id": "NH-BCGNT-RECHECK-PUBLICATION",
+              "sourceId": "SRC-MATSUMOTO-2026-CM-RAMANUJAN-DUKE",
+              "impact": "non-adverse",
+              "resolved": true,
+              "findingJa": "松本論文の雑誌掲載記録を確認した。",
+              "resolutionJa": "未査読との断定を改め、定理番号は照合した著者稿第3版に限定した。"
+            }
+          ],
+          "scopeJa": "前回の未刊行という調査結果を見直し、論題・著者・DOIを照合した。",
+          "caveatJa": "掲載記録の確認であり、刊行版と著者稿の同一性の証明には使わない。"
+        }
+      ],
+      "candidates": [
+        {
+          "identifier": "10.1017/fmp.2024.29",
+          "decision": "defer",
+          "reasonCodes": [
+            "already-adopted",
+            "scope-preserved"
+          ],
+          "noteJa": "平行重みの主定理を維持し、定理7.2.1の強既約性による分岐を明示した。"
+        },
+        {
+          "identifier": "10.1215/00127094-2025-0079",
+          "decision": "defer",
+          "reasonCodes": [
+            "different-conclusion",
+            "monitor-next-version"
+          ],
+          "noteJa": "掲載記録は更新した。松本の著者稿と刊行版の対応、行列式の条件、分布への推論は別に検証する。"
+        }
+      ]
     }
   ],
   "cards": [
@@ -2237,22 +2467,22 @@
         "exceptionsJa": ["Fが虚二次体なら正則代数的尖点GL_2表現の平行重み性は自動であり、通常のBianchiモジュラー形式では重みk>=2の範囲を覆う。", "Ramanujan結論はCMの場合も含むが、非CMの半円型Sato--Tate結論はCMの場合を含まない。CM形式では対応する分布が異なる。", "正規化パラメータが非実の場合は半円測度の一変数表示ではなく、Sato--Tate群の共役類に対する定式化を用いる。", "temperednessは全有限場所についての結論だが、Satakeパラメータの表示と等分布は非分岐、すなわちレベルと互いに素な有限場所について述べる。", "本文Theorem 7.1.1のessentially temperedと導入Theorem Aのtemperedは正規化を区別し、カードではTheorem Aの明示的なSatake絶対値を基準にする。", "対称冪について得る中間結果は有限CM拡大後のpotential automorphyであり、元の虚CM体上のactual symmetric-power functorialityではない。"],
         "priorDifferenceJa": "先行するCM体上のpotential automorphy結果が本論文の記法でm=1、すなわち平行重み2を扱っていたのに対し、全ての平行重みk>=2へ広げる。虚二次体では平行重み性が自動なので、代数多様体のコホモロジーへ直接実現する経路を欠く正則代数的Bianchiモジュラー形式についてRamanujanと非CM Sato--Tateを得る。",
         "proofCoverage": "theorem-and-proof-architecture",
-        "proofOutlineJa": "重み0 crystalline lifting ringの特殊ファイバーのgeneric reducedness、任意分岐を許すautomorphy lifting、Dwork族のgeneric ordinarity、補助compatible systemを用いるp--q--r switchを組み合わせ、二次元compatible systemの全対称冪を有限CM拡大後にautomorphicにする。そこからpurityを介してtemperednessを得て、対称冪L関数とSerreの判定法を通じてSato--Tate群の共役類空間上の等分布を導く。各局所補題とpatching論証の独立再証明は確認範囲に含めない。",
-        "remainingUncertaintyJa": "元の虚CM体上でのactual symmetric-power functoriality、一般のGL_nのRamanujan予想、Maass形式など非正則・非代数的表現、重み1、有効なSato--Tate誤差評価、最小仮定、明示算法は本結果から従わない。高次虚CM体の非平行重みに対するRamanujanはMatsumotoの未査読v3で前進しているため、正式刊行・訂正とSato--Tate側の正確な全量化を継続監視する。"
+        "proofOutlineJa": "重み0 crystalline lifting ringの特殊ファイバーのgeneric reducedness、任意分岐を許すautomorphy lifting、Dwork族のgeneric ordinarity、補助compatible systemを用いるp--q--r switchを組み合わせ、定理7.2.1の条件を満たす強既約な二次元系で各対称冪を有限CM拡大後に保型的にする。既約でも強既約でない場合には次元2以下の保型的な系の直和に分解する。そこからpurityを介してtemperednessを得て、対称冪L関数とSerreの判定法を通じてSato--Tate群の共役類空間上の等分布を導く。各局所補題とpatching論証の独立再証明は確認範囲に含めない。",
+        "remainingUncertaintyJa": "元の虚CM体上でのactual symmetric-power functoriality、一般のGL_nのRamanujan予想、Maass形式など非正則・非代数的表現、重み1、有効なSato--Tate誤差評価、最小仮定、明示算法は本結果から従わない。松本論文の雑誌掲載記録と著者稿を区別し、非平行重みの場合に分布を得る条件と行列式の仮定を刊行版で照合する。"
       },
       "publication": {
         "state": "version-of-record",
         "peerReviewStatus": "peer-reviewed",
         "versionOfRecord": {"sourceId":"SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-VOR","doi":"10.1017/fmp.2024.29","publicationYear":2025,"acceptedOn":"2024-10-27"},
         "preprint": {"sourceId":"SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-ARXIV-V3","identifier":"arXiv:2309.15880v3","firstPostedOn":"2023-09-27","versionPostedOn":"2025-03-27"},
-        "versionCorrespondence": {"status":"claim-equivalent-with-local-corrections","checkedOn":"2026-09-06","summaryJa":"Cambridge正式版と固定arXiv v3についてTheorems A・B・7.1.1・7.2.1・7.2.3の対象、主要仮定、temperedness、Satake絶対値、potential automorphy、等分布の結論が一致することを確認した。v3は第2.1節の尺度因子を修正する。Theorem 7.2.3のS_piの集合名不整合は双方に残るため、逐字同一ではなく主要主張の同値として扱う。"}
+        "versionCorrespondence": {"status":"claim-equivalent-with-local-corrections","checkedOn":"2026-12-15","summaryJa":"Cambridge正式版と固定arXiv v3についてTheorems A・B・7.1.1・7.2.1・7.2.3の対象、主要仮定、temperedness、Satake絶対値、potential automorphy、等分布の結論が一致することを確認した。v3は第2.1節の尺度因子を修正する。Theorem 7.2.3のS_piの集合名不整合は双方に残るため、逐字同一ではなく主要主張の同値として扱う。"}
       },
       "confirmationRoutes": [
         {
           "id": "CR-BCGNT-BIANCHI-PRIMARY-VOR",
           "kind": "primary-content",
           "sourceId": "SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-VOR",
-          "checkedOn": "2026-09-06",
+          "checkedOn": "2026-12-15",
           "locator": "Theorems A, B, 7.1.1, 7.2.1 and 7.2.3; Sections 1.1-1.4 and 7",
           "independentOfPrimary": false,
           "independenceBasisJa": "著者らの査読済み正式版そのものから主張、証明地図、適用外を再構成する経路であり、独立な確認経路には数えない。",
@@ -2262,40 +2492,40 @@
           "id": "CR-BCGNT-BIANCHI-INDEPENDENT-MATSUMOTO",
           "kind": "independent-positioning",
           "sourceId": "SRC-MATSUMOTO-2025-CM-RAMANUJAN-ARXIV-V3",
-          "checkedOn": "2026-09-06",
+          "checkedOn": "2026-12-15",
           "locator": "Theorems 1.5, 6.10 and 6.11; Corollary 6.22; Remark 6.23",
           "independentOfPrimary": true,
           "independenceBasisJa": "Matsumotoは一次論文の五著者に含まれず、局所lifting ringとDwork族を中心とする一次論文とは異なる大域的なpotential automorphy・局所大域両立性の方法を用いる。",
-          "findingJa": "平行重みを仮定しないCM体上のcohomological cuspidal GL_2表現について同じ全有限場所temperednessを得る独立な後続結果を確認した。未査読であり、Sato--Tate全体の独立査読確認には数えず、Corollary 6.22とRemark 6.23による分布への接続の位置づけに限定する。"
+          "findingJa": "松本の著者稿定理6.11はCM体上のコホモロジー的尖点GL_2表現に対し平行重みを仮定しない。Boxerら第1.4節の紹介と、著者稿の系6.22の行列式の仮定、注6.23の分布への接続を区別した。Duke掲載版との対応は未確認。"
         }
       ],
       "integrity": {
-        "checkedOn": "2026-09-06",
+        "checkedOn": "2026-12-15",
         "publisherRecordChecked": true,
         "doiMetadataChecked": true,
         "preprintHistoryChecked": true,
         "mathReviewMetadataChecked": false,
-        "negativeQueryIds": ["NQ-BCGNT-BIANCHI-PUBLICATION-INTEGRITY", "NQ-BCGNT-BIANCHI-FRONTIER-INTEGRITY"],
+        "negativeQueryIds": ["NQ-BCGNT-BIANCHI-PUBLICATION-INTEGRITY", "NQ-BCGNT-BIANCHI-FRONTIER-INTEGRITY", "NQ-BCGNT-RECHECK-VOR", "NQ-BCGNT-RECHECK-ARXIV", "NQ-BCGNT-RECHECK-DUKE"],
         "correctionSourceIds": ["SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-ARXIV-V3"],
         "retractionSourceIds": [],
         "outcome": "resolved-non-adverse-hits",
-        "noteJa": "2026-09-06時点でCambridge正式版、DOI、機関リポジトリ、固定arXiv v3と版履歴、Matsumotoの後続v3、正確な題名と識別子による否定検索を確認した。第2.1節の訂正とTheorem 7.2.3のS_pi不整合は主結果を変えない非adverse hitとして解決し、Matsumotoの一般化も反例ではなく別カード候補として分離した。主定理を無効にする撤回・反例は記録範囲で確認しなかったが、不在を証明するものではない。"
+        "noteJa": "2026-12-15にCambridge正式版と同大学の書誌、著者稿第3版、松本の著者稿と雑誌掲載記録を再確認した。定理7.2.3の集合記号と第2.1節の局所訂正について前回の判断を維持し、松本論文の掲載状況を更新した。主結果を覆す訂正・撤回は調査範囲で未確認。Crossrefの更新関係は今回取得できなかった。"
       },
-      "searchRunIds": ["SR-2026-09-06-RF-11-005"],
-      "sourceIds": ["SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-VOR", "SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-REPOSITORY", "SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-ARXIV-V3", "SRC-MATSUMOTO-2025-CM-RAMANUJAN-ARXIV-V3"],
+      "searchRunIds": ["SR-2026-09-06-RF-11-005", "SR-2026-12-15-RF-11-005-RECHECK"],
+      "sourceIds": ["SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-VOR", "SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-REPOSITORY", "SRC-BOXER-CALEGARI-GEE-NEWTON-THORNE-2025-BIANCHI-ARXIV-V3", "SRC-MATSUMOTO-2025-CM-RAMANUJAN-ARXIV-V3", "SRC-MATSUMOTO-2026-CM-RAMANUJAN-DUKE"],
       "prerequisites": {
         "bookPaths": ["book/15-線形写像と線形代数.md", "book/18-多変数・複素・関数解析.md", "book/19-測度・確率・統計推測.md", "book/24-有限群と表現論.md", "book/26-体とGalois理論.md", "book/35-代数的・解析的整数論.md", "book/92-研究最前線の読み方.md"],
         "missingBacklogIds": ["UNI-050"]
       },
       "monitoring": {
         "kind": "fast",
-        "contentCheckedOn": "2026-09-06",
-        "frontierCheckedOn": "2026-09-06",
-        "dueOn": "2026-12-05",
+        "contentCheckedOn": "2026-12-15",
+        "frontierCheckedOn": "2026-12-15",
+        "dueOn": "2027-03-15",
         "nextTaskId": "RES-010",
-        "triggersJa": ["Cambridge、DOIまたはarXivの訂正・撤回・新版", "Matsumoto v3の査読・正式刊行・版更新", "非平行重みのSato--Tate定理の精密化", "虚CM体上のactual symmetric-power functorialityへの進展", "一般GL_n、Maass形式、有効等分布誤差への進展"]
+        "triggersJa": ["Cambridge、DOIまたはarXivの訂正・撤回・新版", "松本論文のDuke掲載版と著者稿の定理番号、仮定、結論、訂正履歴の照合", "非平行重みのSato--Tate定理の精密化", "虚CM体上のactual symmetric-power functorialityへの進展", "一般GL_n、Maass形式、有効等分布誤差への進展"]
       },
-      "limitationsJa": "独立経路は別著者・別手法の重要な技術的確認だが未査読であり、一次論文のSato--Tate結論全体の独立査読証明ではない。主定理と証明構造は査読済み正式版と固定v3から確認したが、全補題を独立に再証明していない。対象は虚CM体上の平行重みをもつ正則代数的尖点GL_2表現であり、一般GL_n、非代数的表現、元の体上の全対称冪リフト、有効誤差、算法へ広げない。"
+      "limitationsJa": "松本論文は雑誌掲載記録を確認した。本文の確認は著者稿に限り、一般化の全量化を刊行版で確認したとは扱わない。Boxerらの全補題の独立再証明は行っていない。一般GL_n、非代数的表現、元の体上の全対称冪リフト、有効誤差、算法へ広げない。"
     },
     {
       "id": "RF-11-006",
