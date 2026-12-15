@@ -2797,6 +2797,48 @@ DOI・恒久識別子:
 - 確認した主張・箇所: 査読済み・刊行済みという状態、accepted versionとpublished versionの区別、出版社DOIとの対応を補強確認した。主定理、仮定、証明、MSCの根拠には用いず、`SRC-GGMT-2026-MARTON-BOUNDED-TORSION` を優先する。
 - 確認者メモ: 機関リポジトリは出版社から独立した数学的検証ではなく、版と刊行状態を補助的に照合する第三の経路である。ページの抄録・キーワード等の外部表現を転載しない。
 
+#### SRC-SONG-YUE-2026-MARTON-EXPONENT-V2
+
+- 種別: 著者投稿プレプリント、特殊場合の後続定量改善
+- 書誌情報: Zhao Song, Song Yue, *An Improvement to the Upper Bound for Marton's Covering Conjecture*, arXiv:2608.30336v2 [math.CO], 2026
+- 版・更新日: v1は2026-08-31投稿、v2は2026-09-15改訂。版を `arXiv:2608.30336v2` に固定する。
+- 公式URL: https://arxiv.org/abs/2608.30336v2
+- HTML全文: https://arxiv.org/html/2608.30336v2
+- arXiv識別子DOI: https://doi.org/10.48550/arXiv.2608.30336
+- 確認日: 2026-12-05
+- 査読・訂正・撤回状態: arXivプレプリントであり、査読済み正式版を確認していない。v1は指数8.873、v2は5.287を主張するため、版を混同しない。正確な題名・識別子を用いた検索では撤回・反例を確認しなかったが、不存在を保証しない。
+- 利用条件: 今回の確認ではv2の再利用ライセンスを確定できなかったため権利留保資料として扱う。書誌事実と数学的主張を独自に要約し、文章、証明、図表、数式配置を転載・翻訳しない。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-12-05-RES-010-2.md`
+- 確認した主張・限界: v2のTheorem 1.1は、非空な $A\subseteq\mathbf F_2^n$ と $|A+A|\le K|A|$ に対し、$|H|\le|A|$ の部分空間の高々 $2K^{5.287}$ 個の剰余類で $A$ を被覆すると主張する。これはLiaoの指数9を改善する未査読の特殊場合であり、一般の有界指数 $m$ に同じ指数を与えない。
+
+#### SRC-ARUNACHALAM-DUTT-GREWAL-GUPTE-2026-ALGORITHMIC-PFR-V1
+
+- 種別: 著者投稿プレプリント、特殊場合の算法的後続研究
+- 書誌情報: Srinivasan Arunachalam, Arkopal Dutt, Sabee Grewal, Aparna Gupte, *Marton's conjecture in polynomial time*, arXiv:2609.20771v1 [cs.CC], 63 pages, 2026
+- 版・更新日: v1は2026-09-17投稿。主分類はcs.CC、副分類はmath.CO、quant-ph。版を `arXiv:2609.20771v1` に固定する。
+- 公式URL: https://arxiv.org/abs/2609.20771v1
+- HTML全文: https://arxiv.org/html/2609.20771v1
+- arXiv識別子DOI: https://doi.org/10.48550/arXiv.2609.20771
+- ECCC記録: https://eccc.weizmann.ac.il/report/2026/189/
+- 確認日: 2026-12-05
+- 査読・訂正・撤回状態: arXiv v1およびECCC Report No. 189として公開された未査読資料であり、査読済み正式版を確認していない。正確な題名・識別子を用いた検索では撤回・反例を確認しなかったが、不存在を保証しない。
+- 利用条件: arXivページはarXiv.org perpetual non-exclusive licenseを表示するため権利留保資料として扱う。書誌事実と数学的主張を独自に要約し、文章、証明、図表、数式配置を転載・翻訳しない。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-12-05-RES-010-2.md`
+- 確認した主張・限界: $A\subseteq\mathbf F_2^n$ への一様標本生成とmembership oracleを仮定し、失敗確率を $\delta$ とすると、乱択算法が $\operatorname{poly}(n,K,\log(1/\delta))$ 時間・標本・membership queryで、$|H|\le|A|$ かつ $K^{O(1)}$ 個の剰余類で $A$ を被覆する部分空間 $H$ を出力する。一般の有界指数群への算法化、決定論的算法、明示的に列挙された入力だけからの無条件な多項式時間を主張しない。
+
+#### SRC-TEORTH-PFR-LEAN-FORMALIZATION-2026
+
+- 種別: Lean 4形式化リポジトリ、機械検査済みの後続確認経路
+- 資料名: Terence Tao、Yaël Dilliesほか共同著者、*The Polynomial Freiman-Ruzsa Conjecture* formalization repository
+- 公式リポジトリ: https://github.com/teorth/pfr
+- 構造化provenance: https://github.com/teorth/pfr/blob/master/formalization.yaml
+- 比較用定理文: https://github.com/teorth/pfr/blob/master/PFRPalomar/Challenge.lean
+- 確認日: 2026-12-05
+- 状態: `formalization.yaml` は六つの比較対象定理をcomplete、各証明の `sorry_count` を0とする。`PFRPalomar/Challenge.lean` の六個の `sorry` は比較規約上の意図的な穴で、`PFRPalomar/Solution.lean` がライブラリ中の証明から埋める。依存公理は `propext`、`Classical.choice`、`Quot.sound` と記録される。
+- 利用条件: リポジトリはApache License 2.0。コードや文書を転載せず、状態・定理対応・明示定数という事実を独自に要約する。
+- 使用箇所: `metadata/research-cards.json`、`RESEARCH_CARDS.md`、`book/92-研究最前線の読み方.md`、`ops/runs/2026-12-05-RES-010-2.md`
+- 確認した主張・限界: bounded-torsion版は任意のアーベル群で $mx=0$、有限非空 $A$、$|A+A|\le K|A|$ を仮定し、有限部分群 $H$ と有限被覆集合を、被覆数 $mK^{256m^3+1}$、$|H|\le|A|$ で与える形に形式化される。原論文の数学を形式化したもので、新しい独立証明、査読、原論文の全文章・全系の形式化ではない。原論文のCorollary 1.2は未形式化と明記される。
+
 ### 研究成果カード RES-010
 
 #### SRC-GUTH-MAYNARD-2026-DIRICHLET-LARGE-VALUES

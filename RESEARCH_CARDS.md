@@ -5,14 +5,14 @@
 研究成果カードは、査読済み版とプレプリントを区別し、一次資料とは別の著者群による位置づけ資料を確認する。否定的検索は指定した検索範囲と確認日の記録であり、誤り・撤回・反例が存在しないことの証明ではない。
 
 <!-- BEGIN GENERATED RESEARCH CARDS -->
-基準日: 2026-12-05
+基準日: 2026-12-15
 
 ## 集計
 
 | 項目 | 件数 |
 |---|---:|
 | MSC検索プロファイル | 63 |
-| 検索実行 | 7 |
+| 検索実行 | 8 |
 | 研究カード | 7 |
 | 検証済み | 7 |
 | 短周期 / 分野周期 | 7 / 0 |
@@ -21,7 +21,7 @@
 
 | ID | MSC | 状態 | 公開状態 | 定理の仮定 | 主張 | 独立した位置づけ | 次回確認 | 次の担当 |
 |---|---|---|---|---|---|---|---|---|
-| RF-11-001 | 11B30 | 検証済み | 正式版 / 査読済み | m >= 2<br>Gはアーベル群でmG=0<br>Aは有限かつ空でない<br>\|A+A\| <= K\|A\| | Aは、位数が\|A\|以下のある部分群Hの高々(2K)^{O(m^3)}個の剰余類で被覆できる。さらにHはell A-ell Aに含まれ、ellは(2+m log K)^{O(m^3 log m)}で上から評価される。 | SRC-NAIR-2026-ADDITIVE-INFORMATION-SURVEY<br>SRC-RAGHAVAN-2026-FREIMAN-RUZSA-V2 | 2026-11-12（短周期） | RES-010 |
+| RF-11-001 | 11B30 | 検証済み | 正式版 / 査読済み | m >= 2<br>Gはアーベル群でmG=0<br>Aは有限かつ空でない<br>\|A+A\| <= K\|A\| | Aは、位数が\|A\|以下のある部分群Hの高々(2K)^{O(m^3)}個の剰余類で被覆できる。さらにHはell A-ell Aに含まれ、ellは(2+m log K)^{O(m^3 log m)}で上から評価される。 | SRC-NAIR-2026-ADDITIVE-INFORMATION-SURVEY<br>SRC-RAGHAVAN-2026-FREIMAN-RUZSA-V2<br>SRC-SONG-YUE-2026-MARTON-EXPONENT-V2<br>SRC-ARUNACHALAM-DUTT-GREWAL-GUPTE-2026-ALGORITHMIC-PFR-V1 | 2027-03-05（短周期） | RES-010 |
 | RF-11-002 | 11M26 | 検証済み | 正式版 / 査読済み | すべてのnで\|b_n\| <= 1<br>t_rは[0,T]内にあり互いの距離が1以上<br>各rで\|sum_{n=N}^{2N} b_n n^{it_r}\| >= V<br>零点密度では1/2 <= sigma <= 1<br>短区間の系では固定したepsilon>0かつx^{17/30+epsilon} <= y <= x^{0.99} | 大値点数は R <= T^{o(1)}(N^2 V^{-2}+N^{18/5}V^{-4}+T N^{12/5}V^{-4}) を満たす。1/2<=sigma<=1で、これから N(sigma,T) <= T^{15(1-sigma)/(3+5sigma)+o(1)} を得て、Inghamの評価と組み合わせると N(sigma,T) <= T^{30(1-sigma)/13+o(1)} となる。さらに所定のyについて pi(x+y)-pi(x)=y/log x+O_epsilon(y exp(-(log x)^{1/4})) を得る。 | SRC-STARICHKOVA-2025-SHORT-INTERVALS<br>SRC-CHEN-GUPTA-LI-2026-CHARACTER-LARGE-VALUES-V2 | 2026-11-28（短周期） | RES-010 |
 | RF-11-003 | 11G05 | 検証済み | 正式版 / 査読済み | K/Fは数体の二次拡大<br>AはF上のアーベル多様体<br>一般の環への帰結ではRは無限、可換、Z代数として有限生成<br>Hilbert第10問題を決定問題として述べる際はRの元と多項式について固定した有効符号化を用い、入力はR係数の有限個の変数をもつ多項式で、問うのはR内の解の存在 | 任意の二次拡大K/Fに対し、rank A(F)=rank A(K)>0となるA/Fが存在する。これにより任意の数体KでZはO_K上Diophantineであり、H10(O_K)は否定的、すなわちO_K係数の多項式がO_K解をもつかを全入力で決定する算法は存在しない。Eisenträgerの移送結果を通じ、同じ否定的結論は任意の無限で有限生成な可換Z代数にも及ぶ。 | SRC-KOYMANS-PAGANO-2026-H10-ADDITIVE-COMBINATORICS<br>SRC-GARCIA-FRITZ-PASTEN-VIDAUX-2025-H10Q-EFFECTIVITY | 2026-12-04（短周期） | RES-010 |
 | RF-11-004 | 11F41 | 検証済み | 正式版 / 査読済み | Fは総実体<br>piはGL_2(A_F)の尖点保型表現<br>piは非CM<br>pi_infinityは本質的平方可積分<br>nは2以上の整数 | GL_n(A_F)の尖点保型表現Pi_nが存在し、すべての場所vで rec_{F_v}(Pi_{n,v}) は Sym^{n-1} composed with rec_{F_v}(pi_v) と同型である。 | SRC-CLAY-2024-NEWTON-THORNE-AWARD | 2026-12-04（短周期） | RES-010 |
@@ -185,6 +185,31 @@ MSC小分類は現在、書式と大分類の存在だけを機械検証する�
 |---|---|---|---|
 | `10.1017/fmp.2026.10030` | 採用 | version-of-record-fixed, primary-claim-reconstructed, independent-downstream-use-confirmed, component-hypotheses-separated, non-adverse-title-collision-resolved, non-adverse-source-version-difference-resolved | 査読済み正式版、査読報告後の固定arXiv第2版、別著者による明示的な下流利用、追加仮定を要する成分定理、題名衝突と局所的版差を分けた否定検索、再確認期限をそろえ、RF-11-006へ採用した。 |
 | `arXiv:2411.12661v2` | 保留 | independent-downstream-use, non-peer-reviewed, not-an-independent-proof, monitor-publication-status | 一次論文の局所完全交差定理をEmerton--Geeスタックの古典性へ実際に用いる独立著者の後続研究である。主結果の代替候補ではなく、未査読なので正式刊行と新版を再確認する。 |
+
+### SR-2026-12-05-RF-11-001-RECHECK
+
+- カード: `RF-11-001`
+- 調査期間: 2026-08-15 から 2026-12-05
+- MSC: 11B30
+
+| 検索ID | 経路 | 提供元 | 実行した式 | 結果数 | 確認数 |
+|---|---|---|---|---:|---:|
+| Q-MARTON-RECHECK-PUBLISHER-DOI | 刊行状態 | SRC-GGMT-2026-MARTON-BOUNDED-TORSION | `10.5802/afst.1839 correction erratum retraction` | 1 | 1 |
+| Q-MARTON-RECHECK-ARXIV-V2 | プレプリント | SRC-GGMT-2024-MARTON-ARXIV-V2 | `id:2404.02244v2` | 1 | 1 |
+| Q-MARTON-SONG-YUE-V2 | プレプリント | SRC-SONG-YUE-2026-MARTON-EXPONENT-V2 | `id:2608.30336v2 Marton 5.287` | 1 | 1 |
+| Q-MARTON-ALGORITHMIC-V1 | 後続文献 | SRC-ARUNACHALAM-DUTT-GREWAL-GUPTE-2026-ALGORITHMIC-PFR-V1 | `id:2609.20771v1 Marton's conjecture polynomial time` | 1 | 1 |
+| Q-MARTON-LEAN-FORMALIZATION | 文献索引 | SRC-TEORTH-PFR-LEAN-FORMALIZATION-2026 | `teorth pfr formalization.yaml torsion_pfr_conjecture sorry_count 0` | 1 | 1 |
+
+| 否定的検索ID | 結果 | 関連件数 | 確認したhit（影響・解決） | 適用範囲の注意 |
+|---|---|---:|---|---|
+| NQ-MARTON-RECHECK-INTEGRITY | 関連する問題なし | 0 | なし | 前回記録済みのv2修正と正式版Appendix Bの局所的不整合を除き、主定理を無効にする新しい訂正・撤回・反例は確認しなかった。不在を証明するものではない。 |
+| NQ-MARTON-RECHECK-FRONTIER | 関連情報あり | 3 | `NH-MARTON-SONG-YUE-EXPONENT-5287`: 主張を無効にしない / 解決済み — 一般の有界指数群への反例や同じ指数の証明ではなく、特殊場合の後続改善として版をv2に固定して分離した。<br>`NH-MARTON-ALGORITHMIC-PFR-V1`: 主張を無効にしない / 解決済み — 原論文の非算法的な存在定理を否定せず、特殊場合と入力模型を限定した算法的後続結果として記録した。<br>`NH-MARTON-LEAN-FORMALIZATION-COMPLETE`: 主張を無効にしない / 解決済み — 機械検査済み確認として採用するが、原論文に由来する数学であり、独立証明や査読の代替、原論文の全系の形式化とは扱わない。 | 二つの新論文は未査読であり、形式化は原論文由来である。いずれも査読済み一般定理の置換や独立査読確認には数えない。 |
+
+| 候補 | 採否 | 理由コード | 記録 |
+|---|---|---|---|
+| `10.5802/afst.1839` | 保留 | already-adopted, integrity-recheck-clear, frontier-updated, scope-preserved | 既存の採用判断を維持する再確認であり、新たな採用候補として重複計上せず、特殊場合の指数改善、算法版、形式化を分離して更新した。 |
+| `arXiv:2608.30336v2` | 保留 | non-peer-reviewed, characteristic-two-special-case, improved-covering-exponent, monitor-next-version | F_2^nの重要な定量改善だが未査読で一般mの定理とは射程が異なるため、独立カード候補として継続監視する。 |
+| `arXiv:2609.20771v1` | 保留 | non-peer-reviewed, algorithmic-special-case, oracle-model-required, monitor-next-version | 算法的進展として重要だが未査読で、F_2^nとoracle入力模型に限るため、一般のbounded-torsion定理を置き換えない。 |
 
 ### SR-2026-12-05-RF-14-001
 
